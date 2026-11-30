@@ -1,0 +1,8 @@
+{
+  "upstream_commit": "4e91afb85b7678ea34d6c1346e42f91264b42ba0",
+  "primary_input": "CA_AlamedaCo_3_2021",
+  "voxel_centroid_spacing_m": 0.45,
+  "solver": "bundled open-source SCIP",
+  "aggregate": {"buildings": 11, "raw_returns": 1912529, "voxels": 196987, "limit_s": 420, "observed_elapsed_s": 424, "outcome": "timed out in solver; no output OBJ"},
+  "smallest": {"feature_id": "w267565292", "footprint_area_m2": 128.21036253735747, "raw_returns": 77276, "voxels": 6916, "limit_s": 300, "observed_elapsed_s": 430, "outcome": "timed out during reconstruction; no output OBJ"}
+}
