@@ -1,0 +1,17 @@
+{
+  "meshes_with_topology_defects": [],
+  "paved_surface_seam_area_m2": 502.7091629963629,
+  "paved_surface_unmatched_seam_area_m2": 0.10499699272576428,
+  "physical_extents_m": [
+    1566.136605834961,
+    236.06870651245117,
+    810.2565734863282
+  ],
+  "reloaded_meshes": 926,
+  "shared_edges_with_paved_surfaces": 109,
+  "shared_terrain_edges_checked": 115,
+  "studio_import": "requires local Roblox Studio inspection",
+  "tiles": 66,
+  "triangles": 1175162,
+  "unique_building_features": 400
+}

@@ -1,0 +1,1201 @@
+{
+  "assembly_sha256": "580341b7d34dcf198a18b980eb806e788609d2675d658b4e7884148be913b64a",
+  "bounds_wsen": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "columns": 11,
+  "elevated_green": "Nonzero NAIP RGB/NIR, NDVI >= 0.35, measured surface at least 2 m above modeled ground. A vegetation proxy.",
+  "roofs": "Counts of exterior pieces by their build manifest method and unique owner tile.",
+  "rows": 6,
+  "sampling": "Counts of 1 m cell centers inside the selected bounds. Exterior halo excluded.",
+  "tiles": [
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 12431,
+        "elevated_green": 25,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20300,
+        "paired_surface": 20075,
+        "reference_ground": 12442,
+        "reference_surface": 20151
+      },
+      "col": 0,
+      "id": "r00_c00",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 17
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 13223,
+        "elevated_green": 159,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20552,
+        "paired_surface": 20422,
+        "reference_ground": 11497,
+        "reference_surface": 20448
+      },
+      "col": 1,
+      "id": "r00_c01",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 20
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 15374,
+        "elevated_green": 5,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20448,
+        "paired_surface": 20394,
+        "reference_ground": 12474,
+        "reference_surface": 20395
+      },
+      "col": 2,
+      "id": "r00_c02",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 18
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 13358,
+        "elevated_green": 377,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20421,
+        "paired_surface": 20220,
+        "reference_ground": 10833,
+        "reference_surface": 20246
+      },
+      "col": 3,
+      "id": "r00_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 13320,
+        "elevated_green": 68,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20555,
+        "paired_surface": 20081,
+        "reference_ground": 10864,
+        "reference_surface": 20104
+      },
+      "col": 4,
+      "id": "r00_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 11,
+        "tag or height prior": 1
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 6876,
+        "elevated_green": 116,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20300,
+        "paired_surface": 19514,
+        "reference_ground": 6542,
+        "reference_surface": 19641
+      },
+      "col": 5,
+      "id": "r00_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 13109,
+        "elevated_green": 363,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20377,
+        "paired_surface": 19965,
+        "reference_ground": 12362,
+        "reference_surface": 20166
+      },
+      "col": 6,
+      "id": "r00_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 14135,
+        "elevated_green": 533,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20445,
+        "paired_surface": 20048,
+        "reference_ground": 14786,
+        "reference_surface": 20052
+      },
+      "col": 7,
+      "id": "r00_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 7
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 19415,
+        "elevated_green": 904,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20405,
+        "paired_surface": 19924,
+        "reference_ground": 18059,
+        "reference_surface": 19959
+      },
+      "col": 8,
+      "id": "r00_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 2
+      },
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 19743,
+        "elevated_green": 2228,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20575,
+        "paired_surface": 19795,
+        "reference_ground": 16501,
+        "reference_surface": 19808
+      },
+      "col": 9,
+      "id": "r00_c09",
+      "roof_pieces_by_method": {},
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 18876,
+        "direct_ground": 18678,
+        "elevated_green": 416,
+        "four_band_nonzero": 18876,
+        "measured_surface": 18818,
+        "paired_surface": 17852,
+        "reference_ground": 17316,
+        "reference_surface": 17860
+      },
+      "col": 10,
+      "id": "r00_c10",
+      "roof_pieces_by_method": {},
+      "row": 0
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 12494,
+        "elevated_green": 7,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20257,
+        "paired_surface": 19819,
+        "reference_ground": 12465,
+        "reference_surface": 19962
+      },
+      "col": 0,
+      "id": "r01_c00",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 12186,
+        "elevated_green": 72,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20547,
+        "paired_surface": 20359,
+        "reference_ground": 10446,
+        "reference_surface": 20465
+      },
+      "col": 1,
+      "id": "r01_c01",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 5
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 14498,
+        "elevated_green": 78,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20592,
+        "paired_surface": 20511,
+        "reference_ground": 12448,
+        "reference_surface": 20511
+      },
+      "col": 2,
+      "id": "r01_c02",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 15103,
+        "elevated_green": 680,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20439,
+        "paired_surface": 20273,
+        "reference_ground": 13221,
+        "reference_surface": 20394
+      },
+      "col": 3,
+      "id": "r01_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 15485,
+        "elevated_green": 249,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20702,
+        "paired_surface": 20445,
+        "reference_ground": 14715,
+        "reference_surface": 20456
+      },
+      "col": 4,
+      "id": "r01_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 16592,
+        "elevated_green": 170,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20535,
+        "paired_surface": 19499,
+        "reference_ground": 14519,
+        "reference_surface": 19542
+      },
+      "col": 5,
+      "id": "r01_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 1
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 10338,
+        "elevated_green": 62,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20353,
+        "paired_surface": 19905,
+        "reference_ground": 10773,
+        "reference_surface": 20111
+      },
+      "col": 6,
+      "id": "r01_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 8
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 16732,
+        "elevated_green": 94,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20564,
+        "paired_surface": 20300,
+        "reference_ground": 16873,
+        "reference_surface": 20327
+      },
+      "col": 7,
+      "id": "r01_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 8
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 17717,
+        "elevated_green": 1725,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20572,
+        "paired_surface": 20051,
+        "reference_ground": 16881,
+        "reference_surface": 20065
+      },
+      "col": 8,
+      "id": "r01_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 1
+      },
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 20523,
+        "elevated_green": 2525,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20734,
+        "paired_surface": 20542,
+        "reference_ground": 19146,
+        "reference_surface": 20544
+      },
+      "col": 9,
+      "id": "r01_c09",
+      "roof_pieces_by_method": {},
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 19008,
+        "direct_ground": 18889,
+        "elevated_green": 573,
+        "four_band_nonzero": 19008,
+        "measured_surface": 18991,
+        "paired_surface": 16722,
+        "reference_ground": 16464,
+        "reference_surface": 16724
+      },
+      "col": 10,
+      "id": "r01_c10",
+      "roof_pieces_by_method": {},
+      "row": 1
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 16039,
+        "elevated_green": 27,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20411,
+        "paired_surface": 19709,
+        "reference_ground": 14258,
+        "reference_surface": 19735
+      },
+      "col": 0,
+      "id": "r02_c00",
+      "roof_pieces_by_method": {},
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 16300,
+        "elevated_green": 123,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20247,
+        "paired_surface": 19856,
+        "reference_ground": 15363,
+        "reference_surface": 20054
+      },
+      "col": 1,
+      "id": "r02_c01",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 15926,
+        "elevated_green": 800,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20381,
+        "paired_surface": 20256,
+        "reference_ground": 15794,
+        "reference_surface": 20293
+      },
+      "col": 2,
+      "id": "r02_c02",
+      "roof_pieces_by_method": {},
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 12775,
+        "elevated_green": 264,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20433,
+        "paired_surface": 20365,
+        "reference_ground": 11950,
+        "reference_surface": 20379
+      },
+      "col": 3,
+      "id": "r02_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 2
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 10111,
+        "elevated_green": 74,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20454,
+        "paired_surface": 20304,
+        "reference_ground": 10141,
+        "reference_surface": 20380
+      },
+      "col": 4,
+      "id": "r02_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 16398,
+        "elevated_green": 53,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20399,
+        "paired_surface": 19704,
+        "reference_ground": 14791,
+        "reference_surface": 19727
+      },
+      "col": 5,
+      "id": "r02_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 5
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 11042,
+        "elevated_green": 418,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20330,
+        "paired_surface": 19522,
+        "reference_ground": 9504,
+        "reference_surface": 19705
+      },
+      "col": 6,
+      "id": "r02_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6,
+        "tag or height prior": 1
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 11896,
+        "elevated_green": 602,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20368,
+        "paired_surface": 19794,
+        "reference_ground": 13251,
+        "reference_surface": 19864
+      },
+      "col": 7,
+      "id": "r02_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 9194,
+        "elevated_green": 163,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20449,
+        "paired_surface": 20374,
+        "reference_ground": 10646,
+        "reference_surface": 20374
+      },
+      "col": 8,
+      "id": "r02_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 15932,
+        "elevated_green": 1529,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20592,
+        "paired_surface": 20394,
+        "reference_ground": 15557,
+        "reference_surface": 20394
+      },
+      "col": 9,
+      "id": "r02_c09",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 1
+      },
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 18876,
+        "direct_ground": 17078,
+        "elevated_green": 544,
+        "four_band_nonzero": 18876,
+        "measured_surface": 18865,
+        "paired_surface": 17624,
+        "reference_ground": 16716,
+        "reference_surface": 17628
+      },
+      "col": 10,
+      "id": "r02_c10",
+      "roof_pieces_by_method": {},
+      "row": 2
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 14600,
+        "elevated_green": 0,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20433,
+        "paired_surface": 19831,
+        "reference_ground": 13595,
+        "reference_surface": 19839
+      },
+      "col": 0,
+      "id": "r03_c00",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 16709,
+        "elevated_green": 151,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20295,
+        "paired_surface": 19741,
+        "reference_ground": 14928,
+        "reference_surface": 19922
+      },
+      "col": 1,
+      "id": "r03_c01",
+      "roof_pieces_by_method": {},
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 11609,
+        "elevated_green": 238,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20301,
+        "paired_surface": 20126,
+        "reference_ground": 10552,
+        "reference_surface": 20198
+      },
+      "col": 2,
+      "id": "r03_c02",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 12444,
+        "elevated_green": 40,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20400,
+        "paired_surface": 20322,
+        "reference_ground": 11574,
+        "reference_surface": 20361
+      },
+      "col": 3,
+      "id": "r03_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 5
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 13188,
+        "elevated_green": 124,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20509,
+        "paired_surface": 20330,
+        "reference_ground": 12367,
+        "reference_surface": 20390
+      },
+      "col": 4,
+      "id": "r03_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 14607,
+        "elevated_green": 89,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20365,
+        "paired_surface": 19653,
+        "reference_ground": 12589,
+        "reference_surface": 19694
+      },
+      "col": 5,
+      "id": "r03_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 7
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 16129,
+        "elevated_green": 411,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20575,
+        "paired_surface": 19850,
+        "reference_ground": 13837,
+        "reference_surface": 19860
+      },
+      "col": 6,
+      "id": "r03_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 10670,
+        "elevated_green": 33,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20315,
+        "paired_surface": 19987,
+        "reference_ground": 10651,
+        "reference_surface": 20109
+      },
+      "col": 7,
+      "id": "r03_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 12,
+        "tag or height prior": 2
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20449,
+        "direct_ground": 14855,
+        "elevated_green": 245,
+        "four_band_nonzero": 20449,
+        "measured_surface": 20449,
+        "paired_surface": 20257,
+        "reference_ground": 14788,
+        "reference_surface": 20257
+      },
+      "col": 8,
+      "id": "r03_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 7
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 12073,
+        "elevated_green": 63,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20586,
+        "paired_surface": 20443,
+        "reference_ground": 12088,
+        "reference_surface": 20448
+      },
+      "col": 9,
+      "id": "r03_c09",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 1
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 18876,
+        "direct_ground": 10298,
+        "elevated_green": 150,
+        "four_band_nonzero": 18876,
+        "measured_surface": 18875,
+        "paired_surface": 18803,
+        "reference_ground": 16681,
+        "reference_surface": 18804
+      },
+      "col": 10,
+      "id": "r03_c10",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 2
+      },
+      "row": 3
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 11113,
+        "elevated_green": 3,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20468,
+        "paired_surface": 19693,
+        "reference_ground": 9735,
+        "reference_surface": 19763
+      },
+      "col": 0,
+      "id": "r04_c00",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 13
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 17014,
+        "elevated_green": 4,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20701,
+        "paired_surface": 20625,
+        "reference_ground": 17275,
+        "reference_surface": 20649
+      },
+      "col": 1,
+      "id": "r04_c01",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 5
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 15104,
+        "elevated_green": 0,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20456,
+        "paired_surface": 20375,
+        "reference_ground": 14634,
+        "reference_surface": 20461
+      },
+      "col": 2,
+      "id": "r04_c02",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 8994,
+        "elevated_green": 62,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20588,
+        "paired_surface": 20539,
+        "reference_ground": 9006,
+        "reference_surface": 20543
+      },
+      "col": 3,
+      "id": "r04_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 3
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 12690,
+        "elevated_green": 17,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20715,
+        "paired_surface": 20559,
+        "reference_ground": 11828,
+        "reference_surface": 20572
+      },
+      "col": 4,
+      "id": "r04_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 2
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 11290,
+        "elevated_green": 43,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20581,
+        "paired_surface": 20155,
+        "reference_ground": 8713,
+        "reference_surface": 20164
+      },
+      "col": 5,
+      "id": "r04_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 9
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 12384,
+        "elevated_green": 10,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20160,
+        "paired_surface": 19712,
+        "reference_ground": 10894,
+        "reference_surface": 20203
+      },
+      "col": 6,
+      "id": "r04_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 2
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 13941,
+        "elevated_green": 101,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20452,
+        "paired_surface": 20245,
+        "reference_ground": 13101,
+        "reference_surface": 20382
+      },
+      "col": 7,
+      "id": "r04_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 8
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20592,
+        "direct_ground": 8419,
+        "elevated_green": 44,
+        "four_band_nonzero": 20592,
+        "measured_surface": 20589,
+        "paired_surface": 20229,
+        "reference_ground": 8104,
+        "reference_surface": 20230
+      },
+      "col": 8,
+      "id": "r04_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 12,
+        "tag or height prior": 1
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 20736,
+        "direct_ground": 12644,
+        "elevated_green": 169,
+        "four_band_nonzero": 20736,
+        "measured_surface": 20714,
+        "paired_surface": 20392,
+        "reference_ground": 13089,
+        "reference_surface": 20400
+      },
+      "col": 9,
+      "id": "r04_c09",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 6
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 19008,
+        "direct_ground": 12294,
+        "elevated_green": 273,
+        "four_band_nonzero": 19008,
+        "measured_surface": 19004,
+        "paired_surface": 18789,
+        "reference_ground": 10933,
+        "reference_surface": 18792
+      },
+      "col": 10,
+      "id": "r04_c10",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 15
+      },
+      "row": 4
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 9376,
+        "elevated_green": 0,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13217,
+        "paired_surface": 12421,
+        "reference_ground": 6852,
+        "reference_surface": 12450
+      },
+      "col": 0,
+      "id": "r05_c00",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13392,
+        "direct_ground": 9825,
+        "elevated_green": 0,
+        "four_band_nonzero": 13392,
+        "measured_surface": 13355,
+        "paired_surface": 13296,
+        "reference_ground": 10315,
+        "reference_surface": 13329
+      },
+      "col": 1,
+      "id": "r05_c01",
+      "roof_pieces_by_method": {},
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 5114,
+        "elevated_green": 0,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13157,
+        "paired_surface": 13106,
+        "reference_ground": 6768,
+        "reference_surface": 13212
+      },
+      "col": 2,
+      "id": "r05_c02",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 4,
+        "tag or height prior": 2
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 7336,
+        "elevated_green": 2,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13248,
+        "paired_surface": 13220,
+        "reference_ground": 6940,
+        "reference_surface": 13271
+      },
+      "col": 3,
+      "id": "r05_c03",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 9
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13392,
+        "direct_ground": 5878,
+        "elevated_green": 0,
+        "four_band_nonzero": 13392,
+        "measured_surface": 13367,
+        "paired_surface": 13315,
+        "reference_ground": 5718,
+        "reference_surface": 13331
+      },
+      "col": 4,
+      "id": "r05_c04",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 15
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 4554,
+        "elevated_green": 1,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13139,
+        "paired_surface": 13000,
+        "reference_ground": 3405,
+        "reference_surface": 13132
+      },
+      "col": 5,
+      "id": "r05_c05",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 13
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13392,
+        "direct_ground": 6637,
+        "elevated_green": 4,
+        "four_band_nonzero": 13392,
+        "measured_surface": 13383,
+        "paired_surface": 13067,
+        "reference_ground": 6536,
+        "reference_surface": 13072
+      },
+      "col": 6,
+      "id": "r05_c06",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 8
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 7561,
+        "elevated_green": 72,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13222,
+        "paired_surface": 12932,
+        "reference_ground": 7985,
+        "reference_surface": 12995
+      },
+      "col": 7,
+      "id": "r05_c07",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 11
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13299,
+        "direct_ground": 7206,
+        "elevated_green": 235,
+        "four_band_nonzero": 13299,
+        "measured_surface": 13295,
+        "paired_surface": 12987,
+        "reference_ground": 7633,
+        "reference_surface": 12987
+      },
+      "col": 8,
+      "id": "r05_c08",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 16
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 13392,
+        "direct_ground": 8039,
+        "elevated_green": 15,
+        "four_band_nonzero": 13392,
+        "measured_surface": 13391,
+        "paired_surface": 13257,
+        "reference_ground": 8702,
+        "reference_surface": 13258
+      },
+      "col": 9,
+      "id": "r05_c09",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 11
+      },
+      "row": 5
+    },
+    {
+      "cells": {
+        "cells": 12276,
+        "direct_ground": 7181,
+        "elevated_green": 246,
+        "four_band_nonzero": 12276,
+        "measured_surface": 12271,
+        "paired_surface": 12129,
+        "reference_ground": 6653,
+        "reference_surface": 12131
+      },
+      "col": 10,
+      "id": "r05_c10",
+      "roof_pieces_by_method": {
+        "airborne surface reconstruction": 19
+      },
+      "row": 5
+    }
+  ],
+  "totals": {
+    "cells": 1268460,
+    "direct_ground": 844686,
+    "elevated_green": 18871,
+    "four_band_nonzero": 1268460,
+    "measured_surface": 1262987,
+    "paired_surface": 1238004,
+    "reference_ground": 798067,
+    "reference_surface": 1241673
+  }
+}

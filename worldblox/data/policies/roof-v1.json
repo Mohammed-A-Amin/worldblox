@@ -1,0 +1,27 @@
+{
+  "base": {
+    "canopy_threshold": 0.72,
+    "distance_power": 1.5,
+    "neighbors": 4,
+    "outlier_m": 5.0,
+    "plane_blend": 0.0
+  },
+  "name": "r3-a6",
+  "rules": [
+    {
+      "above": 2.5,
+      "feature": "height_spread",
+      "use": {
+        "distance_power": 2.5,
+        "neighbors": 3
+      }
+    },
+    {
+      "above": 200.0,
+      "feature": "sample_count",
+      "use": {
+        "plane_blend": 0.2
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "backend": "OpenEvolve Codex app-server",
+  "development": [
+    "w826209326",
+    "w826209321",
+    "w826209383",
+    "w410353241",
+    "w431330066",
+    "w431330064",
+    "w28997604",
+    "w1013163022",
+    "w1460053152",
+    "w431328517",
+    "w37061251",
+    "w417682513",
+    "w24024680",
+    "w24025042",
+    "r11307388",
+    "w24025027",
+    "r21101411"
+  ],
+  "locked": [
+    "w267565292",
+    "w473598493",
+    "w473598418",
+    "w1013182110",
+    "w473599692",
+    "w473598572",
+    "w473598462",
+    "w473598508",
+    "w1371942534",
+    "w431329071",
+    "w319200451"
+  ],
+  "model": "gpt-6.2-sol",
+  "rounds": 3,
+  "seed": 180,
+  "selection": "disjoint east/west whole footprints",
+  "source_snapshot": {
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  }
+}

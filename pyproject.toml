@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worldblox"
+version = "0.1.0"
+description = "Generate real-scale Roblox exterior meshes from geographic observations."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.5.5", "scipy==1.18.1", "shapely==2.2.0", "pyproj==3.8.0",
+  "trimesh==5.2.2", "pillow==13.0.0", "laspy==2.7.0", "lazrs==0.8.2",
+  "mapbox-earcut==2.1.0", "manifold3d==3.5.5", "networkx==3.7",
+  "rtree==1.4.1", "rasterio==1.5.2",
+]
+
+[project.optional-dependencies]
+agents = ["python-dotenv==1.2.4", "openevolve @ git+https://github.com/algorithmicsuperintelligence/openevolve.git@c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7"]
+test = ["pytest==9.2.0"]
+vision = ["opencv-python-headless==5.1.0.95", "torch==2.15.0", "torchvision==0.29.2", "transformers==4.57.6"]
+
+[tool.setuptools]
+packages = ["worldblox"]
+
+[tool.setuptools.package-data]
+worldblox = ["data/facades/*.json", "data/facades/*.jpg", "data/facades/README.md", "data/policies/*.json"]

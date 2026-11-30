@@ -1,0 +1,212 @@
+{
+  "method": "Vertical double-sided first hits on decoded Arnis shellMesh and reloaded Worldblox GLB. Arnis building bases aligned to Worldblox ground, retaining minHeight. Errors are absolute vertical discrepancies on the intersection of shell hits against airborne surface proxies; height only, unscored points and unmatched IDs remain in coverage denominators.",
+  "source_snapshot": {
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "arnis_meta": {
+    "worldName": "ExportedWorld",
+    "generator": "arbx_roblox_export",
+    "source": "pipeline-export",
+    "metersPerStud": 0.28,
+    "chunkSizeStuds": 256,
+    "bbox": {
+      "minLat": 37.8681,
+      "minLon": -122.267,
+      "maxLat": 37.8754,
+      "maxLon": -122.2492
+    },
+    "totalFeatures": 6944,
+    "notes": [
+      "exported via chunker from features"
+    ]
+  },
+  "arnis_manifest_sha256": "dd5bdb33295b7e10a57f2c6332062a7099b107f0d53de609be39cb768c73afc0",
+  "arnis_chunks": 437,
+  "arnis_building_ids": 384,
+  "frozen_policy": "r3-a6",
+  "policy_sha256": "236d30a3596714460e4a4bc9dcc48e08c5950cc3b825fdabd1e5d92cd48d5dea",
+  "all": {
+    "buildings": 11,
+    "target_positions": 1113,
+    "paired_hits": 807,
+    "arnis_hits": 807,
+    "worldblox_hits": 1113,
+    "arnis_paired_median_abs_m": 3.7119853210449207,
+    "arnis_paired_p90_abs_m": 10.722779144287077,
+    "worldblox_paired_median_abs_m": 0.2743637167721005,
+    "worldblox_paired_p90_abs_m": 1.1241002911804117
+  },
+  "by_reference": {
+    "independent earlier airborne survey": {
+      "buildings": 11,
+      "target_positions": 1113,
+      "paired_hits": 807,
+      "arnis_hits": 807,
+      "worldblox_hits": 1113,
+      "arnis_paired_median_abs_m": 3.7119853210449207,
+      "arnis_paired_p90_abs_m": 10.722779144287077,
+      "worldblox_paired_median_abs_m": 0.2743637167721005,
+      "worldblox_paired_p90_abs_m": 1.1241002911804117
+    }
+  },
+  "per_building": {
+    "w267565292": {
+      "arnis_id": "osm_267565292",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 20,
+      "paired_hits": 0,
+      "arnis_hits": 0,
+      "worldblox_hits": 20,
+      "arnis_paired_median_abs_m": null,
+      "arnis_paired_p90_abs_m": null,
+      "worldblox_paired_median_abs_m": null,
+      "worldblox_paired_p90_abs_m": null
+    },
+    "w473598493": {
+      "arnis_id": "osm_473598493",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 25,
+      "paired_hits": 25,
+      "arnis_hits": 25,
+      "worldblox_hits": 25,
+      "arnis_paired_median_abs_m": 5.29684219360351,
+      "arnis_paired_p90_abs_m": 5.418833160400385,
+      "worldblox_paired_median_abs_m": 0.20263924310975767,
+      "worldblox_paired_p90_abs_m": 1.2050771217043414
+    },
+    "w473598418": {
+      "arnis_id": "osm_473598418",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 34,
+      "paired_hits": 34,
+      "arnis_hits": 34,
+      "worldblox_hits": 34,
+      "arnis_paired_median_abs_m": 3.7931446838378804,
+      "arnis_paired_p90_abs_m": 4.504146270751943,
+      "worldblox_paired_median_abs_m": 0.26010802984882275,
+      "worldblox_paired_p90_abs_m": 0.9037403790857552
+    },
+    "w1013182110": {
+      "arnis_id": "osm_1013182110",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 46,
+      "paired_hits": 46,
+      "arnis_hits": 46,
+      "worldblox_hits": 46,
+      "arnis_paired_median_abs_m": 2.304322357177739,
+      "arnis_paired_p90_abs_m": 2.3643351745605514,
+      "worldblox_paired_median_abs_m": 0.4659474910341004,
+      "worldblox_paired_p90_abs_m": 2.6533443665880156
+    },
+    "w473599692": {
+      "arnis_id": "osm_473599692",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 50,
+      "paired_hits": 50,
+      "arnis_hits": 50,
+      "worldblox_hits": 50,
+      "arnis_paired_median_abs_m": 1.6488258361816577,
+      "arnis_paired_p90_abs_m": 2.693827056884783,
+      "worldblox_paired_median_abs_m": 0.3549978679280059,
+      "worldblox_paired_p90_abs_m": 0.7790231731973591
+    },
+    "w473598572": {
+      "arnis_id": "osm_473598572",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 68,
+      "paired_hits": 28,
+      "arnis_hits": 28,
+      "worldblox_hits": 68,
+      "arnis_paired_median_abs_m": 8.038532257080078,
+      "arnis_paired_p90_abs_m": 8.159531402587891,
+      "worldblox_paired_median_abs_m": 0.09551357001134164,
+      "worldblox_paired_p90_abs_m": 0.39928296692880283
+    },
+    "w473598462": {
+      "arnis_id": "osm_473598462",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 92,
+      "paired_hits": 92,
+      "arnis_hits": 92,
+      "worldblox_hits": 92,
+      "arnis_paired_median_abs_m": 8.892944488525387,
+      "arnis_paired_p90_abs_m": 9.896942291259762,
+      "worldblox_paired_median_abs_m": 0.31471210854269316,
+      "worldblox_paired_p90_abs_m": 1.42921966849444
+    },
+    "w473598508": {
+      "arnis_id": "osm_473598508",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 101,
+      "paired_hits": 101,
+      "arnis_hits": 101,
+      "worldblox_hits": 101,
+      "arnis_paired_median_abs_m": 5.738011627197267,
+      "arnis_paired_p90_abs_m": 8.268010406494142,
+      "worldblox_paired_median_abs_m": 0.2624973959139396,
+      "worldblox_paired_p90_abs_m": 0.8962954528290794
+    },
+    "w1371942534": {
+      "arnis_id": "osm_1371942534",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 128,
+      "paired_hits": 128,
+      "arnis_hits": 128,
+      "worldblox_hits": 128,
+      "arnis_paired_median_abs_m": 3.220025939941408,
+      "arnis_paired_p90_abs_m": 5.3149731445312485,
+      "worldblox_paired_median_abs_m": 0.41805760151887483,
+      "worldblox_paired_p90_abs_m": 0.7879876477204419
+    },
+    "w431329071": {
+      "arnis_id": "osm_431329071",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 213,
+      "paired_hits": 213,
+      "arnis_hits": 213,
+      "worldblox_hits": 213,
+      "arnis_paired_median_abs_m": 1.5837519836425713,
+      "arnis_paired_p90_abs_m": 2.75174972534179,
+      "worldblox_paired_median_abs_m": 0.19683532546437732,
+      "worldblox_paired_p90_abs_m": 0.9542452935903929
+    },
+    "w319200451": {
+      "arnis_id": "osm_319200451",
+      "shell_in_manifest": true,
+      "reference": "independent earlier airborne survey",
+      "buildings": 1,
+      "target_positions": 336,
+      "paired_hits": 90,
+      "arnis_hits": 90,
+      "worldblox_hits": 336,
+      "arnis_paired_median_abs_m": 24.93860794067382,
+      "arnis_paired_p90_abs_m": 25.099611053466788,
+      "worldblox_paired_median_abs_m": 0.14199252348028324,
+      "worldblox_paired_p90_abs_m": 3.774191176147859
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "byte_identical_files": 138,
+  "assembly_sha256": "580341b7d34dcf198a18b980eb806e788609d2675d658b4e7884148be913b64a",
+  "includes": "Campus, all tiles, scale fixture, terrain grids, three manifests and Luau placement helper"
+}

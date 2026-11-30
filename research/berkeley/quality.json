@@ -1,0 +1,11 @@
+{
+  "features": 400,
+  "largest_mesh_triangles": 14236,
+  "mesh_count": 926,
+  "roof_methods": {
+    "airborne surface reconstruction": 395,
+    "tag or height prior": 7
+  },
+  "triangles": 1175162,
+  "unregistered_facades": 401
+}

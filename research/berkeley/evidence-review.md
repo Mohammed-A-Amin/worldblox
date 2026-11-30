@@ -1,0 +1,18 @@
+# Baseline visibility review
+
+I compared the baseline overhead, campus oblique and South Hall renders with the registered May 18, 2022 NAIP aerial image. I also checked the building manifest, the exported GLB colors and the two LiDAR snapshots. This review covers the baseline assembled GLB in Blender.
+
+| Observation | Evidence | What a grader can test |
+| --- | --- | --- |
+| The Memorial Stadium footprint, central field and seating bowl are recognizable. The baseline field is a largely unmarked green patch. | In the same location the NAIP image resolves yard lines and end-zone lettering. The field inside the stadium and the playing field directly northwest both lose visible surface variation in the overhead render. | Compare a registered overhead render against a field-only aerial mask. Check whether the stripes survive export. |
+| The roof shape and courtyard of Doe Memorial Library are visible, but the roof loses the pattern of warm and pale sections. | Of 13,464 NAIP samples on a 0.6 m grid at least 1 m inside the mapped footprint, 40.3% have red minus blue greater than 20. The 10th and 90th percentiles of red minus blue are −18 and +45. The baseline assigns a single roof RGB of (174, 154, 156) before blending at shared wall vertices. | Evaluate spatially aligned roof color in the exported scene. A global color histogram would miss swapped or uniformly filled roof sections. This is an input-reconstruction check because this same NAIP acquisition informs the generator. |
+| South Hall appears as a solid shell with plain walls in the close view. | Its manifest identifies 486 retained airborne roof samples, a modeled roof elevation range of 107.50–114.76 m NAVD88 and unregistered wall openings. The nadir image sees the roof. The datasets here do not locate individual doors or upper-floor windows. | Report roof height errors at matched interior points against the separate 2018–19 flight. Mark facade layout, glazing and wall color unverified until independent registered oblique or ground-level evidence is available. |
+| Soft or irregular roof edges appear on multiple buildings. | Trees overlap some roof boundaries in the aerial photo. Isolated high first returns can represent canopy, equipment or a real roof detail. Smooth shading also changes the apparent edge in the close render. | Review high residuals against both flights, canopy evidence and their spatial support. An aerial reviewer cannot confidently label every bump as vegetation. |
+
+Across the selection, 294,335 exposed, low-slope cells had direct ground measurements from both flights. Their median older-minus-newer offset is −0.057 m and their 90th-percentile absolute difference is 0.088 m. These figures describe ground registration; roof, canopy and facade error require separate observations.
+
+Visual inputs are generated locally in `build/baseline/` as `overhead.png`, `overview.png`, `south-hall.png` and `sources.json`. [California NAIP 2022 four-band service](https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022_4Band/ImageServer).
+
+## Field correction
+
+A focused GLB export/reload of the mapped Memorial Stadium field (OSM way 109191425) covered tiles r03_c09 and r03_c10. Across 15,158 field texel centers, all RGB triplets matched direct NAIP sampling, with 6,716 distinct RGB colors. The maximum difference between stored UV coordinates and the field geometry's projected aerial coordinates was 0.00000039. This verifies that the correction preserves visible markings in the exported texture. It does not measure the physical accuracy of individual markings against another date.

@@ -47,8 +47,8 @@ Start with three rounds of six proposals per run. Each candidate edits the share
 
 ## Implementation checklist
 
-- [ ] **Milestone 1a — Freeze the Berkeley grid and evidence.** Inventory all 66 positions. Reserve contiguous blocks, independent photo sessions, and stable roofs from the [earlier USGS survey](https://www.fisheries.noaa.gov/inport/item/58957) for evaluation. Check acquisition dates and align stable ground across surveys.
-- [ ] **Milestone 1b — Build the handwritten baseline over the complete rectangle.** Check scale and import on a small fixture during development. Render the entire grid and retain a baseline coverage map and per-feature errors.
+- [x] **Milestone 1a — Freeze the Berkeley grid and evidence.** Inventory all 66 positions. Reserve contiguous blocks, independent photo sessions, and stable roofs from the [earlier USGS survey](https://www.fisheries.noaa.gov/inport/item/58957) for evaluation. Check acquisition dates and align stable ground across surveys.
+- [x] **Milestone 1b — Build the handwritten baseline over the complete rectangle.** Export and reload a metric fixture. Render the entire grid, retain a coverage map and report per-feature errors. In-Studio scale confirmation is tracked under 1d.
 - [ ] **Milestone 1c — Evaluate agent changes.** Compare [Arnis Roblox](https://github.com/adpena/arnis-roblox), the handwritten generator, equal-trial random search, and the agent-improved generator. Give the three project variants identical evidence and budgets. Compare roofs with [City3D](https://github.com/tudelft3d/City3D) on buildings with suitable inputs.
 - [ ] **Milestone 1d — Deliver and inspect the complete Berkeley grid.** Import the best validated variant into Studio and run the campus-wide acceptance checks. Deliver renders and the report, including unresolved errors and source attribution.
 - [ ] **Milestone 2 — Measure geographic transfer.** Freeze the rules for Rotterdam and Tokyo, running each once with global defaults and once with [3DBAG](https://docs.3dbag.nl/en/delivery/webservices/) or [PLATEAU](https://www.geospatial.jp/ckan/dataset/plateau-13101-chiyoda-ku-2025). Test a Nairobi block, French cropland, Greenland ice, and open Pacific water. Track supplied versus reconstructed geometry. Use [Building3D](https://building3d.ucalgary.ca/benchmark.php) for external roof comparisons under its published protocol.
@@ -59,7 +59,22 @@ The WorldCraft idea adopted here is agent feedback on a reusable program. Existi
 
 ## Verification and limitations
 
-An earlier exploratory fit on withheld patches from one flight reduced median roof-height error from 0.71 m to 0.20 m at South Hall and from 0.66 m to 0.09 m at Wheeler. South Hall’s 90th-percentile fitted error was 1.68 m. Those experiments predate this repository. Full-grid builds, exported-mesh accuracy, unseen-region improvements, and Studio imports are unverified. Report median and tail roof error, visible opening precision and recall, measured area, unsupported area, triangles, instances, and asset size together.
+An earlier exploratory fit on withheld patches from one flight reduced median roof-height error from 0.71 m to 0.20 m at South Hall and from 0.66 m to 0.09 m at Wheeler. South Hall’s 90th-percentile fitted error was 1.68 m. Those experiments predate this repository. The implementation now produces and validates the entire Berkeley rectangle. It uses aligned local metric coordinates and direct point-bin/triangulation routines. The higher-resolution source pipeline and map adapters have shipped for this area. Global S2 indexing, worldwide high-resolution facade coverage, and formal cross-city accuracy comparisons remain planned.
+
+**Observed pilot results.** The assembled scene contains 926 meshes, 1,175,162 triangles and 400 unique mapped building or building-part IDs. Of 402 clipped exterior pieces, 395 use airborne return heights and seven use priors. The 2021 surface covers 99.57% of the 1 m evaluation cells. Reviewers inspected the baseline overview and landmark renders against the source evidence. Registered observations recover 12 distinct windows and a 171.95 m² wall patch on South Hall. The two source images share one 2013 capture session and controls were selected with assistance. Independent opening precision and recall across campus remain unmeasured.
+
+| Check run | Observed outcome |
+| --- | --- |
+| Three rounds × six Codex proposals through OpenEvolve | One rule frozen on 17 western roofs. On 11 eastern buildings the agent median was 0.271 m, p90 1.806 m. The seed gave 0.280 m and 1.848 m. Random search led on the building-weighted score. |
+| Independent Arnis control | 807 common airborne reference positions. Median height discrepancy was 0.27 m for Worldblox and 3.71 m for Arnis with different source inputs. |
+| Two full command-line builds with the frozen program | 138 outputs were byte-identical, including the assembly, 66 tile GLBs and 66 height grids. |
+| GLB reload and Khronos validation | 115 exact terrain seams, zero topology defects, largest mesh 14,236 triangles and 68 validated files with zero errors or warnings, including the separate 28 m fixture. |
+| Paved-surface continuity | 109 internal edges intersect mapped paved surfaces. Their total cut-face area was 502.709 m², with 0.105 m² unmatched at 1 mm comparison precision. |
+| Geographic transfer smoke tests | Four-tile Nairobi and Pacific regions generated and verified. Elevation/land-cover adapters also acquired small French cropland, Greenland ice and date-line-crossing ocean samples. Roof accuracy outside Berkeley remains unmeasured. |
+| City3D external control | Compiled the upstream solver. The 11-building and single-building solver trials reached their wall-time limits without exporting a mesh. A numerical City3D comparison remains open. [Run details](research/berkeley/city3d-run.md) |
+| Roblox Studio | The installed desktop app reached Quick Sign In. Local import and in-engine scale and appearance inspection await the user's session. |
+
+For commands, source credits, independent baseline details and raw grades, see [the generator guide](README.md) and [the Berkeley run records](research/berkeley/).
 
 ### Accounts and API keys
 

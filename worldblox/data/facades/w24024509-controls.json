@@ -1,0 +1,32 @@
+{
+  "feature_id": "w24024509",
+  "surface": "east elevation",
+  "axis_origin_lonlat": [-122.2584424, 37.8713574],
+  "axis_positive_lonlat": [-122.2585155, 37.8715582],
+  "wing_break_controls_lonlat": [[-122.2585819, 37.8712135], [-122.258661, 37.8714292]],
+  "alignment": "Assisted. Orthogonally project OSM wing divisions on the opposite wall into the east wall axis. They coincide with the visible changes in the mansard-height LiDAR profile. Plane dimensions and vertical datum are approximate. Absolute window coordinates are inferred from these controls.",
+  "map_controls": "https://www.openstreetmap.org/way/24024509",
+  "primary": "east-b",
+  "peer": "east-a",
+  "primary_rect_pixels": [[208,246],[777,211],[807,512],[187,520]],
+  "unobstructed_masonry_pixels": [[211,268],[698,237],[697,489],[549,493],[545,370],[535,353],[527,330],[393,339],[385,363],[387,498],[202,505]],
+  "texture_support": "Agent-delineated visible central masonry and coplanar window surround, trimmed around the projecting portico, foliage, lateral wings and grade.",
+  "visible_wall_base_pixels": [660,596],
+  "held_door_center_pixels": [450,495],
+  "focal_length_35mm_equivalent": 28,
+  "photo_group": "Daderot, 2013-11-15 around 14:26 local",
+  "images": {
+    "east-b": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/South_Hall_-_University_of_California%2C_Berkeley_-_DSC04888.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04888.JPG",
+      "sha256": "9b9017f3dae1e24a68d222555628311666ee290c1092b8c9197af660d1bd274e",
+      "license": "CC0-1.0"
+    },
+    "east-a": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/South_Hall_-_University_of_California%2C_Berkeley_-_DSC04885.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04885.JPG",
+      "sha256": "5126109e54794342ff74fad8b32455620264ef10f6a5eb8d5558ded2302dee68",
+      "license": "CC0-1.0"
+    }
+  }
+}
