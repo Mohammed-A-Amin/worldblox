@@ -1,0 +1,287 @@
+{
+  "berkeley-depth-continuous": {
+    "nodes": 5723,
+    "two_strip_supported": 4314,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 9722,
+    "older_total": 795,
+    "older_common": 795,
+    "changed_over_5cm": 767,
+    "continuous_columns": 95,
+    "all": [
+      1.0832497824819536,
+      0.2406286169052409
+    ],
+    "changed": [
+      1.0694503336740435,
+      0.19611172690575226
+    ]
+  },
+  "evans-flat-planes": {
+    "nodes": 5723,
+    "two_strip_supported": 4314,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 6814,
+    "older_total": 795,
+    "older_common": 795,
+    "changed_over_5cm": 767,
+    "continuous_columns": 95,
+    "all": [
+      1.0832497824819536,
+      0.31744586006067693
+    ],
+    "changed": [
+      1.0694503336740435,
+      0.2757268431391922
+    ]
+  },
+  "davis-flat-planes": {
+    "nodes": 2065,
+    "two_strip_supported": 1569,
+    "nodes_recessed_over_10cm": 1287,
+    "old_faces": 4364,
+    "new_faces": 4450,
+    "older_total": 187,
+    "older_common": 187,
+    "changed_over_5cm": 139,
+    "continuous_columns": 50,
+    "all": [
+      1.454417245816471,
+      1.075972636408517
+    ],
+    "changed": [
+      1.3992535536803554,
+      0.8903866652246206
+    ]
+  },
+  "davis-plane-0": {
+    "nodes": 2065,
+    "two_strip_supported": 1569,
+    "nodes_recessed_over_10cm": 1287,
+    "old_faces": 4364,
+    "new_faces": 4610,
+    "older_total": 187,
+    "older_common": 187,
+    "changed_over_5cm": 139,
+    "continuous_columns": 50,
+    "all": [
+      1.454417245816471,
+      1.0755793544889973
+    ],
+    "changed": [
+      1.3992535536803554,
+      0.889861014014331
+    ]
+  },
+  "davis-plane-1": {
+    "nodes": 4235,
+    "two_strip_supported": 2879,
+    "nodes_recessed_over_10cm": 1573,
+    "old_faces": 4364,
+    "new_faces": 5306,
+    "older_total": 73,
+    "older_common": 73,
+    "changed_over_5cm": 35,
+    "continuous_columns": 115,
+    "all": [
+      0.47589577620418866,
+      0.4569804860310299
+    ],
+    "changed": [
+      0.17066092392480567,
+      0.1253831415372794
+    ]
+  },
+  "davis-plane-2": {
+    "nodes": 2065,
+    "two_strip_supported": 1795,
+    "nodes_recessed_over_10cm": 514,
+    "old_faces": 4364,
+    "new_faces": 8018,
+    "older_total": 0,
+    "older_common": 0,
+    "changed_over_5cm": 0,
+    "continuous_columns": 54,
+    "all": [
+      null,
+      null
+    ],
+    "changed": [
+      null,
+      null
+    ]
+  },
+  "davis-plane-3": {
+    "nodes": 4270,
+    "two_strip_supported": 1150,
+    "nodes_recessed_over_10cm": 0,
+    "old_faces": 4364,
+    "new_faces": 4364,
+    "older_total": 777,
+    "older_common": 777,
+    "changed_over_5cm": 0,
+    "continuous_columns": 0,
+    "all": [
+      1.3694742683822432,
+      1.3694742683822432
+    ],
+    "changed": [
+      null,
+      null
+    ]
+  },
+  "check-evans-1-flat": {
+    "nodes": 5723,
+    "two_strip_supported": 3760,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 6800,
+    "older_total": 5734,
+    "older_common": 5734,
+    "changed_over_5cm": 5370,
+    "continuous_columns": 95,
+    "all": [
+      0.9692699908602757,
+      0.25416737099545694
+    ],
+    "changed": [
+      0.9769416373549675,
+      0.21348898867477006
+    ]
+  },
+  "check-evans-1-periodic": {
+    "nodes": 5723,
+    "two_strip_supported": 3760,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 9690,
+    "older_total": 5734,
+    "older_common": 5734,
+    "changed_over_5cm": 5379,
+    "continuous_columns": 95,
+    "all": [
+      0.9692699908602757,
+      0.21672986989247478
+    ],
+    "changed": [
+      0.9765341028380433,
+      0.17444678513149084
+    ]
+  },
+  "check-evans-2-flat": {
+    "nodes": 5723,
+    "two_strip_supported": 3749,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 6820,
+    "older_total": 5649,
+    "older_common": 5649,
+    "changed_over_5cm": 5289,
+    "continuous_columns": 95,
+    "all": [
+      0.9475557354697017,
+      0.23383455167465916
+    ],
+    "changed": [
+      0.9531996720217939,
+      0.19101988533787012
+    ]
+  },
+  "check-evans-2-periodic": {
+    "nodes": 5723,
+    "two_strip_supported": 3749,
+    "nodes_recessed_over_10cm": 5187,
+    "old_faces": 6310,
+    "new_faces": 9714,
+    "older_total": 5649,
+    "older_common": 5649,
+    "changed_over_5cm": 5304,
+    "continuous_columns": 95,
+    "all": [
+      0.9475557354697017,
+      0.19963746263066653
+    ],
+    "changed": [
+      0.9529376295342291,
+      0.15644845763162463
+    ]
+  },
+  "check-davis-1-flat": {
+    "nodes": 2065,
+    "two_strip_supported": 1243,
+    "nodes_recessed_over_10cm": 693,
+    "old_faces": 4364,
+    "new_faces": 4404,
+    "older_total": 3666,
+    "older_common": 3666,
+    "changed_over_5cm": 1387,
+    "continuous_columns": 31,
+    "all": [
+      1.217179358046406,
+      0.8026115001999508
+    ],
+    "changed": [
+      1.2298969901684995,
+      0.13414654394626935
+    ]
+  },
+  "check-davis-1-periodic": {
+    "nodes": 2065,
+    "two_strip_supported": 1243,
+    "nodes_recessed_over_10cm": 693,
+    "old_faces": 4364,
+    "new_faces": 4464,
+    "older_total": 3666,
+    "older_common": 3666,
+    "changed_over_5cm": 1387,
+    "continuous_columns": 31,
+    "all": [
+      1.217179358046406,
+      0.8029212847156942
+    ],
+    "changed": [
+      1.2298969901684995,
+      0.13496548131985042
+    ]
+  },
+  "check-davis-2-flat": {
+    "nodes": 2065,
+    "two_strip_supported": 1231,
+    "nodes_recessed_over_10cm": 1287,
+    "old_faces": 4364,
+    "new_faces": 4450,
+    "older_total": 3926,
+    "older_common": 3926,
+    "changed_over_5cm": 2604,
+    "continuous_columns": 50,
+    "all": [
+      1.2836692040783702,
+      0.5771065868913228
+    ],
+    "changed": [
+      1.2630567251897176,
+      0.19789457443689112
+    ]
+  },
+  "check-davis-2-periodic": {
+    "nodes": 2065,
+    "two_strip_supported": 1231,
+    "nodes_recessed_over_10cm": 1287,
+    "old_faces": 4364,
+    "new_faces": 4622,
+    "older_total": 3926,
+    "older_common": 3926,
+    "changed_over_5cm": 2604,
+    "continuous_columns": 50,
+    "all": [
+      1.2836692040783702,
+      0.5762928998903388
+    ],
+    "changed": [
+      1.2630567251897176,
+      0.1966676041363569
+    ]
+  }
+}

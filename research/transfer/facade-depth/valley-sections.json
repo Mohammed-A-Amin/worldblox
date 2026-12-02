@@ -1,0 +1,235 @@
+{
+  "0": {
+    "ledges": [],
+    "older_returns": 919,
+    "horizontal_sections": []
+  },
+  "1": {
+    "ledges": [],
+    "older_returns": 383,
+    "horizontal_sections": []
+  },
+  "10": {
+    "ledges": [],
+    "older_returns": 9,
+    "horizontal_sections": []
+  },
+  "11": {
+    "ledges": [],
+    "older_returns": 72,
+    "horizontal_sections": []
+  },
+  "12": {
+    "ledges": [],
+    "older_returns": 80,
+    "horizontal_sections": []
+  },
+  "13": {
+    "ledges": [],
+    "older_returns": 10,
+    "horizontal_sections": []
+  },
+  "14": {
+    "ledges": [],
+    "older_returns": 31,
+    "horizontal_sections": []
+  },
+  "15": {
+    "ledges": [],
+    "older_returns": 118,
+    "horizontal_sections": []
+  },
+  "16": {
+    "ledges": [],
+    "older_returns": 143,
+    "horizontal_sections": []
+  },
+  "17": {
+    "ledges": [],
+    "older_returns": 438,
+    "horizontal_sections": []
+  },
+  "18": {
+    "ledges": [],
+    "older_returns": 423,
+    "horizontal_sections": []
+  },
+  "19": {
+    "ledges": [],
+    "older_returns": 2792,
+    "horizontal_sections": []
+  },
+  "2": {
+    "ledges": [],
+    "older_returns": 403,
+    "horizontal_sections": []
+  },
+  "20": {
+    "ledges": [],
+    "older_returns": 416,
+    "horizontal_sections": []
+  },
+  "21": {
+    "ledges": [],
+    "older_returns": 431,
+    "horizontal_sections": []
+  },
+  "3": {
+    "ledges": [],
+    "older_returns": 1405,
+    "horizontal_sections": [
+      {
+        "station_m": [
+          22.0,
+          26.0
+        ],
+        "height_m": [
+          75.25,
+          75.75
+        ],
+        "back_depth_m": [
+          1.3990292286931878,
+          1.4068813195704073
+        ],
+        "measured_cells": 5
+      },
+      {
+        "station_m": [
+          23.0,
+          42.0
+        ],
+        "height_m": [
+          95.25,
+          95.75
+        ],
+        "back_depth_m": [
+          1.562123179831413,
+          1.6356076880714387
+        ],
+        "measured_cells": 20
+      },
+      {
+        "station_m": [
+          44.0,
+          49.0
+        ],
+        "height_m": [
+          95.25,
+          95.75
+        ],
+        "back_depth_m": [
+          1.657803611092861,
+          1.6762686931477573
+        ],
+        "measured_cells": 6
+      }
+    ],
+    "changed_rays": 46,
+    "finite_rays": 1388,
+    "changed_mae_m": [
+      2.471373115646929,
+      1.2239443173650701
+    ]
+  },
+  "4": {
+    "ledges": [],
+    "older_returns": 1521,
+    "horizontal_sections": [
+      {
+        "station_m": [
+          21.0,
+          29.0
+        ],
+        "height_m": [
+          75.25,
+          75.75
+        ],
+        "back_depth_m": [
+          1.288176106667264,
+          1.2021159271943627
+        ],
+        "measured_cells": 9
+      },
+      {
+        "station_m": [
+          1.0,
+          11.0
+        ],
+        "height_m": [
+          95.25,
+          95.75
+        ],
+        "back_depth_m": [
+          1.6912171356623922,
+          1.5829508493448334
+        ],
+        "measured_cells": 11
+      },
+      {
+        "station_m": [
+          13.0,
+          34.0
+        ],
+        "height_m": [
+          95.25,
+          95.75
+        ],
+        "back_depth_m": [
+          1.5805835254360103,
+          1.3847716299035433
+        ],
+        "measured_cells": 22
+      }
+    ],
+    "changed_rays": 52,
+    "finite_rays": 1468,
+    "changed_mae_m": [
+      2.4126811686002574,
+      1.0860227171927737
+    ]
+  },
+  "5": {
+    "ledges": [],
+    "older_returns": 468,
+    "horizontal_sections": []
+  },
+  "6": {
+    "ledges": [],
+    "older_returns": 513,
+    "horizontal_sections": [
+      {
+        "station_m": [
+          1.0,
+          5.0
+        ],
+        "height_m": [
+          75.25,
+          75.75
+        ],
+        "back_depth_m": [
+          2.6301044427664646,
+          2.685661716241909
+        ],
+        "measured_cells": 5
+      }
+    ],
+    "changed_rays": 0,
+    "finite_rays": 489,
+    "changed_mae_m": []
+  },
+  "7": {
+    "ledges": [],
+    "older_returns": 159,
+    "horizontal_sections": []
+  },
+  "8": {
+    "ledges": [],
+    "older_returns": 86,
+    "horizontal_sections": []
+  },
+  "9": {
+    "ledges": [],
+    "older_returns": 86,
+    "horizontal_sections": []
+  }
+}

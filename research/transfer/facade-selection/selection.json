@@ -1,0 +1,360 @@
+{
+ "calibrated": {
+  "anyview": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.16379327590112353,
+      0.6965545942096923
+     ],
+     "n": 54
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.34087023092027297,
+      0.6682904416980401
+     ],
+     "n": 31
+    }
+   },
+   "covered_solid_area_px2": 2527.004329663164,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 53,
+   "precision_in_audits": 0.9636363636363636,
+   "recall_in_audits": 0.7910447761194029,
+   "unmatched_emitted_in_audit": 2
+  },
+  "blank": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {},
+   "covered_solid_area_px2": 0.0,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 0,
+   "precision_in_audits": null,
+   "recall_in_audits": 0.0,
+   "unmatched_emitted_in_audit": 0
+  },
+  "conflict": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.15512178496543094,
+      0.6933658189653399
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.34087023092027297,
+      0.6613296112281962
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 788.7411506964693,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 47,
+   "precision_in_audits": 0.9791666666666666,
+   "recall_in_audits": 0.7014925373134329,
+   "unmatched_emitted_in_audit": 1
+  },
+  "consensus": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.37691950299662724,
+      0.690483399059856
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.5165040786861842,
+      0.7545940014040524
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 2271.5257046402785,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": true,
+    "DSC_0303.JPG": true
+   },
+   "matched_observations": 47,
+   "precision_in_audits": 0.9791666666666666,
+   "recall_in_audits": 0.7014925373134329,
+   "unmatched_emitted_in_audit": 1
+  },
+  "core": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.152067116716578,
+      0.4974953821362155
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.2915102136928867,
+      0.5294827155155781
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 52.52707902142221,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 43,
+   "precision_in_audits": 0.9555555555555556,
+   "recall_in_audits": 0.6417910447761194,
+   "unmatched_emitted_in_audit": 2
+  },
+  "fixed": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.17004022792878792,
+      0.69829690684124
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.3692776422307997,
+      0.7163082255011586
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 1938.2044822585108,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": true,
+    "DSC_0303.JPG": true
+   },
+   "matched_observations": 47,
+   "precision_in_audits": 0.9791666666666666,
+   "recall_in_audits": 0.7014925373134329,
+   "unmatched_emitted_in_audit": 1
+  },
+  "noedit": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.41712005522146367,
+      0.69829690684124
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.5303966488823336,
+      0.7207478311008488
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 2458.4998494001998,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": true,
+    "DSC_0303.JPG": true
+   },
+   "matched_observations": 47,
+   "precision_in_audits": 0.9791666666666666,
+   "recall_in_audits": 0.7014925373134329,
+   "unmatched_emitted_in_audit": 1
+  },
+  "single": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.37691950299662724,
+      0.690483399059856
+     ],
+     "n": 50
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.5165040786861842,
+      0.7545940014040524
+     ],
+     "n": 27
+    }
+   },
+   "covered_solid_area_px2": 2271.5257046402785,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": true,
+    "DSC_0303.JPG": true
+   },
+   "matched_observations": 47,
+   "precision_in_audits": 0.9791666666666666,
+   "recall_in_audits": 0.7014925373134329,
+   "unmatched_emitted_in_audit": 1
+  },
+  "single-b": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.20439901631956092,
+      0.6417568454189697
+     ],
+     "n": 56
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.2336809833792784,
+      0.7050757272365816
+     ],
+     "n": 35
+    }
+   },
+   "covered_solid_area_px2": 2827.35567044101,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 55,
+   "precision_in_audits": 0.9322033898305084,
+   "recall_in_audits": 0.8208955223880597,
+   "unmatched_emitted_in_audit": 4
+  },
+  "single-c": {
+   "annotated_window_observations": 67,
+   "cameras_with_scan_corner_error": {
+    "DSC_0303.JPG": {
+     "med_p90_m": [
+      0.20325006116806626,
+      0.5904003328130784
+     ],
+     "n": 56
+    },
+    "DSC_0306.JPG": {
+     "med_p90_m": [
+      0.20321193973687227,
+      0.5874178433154834
+     ],
+     "n": 35
+    }
+   },
+   "covered_solid_area_px2": 2115.965788666575,
+   "evaluation_photos": 9,
+   "independent_construction_camera_groups": 2,
+   "labeled_solid_area_px2": 219616.0,
+   "masonry_probe_occupancy": {
+    "DSC_0301.JPG": false,
+    "DSC_0303.JPG": false
+   },
+   "matched_observations": 54,
+   "precision_in_audits": 0.9642857142857143,
+   "recall_in_audits": 0.8059701492537313,
+   "unmatched_emitted_in_audit": 2
+  }
+ },
+ "generation_cost": {
+  "additional_human_construction_controls": 0,
+  "extra_proposal_forwards": 0,
+  "incremental_wall_seconds_including_serialization": {
+   "first-anyview": 0.6161019999999553,
+   "first-conflict": 0.034351375012192875,
+   "opposite-anyview": 0.6068927500164136,
+   "opposite-conflict": 0.02122620795853436
+  },
+  "quads_offered_to_conflict_rule": 16,
+  "quads_refined_by_conflict_rule": 2,
+  "upstream_detector_forwards": 6
+ },
+ "scope": "Two construction blocks in one ETH3D courtyard use supplied metric camera poses and an automatically reconstructed facade plane. Repeated image observations count separately. Solid areas are sparse annotated diagnostic samples. The new DSC_0307 audit covers an adjoining face with zero validated apertures. The pose-selected DSC_0321 audit checks a visible source face. The five archival solid-panel views are separate 2D ornament examples with no verified world coordinates.",
+ "selection": "Keep the selective two-camera coplanar-overlap check as a candidate local repair for calibrated imagery. Do not promote expansive or unconditional restrictions or the semantic veto. Fresh camera evidence shows no recall advantage over the fixed baseline, and transfer to new physical sites is unmeasured.",
+ "semantic_controls": {
+  "cmp": {
+   "detector_forwards": 11,
+   "images": 11,
+   "thresholds": {
+    "0.24": {
+     "labeled_solid_pixels": 3743021,
+     "labeled_solid_pixels_under_any_window": 364004,
+     "matched": 177,
+     "predictions": 199,
+     "pure_solid_false_windows": 0,
+     "reference_windows": 459
+    },
+    "0.4": {
+     "labeled_solid_pixels": 3743021,
+     "labeled_solid_pixels_under_any_window": 7685,
+     "matched": 21,
+     "predictions": 23,
+     "pure_solid_false_windows": 0,
+     "reference_windows": 459
+    }
+   }
+  },
+  "hilgard": {
+   "modes": {
+    "base": {
+     "false_window_centers_on_confirmed_stone": 5,
+     "true_window_observations_matched": 28
+    },
+    "veto": {
+     "false_window_centers_on_confirmed_stone": 4,
+     "true_window_observations_matched": 28
+    }
+   },
+   "positive_photos": 2,
+   "solid_panel_photos": 5,
+   "total_detector_forwards": 14
+  }
+ },
+ "sources": [
+  "https://www.eth3d.net/datasets",
+  "https://cmp.felk.cvut.cz/~tylecr1/facade/",
+  "https://arxiv.org/abs/2303.05499",
+  "https://openaccess.thecvf.com/content/CVPR2023/html/Liu_3D_Line_Mapping_Revisited_CVPR_2023_paper.html",
+  "https://commons.wikimedia.org/wiki/File:Hilgard_Hall-15.jpg"
+ ]
+}

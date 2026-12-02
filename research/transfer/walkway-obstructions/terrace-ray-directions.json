@@ -1,0 +1,41 @@
+{
+  "CA_AlamedaCo_3_2021": {
+    "603": {
+      "validated": 13111,
+      "qualified_p90_m": 0.005254553431630841,
+      "paired": 13113,
+      "p90_error_at_2m_m": 0.005256711969322821,
+      "qualified": 9134
+    },
+    "604": {
+      "validated": 20149,
+      "qualified_p90_m": 0.004351304533157952,
+      "paired": 20150,
+      "p90_error_at_2m_m": 0.004351563802626883,
+      "qualified": 12439
+    },
+    "611": {
+      "validated": 14295,
+      "qualified_p90_m": 0.005280307682022416,
+      "paired": 14297,
+      "p90_error_at_2m_m": 0.005283197457575295,
+      "qualified": 9634
+    },
+    "612": {
+      "validated": 20852,
+      "qualified_p90_m": 0.004402137511434428,
+      "paired": 20854,
+      "p90_error_at_2m_m": 0.004403373574136772,
+      "qualified": 12598
+    }
+  },
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+    "3731": {
+      "validated": 2567,
+      "qualified_p90_m": 0.005247924873088978,
+      "paired": 2574,
+      "p90_error_at_2m_m": 0.0052851499486471715,
+      "qualified": 848
+    }
+  }
+}

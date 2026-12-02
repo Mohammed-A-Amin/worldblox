@@ -1,0 +1,6 @@
+{
+ "scope":"PDF page 12 printed photograph at 140 dpi, whole raster 905x1331. Two storeys of glazed bays immediately left/right of the central urn and doorway; central upper rectangular inscription and entrance are excluded. Ground/basement apertures excluded. Manually mark historical glass extents before any feature registration or projection. Only score signed geometric correspondence of same-era-independent visible windows; no survey depth.",
+ "positive_xyxy":[[180,273,328,503],[715,273,852,510],[178,618,314,833],[710,623,855,839]],
+ "solid_probes":[[351,398],[406,718],[626,599],[674,383],[509,539],[644,780]],
+ "fit":"Both source photographs already frozen. Detect SIFT in historical image and current image separately, excluding all modern detector window rectangles during matching. Use mutual Lowe ratio <0.75, RANSAC homography at 3px, minimum 20 inliers, hull span >=0.30 image width and >=0.20 image height in historic view. No window corner supervision or held-out labels in homography. If the gate fails, no formal score."
+}

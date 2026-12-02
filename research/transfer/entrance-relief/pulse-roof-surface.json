@@ -1,0 +1,44 @@
+{
+  "origin": [
+    160.44489352029703,
+    288.46801346099346
+  ],
+  "plane": [
+    0.003216473030138664,
+    0.003046723925726328,
+    95.21798107260801
+  ],
+  "area_m2": 151.6,
+  "surveys": {
+    "CA_AlamedaCo_3_2021": {
+      "first_upper": 9963,
+      "in_outline": 9770,
+      "aligned_25cm": 8888,
+      "multi_upper": 7647,
+      "complete_multi": 7644,
+      "paired_drop_over_2m": 7635,
+      "median_drop_m": 15.610000000000014,
+      "median_horizontal_travel_m": 3.812609680236652,
+      "last_height_quartiles_m": [
+        79.53999999999996,
+        79.63,
+        79.92999999999995
+      ]
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "first_upper": 494,
+      "in_outline": 478,
+      "aligned_25cm": 411,
+      "multi_upper": 474,
+      "complete_multi": 474,
+      "paired_drop_over_2m": 474,
+      "median_drop_m": 15.640000000000327,
+      "median_horizontal_travel_m": 2.0178547792973442,
+      "last_height_quartiles_m": [
+        79.44999999999982,
+        79.47999999999956,
+        79.53999999999996
+      ]
+    }
+  }
+}

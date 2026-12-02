@@ -1,0 +1,422 @@
+[
+  {
+    "key": "w24025048-0",
+    "name": "North Gate Hall",
+    "pairs": 26,
+    "before_hits": 2,
+    "candidate_hits": 1,
+    "median_top_gain_m": 4.674579673375902,
+    "before_mae": 4.127354374105865,
+    "candidate_mae": 1.7395679576845884
+  },
+  {
+    "key": "w24025048-1",
+    "name": "North Gate Hall",
+    "pairs": 84,
+    "before_hits": 23,
+    "candidate_hits": 6,
+    "median_top_gain_m": 3.8102439055770674,
+    "before_mae": 2.305541272043366,
+    "candidate_mae": 1.7055171512156722
+  },
+  {
+    "key": "w24025048-2",
+    "name": "North Gate Hall",
+    "pairs": 113,
+    "before_hits": 24,
+    "candidate_hits": 32,
+    "median_top_gain_m": 6.110009926726292,
+    "before_mae": 3.798705716329533,
+    "candidate_mae": 2.324456497024894
+  },
+  {
+    "key": "w24025048-3",
+    "name": "North Gate Hall",
+    "pairs": 41,
+    "before_hits": 10,
+    "candidate_hits": 22,
+    "median_top_gain_m": 3.7045121463853405,
+    "before_mae": 2.952141299078745,
+    "candidate_mae": 1.2359342416823804
+  },
+  {
+    "key": "w24025048-4",
+    "name": "North Gate Hall",
+    "pairs": 83,
+    "before_hits": 0,
+    "candidate_hits": 19,
+    "median_top_gain_m": 4.7518578231543955,
+    "before_mae": 3.650928928485823,
+    "candidate_mae": 1.2881630640358868
+  },
+  {
+    "key": "w24025048-5",
+    "name": "North Gate Hall",
+    "pairs": 46,
+    "before_hits": 10,
+    "candidate_hits": 16,
+    "median_top_gain_m": 4.899259735059992,
+    "before_mae": 3.4426227088870003,
+    "candidate_mae": 1.6425476575750053
+  },
+  {
+    "key": "w24025048-6",
+    "name": "North Gate Hall",
+    "pairs": 21,
+    "before_hits": 0,
+    "candidate_hits": 10,
+    "median_top_gain_m": 1.8216303885900231,
+    "before_mae": 3.3150674790942554,
+    "candidate_mae": 1.544396178002347
+  },
+  {
+    "key": "w24025048-7",
+    "name": "North Gate Hall",
+    "pairs": 132,
+    "before_hits": 40,
+    "candidate_hits": 24,
+    "median_top_gain_m": 9.185347875499417,
+    "before_mae": 4.80116640341633,
+    "candidate_mae": 4.494553922880113
+  },
+  {
+    "key": "w24025048-8",
+    "name": "North Gate Hall",
+    "pairs": 34,
+    "before_hits": 12,
+    "candidate_hits": 4,
+    "median_top_gain_m": 6.230296989292064,
+    "before_mae": 3.2130472979111464,
+    "candidate_mae": 3.239694060947483
+  },
+  {
+    "key": "w24025048-9",
+    "name": "North Gate Hall",
+    "pairs": 63,
+    "before_hits": 32,
+    "candidate_hits": 15,
+    "median_top_gain_m": 5.162811061696843,
+    "before_mae": 2.0482148228765857,
+    "candidate_mae": 3.2737426789093953
+  },
+  {
+    "key": "w24025048-10",
+    "name": "North Gate Hall",
+    "pairs": 22,
+    "before_hits": 3,
+    "candidate_hits": 16,
+    "median_top_gain_m": 5.687263419593634,
+    "before_mae": 4.7489393144541125,
+    "candidate_mae": 0.9485689886179933
+  },
+  {
+    "key": "w24025048-11",
+    "name": "North Gate Hall",
+    "pairs": 140,
+    "before_hits": 20,
+    "candidate_hits": 85,
+    "median_top_gain_m": 5.364329371454602,
+    "before_mae": 4.219620346389394,
+    "candidate_mae": 1.7438232587230584
+  },
+  {
+    "key": "w24025048-12",
+    "name": "North Gate Hall",
+    "pairs": 77,
+    "before_hits": 13,
+    "candidate_hits": 6,
+    "median_top_gain_m": 7.275925490779642,
+    "before_mae": 3.9434270864637555,
+    "candidate_mae": 3.371452924258773
+  },
+  {
+    "key": "w24024683-0",
+    "name": "Barker Hall",
+    "pairs": 71,
+    "before_hits": 0,
+    "candidate_hits": 61,
+    "median_top_gain_m": 28.707151174928953,
+    "before_mae": 26.591373729843856,
+    "candidate_mae": 2.2285112640650304
+  },
+  {
+    "key": "w24024685-0",
+    "name": "Genetics and Plant Biology",
+    "pairs": 130,
+    "before_hits": 33,
+    "candidate_hits": 71,
+    "median_top_gain_m": 8.530272416498633,
+    "before_mae": 5.328140700636686,
+    "candidate_mae": 3.2296309879551415
+  },
+  {
+    "key": "w24025038-0",
+    "name": "Haviland Hall",
+    "pairs": 75,
+    "before_hits": 25,
+    "candidate_hits": 13,
+    "median_top_gain_m": 5.667669945817238,
+    "before_mae": 3.448366078298148,
+    "candidate_mae": 3.1424409237483704
+  },
+  {
+    "key": "w24025038-1",
+    "name": "Haviland Hall",
+    "pairs": 63,
+    "before_hits": 18,
+    "candidate_hits": 8,
+    "median_top_gain_m": 8.792674814370145,
+    "before_mae": 4.413371437348577,
+    "candidate_mae": 4.688461769798663
+  },
+  {
+    "key": "w24025038-2",
+    "name": "Haviland Hall",
+    "pairs": 44,
+    "before_hits": 9,
+    "candidate_hits": 9,
+    "median_top_gain_m": 9.751444253144186,
+    "before_mae": 5.18651553351237,
+    "candidate_mae": 4.955568689610423
+  },
+  {
+    "key": "w24025038-3",
+    "name": "Haviland Hall",
+    "pairs": 46,
+    "before_hits": 13,
+    "candidate_hits": 5,
+    "median_top_gain_m": 12.229579181663375,
+    "before_mae": 7.299805293280436,
+    "candidate_mae": 5.341117963081008
+  },
+  {
+    "key": "w24025038-4",
+    "name": "Haviland Hall",
+    "pairs": 173,
+    "before_hits": 21,
+    "candidate_hits": 148,
+    "median_top_gain_m": 12.780454051853653,
+    "before_mae": 11.107977141733148,
+    "candidate_mae": 1.8278510866162088
+  },
+  {
+    "key": "w24025038-5",
+    "name": "Haviland Hall",
+    "pairs": 75,
+    "before_hits": 0,
+    "candidate_hits": 71,
+    "median_top_gain_m": 16.041157485418623,
+    "before_mae": 15.94160199035096,
+    "candidate_mae": 0.11450425479265808
+  },
+  {
+    "key": "w24024508-0",
+    "name": "Bancroft Library",
+    "pairs": 193,
+    "before_hits": 0,
+    "candidate_hits": 127,
+    "median_top_gain_m": 4.119505072324387,
+    "before_mae": 7.038827548677637,
+    "candidate_mae": 3.0314113595800114
+  },
+  {
+    "key": "w24024508-1",
+    "name": "Bancroft Library",
+    "pairs": 24,
+    "before_hits": 0,
+    "candidate_hits": 0,
+    "median_top_gain_m": 4.290746831191711,
+    "before_mae": 14.62205484899817,
+    "candidate_mae": 10.329600106379841
+  },
+  {
+    "key": "w24024508-2",
+    "name": "Bancroft Library",
+    "pairs": 19,
+    "before_hits": 0,
+    "candidate_hits": 0,
+    "median_top_gain_m": 4.30215902643161,
+    "before_mae": 14.747611558286032,
+    "candidate_mae": 10.323933184012366
+  },
+  {
+    "key": "w24024508-3",
+    "name": "Bancroft Library",
+    "pairs": 44,
+    "before_hits": 5,
+    "candidate_hits": 21,
+    "median_top_gain_m": 5.5202453318783,
+    "before_mae": 6.2596657802521944,
+    "candidate_mae": 2.525740123752351
+  },
+  {
+    "key": "w24024508-4",
+    "name": "Bancroft Library",
+    "pairs": 44,
+    "before_hits": 0,
+    "candidate_hits": 44,
+    "median_top_gain_m": 14.640883553053719,
+    "before_mae": 14.61319535826117,
+    "candidate_mae": 0.07543544734319628
+  },
+  {
+    "key": "w24024508-5",
+    "name": "Bancroft Library",
+    "pairs": 36,
+    "before_hits": 0,
+    "candidate_hits": 36,
+    "median_top_gain_m": 14.6376784953531,
+    "before_mae": 14.74768813504415,
+    "candidate_mae": 0.08264490029889633
+  },
+  {
+    "key": "w24024512-0",
+    "name": "California Hall",
+    "pairs": 124,
+    "before_hits": 31,
+    "candidate_hits": 6,
+    "median_top_gain_m": 2.934907798114132,
+    "before_mae": 1.6864281586081644,
+    "candidate_mae": 1.7456916322739007
+  },
+  {
+    "key": "w24024509-0",
+    "name": "South Hall",
+    "pairs": 41,
+    "before_hits": 18,
+    "candidate_hits": 7,
+    "median_top_gain_m": 3.1862121746369922,
+    "before_mae": 1.963106986795209,
+    "candidate_mae": 1.8045575172365627
+  },
+  {
+    "key": "w24024509-1",
+    "name": "South Hall",
+    "pairs": 37,
+    "before_hits": 13,
+    "candidate_hits": 7,
+    "median_top_gain_m": 3.0727492223526838,
+    "before_mae": 4.517956039678333,
+    "candidate_mae": 4.041883256366118
+  },
+  {
+    "key": "w24024509-2",
+    "name": "South Hall",
+    "pairs": 52,
+    "before_hits": 11,
+    "candidate_hits": 11,
+    "median_top_gain_m": 0.23665960344646209,
+    "before_mae": 8.692805016269368,
+    "candidate_mae": 7.552262020235802
+  },
+  {
+    "key": "w24024509-3",
+    "name": "South Hall",
+    "pairs": 53,
+    "before_hits": 9,
+    "candidate_hits": 21,
+    "median_top_gain_m": 8.98450455973223,
+    "before_mae": 6.023996820606205,
+    "candidate_mae": 3.052795441439484
+  },
+  {
+    "key": "w24024509-4",
+    "name": "South Hall",
+    "pairs": 87,
+    "before_hits": 16,
+    "candidate_hits": 22,
+    "median_top_gain_m": 5.262626342144827,
+    "before_mae": 8.840015077686285,
+    "candidate_mae": 4.7881136856917585
+  },
+  {
+    "key": "w24024509-5",
+    "name": "South Hall",
+    "pairs": 46,
+    "before_hits": 14,
+    "candidate_hits": 4,
+    "median_top_gain_m": 10.569177491598069,
+    "before_mae": 6.871041504047983,
+    "candidate_mae": 4.693656847487356
+  },
+  {
+    "key": "w24024509-6",
+    "name": "South Hall",
+    "pairs": 228,
+    "before_hits": 20,
+    "candidate_hits": 117,
+    "median_top_gain_m": 14.84324490809837,
+    "before_mae": 12.606989422392124,
+    "candidate_mae": 2.9228107185338996
+  },
+  {
+    "key": "w24025047-0",
+    "name": "Hargrove Music Library",
+    "pairs": 48,
+    "before_hits": 21,
+    "candidate_hits": 1,
+    "median_top_gain_m": 6.790578003390458,
+    "before_mae": 3.0372442477474912,
+    "candidate_mae": 4.131562820285514
+  },
+  {
+    "key": "w24025047-1",
+    "name": "Hargrove Music Library",
+    "pairs": 11,
+    "before_hits": 0,
+    "candidate_hits": 0,
+    "median_top_gain_m": 5.325198120512681,
+    "before_mae": 8.884392828765103,
+    "candidate_mae": 3.5618803631060647
+  },
+  {
+    "key": "w24025047-2",
+    "name": "Hargrove Music Library",
+    "pairs": 156,
+    "before_hits": 6,
+    "candidate_hits": 71,
+    "median_top_gain_m": 10.97723019411459,
+    "before_mae": 9.924140370921767,
+    "candidate_mae": 2.011657570216198
+  },
+  {
+    "key": "w24025440-0",
+    "name": "Haas Pavilion",
+    "pairs": 46,
+    "before_hits": 3,
+    "candidate_hits": 37,
+    "median_top_gain_m": 10.132414183855502,
+    "before_mae": 9.22107499217852,
+    "candidate_mae": 1.0484038650468126
+  },
+  {
+    "key": "w24025440-1",
+    "name": "Haas Pavilion",
+    "pairs": 36,
+    "before_hits": 1,
+    "candidate_hits": 33,
+    "median_top_gain_m": 9.941967926786461,
+    "before_mae": 9.638953946272606,
+    "candidate_mae": 0.3842936647669717
+  },
+  {
+    "key": "w24025440-2",
+    "name": "Haas Pavilion",
+    "pairs": 27,
+    "before_hits": 0,
+    "candidate_hits": 24,
+    "median_top_gain_m": 12.868099060039725,
+    "before_mae": 12.865446119703826,
+    "candidate_mae": 0.15730511155090954
+  },
+  {
+    "key": "w24025440-3",
+    "name": "Haas Pavilion",
+    "pairs": 25,
+    "before_hits": 0,
+    "candidate_hits": 20,
+    "median_top_gain_m": 13.027307068459862,
+    "before_mae": 15.404750663679351,
+    "candidate_mae": 2.5173303843230017
+  }
+]

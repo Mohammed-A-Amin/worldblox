@@ -1,0 +1,104 @@
+{
+  "policy_sha256": "7ea672e252ac0111078edd11cfd894c214d295c2f1e123ee668aac35036614cb",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "source": "IDEA-Research/grounding-dino-tiny",
+  "total_seconds": 76.10534029186238,
+  "views": {
+    "base/cmp_b0010.jpg": {
+      "elapsed_seconds": 11.754280499997549,
+      "input_sha256": "6da2f87134854fadb92b65c93af4588dfce9aea9de1913c747ae562b3e388862",
+      "matched_replayed_boxes": 11,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0036.jpg": {
+      "elapsed_seconds": 8.470545291958842,
+      "input_sha256": "a3481b460fa3d9cf38d6c11cb993a64293f785759edfb56e3de046c101f07414",
+      "matched_replayed_boxes": 13,
+      "model_calls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skip": 3
+    },
+    "base/cmp_b0049.jpg": {
+      "elapsed_seconds": 10.388488249969669,
+      "input_sha256": "296b7bc0b41ffc775bbe1e0a7dc0d473eda03d5158fdf0b367a3e4d4cf6a8a3a",
+      "matched_replayed_boxes": 16,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0051.jpg": {
+      "elapsed_seconds": 9.055574959027581,
+      "input_sha256": "ad8b0550e1faf2b4c65735033bc9cd9741b011ce8b4c0e562f0f26e016c499d8",
+      "matched_replayed_boxes": 60,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0079.jpg": {
+      "elapsed_seconds": 10.938450249959715,
+      "input_sha256": "869fb5b76df95dbf8445a202859d5fd42cdad8e0b4d9fc4155badaa63df21048",
+      "matched_replayed_boxes": 71,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0132.jpg": {
+      "elapsed_seconds": 9.337247082963586,
+      "input_sha256": "6a61bc0a0ce5b2928b076d99ec3c20937555720bb3e49debcbf649f435189a57",
+      "matched_replayed_boxes": 28,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0265.jpg": {
+      "elapsed_seconds": 6.9789581670193,
+      "input_sha256": "9f55c94f0beaecd352528db5d9eeafd079c926e92641d104a3ac0deb19b2706e",
+      "matched_replayed_boxes": 36,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    },
+    "base/cmp_b0336.jpg": {
+      "elapsed_seconds": 9.181795790966135,
+      "input_sha256": "3003672690049ad20fbeb17502372ac3f20ff322610e6e9d0f7efa83061c31be",
+      "matched_replayed_boxes": 20,
+      "model_calls": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "skip": 2
+    }
+  }
+}

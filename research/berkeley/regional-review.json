@@ -1,0 +1,54 @@
+{
+  "assembly": "build/berkeley-groundcover-canopy/with-south-hall.glb",
+  "assembly_sha256": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+  "building_features": 400,
+  "exported_horizontal_m": [
+    1566.136605834961,
+    810.2565734863282
+  ],
+  "facade_status": {
+    "no_registered_reference": 399,
+    "registered_view_measured": 1
+  },
+  "features_with_registered_facade_views": 1,
+  "file_digests_of_matching_independent_runs": {
+    "buildings.json": "5f4578607c88fe81ef04ac2f464d230cffaf183ae09bdc3020f74315c2dbcb8b",
+    "environment.json": "192fa91f7d935eaac999f30f710718eb73bf45a638a7f777311578e03b0ba5f7",
+    "facades.json": "7efa3cd6532d27c2885bbd6486acd66aeb784986b8d4cf1c0aee94869d03c254",
+    "selected-street-views.json": "aaa006131595d12cc2b3685f569ae956523cb454e4946ca087c35c388bbfeeaa",
+    "summary.json": "b20de46945933280b3af03b2cac4884a5400c3634f2d405deac91b3b576dbcf9",
+    "work-queue.jsonl": "bd730bfa5f1f4ffcb0b5abe7d724b57dc98acae3654f42bae7c2e123fe8b916f"
+  },
+  "ground_height": {
+    "compared_samples": 50105,
+    "median_absolute_m": 0.06957913428524876,
+    "median_signed_m": 0.04578510473601227,
+    "p90_absolute_m": 0.29791114349724807
+  },
+  "max_tile_bounds_error_m": 6.679758371319622e-06,
+  "photo_shortlist": {
+    "candidate_features": 100,
+    "input_frames": 2541,
+    "patches_with_second_angle": 19,
+    "selected_frames": 96
+  },
+  "roof_height": {
+    "measured_building_median_of_median_absolute_m": 0.2882223124448444,
+    "mesh_building_nodes": 482,
+    "roof_mesh_hits": 49632,
+    "roof_reference_sites": 49632,
+    "screened_feature_status_counts": {
+      "measured": 276,
+      "sparse": 100,
+      "ungraded_insufficient_paired_ground": 4,
+      "ungraded_no_interior_sites": 3,
+      "ungraded_no_screened_independent_returns": 17
+    },
+    "screened_measured_building_median_of_median_absolute_m": 0.2664608012703056,
+    "screened_mesh_hits": 43580,
+    "screened_reference_sites": 43580
+  },
+  "tiles": 66,
+  "validation_role": "Shared diagnostic and regression measurements. Reserve a new capture session and geographic test before using feedback to select another generation rule.",
+  "work_items": 466
+}

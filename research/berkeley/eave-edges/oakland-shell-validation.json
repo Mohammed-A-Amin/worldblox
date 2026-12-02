@@ -1,0 +1,10 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "candidate": {
+      "sha256": "176cc3eb3b1bb63b12b53f20b90a98e9bc94ec0b99ee342e8ff0f83fb6a2214f",
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

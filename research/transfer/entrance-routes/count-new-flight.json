@@ -1,0 +1,86 @@
+{
+  "eligible_pairs": 321,
+  "observed_pairs": 1,
+  "observed_ways": 1,
+  "source": "CA_AlamedaCo_3_2021",
+  "trials": {
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-count0.12": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-count0.9": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.12": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.9": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.35-protected": {
+      "samples": 1,
+      "median_m": 0.43387603759765625,
+      "p90_m": 0.43387603759765625,
+      "mean_m": 0.43387603759765625,
+      "tagged": {
+        "samples": 0,
+        "mean_m": null,
+        "median_m": null,
+        "p90_m": null,
+        "ways": {}
+      }
+    }
+  }
+}

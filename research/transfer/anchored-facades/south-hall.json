@@ -1,0 +1,118 @@
+{
+  "visible": 48,
+  "hidden": 34,
+  "proposed": 12,
+  "reloaded_matches": 8,
+  "distances_m": [
+    0.010884219060913573,
+    0.15000230389373023,
+    0.1754835239682339,
+    0.20078609599129207,
+    0.22188606060925253,
+    0.23002466781201655,
+    0.2806112324488062,
+    0.28061204195864475
+  ],
+  "coverage_trials": {
+    "0.25": {
+      "hidden": 63,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 3,
+          "matched": 2,
+          "buildings_with_matches": 1
+        },
+        "reflected_3": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "0.5": {
+      "hidden": 34,
+      "methods": {
+        "translated": {
+          "proposed": 1,
+          "matched": 1,
+          "buildings_with_matches": 1
+        },
+        "reflected_2": {
+          "proposed": 12,
+          "matched": 8,
+          "buildings_with_matches": 1
+        },
+        "reflected_3": {
+          "proposed": 12,
+          "matched": 8,
+          "buildings_with_matches": 1
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "0.75": {
+      "hidden": 18,
+      "methods": {
+        "translated": {
+          "proposed": 2,
+          "matched": 2,
+          "buildings_with_matches": 1
+        },
+        "reflected_2": {
+          "proposed": 18,
+          "matched": 11,
+          "buildings_with_matches": 1
+        },
+        "reflected_3": {
+          "proposed": 18,
+          "matched": 11,
+          "buildings_with_matches": 1
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "stripe": {
+      "hidden": 24,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_3": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    }
+  }
+}

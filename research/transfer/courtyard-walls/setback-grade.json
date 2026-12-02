@@ -1,0 +1,45 @@
+{
+  "assumed_lip_m": 0.18,
+  "base_sha256": "0d97a862318da93288d6f257e3d87d46f1e573dcbe3ef74d7bacd85a9e782136",
+  "evaluation_only_lidar": {
+    "mae_m": [
+      2.250367811319338,
+      3.326127639397006
+    ],
+    "paired": 3,
+    "points_within_15cm": [
+      0,
+      0
+    ],
+    "samples": 3
+  },
+  "feature": "r03_c03_r18934_0_0_0_building",
+  "new_triangles": 68,
+  "primary_lidar": {
+    "mae_m": [
+      1.1416279476736164,
+      0.3016381361521004
+    ],
+    "paired": 962,
+    "points_within_15cm": [
+      0,
+      841
+    ],
+    "samples": 962
+  },
+  "setback_m": 1.0796143747204374,
+  "source_sha256": "a7d0f2840d4db67a2418b8a47e54e2b81ce29e2dc2b8deb787c79b8e43d075cc",
+  "strip_support": {
+    "603": {
+      "inliers": 459,
+      "supported_metre_bins": 25,
+      "total": 529
+    },
+    "611": {
+      "inliers": 414,
+      "supported_metre_bins": 26,
+      "total": 467
+    }
+  },
+  "wall": "r18934-e0030"
+}

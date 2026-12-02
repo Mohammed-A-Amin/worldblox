@@ -1,0 +1,137 @@
+[
+  {
+    "feature": "w109187427",
+    "approaches": [
+      "w109187425",
+      "w234529334"
+    ],
+    "offset_m": 1.4995040151204815,
+    "samples_per_lane": 87,
+    "packages": [
+      [
+        {
+          "covered": 87,
+          "largest_step_m": 0.44384797008662247,
+          "steps_above15cm": 2
+        },
+        {
+          "covered": 87,
+          "largest_step_m": 0.5435867467566027,
+          "steps_above15cm": 2
+        },
+        {
+          "covered": 87,
+          "largest_step_m": 0.9324842786164851,
+          "steps_above15cm": 3
+        }
+      ],
+      [
+        {
+          "covered": 87,
+          "largest_step_m": 0.04186337750678604,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 87,
+          "largest_step_m": 0.014288801388460115,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 87,
+          "largest_step_m": 0.014288801388474326,
+          "steps_above15cm": 0
+        }
+      ]
+    ]
+  },
+  {
+    "feature": "w1236396874",
+    "approaches": [
+      "w1234807513",
+      "w1236396873"
+    ],
+    "offset_m": 0.5098193074160964,
+    "samples_per_lane": 91,
+    "packages": [
+      [
+        {
+          "covered": 91,
+          "largest_step_m": 0.4279183330038592,
+          "steps_above15cm": 2
+        },
+        {
+          "covered": 91,
+          "largest_step_m": 0.4593252378251975,
+          "steps_above15cm": 2
+        },
+        {
+          "covered": 91,
+          "largest_step_m": 0.4419875911691378,
+          "steps_above15cm": 2
+        }
+      ],
+      [
+        {
+          "covered": 91,
+          "largest_step_m": 0.012731312508208248,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 91,
+          "largest_step_m": 0.018540945195212544,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 91,
+          "largest_step_m": 0.018540945195226755,
+          "steps_above15cm": 0
+        }
+      ]
+    ]
+  },
+  {
+    "feature": "w188434142",
+    "approaches": [
+      "w234529366",
+      "w428833984"
+    ],
+    "offset_m": 1.1993954669817728,
+    "samples_per_lane": 171,
+    "packages": [
+      [
+        {
+          "covered": 171,
+          "largest_step_m": 0.0553286724995985,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 171,
+          "largest_step_m": 0.0553286724995985,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 171,
+          "largest_step_m": 0.05532867249961271,
+          "steps_above15cm": 0
+        }
+      ],
+      [
+        {
+          "covered": 171,
+          "largest_step_m": 0.0553286724995985,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 171,
+          "largest_step_m": 0.0553286724995985,
+          "steps_above15cm": 0
+        },
+        {
+          "covered": 171,
+          "largest_step_m": 0.05532867249961271,
+          "steps_above15cm": 0
+        }
+      ]
+    ]
+  }
+]

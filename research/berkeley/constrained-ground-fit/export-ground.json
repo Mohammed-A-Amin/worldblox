@@ -1,0 +1,101 @@
+{
+  "all_node_transforms_identical": 1066,
+  "candidate_images": 166,
+  "candidate_sha256": "dde9651ed693a7df837ea9f8e165b9bdc3fceb8cea98fad1673130023f88b022",
+  "changed_mesh_signatures": 337,
+  "changed_node_suffix_examples": [
+    "r00_c00_asphalt_0",
+    "r00_c00_concrete_2",
+    "r00_c00_grass_4",
+    "r00_c00_ground",
+    "r00_c01_asphalt_0",
+    "r00_c01_concrete_2",
+    "r00_c01_grass_4",
+    "r00_c01_ground"
+  ],
+  "closed_terrain_triangles": 293252,
+  "evaluated_survey_nodes": 194,
+  "explicit_tangent_streams": 12,
+  "matching_original_mesh_signatures": 729,
+  "metrics": {
+    "all": {
+      "candidate": {
+        "above_20cm": 28164,
+        "median_m": 0.05876293742493033,
+        "p90_m": 0.11230884818411938,
+        "p99_m": 0.34276605124752685,
+        "samples": 1016943,
+        "signed_median_m": 0.05658185735904908
+      },
+      "original": {
+        "above_20cm": 36670,
+        "median_m": 0.060040540883676385,
+        "p90_m": 0.1222015542803974,
+        "p99_m": 0.3849504545256282,
+        "samples": 1016943,
+        "signed_median_m": 0.05740653882322988
+      }
+    },
+    "buffer": {
+      "candidate": {
+        "above_20cm": 1437,
+        "median_m": 0.05096875540160539,
+        "p90_m": 0.10815375686616174,
+        "p99_m": 0.2625311296281707,
+        "samples": 73752,
+        "signed_median_m": 0.04893860194702171
+      },
+      "original": {
+        "above_20cm": 1871,
+        "median_m": 0.05375403699772363,
+        "p90_m": 0.1204217034640124,
+        "p99_m": 0.2980730685118036,
+        "samples": 73752,
+        "signed_median_m": 0.05129777006668235
+      }
+    },
+    "east": {
+      "candidate": {
+        "above_20cm": 15584,
+        "median_m": 0.05299973643047906,
+        "p90_m": 0.11753850583893098,
+        "p99_m": 0.4069277597800984,
+        "samples": 439560,
+        "signed_median_m": 0.04981460427769946
+      },
+      "original": {
+        "above_20cm": 20531,
+        "median_m": 0.05406451340868301,
+        "p90_m": 0.1298931267917923,
+        "p99_m": 0.4550314438354143,
+        "samples": 439560,
+        "signed_median_m": 0.05026950163185262
+      }
+    },
+    "west": {
+      "candidate": {
+        "above_20cm": 11143,
+        "median_m": 0.06452089577796016,
+        "p90_m": 0.10971532091379288,
+        "p99_m": 0.2957102410664421,
+        "samples": 503631,
+        "signed_median_m": 0.06315531973909572
+      },
+      "original": {
+        "above_20cm": 14268,
+        "median_m": 0.06573411352343328,
+        "p90_m": 0.11751019616956171,
+        "p99_m": 0.3241954849342281,
+        "samples": 503631,
+        "signed_median_m": 0.06403329254786172
+      }
+    }
+  },
+  "original_images": 166,
+  "original_sha256": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+  "peak_closed_terrain_tile_triangles": 6664,
+  "peak_mesh_triangles": 18936,
+  "raw_ground_returns": 1016943,
+  "verified_landmark_node_signatures": 58,
+  "verified_watertight_terrain_tiles": 66
+}

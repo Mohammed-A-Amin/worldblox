@@ -1,0 +1,143 @@
+{
+  "campus-minor-connected": {
+    "w1090888149": {
+      "samples": 48,
+      "all_mesh_body_overlaps": {
+        "r03_c07_w1090888146_0_0_0_building": {
+          "hits": 50,
+          "first_m": 0.05,
+          "last_m": 0.95
+        }
+      },
+      "worst_adjacent_m": 1.4292470681261022,
+      "older_stations": 2,
+      "within_25cm": 1,
+      "older_station_mae_m": 0.2410334133388261
+    },
+    "w1090888159": {
+      "samples": 171,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 0.06823417336224225,
+      "older_stations": 20,
+      "within_25cm": 1,
+      "older_station_mae_m": 0.5504583234807221
+    },
+    "w1090888160": {
+      "samples": 384,
+      "all_mesh_body_overlaps": {
+        "r02_c07_w1090888144_0_0_0_building": {
+          "hits": 263,
+          "first_m": 0.05,
+          "last_m": 5.27
+        }
+      },
+      "worst_adjacent_m": 2.208871217785216,
+      "older_stations": 46,
+      "within_25cm": 34,
+      "older_station_mae_m": 0.3223792926653129
+    },
+    "w1090888161": {
+      "samples": 501,
+      "all_mesh_body_overlaps": {
+        "r03_c07_w1090888146_0_0_0_building": {
+          "hits": 295,
+          "first_m": 0.05,
+          "last_m": 6.71
+        }
+      },
+      "worst_adjacent_m": 2.425268286457495,
+      "older_stations": 50,
+      "within_25cm": 46,
+      "older_station_mae_m": 0.13016868625473763
+    },
+    "w1090888162": {
+      "samples": 936,
+      "all_mesh_body_overlaps": {
+        "r03_c07_w1090888165_0_0_0_building": {
+          "hits": 6,
+          "first_m": 55.85,
+          "last_m": 56.03
+        },
+        "r03_c07_w1090888145_0_0_0_building": {
+          "hits": 1443,
+          "first_m": 19.49,
+          "last_m": 49.19
+        }
+      },
+      "worst_adjacent_m": 6.4248566552491155,
+      "older_stations": 93,
+      "within_25cm": 34,
+      "older_station_mae_m": 1.9445064771421388
+    },
+    "w1090888163": {
+      "samples": 453,
+      "all_mesh_body_overlaps": {
+        "r02_c07_w1090888144_0_0_0_building": {
+          "hits": 1146,
+          "first_m": 4.01,
+          "last_m": 27.05
+        }
+      },
+      "worst_adjacent_m": 2.7102222102045914,
+      "older_stations": 48,
+      "within_25cm": 34,
+      "older_station_mae_m": 0.4201699052757455
+    }
+  },
+  "campus-minor-four-decks": {
+    "w1090888149": {
+      "samples": 48,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 0.024550793416054262,
+      "older_stations": 2,
+      "within_25cm": 2,
+      "older_station_mae_m": 0.09730599999370071
+    },
+    "w1090888159": {
+      "samples": 171,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 3.58438200009914e-06,
+      "older_stations": 20,
+      "within_25cm": 20,
+      "older_station_mae_m": 0.0753433783256952
+    },
+    "w1090888160": {
+      "samples": 384,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 0.04989697230199397,
+      "older_stations": 46,
+      "within_25cm": 46,
+      "older_station_mae_m": 0.07235966828257599
+    },
+    "w1090888161": {
+      "samples": 501,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 0.029976513976038177,
+      "older_stations": 50,
+      "within_25cm": 50,
+      "older_station_mae_m": 0.07288726124816038
+    },
+    "w1090888162": {
+      "samples": 936,
+      "all_mesh_body_overlaps": {
+        "r03_c07_w1090888165_0_0_0_building": {
+          "hits": 6,
+          "first_m": 55.85,
+          "last_m": 56.03
+        }
+      },
+      "worst_adjacent_m": 4.452404607427397,
+      "older_stations": 93,
+      "within_25cm": 93,
+      "older_station_mae_m": 0.0701323532149257
+    },
+    "w1090888163": {
+      "samples": 453,
+      "all_mesh_body_overlaps": {},
+      "worst_adjacent_m": 0.0002614017124926704,
+      "older_stations": 48,
+      "within_25cm": 48,
+      "older_station_mae_m": 0.05358733689603756
+    }
+  }
+}

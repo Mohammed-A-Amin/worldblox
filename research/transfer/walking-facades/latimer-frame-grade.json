@@ -1,0 +1,26 @@
+{
+  "campus-photo-masonry": {
+    "points": 771,
+    "mae_m": 0.26494913960455413,
+    "median_m": 0.11696700037367987,
+    "p90_m": 0.6546829079995706,
+    "within_10cm": 358,
+    "at_or_above_first_measured_beam": {
+      "points": 714,
+      "mae_m": 0.25554891386588474,
+      "within_10cm": 349
+    }
+  },
+  "campus-latimer-north-supported": {
+    "points": 771,
+    "mae_m": 0.14680843289108958,
+    "median_m": 0.07845886187787156,
+    "p90_m": 0.23136761408838866,
+    "within_10cm": 527,
+    "at_or_above_first_measured_beam": {
+      "points": 714,
+      "mae_m": 0.1526660946463523,
+      "within_10cm": 481
+    }
+  }
+}

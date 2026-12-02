@@ -1,0 +1,992 @@
+{
+  "w1011972747": {
+    "length_m": 3.8213928128130235,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      2
+    ],
+    "eligible": false
+  },
+  "w1011972749": {
+    "length_m": 7.328049840434923,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      3
+    ],
+    "eligible": false
+  },
+  "w1033736261": {
+    "length_m": 5.367718370123222,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1034049277": {
+    "length_m": 3.870028440179563,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1034707651": {
+    "length_m": 4.771740532987258,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1034707655": {
+    "length_m": 3.3732779045882335,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1037276016": {
+    "length_m": 4.02890816376687,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w109187416": {
+    "length_m": 14.380750916321082,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w109190452": {
+    "length_m": 29.390186363830786,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w109969001": {
+    "length_m": 10.436294775379478,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1110681846": {
+    "length_m": 2.025438848913025,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1168068594": {
+    "length_m": 2.3752194159286337,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1168068605": {
+    "length_m": 2.1670692871069615,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      4
+    ],
+    "eligible": false
+  },
+  "w1168068615": {
+    "length_m": 1.2280206791860566,
+    "material": "concrete",
+    "side_quarters": [
+      1,
+      0
+    ],
+    "eligible": false
+  },
+  "w1168068618": {
+    "length_m": 4.9383708161027835,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1168068619": {
+    "length_m": 2.102531852695719,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1168068621": {
+    "length_m": 2.1584733419636315,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1224670950": {
+    "length_m": 3.2623377626747168,
+    "material": "asphalt",
+    "side_quarters": [
+      2,
+      3
+    ],
+    "eligible": false
+  },
+  "w128463518": {
+    "length_m": 10.844798888215337,
+    "material": "asphalt",
+    "side_quarters": [
+      2,
+      2
+    ],
+    "eligible": false
+  },
+  "w128463519": {
+    "length_m": 12.844851307455428,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w128463521": {
+    "length_m": 2.473598721446736,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w128463535": {
+    "length_m": 14.171549646138939,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w128479439": {
+    "length_m": 17.13544196247142,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1304745479": {
+    "length_m": 9.67790617738257,
+    "material": "asphalt",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1305513159": {
+    "length_m": 7.767238840574053,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1309152856": {
+    "length_m": 1.2072355571836768,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1309152864": {
+    "length_m": 8.997267559747065,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      2
+    ],
+    "eligible": false
+  },
+  "w1309152870": {
+    "length_m": 3.980034686331481,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      0
+    ],
+    "eligible": false
+  },
+  "w1309152874": {
+    "length_m": 3.425685971913544,
+    "material": "brick",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w1309152878": {
+    "length_m": 2.911170235949397,
+    "material": "concrete",
+    "side_quarters": [
+      2,
+      4
+    ],
+    "eligible": false
+  },
+  "w1309152879": {
+    "length_m": 7.353614310687719,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1317495204": {
+    "length_m": 9.393163870353556,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1317495206": {
+    "length_m": 3.7238034557897945,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      3
+    ],
+    "eligible": true
+  },
+  "w1317495207": {
+    "length_m": 1.944805620193731,
+    "material": "pavers",
+    "side_quarters": [
+      1,
+      0
+    ],
+    "eligible": false
+  },
+  "w1317737341": {
+    "length_m": 5.05630590359138,
+    "material": "pavers",
+    "side_quarters": [
+      3,
+      3
+    ],
+    "eligible": true
+  },
+  "w1323978024": {
+    "length_m": 1.045495144662597,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1323985717": {
+    "length_m": 3.9924748915676602,
+    "material": "concrete",
+    "side_quarters": [
+      2,
+      1
+    ],
+    "eligible": false
+  },
+  "w1333100136": {
+    "length_m": 36.302253674514745,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1333103008": {
+    "length_m": 3.0823108947419793,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1341427590": {
+    "length_m": 1.3179559755350025,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w1341433073": {
+    "length_m": 15.656626089116406,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      4
+    ],
+    "eligible": false
+  },
+  "w1341433078": {
+    "length_m": 8.337207305708878,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1341433085": {
+    "length_m": 1.140126609536766,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1341433086": {
+    "length_m": 6.7251586864962025,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1345304262": {
+    "length_m": 1.9437134569203054,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1358876285": {
+    "length_m": 10.763835136436697,
+    "material": "concrete",
+    "side_quarters": [
+      1,
+      3
+    ],
+    "eligible": false
+  },
+  "w1358876291": {
+    "length_m": 1.466442557732984,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1360767595": {
+    "length_m": 6.2837215240557525,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w1363968735": {
+    "length_m": 5.257566468722601,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1363971181": {
+    "length_m": 1.6090152016748103,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1363971188": {
+    "length_m": 1.206376164878122,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1364392284": {
+    "length_m": 7.469860718036913,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1365650767": {
+    "length_m": 2.1627728773103896,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1365834913": {
+    "length_m": 6.307057372282465,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      3
+    ],
+    "eligible": true
+  },
+  "w1365852210": {
+    "length_m": 2.0320202565471486,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1367997078": {
+    "length_m": 1.056919740343054,
+    "material": "pavers",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1368012857": {
+    "length_m": 4.420219906487324,
+    "material": "concrete",
+    "side_quarters": [
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  "w1368514902": {
+    "length_m": 1.7140368622382454,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1371002797": {
+    "length_m": 1.2481995462936095,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1377109126": {
+    "length_m": 1.6445309787709805,
+    "material": "pavers",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w1377109129": {
+    "length_m": 1.6532849124860585,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1377109133": {
+    "length_m": 1.312877747627577,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1377317325": {
+    "length_m": 14.9680216487749,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      2
+    ],
+    "eligible": false
+  },
+  "w1411037931": {
+    "length_m": 2.4617406023845385,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1449915986": {
+    "length_m": 6.770817218430097,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w1554386348": {
+    "length_m": 3.162641399295869,
+    "material": "concrete",
+    "side_quarters": [
+      2,
+      3
+    ],
+    "eligible": false
+  },
+  "w22017005": {
+    "length_m": 5.178777364993252,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w224038047": {
+    "length_m": 11.458802155385065,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w224673580": {
+    "length_m": 14.038098335084683,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w231529326": {
+    "length_m": 8.180622941662127,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w234529338": {
+    "length_m": 5.543994820700873,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w24026041": {
+    "length_m": 10.037264230217572,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w258412102": {
+    "length_m": 3.5559867792582835,
+    "material": "asphalt",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w258412103": {
+    "length_m": 4.9946559190275455,
+    "material": "pavers",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w26131577": {
+    "length_m": 19.984603735828962,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w299781056": {
+    "length_m": 5.77607880794867,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w299781057": {
+    "length_m": 4.208283909661697,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w299781167": {
+    "length_m": 8.733433869865765,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w311059206": {
+    "length_m": 4.424821483505961,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w311861378": {
+    "length_m": 4.123998599228294,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w311861380": {
+    "length_m": 5.062817094279028,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      3
+    ],
+    "eligible": true
+  },
+  "w311861382": {
+    "length_m": 2.4090974871733453,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w312179404": {
+    "length_m": 19.780636020666734,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      2
+    ],
+    "eligible": false
+  },
+  "w314733753": {
+    "length_m": 12.66137553557946,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w35089974": {
+    "length_m": 5.149812870915265,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161661": {
+    "length_m": 3.4102479301963684,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161662": {
+    "length_m": 3.4427575662205783,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161664": {
+    "length_m": 4.264319703925472,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161667": {
+    "length_m": 6.051734113814269,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161672": {
+    "length_m": 4.672210204007549,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w360161673": {
+    "length_m": 3.9712775555704996,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w407995244": {
+    "length_m": 6.209224664018735,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w407995245": {
+    "length_m": 9.795478617023,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w407995250": {
+    "length_m": 3.594802872967228,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      3
+    ],
+    "eligible": true
+  },
+  "w407995253": {
+    "length_m": 3.8302994925845772,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w407995256": {
+    "length_m": 3.6364592879679245,
+    "material": "asphalt",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w407995263": {
+    "length_m": 9.387103195037762,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w417682510": {
+    "length_m": 4.543931292345832,
+    "material": "concrete",
+    "side_quarters": [
+      2,
+      4
+    ],
+    "eligible": false
+  },
+  "w430890040": {
+    "length_m": 6.540195629011924,
+    "material": "concrete",
+    "side_quarters": [
+      2,
+      4
+    ],
+    "eligible": false
+  },
+  "w431122960": {
+    "length_m": 20.159729084865425,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w431122972": {
+    "length_m": 14.628335508379308,
+    "material": "asphalt",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w44075184": {
+    "length_m": 19.686156093645884,
+    "material": "concrete",
+    "side_quarters": [
+      1,
+      0
+    ],
+    "eligible": false
+  },
+  "w467678463": {
+    "length_m": 5.618764539590636,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w60775747": {
+    "length_m": 13.84667392266101,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w6339176": {
+    "length_m": 10.296604806692823,
+    "material": "concrete",
+    "side_quarters": [
+      3,
+      4
+    ],
+    "eligible": true
+  },
+  "w669491534": {
+    "length_m": 6.792729176659451,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w908588748": {
+    "length_m": 9.025967480356716,
+    "material": "concrete",
+    "side_quarters": [
+      4,
+      4
+    ],
+    "eligible": true
+  },
+  "w908588759": {
+    "length_m": 11.589380564420455,
+    "material": "brick",
+    "side_quarters": [
+      3,
+      3
+    ],
+    "eligible": true
+  },
+  "w910274496": {
+    "length_m": 8.709584371022308,
+    "material": "concrete",
+    "side_quarters": [
+      1,
+      1
+    ],
+    "eligible": false
+  },
+  "w911879071": {
+    "length_m": 1.8723001751926518,
+    "material": "brick",
+    "side_quarters": [
+      4,
+      3
+    ],
+    "eligible": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "berkeley-low-paving-cli": {
+    "held_points": 6,
+    "available_returns": 6,
+    "held_mae_m": 0.05478051443125528,
+    "frame_sill_m": 59.132892370224,
+    "sill_pavement_max_gap_m": null,
+    "sill_pavement_probes": 0,
+    "profile_max_adjacent_change_m": 0.0019251158634787657
+  },
+  "berkeley-connected-landings": {
+    "held_points": 6,
+    "available_returns": 6,
+    "held_mae_m": 0.016106693251541532,
+    "frame_sill_m": 59.200496673583984,
+    "sill_pavement_max_gap_m": 0.00263469039111186,
+    "sill_pavement_probes": 5,
+    "profile_max_adjacent_change_m": 0.004774730924793857
+  },
+  "outside_transition": {
+    "paired": 0,
+    "max_delta_m": null
+  }
+}

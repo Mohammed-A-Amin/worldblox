@@ -1,0 +1,11 @@
+{
+  "12697719746": {
+    "floor_samples": 374,
+    "body_samples": 1122,
+    "occupied": {},
+    "max_sill_error_m": 0.0004760070318070575,
+    "max_adjacent_m": 9.654129755176655e-06,
+    "beyond_15cm": 0,
+    "bad_locations": []
+  }
+}

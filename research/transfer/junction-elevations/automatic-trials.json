@@ -1,0 +1,344 @@
+{
+  "deck-only": {
+    "auto-bridge-grade": {
+      "w109187411": {
+        "after_center_mae_m": 0.08674721653155339,
+        "after_finite_probes": 108,
+        "after_max_join_step_m": [
+          0.1593492018508158,
+          0.018143031812485333
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 0,
+        "before_center_mae_m": 0.40648422677810614,
+        "before_finite_probes": 108,
+        "before_max_join_step_m": [
+          0.4740060849536576,
+          0.33152336904548463
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 102,
+        "length_m": 8.690216458979071,
+        "material": "wood",
+        "status": "packaged"
+      },
+      "w109187414": {
+        "after_center_mae_m": 0.07991117061711396,
+        "after_finite_probes": 102,
+        "after_max_join_step_m": [
+          0.05461717858199222,
+          0.5675305181020605
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 8,
+        "before_center_mae_m": 0.26751116561260724,
+        "before_finite_probes": 102,
+        "before_max_join_step_m": [
+          0.10799530446237782,
+          0.4966386018220845
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 61,
+        "length_m": 8.103737207927384,
+        "material": "wood",
+        "status": "packaged"
+      }
+    }
+  },
+  "landing": {
+    "auto-bridge-grade": {
+      "w109187411": {
+        "after_center_mae_m": 0.08506056696698078,
+        "after_finite_probes": 108,
+        "after_max_join_step_m": [
+          0.0,
+          0.018257190743440788
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 0,
+        "before_center_mae_m": 0.40648422677810614,
+        "before_finite_probes": 108,
+        "before_max_join_step_m": [
+          0.4740060849536576,
+          0.33152336904548463
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 102,
+        "length_m": 8.690216458979071,
+        "material": "wood",
+        "status": "packaged"
+      },
+      "w109187414": {
+        "after_center_mae_m": 0.07574566357475104,
+        "after_finite_probes": 102,
+        "after_max_join_step_m": [
+          0.0780846305745655,
+          0.0
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 14,
+        "before_center_mae_m": 0.26751116561260724,
+        "before_finite_probes": 102,
+        "before_max_join_step_m": [
+          0.10799530446237782,
+          0.4966386018220845
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 61,
+        "length_m": 8.103737207927384,
+        "material": "wood",
+        "status": "packaged"
+      }
+    },
+    "walking-joins": {
+      "w109187411": {
+        "raw_reference_bins": 2,
+        "samples_per_lane": 168,
+        "before": {
+          "max_join_interval_m": 0.5816292224125164,
+          "max_interval_m": 0.5816292224125164,
+          "missing": 0,
+          "raw_mae_m": 0.4374238592138866
+        },
+        "after": {
+          "max_join_interval_m": 0.031248600962300088,
+          "max_interval_m": 0.03497959086800506,
+          "missing": 0,
+          "raw_mae_m": 0.09981149932733757
+        }
+      },
+      "w109187414": {
+        "raw_reference_bins": 0,
+        "samples_per_lane": 140,
+        "before": {
+          "max_join_interval_m": 0.637499984847409,
+          "max_interval_m": 0.637499984847409,
+          "missing": 0,
+          "raw_mae_m": null
+        },
+        "after": {
+          "max_join_interval_m": 0.8941748472983022,
+          "max_interval_m": 0.8941748472983022,
+          "missing": 0,
+          "raw_mae_m": null
+        }
+      }
+    }
+  },
+  "corner": {
+    "auto-bridge-grade": {
+      "w109187411": {
+        "after_center_mae_m": 0.08500493596519042,
+        "after_finite_probes": 108,
+        "after_max_join_step_m": [
+          3.814697265625e-06,
+          0.018257190743440788
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 0,
+        "before_center_mae_m": 0.40648422677810614,
+        "before_finite_probes": 108,
+        "before_max_join_step_m": [
+          0.4740060849536576,
+          0.33152336904548463
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 102,
+        "length_m": 8.690216458979071,
+        "material": "wood",
+        "status": "packaged"
+      },
+      "w109187414": {
+        "after_center_mae_m": 0.07574566357475104,
+        "after_finite_probes": 102,
+        "after_max_join_step_m": [
+          0.0780846305745655,
+          3.814697265625e-06
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 14,
+        "before_center_mae_m": 0.26751116561260724,
+        "before_finite_probes": 102,
+        "before_max_join_step_m": [
+          0.10799530446237782,
+          0.4966386018220845
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 61,
+        "length_m": 8.103737207927384,
+        "material": "wood",
+        "status": "packaged"
+      }
+    },
+    "walking-joins": {
+      "w109187411": {
+        "raw_reference_bins": 2,
+        "samples_per_lane": 168,
+        "before": {
+          "max_join_interval_m": 0.5816292224125164,
+          "max_interval_m": 0.5816292224125164,
+          "missing": 0,
+          "raw_mae_m": 0.4374238592138866
+        },
+        "after": {
+          "max_join_interval_m": 0.031248600962300088,
+          "max_interval_m": 0.031248600962300088,
+          "missing": 0,
+          "raw_mae_m": 0.09981149932733757
+        }
+      },
+      "w109187414": {
+        "raw_reference_bins": 0,
+        "samples_per_lane": 140,
+        "before": {
+          "max_join_interval_m": 0.637499984847409,
+          "max_interval_m": 0.637499984847409,
+          "missing": 0,
+          "raw_mae_m": null
+        },
+        "after": {
+          "max_join_interval_m": 0.16438214324122669,
+          "max_interval_m": 0.16438214324122669,
+          "missing": 0,
+          "raw_mae_m": null
+        }
+      }
+    }
+  },
+  "clearance-20cm": {
+    "auto-bridge-grade": {
+      "w109187411": {
+        "after_center_mae_m": 0.08500493596519042,
+        "after_finite_probes": 108,
+        "after_max_join_step_m": [
+          3.814697265625e-06,
+          0.018257190743440788
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 0,
+        "before_center_mae_m": 0.40648422677810614,
+        "before_finite_probes": 108,
+        "before_max_join_step_m": [
+          0.4740060849536576,
+          0.33152336904548463
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 102,
+        "length_m": 8.690216458979071,
+        "material": "wood",
+        "status": "packaged"
+      },
+      "w109187414": {
+        "after_center_mae_m": 0.07574566357475104,
+        "after_finite_probes": 102,
+        "after_max_join_step_m": [
+          0.0780846305745655,
+          3.814697265625e-06
+        ],
+        "after_probes_over_fitted_deck_by_10cm": 14,
+        "before_center_mae_m": 0.26751116561260724,
+        "before_finite_probes": 102,
+        "before_max_join_step_m": [
+          0.10799530446237782,
+          0.4966386018220845
+        ],
+        "before_probes_over_fitted_deck_by_10cm": 61,
+        "length_m": 8.103737207927384,
+        "material": "wood",
+        "status": "packaged"
+      }
+    },
+    "walking-joins": {
+      "w109187411": {
+        "raw_reference_bins": 2,
+        "samples_per_lane": 168,
+        "before": {
+          "max_join_interval_m": 0.5816292224125164,
+          "max_interval_m": 0.5816292224125164,
+          "missing": 0,
+          "raw_mae_m": 0.4374238592138866
+        },
+        "after": {
+          "max_join_interval_m": 0.31145007868869357,
+          "max_interval_m": 0.31145007868869357,
+          "missing": 0,
+          "raw_mae_m": 0.09981149932733757
+        }
+      },
+      "w109187414": {
+        "raw_reference_bins": 0,
+        "samples_per_lane": 140,
+        "before": {
+          "max_join_interval_m": 0.637499984847409,
+          "max_interval_m": 0.637499984847409,
+          "missing": 0,
+          "raw_mae_m": null
+        },
+        "after": {
+          "max_join_interval_m": 0.5946336749993577,
+          "max_interval_m": 0.5946336749993577,
+          "missing": 0,
+          "raw_mae_m": null
+        }
+      }
+    },
+    "deck-exposure": {
+      "w109187411": {
+        "before": {
+          "deck_samples": 953,
+          "water_samples": 304,
+          "water_above_1cm": 0,
+          "max_water_above_m": 0.0,
+          "landscape_above_3cm": 0
+        },
+        "after": {
+          "deck_samples": 953,
+          "water_samples": 304,
+          "water_above_1cm": 0,
+          "max_water_above_m": 0.0,
+          "landscape_above_3cm": 0
+        }
+      },
+      "w109187414": {
+        "before": {
+          "deck_samples": 892,
+          "water_samples": 302,
+          "water_above_1cm": 0,
+          "max_water_above_m": 0.0,
+          "landscape_above_3cm": 22
+        },
+        "after": {
+          "deck_samples": 892,
+          "water_samples": 302,
+          "water_above_1cm": 0,
+          "max_water_above_m": 0.0,
+          "landscape_above_3cm": 0
+        }
+      }
+    },
+    "bank-readback": {
+      "w109187411": {
+        "primary": {
+          "cells": 445,
+          "changed": 64,
+          "mae_changed_m": [
+            0.25152164514906783,
+            0.2965503227485322
+          ]
+        },
+        "older": {
+          "cells": 438,
+          "changed": 50,
+          "mae_changed_m": [
+            0.22663590203776238,
+            0.25466936392720213
+          ]
+        }
+      },
+      "w109187414": {
+        "primary": {
+          "cells": 400,
+          "changed": 62,
+          "mae_changed_m": [
+            0.2776373922804158,
+            0.38082022199439675
+          ]
+        },
+        "older": {
+          "cells": 294,
+          "changed": 30,
+          "mae_changed_m": [
+            0.2679189280925314,
+            0.33750031239848016
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+ "hilgard-15": {
+  "central_known_stone": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   }
+  },
+  "frame_proposals": 1,
+  "frame_vetoes": 0,
+  "previously_annotated_region": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   }
+  }
+ },
+ "hilgard-16": {
+  "central_known_stone": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   }
+  },
+  "frame_proposals": 1,
+  "frame_vetoes": 0
+ },
+ "hilgard-17": {
+  "central_known_stone": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   }
+  },
+  "frame_proposals": 1,
+  "frame_vetoes": 0
+ },
+ "hilgard-18": {
+  "central_known_stone": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   }
+  },
+  "frame_proposals": 1,
+  "frame_vetoes": 0
+ },
+ "hilgard-20": {
+  "central_known_stone": {
+   "base": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 1,
+    "reference_windows": 0
+   },
+   "veto": {
+    "matches_at_0_5": 0,
+    "proposed_in_region": 0,
+    "reference_windows": 0
+   }
+  },
+  "frame_proposals": 1,
+  "frame_vetoes": 1
+ },
+ "hilgard-3": {
+  "frame_proposals": 21,
+  "frame_vetoes": 0,
+  "previously_annotated_region": {
+   "base": {
+    "matches_at_0_5": 16,
+    "proposed_in_region": 16,
+    "reference_windows": 16
+   },
+   "veto": {
+    "matches_at_0_5": 16,
+    "proposed_in_region": 16,
+    "reference_windows": 16
+   }
+  }
+ },
+ "hilgard-4": {
+  "frame_proposals": 21,
+  "frame_vetoes": 0,
+  "previously_annotated_region": {
+   "base": {
+    "matches_at_0_5": 12,
+    "proposed_in_region": 12,
+    "reference_windows": 12
+   },
+   "veto": {
+    "matches_at_0_5": 12,
+    "proposed_in_region": 12,
+    "reference_windows": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+  "3178364001": {
+    "level": "1",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "3207780535": {
+    "level": "1",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "4622849747": {
+    "level": "1",
+    "door": "hinged",
+    "status": "no unambiguous exterior host"
+  },
+  "8395357173": {
+    "level": "1",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8467880855": {
+    "level": "1",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8467880865": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8467880866": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8467880867": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8499177749": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "8499177752": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "9438441527": {
+    "level": "2",
+    "door": "hinged",
+    "status": "eligible",
+    "building": "w24024508",
+    "host": "r02_c04_w24024508_0_0_0_building",
+    "origin": [
+      735.0195869242311,
+      342.5165424054512
+    ],
+    "normal": [
+      0.9582791930244736,
+      -0.2858338472196106
+    ],
+    "axis": [
+      -0.2858338472196106,
+      -0.9582791930244736
+    ],
+    "width_m": 0.95,
+    "height_m": 2.1,
+    "way": 1033736260,
+    "paving_m": [
+      95.22695088151879,
+      95.19499179550438,
+      95.16303267463616,
+      95.13639983332293
+    ],
+    "grade": 95.22695088151879,
+    "primary": {
+      "dataset": "CA_AlamedaCo_3_2021",
+      "ground_returns": 25,
+      "near_grade": 25,
+      "median_ground_m": 95.26999999999998
+    },
+    "older": {
+      "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+      "ground_returns": 0,
+      "near_grade": 0,
+      "median_ground_m": null
+    }
+  },
+  "9509603415": {
+    "level": "3",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "10161144285": {
+    "level": "2",
+    "door": "double",
+    "status": "no explicit door and exterior approach"
+  },
+  "12632083042": {
+    "level": "1",
+    "door": "hinged",
+    "status": "missing or ambiguous continuous exterior pavement",
+    "building": "w24024509",
+    "host": "r03_c05_w24024509_0_0_0_building",
+    "origin": [
+      752.9421727664688,
+      448.70455112827244
+    ],
+    "normal": [
+      0.9624297985529425,
+      -0.2715306296853866
+    ],
+    "axis": [
+      -0.2715306296853866,
+      -0.9624297985529425
+    ],
+    "width_m": 0.95,
+    "height_m": 2.1
+  },
+  "12646721259": {
+    "level": "1",
+    "door": "hinged",
+    "status": "eligible",
+    "building": "w24025047",
+    "host": "r03_c06_w24025047_0_0_0_building",
+    "origin": [
+      968.1539791821815,
+      541.1403969153347
+    ],
+    "normal": [
+      0.9706063920229401,
+      -0.24067245742753943
+    ],
+    "axis": [
+      -0.24067245742753943,
+      -0.9706063920229401
+    ],
+    "width_m": 0.95,
+    "height_m": 2.1,
+    "way": 1365643989,
+    "paving_m": [
+      97.68369761702603,
+      97.6972005316207,
+      97.71070344621538,
+      97.72195587504427
+    ],
+    "grade": 97.68369761702603,
+    "primary": {
+      "dataset": "CA_AlamedaCo_3_2021",
+      "ground_returns": 21,
+      "near_grade": 21,
+      "median_ground_m": 97.82999999999993
+    },
+    "older": {
+      "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+      "ground_returns": 0,
+      "near_grade": 0,
+      "median_ground_m": null
+    }
+  },
+  "12865714325": {
+    "level": "1",
+    "door": "hinged",
+    "status": "no unambiguous exterior host"
+  },
+  "13924070200": {
+    "level": "2",
+    "door": null,
+    "status": "no explicit door and exterior approach"
+  },
+  "13987240861": {
+    "level": "1",
+    "door": "hinged",
+    "status": "no explicit door and exterior approach"
+  },
+  "13987240862": {
+    "level": "1",
+    "door": "hinged",
+    "status": "no explicit door and exterior approach"
+  },
+  "13987240863": {
+    "level": "1",
+    "door": "double",
+    "status": "no explicit door and exterior approach"
+  },
+  "14023371980": {
+    "level": "1",
+    "door": "hinged",
+    "status": "no explicit door and exterior approach"
+  }
+}

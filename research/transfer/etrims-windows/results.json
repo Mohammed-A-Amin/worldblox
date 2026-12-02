@@ -1,0 +1,5132 @@
+{
+  "archive": "https://www.ipb.uni-bonn.de/projects/etrims_db/downloads/etrims-db_v1.zip",
+  "cases": [
+    {
+      "hash_crops": true,
+      "id": "basel_000003_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28880,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28930,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        "full": {
+          "calls": 1,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28930,
+          "seconds": 3.770964749972336,
+          "tp": 5,
+          "union": 47731
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28880,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28930,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28880,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28930,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        }
+      },
+      "refs": 11,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000004_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34326,
+          "seconds": 11.927671457990073,
+          "tp": 9,
+          "union": 54100
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32642,
+          "seconds": 11.927671457990073,
+          "tp": 8,
+          "union": 53660
+        },
+        "full": {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32642,
+          "seconds": 2.3441922920173965,
+          "tp": 8,
+          "union": 53660
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34326,
+          "seconds": 11.927671457990073,
+          "tp": 9,
+          "union": 54100
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32642,
+          "seconds": 11.927671457990073,
+          "tp": 8,
+          "union": 53660
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34326,
+          "seconds": 11.927671457990073,
+          "tp": 9,
+          "union": 54100
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32642,
+          "seconds": 11.927671457990073,
+          "tp": 8,
+          "union": 53660
+        }
+      },
+      "refs": 16,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000005_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43326,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 60897
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43704,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 59572
+        },
+        "full": {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43704,
+          "seconds": 2.511210167023819,
+          "tp": 11,
+          "union": 59572
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43326,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 60897
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43704,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 59572
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43326,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 60897
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43704,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 59572
+        }
+      },
+      "refs": 14,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000009_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62750,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 82892
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 65771,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 83549
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 61844,
+          "seconds": 2.227638542011846,
+          "tp": 8,
+          "union": 77144
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62750,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 82892
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 65771,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 83549
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62750,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 82892
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 65771,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 83549
+        }
+      },
+      "refs": 9,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000010_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41209,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60123
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40945,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60132
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40945,
+          "seconds": 2.6461802090052515,
+          "tp": 7,
+          "union": 60132
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41209,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60123
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40945,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60132
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41209,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60123
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40945,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60132
+        }
+      },
+      "refs": 9,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000049_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 57713,
+          "seconds": 11.62333024997497,
+          "tp": 15,
+          "union": 85760
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 54824,
+          "seconds": 11.62333024997497,
+          "tp": 13,
+          "union": 86030
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 53060,
+          "seconds": 2.259904916980304,
+          "tp": 12,
+          "union": 86030
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 57713,
+          "seconds": 11.62333024997497,
+          "tp": 15,
+          "union": 85760
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 54824,
+          "seconds": 11.62333024997497,
+          "tp": 13,
+          "union": 86030
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 57713,
+          "seconds": 11.62333024997497,
+          "tp": 15,
+          "union": 85760
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 54824,
+          "seconds": 11.62333024997497,
+          "tp": 13,
+          "union": 86030
+        }
+      },
+      "refs": 17,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000051_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14319,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18942
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14323,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18990
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 13302,
+          "seconds": 2.1879135000053793,
+          "tp": 3,
+          "union": 18835
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14319,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18942
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14323,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18990
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14319,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18942
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14323,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18990
+        }
+      },
+      "refs": 5,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000052_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24380
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12360,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24336
+        },
+        "full": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12360,
+          "seconds": 2.600044541002717,
+          "tp": 2,
+          "union": 24336
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24380
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12360,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24336
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24380
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12360,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24336
+        }
+      },
+      "refs": 6,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000053_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 12.393926667107735,
+          "tp": 3,
+          "union": 27890
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 15850,
+          "seconds": 12.393926667107735,
+          "tp": 2,
+          "union": 23594
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 15850,
+          "seconds": 2.2405605830135755,
+          "tp": 2,
+          "union": 23594
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 12.393926667107735,
+          "tp": 3,
+          "union": 27890
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 15850,
+          "seconds": 12.393926667107735,
+          "tp": 2,
+          "union": 23594
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 12.393926667107735,
+          "tp": 3,
+          "union": 27890
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 15850,
+          "seconds": 12.393926667107735,
+          "tp": 2,
+          "union": 23594
+        }
+      },
+      "refs": 3,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000055_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 23865,
+          "seconds": 11.536740250012372,
+          "tp": 3,
+          "union": 27035
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 11.536740250012372,
+          "tp": 2,
+          "union": 26912
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 2.6015130419982597,
+          "tp": 2,
+          "union": 26912
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 23865,
+          "seconds": 11.536740250012372,
+          "tp": 3,
+          "union": 27035
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 11.536740250012372,
+          "tp": 2,
+          "union": 26912
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 2.6015130419982597,
+          "tp": 2,
+          "union": 26912
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 2.6015130419982597,
+          "tp": 2,
+          "union": 26912
+        }
+      },
+      "refs": 3,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": false,
+      "id": "basel_000057_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24433,
+          "seconds": 11.055975914932787,
+          "tp": 3,
+          "union": 27415
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 11.055975914932787,
+          "tp": 2,
+          "union": 27749
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 2.1889820829965174,
+          "tp": 2,
+          "union": 27749
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 2.1889820829965174,
+          "tp": 2,
+          "union": 27749
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 2.1889820829965174,
+          "tp": 2,
+          "union": 27749
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24433,
+          "seconds": 11.055975914932787,
+          "tp": 3,
+          "union": 27415
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 11.055975914932787,
+          "tp": 2,
+          "union": 27749
+        }
+      },
+      "refs": 3,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "basel_000058_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 25419,
+          "seconds": 11.638383750978392,
+          "tp": 3,
+          "union": 30936
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 11.638383750978392,
+          "tp": 2,
+          "union": 30160
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 2.158437457983382,
+          "tp": 2,
+          "union": 30160
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 2.158437457983382,
+          "tp": 2,
+          "union": 30160
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 2.158437457983382,
+          "tp": 2,
+          "union": 30160
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 25419,
+          "seconds": 11.638383750978392,
+          "tp": 3,
+          "union": 30936
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 11.638383750978392,
+          "tp": 2,
+          "union": 30160
+        }
+      },
+      "refs": 4,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000059_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20734,
+          "seconds": 12.598603293008637,
+          "tp": 3,
+          "union": 31177
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19335,
+          "seconds": 12.598603293008637,
+          "tp": 2,
+          "union": 31344
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 19335,
+          "seconds": 2.7481529589858837,
+          "tp": 2,
+          "union": 27695
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20734,
+          "seconds": 12.598603293008637,
+          "tp": 3,
+          "union": 31177
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19335,
+          "seconds": 12.598603293008637,
+          "tp": 2,
+          "union": 31344
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20734,
+          "seconds": 12.598603293008637,
+          "tp": 3,
+          "union": 31177
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19335,
+          "seconds": 12.598603293008637,
+          "tp": 2,
+          "union": 31344
+        }
+      },
+      "refs": 4,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000060_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26415,
+          "seconds": 11.584039333101828,
+          "tp": 3,
+          "union": 34517
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 11.584039333101828,
+          "tp": 2,
+          "union": 31025
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 2.264909000019543,
+          "tp": 2,
+          "union": 31025
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26415,
+          "seconds": 11.584039333101828,
+          "tp": 3,
+          "union": 34517
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 11.584039333101828,
+          "tp": 2,
+          "union": 31025
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 2.264909000019543,
+          "tp": 2,
+          "union": 31025
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 2.264909000019543,
+          "tp": 2,
+          "union": 31025
+        }
+      },
+      "refs": 4,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000061_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 11.962405500991736,
+          "tp": 3,
+          "union": 26452
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 11.962405500991736,
+          "tp": 2,
+          "union": 26421
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 2.418932833999861,
+          "tp": 2,
+          "union": 26421
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 11.962405500991736,
+          "tp": 3,
+          "union": 26452
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 11.962405500991736,
+          "tp": 2,
+          "union": 26421
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 2.418932833999861,
+          "tp": 2,
+          "union": 26421
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 2.418932833999861,
+          "tp": 2,
+          "union": 26421
+        }
+      },
+      "refs": 4,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": false,
+      "id": "basel_000062_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24690,
+          "seconds": 11.267064375046175,
+          "tp": 3,
+          "union": 39495
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 11.267064375046175,
+          "tp": 2,
+          "union": 39431
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 2.350505750044249,
+          "tp": 2,
+          "union": 39431
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 2.350505750044249,
+          "tp": 2,
+          "union": 39431
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 2.350505750044249,
+          "tp": 2,
+          "union": 39431
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24690,
+          "seconds": 11.267064375046175,
+          "tp": 3,
+          "union": 39495
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 11.267064375046175,
+          "tp": 2,
+          "union": 39431
+        }
+      },
+      "refs": 3,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000063_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24614,
+          "seconds": 11.276457415951882,
+          "tp": 3,
+          "union": 30368
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22835,
+          "seconds": 11.276457415951882,
+          "tp": 2,
+          "union": 29709
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 11666,
+          "seconds": 2.2621109999599867,
+          "tp": 1,
+          "union": 26647
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24614,
+          "seconds": 11.276457415951882,
+          "tp": 3,
+          "union": 30368
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22835,
+          "seconds": 11.276457415951882,
+          "tp": 2,
+          "union": 29709
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24614,
+          "seconds": 11.276457415951882,
+          "tp": 3,
+          "union": 30368
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22835,
+          "seconds": 11.276457415951882,
+          "tp": 2,
+          "union": 29709
+        }
+      },
+      "refs": 3,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000064_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50156
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25934,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50718
+        },
+        "full": {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 25827,
+          "seconds": 2.2340997499995865,
+          "tp": 3,
+          "union": 32006
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50156
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25934,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50718
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50156
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25934,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50718
+        }
+      },
+      "refs": 3,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000065_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 42785
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19778,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 43773
+        },
+        "full": {
+          "calls": 1,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19778,
+          "seconds": 2.766593708016444,
+          "tp": 2,
+          "union": 39588
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 42785
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19778,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 43773
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 42785
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19778,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 43773
+        }
+      },
+      "refs": 4,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000066_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 11.195603502041195,
+          "tp": 4,
+          "union": 35308
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 23510,
+          "seconds": 11.195603502041195,
+          "tp": 2,
+          "union": 31079
+        },
+        "full": {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 23510,
+          "seconds": 2.184477417031303,
+          "tp": 2,
+          "union": 31079
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 11.195603502041195,
+          "tp": 4,
+          "union": 35308
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 23510,
+          "seconds": 11.195603502041195,
+          "tp": 2,
+          "union": 31079
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 11.195603502041195,
+          "tp": 4,
+          "union": 35308
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 23510,
+          "seconds": 11.195603502041195,
+          "tp": 2,
+          "union": 31079
+        }
+      },
+      "refs": 5,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "basel_000069_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29478,
+          "seconds": 11.6498313320335,
+          "tp": 7,
+          "union": 54880
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 11.6498313320335,
+          "tp": 7,
+          "union": 53181
+        },
+        "full": {
+          "calls": 1,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 2.4409917920129374,
+          "tp": 7,
+          "union": 53181
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 2.4409917920129374,
+          "tp": 7,
+          "union": 53181
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 2.4409917920129374,
+          "tp": 7,
+          "union": 53181
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29478,
+          "seconds": 11.6498313320335,
+          "tp": 7,
+          "union": 54880
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 11.6498313320335,
+          "tp": 7,
+          "union": 53181
+        }
+      },
+      "refs": 13,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000070_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 53668
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 36202,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 51282
+        },
+        "full": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 31739,
+          "seconds": 2.1556801249971613,
+          "tp": 8,
+          "union": 50425
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 53668
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 36202,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 51282
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 53668
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 36202,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 51282
+        }
+      },
+      "refs": 12,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000073_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9251,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 13019
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 7894,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 9468
+        },
+        "full": {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 7894,
+          "seconds": 2.373745582997799,
+          "tp": 4,
+          "union": 9468
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9251,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 13019
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 7894,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 9468
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9251,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 13019
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 7894,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 9468
+        }
+      },
+      "refs": 4,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000074_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29108,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39666
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 30280,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39925
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 30280,
+          "seconds": 2.151153541984968,
+          "tp": 18,
+          "union": 39925
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29108,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39666
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 30280,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39925
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29108,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39666
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 30280,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39925
+        }
+      },
+      "refs": 23,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000075_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20888,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 32385
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 21019,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 31442
+        },
+        "full": {
+          "calls": 1,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 21019,
+          "seconds": 2.307921708037611,
+          "tp": 16,
+          "union": 31442
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20888,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 32385
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 21019,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 31442
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20888,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 32385
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 21019,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 31442
+        }
+      },
+      "refs": 24,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000077_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22150,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30229
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24212,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30355
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24212,
+          "seconds": 2.3091425410239026,
+          "tp": 5,
+          "union": 30355
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22150,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30229
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24212,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30355
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22150,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30229
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24212,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30355
+        }
+      },
+      "refs": 6,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000078_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28287
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11368,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28416
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11368,
+          "seconds": 2.165491290972568,
+          "tp": 4,
+          "union": 28416
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28287
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11368,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28416
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28287
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11368,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28416
+        }
+      },
+      "refs": 9,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000080_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 49883,
+          "seconds": 17.2046503329766,
+          "tp": 15,
+          "union": 59098
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 17.2046503329766,
+          "tp": 15,
+          "union": 59736
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 3.66907204099698,
+          "tp": 15,
+          "union": 59736
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 49883,
+          "seconds": 17.2046503329766,
+          "tp": 15,
+          "union": 59098
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 17.2046503329766,
+          "tp": 15,
+          "union": 59736
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 3.66907204099698,
+          "tp": 15,
+          "union": 59736
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 3.66907204099698,
+          "tp": 15,
+          "union": 59736
+        }
+      },
+      "refs": 20,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": true,
+      "id": "basel_000083",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 15.682752583990805,
+          "tp": 4,
+          "union": 28420
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 15.682752583990805,
+          "tp": 4,
+          "union": 28420
+        },
+        "full": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 2.6225847500027157,
+          "tp": 4,
+          "union": 28420
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 15.682752583990805,
+          "tp": 4,
+          "union": 28420
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 15.682752583990805,
+          "tp": 4,
+          "union": 28420
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 2.6225847500027157,
+          "tp": 4,
+          "union": 28420
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 2.6225847500027157,
+          "tp": 4,
+          "union": 28420
+        }
+      },
+      "refs": 8,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000003",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 13.036768291902263,
+          "tp": 22,
+          "union": 82449
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62317,
+          "seconds": 13.036768291902263,
+          "tp": 23,
+          "union": 83253
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62317,
+          "seconds": 3.0402983329840936,
+          "tp": 23,
+          "union": 83253
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 13.036768291902263,
+          "tp": 22,
+          "union": 82449
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62317,
+          "seconds": 13.036768291902263,
+          "tp": 23,
+          "union": 83253
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 13.036768291902263,
+          "tp": 22,
+          "union": 82449
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62317,
+          "seconds": 13.036768291902263,
+          "tp": 23,
+          "union": 83253
+        }
+      },
+      "refs": 24,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000011",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 12.700188001035713,
+          "tp": 27,
+          "union": 58806
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 22,
+          "fp": 1,
+          "intersection": 30142,
+          "seconds": 12.700188001035713,
+          "tp": 24,
+          "union": 58596
+        },
+        "full": {
+          "calls": 1,
+          "fn": 24,
+          "fp": 1,
+          "intersection": 27740,
+          "seconds": 2.5851267499965616,
+          "tp": 22,
+          "union": 57322
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 12.700188001035713,
+          "tp": 27,
+          "union": 58806
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 22,
+          "fp": 1,
+          "intersection": 30142,
+          "seconds": 12.700188001035713,
+          "tp": 24,
+          "union": 58596
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 12.700188001035713,
+          "tp": 27,
+          "union": 58806
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 22,
+          "fp": 1,
+          "intersection": 30142,
+          "seconds": 12.700188001035713,
+          "tp": 24,
+          "union": 58596
+        }
+      },
+      "refs": 46,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000027",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34102,
+          "seconds": 13.024346500111278,
+          "tp": 26,
+          "union": 44213
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31779,
+          "seconds": 13.024346500111278,
+          "tp": 24,
+          "union": 44943
+        },
+        "full": {
+          "calls": 1,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31779,
+          "seconds": 2.3877262090099975,
+          "tp": 24,
+          "union": 44943
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34102,
+          "seconds": 13.024346500111278,
+          "tp": 26,
+          "union": 44213
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31779,
+          "seconds": 13.024346500111278,
+          "tp": 24,
+          "union": 44943
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34102,
+          "seconds": 13.024346500111278,
+          "tp": 26,
+          "union": 44213
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31779,
+          "seconds": 13.024346500111278,
+          "tp": 24,
+          "union": 44943
+        }
+      },
+      "refs": 31,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000028",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61628,
+          "seconds": 13.477744166972116,
+          "tp": 30,
+          "union": 73665
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 58788,
+          "seconds": 13.477744166972116,
+          "tp": 27,
+          "union": 75414
+        },
+        "full": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 57318,
+          "seconds": 2.5304567919811234,
+          "tp": 26,
+          "union": 75086
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61628,
+          "seconds": 13.477744166972116,
+          "tp": 30,
+          "union": 73665
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 58788,
+          "seconds": 13.477744166972116,
+          "tp": 27,
+          "union": 75414
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61628,
+          "seconds": 13.477744166972116,
+          "tp": 30,
+          "union": 73665
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 58788,
+          "seconds": 13.477744166972116,
+          "tp": 27,
+          "union": 75414
+        }
+      },
+      "refs": 30,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000044",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 90764,
+          "seconds": 13.093638540944085,
+          "tp": 52,
+          "union": 119480
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 70351,
+          "seconds": 13.093638540944085,
+          "tp": 34,
+          "union": 112465
+        },
+        "full": {
+          "calls": 1,
+          "fn": 34,
+          "fp": 2,
+          "intersection": 54244,
+          "seconds": 2.4706426250049844,
+          "tp": 23,
+          "union": 107593
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 90764,
+          "seconds": 13.093638540944085,
+          "tp": 52,
+          "union": 119480
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 70351,
+          "seconds": 13.093638540944085,
+          "tp": 34,
+          "union": 112465
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 90764,
+          "seconds": 13.093638540944085,
+          "tp": 52,
+          "union": 119480
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 70351,
+          "seconds": 13.093638540944085,
+          "tp": 34,
+          "union": 112465
+        }
+      },
+      "refs": 57,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "berlin_000056",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 46724,
+          "seconds": 12.42689895996591,
+          "tp": 27,
+          "union": 66642
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 35171,
+          "seconds": 12.42689895996591,
+          "tp": 18,
+          "union": 63968
+        },
+        "full": {
+          "calls": 1,
+          "fn": 18,
+          "fp": 0,
+          "intersection": 33265,
+          "seconds": 2.4492019590106793,
+          "tp": 16,
+          "union": 63493
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 46724,
+          "seconds": 12.42689895996591,
+          "tp": 27,
+          "union": 66642
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 35171,
+          "seconds": 12.42689895996591,
+          "tp": 18,
+          "union": 63968
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 46724,
+          "seconds": 12.42689895996591,
+          "tp": 27,
+          "union": 66642
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 35171,
+          "seconds": 12.42689895996591,
+          "tp": 18,
+          "union": 63968
+        }
+      },
+      "refs": 34,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000009",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 109335,
+          "seconds": 11.016397041035816,
+          "tp": 24,
+          "union": 129778
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 88798,
+          "seconds": 11.016397041035816,
+          "tp": 15,
+          "union": 126829
+        },
+        "full": {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 86006,
+          "seconds": 2.268012207990978,
+          "tp": 14,
+          "union": 126389
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 109335,
+          "seconds": 11.016397041035816,
+          "tp": 24,
+          "union": 129778
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 88798,
+          "seconds": 11.016397041035816,
+          "tp": 15,
+          "union": 126829
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 109335,
+          "seconds": 11.016397041035816,
+          "tp": 24,
+          "union": 129778
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 88798,
+          "seconds": 11.016397041035816,
+          "tp": 15,
+          "union": 126829
+        }
+      },
+      "refs": 30,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000011",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 10.835964625002816,
+          "tp": 20,
+          "union": 51706
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36558,
+          "seconds": 10.835964625002816,
+          "tp": 19,
+          "union": 50250
+        },
+        "full": {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36558,
+          "seconds": 2.215509834000841,
+          "tp": 19,
+          "union": 50250
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 10.835964625002816,
+          "tp": 20,
+          "union": 51706
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36558,
+          "seconds": 10.835964625002816,
+          "tp": 19,
+          "union": 50250
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 10.835964625002816,
+          "tp": 20,
+          "union": 51706
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36558,
+          "seconds": 10.835964625002816,
+          "tp": 19,
+          "union": 50250
+        }
+      },
+      "refs": 23,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000013",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22262,
+          "seconds": 12.74743949988624,
+          "tp": 13,
+          "union": 37332
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 5,
+          "intersection": 20319,
+          "seconds": 12.74743949988624,
+          "tp": 11,
+          "union": 36865
+        },
+        "full": {
+          "calls": 1,
+          "fn": 7,
+          "fp": 5,
+          "intersection": 20319,
+          "seconds": 2.963397958956193,
+          "tp": 11,
+          "union": 36865
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22262,
+          "seconds": 12.74743949988624,
+          "tp": 13,
+          "union": 37332
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 5,
+          "intersection": 20319,
+          "seconds": 12.74743949988624,
+          "tp": 11,
+          "union": 36865
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22262,
+          "seconds": 12.74743949988624,
+          "tp": 13,
+          "union": 37332
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 5,
+          "intersection": 20319,
+          "seconds": 12.74743949988624,
+          "tp": 11,
+          "union": 36865
+        }
+      },
+      "refs": 18,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000015",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45498,
+          "seconds": 12.063991500006523,
+          "tp": 21,
+          "union": 76833
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 1,
+          "intersection": 37574,
+          "seconds": 12.063991500006523,
+          "tp": 12,
+          "union": 72837
+        },
+        "full": {
+          "calls": 1,
+          "fn": 23,
+          "fp": 1,
+          "intersection": 33753,
+          "seconds": 2.435003291000612,
+          "tp": 9,
+          "union": 71559
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45498,
+          "seconds": 12.063991500006523,
+          "tp": 21,
+          "union": 76833
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 1,
+          "intersection": 37574,
+          "seconds": 12.063991500006523,
+          "tp": 12,
+          "union": 72837
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45498,
+          "seconds": 12.063991500006523,
+          "tp": 21,
+          "union": 76833
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 1,
+          "intersection": 37574,
+          "seconds": 12.063991500006523,
+          "tp": 12,
+          "union": 72837
+        }
+      },
+      "refs": 32,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000018",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 50426,
+          "seconds": 12.656514416041318,
+          "tp": 17,
+          "union": 79936
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 10,
+          "fp": 0,
+          "intersection": 45023,
+          "seconds": 12.656514416041318,
+          "tp": 13,
+          "union": 76436
+        },
+        "full": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 42099,
+          "seconds": 2.495217750023585,
+          "tp": 11,
+          "union": 75888
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 50426,
+          "seconds": 12.656514416041318,
+          "tp": 17,
+          "union": 79936
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 10,
+          "fp": 0,
+          "intersection": 45023,
+          "seconds": 12.656514416041318,
+          "tp": 13,
+          "union": 76436
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 42099,
+          "seconds": 2.495217750023585,
+          "tp": 11,
+          "union": 75888
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 42099,
+          "seconds": 2.495217750023585,
+          "tp": 11,
+          "union": 75888
+        }
+      },
+      "refs": 23,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000033",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16773,
+          "seconds": 13.629709292028565,
+          "tp": 6,
+          "union": 25975
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12441,
+          "seconds": 13.629709292028565,
+          "tp": 4,
+          "union": 25708
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 10773,
+          "seconds": 2.4681430839700624,
+          "tp": 3,
+          "union": 25387
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16773,
+          "seconds": 13.629709292028565,
+          "tp": 6,
+          "union": 25975
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12441,
+          "seconds": 13.629709292028565,
+          "tp": 4,
+          "union": 25708
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16773,
+          "seconds": 13.629709292028565,
+          "tp": 6,
+          "union": 25975
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12441,
+          "seconds": 13.629709292028565,
+          "tp": 4,
+          "union": 25708
+        }
+      },
+      "refs": 8,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000039",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53821,
+          "seconds": 22.043851291935425,
+          "tp": 9,
+          "union": 83060
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 48051,
+          "seconds": 22.043851291935425,
+          "tp": 8,
+          "union": 81665
+        },
+        "full": {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 48051,
+          "seconds": 4.808250124973711,
+          "tp": 8,
+          "union": 81665
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53821,
+          "seconds": 22.043851291935425,
+          "tp": 9,
+          "union": 83060
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 48051,
+          "seconds": 22.043851291935425,
+          "tp": 8,
+          "union": 81665
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53821,
+          "seconds": 22.043851291935425,
+          "tp": 9,
+          "union": 83060
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 48051,
+          "seconds": 22.043851291935425,
+          "tp": 8,
+          "union": 81665
+        }
+      },
+      "refs": 11,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000042",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 16.89070241706213,
+          "tp": 10,
+          "union": 30207
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 17,
+          "fp": 3,
+          "intersection": 12055,
+          "seconds": 16.89070241706213,
+          "tp": 8,
+          "union": 30087
+        },
+        "full": {
+          "calls": 1,
+          "fn": 19,
+          "fp": 3,
+          "intersection": 9763,
+          "seconds": 4.470780417032074,
+          "tp": 6,
+          "union": 29919
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 16.89070241706213,
+          "tp": 10,
+          "union": 30207
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 17,
+          "fp": 3,
+          "intersection": 12055,
+          "seconds": 16.89070241706213,
+          "tp": 8,
+          "union": 30087
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 16.89070241706213,
+          "tp": 10,
+          "union": 30207
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 17,
+          "fp": 3,
+          "intersection": 12055,
+          "seconds": 16.89070241706213,
+          "tp": 8,
+          "union": 30087
+        }
+      },
+      "refs": 25,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "bonn_000045",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 1,
+          "intersection": 20840,
+          "seconds": 11.760713960044086,
+          "tp": 20,
+          "union": 32408
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 17686,
+          "seconds": 11.760713960044086,
+          "tp": 15,
+          "union": 31969
+        },
+        "full": {
+          "calls": 1,
+          "fn": 17,
+          "fp": 1,
+          "intersection": 15889,
+          "seconds": 2.3456749170436524,
+          "tp": 12,
+          "union": 31626
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 17,
+          "fp": 1,
+          "intersection": 15889,
+          "seconds": 2.3456749170436524,
+          "tp": 12,
+          "union": 31626
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 17,
+          "fp": 1,
+          "intersection": 15889,
+          "seconds": 2.3456749170436524,
+          "tp": 12,
+          "union": 31626
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 1,
+          "intersection": 20840,
+          "seconds": 11.760713960044086,
+          "tp": 20,
+          "union": 32408
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 17686,
+          "seconds": 11.760713960044086,
+          "tp": 15,
+          "union": 31969
+        }
+      },
+      "refs": 29,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000047",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 11.596560499980114,
+          "tp": 7,
+          "union": 27454
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18090,
+          "seconds": 11.596560499980114,
+          "tp": 6,
+          "union": 27439
+        },
+        "full": {
+          "calls": 1,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18090,
+          "seconds": 2.330004415998701,
+          "tp": 6,
+          "union": 27439
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 11.596560499980114,
+          "tp": 7,
+          "union": 27454
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18090,
+          "seconds": 11.596560499980114,
+          "tp": 6,
+          "union": 27439
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 11.596560499980114,
+          "tp": 7,
+          "union": 27454
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18090,
+          "seconds": 11.596560499980114,
+          "tp": 6,
+          "union": 27439
+        }
+      },
+      "refs": 14,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "bonn_000053",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 33806,
+          "seconds": 12.261443542083725,
+          "tp": 7,
+          "union": 57153
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 3,
+          "intersection": 30298,
+          "seconds": 12.261443542083725,
+          "tp": 5,
+          "union": 57171
+        },
+        "full": {
+          "calls": 1,
+          "fn": 11,
+          "fp": 3,
+          "intersection": 30298,
+          "seconds": 2.316489459015429,
+          "tp": 5,
+          "union": 57171
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 33806,
+          "seconds": 12.261443542083725,
+          "tp": 7,
+          "union": 57153
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 3,
+          "intersection": 30298,
+          "seconds": 12.261443542083725,
+          "tp": 5,
+          "union": 57171
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 33806,
+          "seconds": 12.261443542083725,
+          "tp": 7,
+          "union": 57153
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 3,
+          "intersection": 30298,
+          "seconds": 12.261443542083725,
+          "tp": 5,
+          "union": 57171
+        }
+      },
+      "refs": 16,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "hamburg_000087",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 31297,
+          "seconds": 9.53292362607317,
+          "tp": 5,
+          "union": 39320
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 9.53292362607317,
+          "tp": 4,
+          "union": 39065
+        },
+        "full": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        }
+      },
+      "refs": 5,
+      "selective_crops": false
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000001_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 37769,
+          "seconds": 11.730562332028057,
+          "tp": 36,
+          "union": 47935
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 39651,
+          "seconds": 11.730562332028057,
+          "tp": 33,
+          "union": 50427
+        },
+        "full": {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 35844,
+          "seconds": 2.4238669580081478,
+          "tp": 28,
+          "union": 50320
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 37769,
+          "seconds": 11.730562332028057,
+          "tp": 36,
+          "union": 47935
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 39651,
+          "seconds": 11.730562332028057,
+          "tp": 33,
+          "union": 50427
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 37769,
+          "seconds": 11.730562332028057,
+          "tp": 36,
+          "union": 47935
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 39651,
+          "seconds": 11.730562332028057,
+          "tp": 33,
+          "union": 50427
+        }
+      },
+      "refs": 36,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000022_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 56913,
+          "seconds": 11.635937292012386,
+          "tp": 14,
+          "union": 94230
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 55455,
+          "seconds": 11.635937292012386,
+          "tp": 15,
+          "union": 92661
+        },
+        "full": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 53889,
+          "seconds": 2.3291512089781463,
+          "tp": 14,
+          "union": 92467
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 56913,
+          "seconds": 11.635937292012386,
+          "tp": 14,
+          "union": 94230
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 55455,
+          "seconds": 11.635937292012386,
+          "tp": 15,
+          "union": 92661
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 56913,
+          "seconds": 11.635937292012386,
+          "tp": 14,
+          "union": 94230
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 55455,
+          "seconds": 11.635937292012386,
+          "tp": 15,
+          "union": 92661
+        }
+      },
+      "refs": 26,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000025_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35043,
+          "seconds": 12.112715665018186,
+          "tp": 20,
+          "union": 49883
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33930,
+          "seconds": 12.112715665018186,
+          "tp": 18,
+          "union": 49306
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33930,
+          "seconds": 2.3347467080457136,
+          "tp": 18,
+          "union": 49306
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35043,
+          "seconds": 12.112715665018186,
+          "tp": 20,
+          "union": 49883
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33930,
+          "seconds": 12.112715665018186,
+          "tp": 18,
+          "union": 49306
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35043,
+          "seconds": 12.112715665018186,
+          "tp": 20,
+          "union": 49883
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33930,
+          "seconds": 12.112715665018186,
+          "tp": 18,
+          "union": 49306
+        }
+      },
+      "refs": 23,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "heidelberg_000029_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47695,
+          "seconds": 11.725615125964396,
+          "tp": 15,
+          "union": 75538
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 11.725615125964396,
+          "tp": 14,
+          "union": 75674
+        },
+        "full": {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 2.3514996669837274,
+          "tp": 14,
+          "union": 75674
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 2.3514996669837274,
+          "tp": 14,
+          "union": 75674
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 2.3514996669837274,
+          "tp": 14,
+          "union": 75674
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47695,
+          "seconds": 11.725615125964396,
+          "tp": 15,
+          "union": 75538
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 11.725615125964396,
+          "tp": 14,
+          "union": 75674
+        }
+      },
+      "refs": 30,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000035_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 54014,
+          "seconds": 12.123104207974393,
+          "tp": 9,
+          "union": 74565
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29193,
+          "seconds": 12.123104207974393,
+          "tp": 7,
+          "union": 73530
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29193,
+          "seconds": 2.3324899169965647,
+          "tp": 7,
+          "union": 73530
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 54014,
+          "seconds": 12.123104207974393,
+          "tp": 9,
+          "union": 74565
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29193,
+          "seconds": 12.123104207974393,
+          "tp": 7,
+          "union": 73530
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 54014,
+          "seconds": 12.123104207974393,
+          "tp": 9,
+          "union": 74565
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29193,
+          "seconds": 12.123104207974393,
+          "tp": 7,
+          "union": 73530
+        }
+      },
+      "refs": 12,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000037_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43548,
+          "seconds": 12.157494373968802,
+          "tp": 7,
+          "union": 81249
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 35084,
+          "seconds": 12.157494373968802,
+          "tp": 6,
+          "union": 78987
+        },
+        "full": {
+          "calls": 1,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 35084,
+          "seconds": 2.3735458749579266,
+          "tp": 6,
+          "union": 78987
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43548,
+          "seconds": 12.157494373968802,
+          "tp": 7,
+          "union": 81249
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 35084,
+          "seconds": 12.157494373968802,
+          "tp": 6,
+          "union": 78987
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43548,
+          "seconds": 12.157494373968802,
+          "tp": 7,
+          "union": 81249
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 35084,
+          "seconds": 12.157494373968802,
+          "tp": 6,
+          "union": 78987
+        }
+      },
+      "refs": 21,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": false,
+      "id": "heidelberg_000038_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 40682,
+          "seconds": 11.63547508395277,
+          "tp": 7,
+          "union": 95332
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 10,
+          "fp": 2,
+          "intersection": 35224,
+          "seconds": 11.63547508395277,
+          "tp": 6,
+          "union": 93071
+        },
+        "full": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 27483,
+          "seconds": 2.324959374964237,
+          "tp": 4,
+          "union": 91717
+        },
+        "hash": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 27483,
+          "seconds": 2.324959374964237,
+          "tp": 4,
+          "union": 91717
+        },
+        "hash_confirmed": {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 27483,
+          "seconds": 2.324959374964237,
+          "tp": 4,
+          "union": 91717
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 40682,
+          "seconds": 11.63547508395277,
+          "tp": 7,
+          "union": 95332
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 10,
+          "fp": 2,
+          "intersection": 35224,
+          "seconds": 11.63547508395277,
+          "tp": 6,
+          "union": 93071
+        }
+      },
+      "refs": 16,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000047_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 11.73697633302072,
+          "tp": 8,
+          "union": 47355
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 4,
+          "intersection": 22874,
+          "seconds": 11.73697633302072,
+          "tp": 7,
+          "union": 47598
+        },
+        "full": {
+          "calls": 1,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 21590,
+          "seconds": 2.3359484169632196,
+          "tp": 6,
+          "union": 47442
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 11.73697633302072,
+          "tp": 8,
+          "union": 47355
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 4,
+          "intersection": 22874,
+          "seconds": 11.73697633302072,
+          "tp": 7,
+          "union": 47598
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 11.73697633302072,
+          "tp": 8,
+          "union": 47355
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 4,
+          "intersection": 22874,
+          "seconds": 11.73697633302072,
+          "tp": 7,
+          "union": 47598
+        }
+      },
+      "refs": 13,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "heidelberg_000048_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26932,
+          "seconds": 11.696994333993644,
+          "tp": 12,
+          "union": 46344
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 22689,
+          "seconds": 11.696994333993644,
+          "tp": 9,
+          "union": 44208
+        },
+        "full": {
+          "calls": 1,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 21370,
+          "seconds": 2.3375492089544423,
+          "tp": 8,
+          "union": 34005
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26932,
+          "seconds": 11.696994333993644,
+          "tp": 12,
+          "union": 46344
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 22689,
+          "seconds": 11.696994333993644,
+          "tp": 9,
+          "union": 44208
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26932,
+          "seconds": 11.696994333993644,
+          "tp": 12,
+          "union": 46344
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 22689,
+          "seconds": 11.696994333993644,
+          "tp": 9,
+          "union": 44208
+        }
+      },
+      "refs": 14,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "karlsruhe_000012_mv0",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 69050,
+          "seconds": 11.696457957965322,
+          "tp": 26,
+          "union": 78070
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 63092,
+          "seconds": 11.696457957965322,
+          "tp": 23,
+          "union": 75630
+        },
+        "full": {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 61670,
+          "seconds": 2.356611041002907,
+          "tp": 22,
+          "union": 75492
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 69050,
+          "seconds": 11.696457957965322,
+          "tp": 26,
+          "union": 78070
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 63092,
+          "seconds": 11.696457957965322,
+          "tp": 23,
+          "union": 75630
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 69050,
+          "seconds": 11.696457957965322,
+          "tp": 26,
+          "union": 78070
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 63092,
+          "seconds": 11.696457957965322,
+          "tp": 23,
+          "union": 75630
+        }
+      },
+      "refs": 27,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "munich_000005",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74693
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47216,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74751
+        },
+        "full": {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47216,
+          "seconds": 2.326078916026745,
+          "tp": 24,
+          "union": 74751
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74693
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47216,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74751
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74693
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47216,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74751
+        }
+      },
+      "refs": 32,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "prague_000002",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 55950,
+          "seconds": 10.67484387505101,
+          "tp": 42,
+          "union": 72992
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 0,
+          "intersection": 43680,
+          "seconds": 10.67484387505101,
+          "tp": 28,
+          "union": 70990
+        },
+        "full": {
+          "calls": 1,
+          "fn": 27,
+          "fp": 0,
+          "intersection": 36659,
+          "seconds": 2.13491016702028,
+          "tp": 21,
+          "union": 68980
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 55950,
+          "seconds": 10.67484387505101,
+          "tp": 42,
+          "union": 72992
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 0,
+          "intersection": 43680,
+          "seconds": 10.67484387505101,
+          "tp": 28,
+          "union": 70990
+        },
+        "selective": {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 55950,
+          "seconds": 10.67484387505101,
+          "tp": 42,
+          "union": 72992
+        },
+        "selective_confirmed": {
+          "calls": 5,
+          "fn": 20,
+          "fp": 0,
+          "intersection": 43680,
+          "seconds": 10.67484387505101,
+          "tp": 28,
+          "union": 70990
+        }
+      },
+      "refs": 48,
+      "selective_crops": true
+    },
+    {
+      "hash_crops": true,
+      "id": "uk_000129",
+      "methods": {
+        "all": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 13.942539624054916,
+          "tp": 11,
+          "union": 69583
+        },
+        "all_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 13.942539624054916,
+          "tp": 11,
+          "union": 69030
+        },
+        "full": {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 3.1771971250418574,
+          "tp": 11,
+          "union": 69030
+        },
+        "hash": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 13.942539624054916,
+          "tp": 11,
+          "union": 69583
+        },
+        "hash_confirmed": {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 13.942539624054916,
+          "tp": 11,
+          "union": 69030
+        },
+        "selective": {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 3.1771971250418574,
+          "tp": 11,
+          "union": 69030
+        },
+        "selective_confirmed": {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 3.1771971250418574,
+          "tp": 11,
+          "union": 69030
+        }
+      },
+      "refs": 11,
+      "selective_crops": false
+    }
+  ],
+  "count_from_instance_masks": 1014,
+  "images": 60,
+  "methods": {
+    "all": {
+      "all": {
+        "calls": 300,
+        "fn": 260,
+        "fp": 71,
+        "intersection": 2177059,
+        "pixel_iou": 0.679864168256981,
+        "precision": 0.9139393939393939,
+        "recall": 0.7435897435897436,
+        "seconds": 753.8258097484941,
+        "tp": 754,
+        "union": 3202197
+      },
+      "all_confirmed": {
+        "calls": 300,
+        "fn": 377,
+        "fp": 49,
+        "intersection": 1994288,
+        "pixel_iou": 0.633315793167465,
+        "precision": 0.9285714285714286,
+        "recall": 0.6282051282051282,
+        "seconds": 753.8258097484941,
+        "tp": 637,
+        "union": 3148963
+      },
+      "full": {
+        "calls": 60,
+        "fn": 428,
+        "fp": 35,
+        "intersection": 1910498,
+        "pixel_iou": 0.618738885439752,
+        "precision": 0.9436392914653784,
+        "recall": 0.5779092702169625,
+        "seconds": 150.86306262901053,
+        "tp": 586,
+        "union": 3087729
+      },
+      "hash": {
+        "calls": 268,
+        "fn": 276,
+        "fp": 65,
+        "intersection": 2151023,
+        "pixel_iou": 0.6731463481496966,
+        "precision": 0.9190535491905355,
+        "recall": 0.727810650887574,
+        "seconds": 681.7023416634765,
+        "tp": 738,
+        "union": 3195476
+      },
+      "hash_confirmed": {
+        "calls": 268,
+        "fn": 382,
+        "fp": 48,
+        "intersection": 1984750,
+        "pixel_iou": 0.630626709023006,
+        "precision": 0.9294117647058824,
+        "recall": 0.6232741617357002,
+        "seconds": 681.7023416634765,
+        "tp": 632,
+        "union": 3147266
+      },
+      "selective": {
+        "calls": 268,
+        "fn": 270,
+        "fp": 69,
+        "intersection": 2164607,
+        "pixel_iou": 0.6776397451361521,
+        "precision": 0.915129151291513,
+        "recall": 0.7337278106508875,
+        "seconds": 670.9541346653132,
+        "tp": 744,
+        "union": 3194333
+      },
+      "selective_confirmed": {
+        "calls": 268,
+        "fn": 379,
+        "fp": 49,
+        "intersection": 1991364,
+        "pixel_iou": 0.632497304199097,
+        "precision": 0.9283625730994152,
+        "recall": 0.626232741617357,
+        "seconds": 670.9541346653132,
+        "tp": 635,
+        "union": 3148415
+      }
+    },
+    "basel": {
+      "all": {
+        "calls": 145,
+        "fn": 69,
+        "fp": 32,
+        "intersection": 802593,
+        "pixel_iou": 0.6813119741666249,
+        "precision": 0.8490566037735849,
+        "recall": 0.7228915662650602,
+        "seconds": 364.48012145626126,
+        "tp": 180,
+        "union": 1178011
+      },
+      "all_confirmed": {
+        "calls": 145,
+        "fn": 83,
+        "fp": 18,
+        "intersection": 781226,
+        "pixel_iou": 0.6745522993765866,
+        "precision": 0.9021739130434783,
+        "recall": 0.6666666666666666,
+        "seconds": 364.48012145626126,
+        "tp": 166,
+        "union": 1158140
+      },
+      "full": {
+        "calls": 29,
+        "fn": 88,
+        "fp": 10,
+        "intersection": 758775,
+        "pixel_iou": 0.6768038961212721,
+        "precision": 0.9415204678362573,
+        "recall": 0.6465863453815262,
+        "seconds": 71.16310787509428,
+        "tp": 161,
+        "union": 1121115
+      },
+      "hash": {
+        "calls": 129,
+        "fn": 72,
+        "fp": 29,
+        "intersection": 797045,
+        "pixel_iou": 0.6778711794292596,
+        "precision": 0.8592233009708737,
+        "recall": 0.7108433734939759,
+        "seconds": 328.0077831663075,
+        "tp": 177,
+        "union": 1175806
+      },
+      "hash_confirmed": {
+        "calls": 129,
+        "fn": 83,
+        "fp": 18,
+        "intersection": 781226,
+        "pixel_iou": 0.6745522993765866,
+        "precision": 0.9021739130434783,
+        "recall": 0.6666666666666666,
+        "seconds": 328.0077831663075,
+        "tp": 166,
+        "union": 1158140
+      },
+      "selective": {
+        "calls": 125,
+        "fn": 72,
+        "fp": 30,
+        "intersection": 799411,
+        "pixel_iou": 0.6803480501751911,
+        "precision": 0.855072463768116,
+        "recall": 0.7108433734939759,
+        "seconds": 310.0865451222053,
+        "tp": 177,
+        "union": 1175003
+      },
+      "selective_confirmed": {
+        "calls": 125,
+        "fn": 83,
+        "fp": 18,
+        "intersection": 781226,
+        "pixel_iou": 0.6745522993765866,
+        "precision": 0.9021739130434783,
+        "recall": 0.6666666666666666,
+        "seconds": 310.0865451222053,
+        "tp": 166,
+        "union": 1158140
+      }
+    },
+    "berlin": {
+      "all": {
+        "calls": 30,
+        "fn": 38,
+        "fp": 6,
+        "intersection": 328119,
+        "pixel_iou": 0.7369237852466564,
+        "precision": 0.968421052631579,
+        "recall": 0.8288288288288288,
+        "seconds": 77.75958446093136,
+        "tp": 184,
+        "union": 445255
+      },
+      "all_confirmed": {
+        "calls": 30,
+        "fn": 72,
+        "fp": 4,
+        "intersection": 288548,
+        "pixel_iou": 0.6578256835347518,
+        "precision": 0.974025974025974,
+        "recall": 0.6756756756756757,
+        "seconds": 77.75958446093136,
+        "tp": 150,
+        "union": 438639
+      },
+      "full": {
+        "calls": 6,
+        "fn": 88,
+        "fp": 4,
+        "intersection": 266663,
+        "pixel_iou": 0.6177187333503208,
+        "precision": 0.9710144927536232,
+        "recall": 0.6036036036036037,
+        "seconds": 15.46345266798744,
+        "tp": 134,
+        "union": 431690
+      },
+      "hash": {
+        "calls": 30,
+        "fn": 38,
+        "fp": 6,
+        "intersection": 328119,
+        "pixel_iou": 0.7369237852466564,
+        "precision": 0.968421052631579,
+        "recall": 0.8288288288288288,
+        "seconds": 77.75958446093136,
+        "tp": 184,
+        "union": 445255
+      },
+      "hash_confirmed": {
+        "calls": 30,
+        "fn": 72,
+        "fp": 4,
+        "intersection": 288548,
+        "pixel_iou": 0.6578256835347518,
+        "precision": 0.974025974025974,
+        "recall": 0.6756756756756757,
+        "seconds": 77.75958446093136,
+        "tp": 150,
+        "union": 438639
+      },
+      "selective": {
+        "calls": 30,
+        "fn": 38,
+        "fp": 6,
+        "intersection": 328119,
+        "pixel_iou": 0.7369237852466564,
+        "precision": 0.968421052631579,
+        "recall": 0.8288288288288288,
+        "seconds": 77.75958446093136,
+        "tp": 184,
+        "union": 445255
+      },
+      "selective_confirmed": {
+        "calls": 30,
+        "fn": 72,
+        "fp": 4,
+        "intersection": 288548,
+        "pixel_iou": 0.6578256835347518,
+        "precision": 0.974025974025974,
+        "recall": 0.6756756756756757,
+        "seconds": 77.75958446093136,
+        "tp": 150,
+        "union": 438639
+      }
+    },
+    "bonn": {
+      "all": {
+        "calls": 55,
+        "fn": 75,
+        "fp": 15,
+        "intersection": 423227,
+        "pixel_iou": 0.6698304322916172,
+        "precision": 0.9112426035502958,
+        "recall": 0.6724890829694323,
+        "seconds": 147.50328808510676,
+        "tp": 154,
+        "union": 631842
+      },
+      "all_confirmed": {
+        "calls": 55,
+        "fn": 113,
+        "fp": 15,
+        "intersection": 366893,
+        "pixel_iou": 0.5943935741410371,
+        "precision": 0.8854961832061069,
+        "recall": 0.5065502183406113,
+        "seconds": 147.50328808510676,
+        "tp": 116,
+        "union": 617256
+      },
+      "full": {
+        "calls": 11,
+        "fn": 125,
+        "fp": 14,
+        "intersection": 351599,
+        "pixel_iou": 0.5724894896752953,
+        "precision": 0.8813559322033898,
+        "recall": 0.45414847161572053,
+        "seconds": 31.11648346000584,
+        "tp": 104,
+        "union": 614158
+      },
+      "hash": {
+        "calls": 51,
+        "fn": 83,
+        "fp": 15,
+        "intersection": 418276,
+        "pixel_iou": 0.6628149462808608,
+        "precision": 0.906832298136646,
+        "recall": 0.6375545851528385,
+        "seconds": 138.08824904210633,
+        "tp": 146,
+        "union": 631060
+      },
+      "hash_confirmed": {
+        "calls": 51,
+        "fn": 116,
+        "fp": 15,
+        "intersection": 365096,
+        "pixel_iou": 0.5918111630002933,
+        "precision": 0.8828125,
+        "recall": 0.49344978165938863,
+        "seconds": 138.08824904210633,
+        "tp": 113,
+        "union": 616913
+      },
+      "selective": {
+        "calls": 51,
+        "fn": 81,
+        "fp": 15,
+        "intersection": 414900,
+        "pixel_iou": 0.6608855771160603,
+        "precision": 0.9079754601226994,
+        "recall": 0.6462882096069869,
+        "seconds": 137.34199141908903,
+        "tp": 148,
+        "union": 627794
+      },
+      "selective_confirmed": {
+        "calls": 51,
+        "fn": 115,
+        "fp": 15,
+        "intersection": 363969,
+        "pixel_iou": 0.590180441959566,
+        "precision": 0.8837209302325582,
+        "recall": 0.4978165938864629,
+        "seconds": 137.34199141908903,
+        "tp": 114,
+        "union": 616708
+      }
+    },
+    "hamburg": {
+      "all": {
+        "calls": 5,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 31297,
+        "pixel_iou": 0.7959562563580875,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 9.53292362607317,
+        "tp": 5,
+        "union": 39320
+      },
+      "all_confirmed": {
+        "calls": 5,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 9.53292362607317,
+        "tp": 4,
+        "union": 39065
+      },
+      "full": {
+        "calls": 1,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 1.9814640419790521,
+        "tp": 4,
+        "union": 39065
+      },
+      "hash": {
+        "calls": 1,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 1.9814640419790521,
+        "tp": 4,
+        "union": 39065
+      },
+      "hash_confirmed": {
+        "calls": 1,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 1.9814640419790521,
+        "tp": 4,
+        "union": 39065
+      },
+      "selective": {
+        "calls": 1,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 1.9814640419790521,
+        "tp": 4,
+        "union": 39065
+      },
+      "selective_confirmed": {
+        "calls": 1,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 30354,
+        "pixel_iou": 0.7770126711890439,
+        "precision": 1.0,
+        "recall": 0.8,
+        "seconds": 1.9814640419790521,
+        "tp": 4,
+        "union": 39065
+      }
+    },
+    "heidelberg": {
+      "all": {
+        "calls": 45,
+        "fn": 63,
+        "fp": 18,
+        "intersection": 366707,
+        "pixel_iou": 0.5987727597068078,
+        "precision": 0.8767123287671232,
+        "recall": 0.6701570680628273,
+        "seconds": 106.55487474793335,
+        "tp": 128,
+        "union": 612431
+      },
+      "all_confirmed": {
+        "calls": 45,
+        "fn": 76,
+        "fp": 12,
+        "intersection": 320400,
+        "pixel_iou": 0.52918267372684,
+        "precision": 0.905511811023622,
+        "recall": 0.6020942408376964,
+        "seconds": 106.55487474793335,
+        "tp": 115,
+        "union": 605462
+      },
+      "full": {
+        "calls": 9,
+        "fn": 86,
+        "fp": 7,
+        "intersection": 304683,
+        "pixel_iou": 0.513411453067497,
+        "precision": 0.9375,
+        "recall": 0.5497382198952879,
+        "seconds": 21.143757334852125,
+        "tp": 105,
+        "union": 593448
+      },
+      "hash": {
+        "calls": 37,
+        "fn": 67,
+        "fp": 15,
+        "intersection": 352113,
+        "pixel_iou": 0.5782278406179797,
+        "precision": 0.8920863309352518,
+        "recall": 0.6492146596858639,
+        "seconds": 87.87024357996415,
+        "tp": 124,
+        "union": 608952
+      },
+      "hash_confirmed": {
+        "calls": 37,
+        "fn": 78,
+        "fp": 11,
+        "intersection": 312659,
+        "pixel_iou": 0.5175548080806743,
+        "precision": 0.9112903225806451,
+        "recall": 0.5916230366492147,
+        "seconds": 87.87024357996415,
+        "tp": 113,
+        "union": 604108
+      },
+      "selective": {
+        "calls": 45,
+        "fn": 63,
+        "fp": 18,
+        "intersection": 366707,
+        "pixel_iou": 0.5987727597068078,
+        "precision": 0.8767123287671232,
+        "recall": 0.6701570680628273,
+        "seconds": 106.55487474793335,
+        "tp": 128,
+        "union": 612431
+      },
+      "selective_confirmed": {
+        "calls": 45,
+        "fn": 76,
+        "fp": 12,
+        "intersection": 320400,
+        "pixel_iou": 0.52918267372684,
+        "precision": 0.905511811023622,
+        "recall": 0.6020942408376964,
+        "seconds": 106.55487474793335,
+        "tp": 115,
+        "union": 605462
+      }
+    },
+    "karlsruhe": {
+      "all": {
+        "calls": 5,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 69050,
+        "pixel_iou": 0.8844626617138466,
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "seconds": 11.696457957965322,
+        "tp": 26,
+        "union": 78070
+      },
+      "all_confirmed": {
+        "calls": 5,
+        "fn": 4,
+        "fp": 0,
+        "intersection": 63092,
+        "pixel_iou": 0.834219225175195,
+        "precision": 1.0,
+        "recall": 0.8518518518518519,
+        "seconds": 11.696457957965322,
+        "tp": 23,
+        "union": 75630
+      },
+      "full": {
+        "calls": 1,
+        "fn": 5,
+        "fp": 0,
+        "intersection": 61670,
+        "pixel_iou": 0.8169077518147618,
+        "precision": 1.0,
+        "recall": 0.8148148148148148,
+        "seconds": 2.356611041002907,
+        "tp": 22,
+        "union": 75492
+      },
+      "hash": {
+        "calls": 5,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 69050,
+        "pixel_iou": 0.8844626617138466,
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "seconds": 11.696457957965322,
+        "tp": 26,
+        "union": 78070
+      },
+      "hash_confirmed": {
+        "calls": 5,
+        "fn": 4,
+        "fp": 0,
+        "intersection": 63092,
+        "pixel_iou": 0.834219225175195,
+        "precision": 1.0,
+        "recall": 0.8518518518518519,
+        "seconds": 11.696457957965322,
+        "tp": 23,
+        "union": 75630
+      },
+      "selective": {
+        "calls": 5,
+        "fn": 1,
+        "fp": 0,
+        "intersection": 69050,
+        "pixel_iou": 0.8844626617138466,
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "seconds": 11.696457957965322,
+        "tp": 26,
+        "union": 78070
+      },
+      "selective_confirmed": {
+        "calls": 5,
+        "fn": 4,
+        "fp": 0,
+        "intersection": 63092,
+        "pixel_iou": 0.834219225175195,
+        "precision": 1.0,
+        "recall": 0.8518518518518519,
+        "seconds": 11.696457957965322,
+        "tp": 23,
+        "union": 75630
+      }
+    },
+    "munich": {
+      "all": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47237,
+        "pixel_iou": 0.6324153535137161,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74693
+      },
+      "all_confirmed": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47216,
+        "pixel_iou": 0.6316437238297815,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74751
+      },
+      "full": {
+        "calls": 1,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47216,
+        "pixel_iou": 0.6316437238297815,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 2.326078916026745,
+        "tp": 24,
+        "union": 74751
+      },
+      "hash": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47237,
+        "pixel_iou": 0.6324153535137161,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74693
+      },
+      "hash_confirmed": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47216,
+        "pixel_iou": 0.6316437238297815,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74751
+      },
+      "selective": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47237,
+        "pixel_iou": 0.6324153535137161,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74693
+      },
+      "selective_confirmed": {
+        "calls": 5,
+        "fn": 8,
+        "fp": 0,
+        "intersection": 47216,
+        "pixel_iou": 0.6316437238297815,
+        "precision": 1.0,
+        "recall": 0.75,
+        "seconds": 11.68117591511691,
+        "tp": 24,
+        "union": 74751
+      }
+    },
+    "prague": {
+      "all": {
+        "calls": 5,
+        "fn": 6,
+        "fp": 0,
+        "intersection": 55950,
+        "pixel_iou": 0.7665223586146427,
+        "precision": 1.0,
+        "recall": 0.875,
+        "seconds": 10.67484387505101,
+        "tp": 42,
+        "union": 72992
+      },
+      "all_confirmed": {
+        "calls": 5,
+        "fn": 20,
+        "fp": 0,
+        "intersection": 43680,
+        "pixel_iou": 0.615297929285815,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "seconds": 10.67484387505101,
+        "tp": 28,
+        "union": 70990
+      },
+      "full": {
+        "calls": 1,
+        "fn": 27,
+        "fp": 0,
+        "intersection": 36659,
+        "pixel_iou": 0.5314438967816758,
+        "precision": 1.0,
+        "recall": 0.4375,
+        "seconds": 2.13491016702028,
+        "tp": 21,
+        "union": 68980
+      },
+      "hash": {
+        "calls": 5,
+        "fn": 6,
+        "fp": 0,
+        "intersection": 55950,
+        "pixel_iou": 0.7665223586146427,
+        "precision": 1.0,
+        "recall": 0.875,
+        "seconds": 10.67484387505101,
+        "tp": 42,
+        "union": 72992
+      },
+      "hash_confirmed": {
+        "calls": 5,
+        "fn": 20,
+        "fp": 0,
+        "intersection": 43680,
+        "pixel_iou": 0.615297929285815,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "seconds": 10.67484387505101,
+        "tp": 28,
+        "union": 70990
+      },
+      "selective": {
+        "calls": 5,
+        "fn": 6,
+        "fp": 0,
+        "intersection": 55950,
+        "pixel_iou": 0.7665223586146427,
+        "precision": 1.0,
+        "recall": 0.875,
+        "seconds": 10.67484387505101,
+        "tp": 42,
+        "union": 72992
+      },
+      "selective_confirmed": {
+        "calls": 5,
+        "fn": 20,
+        "fp": 0,
+        "intersection": 43680,
+        "pixel_iou": 0.615297929285815,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "seconds": 10.67484387505101,
+        "tp": 28,
+        "union": 70990
+      }
+    },
+    "uk": {
+      "all": {
+        "calls": 5,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7599413649885748,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 13.942539624054916,
+        "tp": 11,
+        "union": 69583
+      },
+      "all_confirmed": {
+        "calls": 5,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7660292626394322,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 13.942539624054916,
+        "tp": 11,
+        "union": 69030
+      },
+      "full": {
+        "calls": 1,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7660292626394322,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 3.1771971250418574,
+        "tp": 11,
+        "union": 69030
+      },
+      "hash": {
+        "calls": 5,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7599413649885748,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 13.942539624054916,
+        "tp": 11,
+        "union": 69583
+      },
+      "hash_confirmed": {
+        "calls": 5,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7660292626394322,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 13.942539624054916,
+        "tp": 11,
+        "union": 69030
+      },
+      "selective": {
+        "calls": 1,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7660292626394322,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 3.1771971250418574,
+        "tp": 11,
+        "union": 69030
+      },
+      "selective_confirmed": {
+        "calls": 1,
+        "fn": 0,
+        "fp": 0,
+        "intersection": 52879,
+        "pixel_iou": 0.7660292626394322,
+        "precision": 1.0,
+        "recall": 1.0,
+        "seconds": 3.1771971250418574,
+        "tp": 11,
+        "union": 69030
+      }
+    }
+  },
+  "notes": "Window class 8 and positive source instance IDs. Bounds cover annotated visible pieces. Rectangle IoU and pixel-union IoU measure two distinct properties. Inference timing sums the relevant recorded forward passes and includes per-pass preprocessing in this CPU run; it excludes model load and grading.",
+  "paper_table_2_windows": 1016,
+  "sha256": "cc69aa500375e2add7f19c3490be4bf8838eef25f201b4e673c63837e0785ddf"
+}

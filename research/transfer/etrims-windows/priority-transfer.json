@@ -1,0 +1,2959 @@
+{
+  "images": [
+    {
+      "crop_benefit_estimate": [
+        1.0491131012166863,
+        0.9699749454237716,
+        -0.027305077966708113,
+        0.29008346899074794
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0132",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 4,
+          "intersection": 33510,
+          "seconds": 3.687272834009491,
+          "tp": 21,
+          "union": 120749
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 6,
+          "intersection": 33928,
+          "seconds": 11.314698875008617,
+          "tp": 22,
+          "union": 128374
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 6,
+          "intersection": 33928,
+          "seconds": 9.397331874992233,
+          "tp": 22,
+          "union": 128266
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 33958,
+          "seconds": 9.416435834020376,
+          "tp": 22,
+          "union": 124157
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 6,
+          "intersection": 33928,
+          "seconds": 9.355886666977312,
+          "tp": 22,
+          "union": 128374
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 6,
+          "intersection": 33532,
+          "seconds": 9.46171508304542,
+          "tp": 21,
+          "union": 124684
+        }
+      ],
+      "refs": 27
+    },
+    {
+      "crop_benefit_estimate": [
+        0.3532400236892393,
+        1.033294753333018,
+        0.22239672658068393,
+        0.3132359662219528
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0049",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 133911,
+          "seconds": 2.9594719579908997,
+          "tp": 16,
+          "union": 161978
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 136696,
+          "seconds": 13.837046539993025,
+          "tp": 16,
+          "union": 160862
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 136696,
+          "seconds": 10.600846498971805,
+          "tp": 16,
+          "union": 160862
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 136551,
+          "seconds": 10.907279081991874,
+          "tp": 16,
+          "union": 160694
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 133231,
+          "seconds": 11.431836165022105,
+          "tp": 16,
+          "union": 160275
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 137521,
+          "seconds": 11.530649831984192,
+          "tp": 16,
+          "union": 162733
+        }
+      ],
+      "refs": 16
+    },
+    {
+      "crop_benefit_estimate": [
+        2.230477026836001,
+        2.541719513940401,
+        1.419280539607918,
+        1.8400096536021424
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0051",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 116723,
+          "seconds": 2.075881708005909,
+          "tp": 57,
+          "union": 151782
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 4,
+          "intersection": 122984,
+          "seconds": 10.544431874004658,
+          "tp": 60,
+          "union": 161419
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 123130,
+          "seconds": 8.425483791041188,
+          "tp": 60,
+          "union": 158619
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 122667,
+          "seconds": 8.42674512398662,
+          "tp": 60,
+          "union": 160092
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 117344,
+          "seconds": 8.44647749903379,
+          "tp": 57,
+          "union": 157424
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 4,
+          "intersection": 122889,
+          "seconds": 8.410470915958285,
+          "tp": 60,
+          "union": 161090
+        }
+      ],
+      "refs": 60
+    },
+    {
+      "crop_benefit_estimate": [
+        0.4387832655608283,
+        0.6374175951524067,
+        0.10192052919102962,
+        0.2731471247868698
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0336",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 2,
+          "intersection": 20934,
+          "seconds": 3.3288220419781283,
+          "tp": 16,
+          "union": 52880
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 21355,
+          "seconds": 12.45160779193975,
+          "tp": 19,
+          "union": 60835
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 21307,
+          "seconds": 9.99729266698705,
+          "tp": 19,
+          "union": 60881
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 21307,
+          "seconds": 10.266726624919102,
+          "tp": 19,
+          "union": 60835
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 2,
+          "intersection": 21228,
+          "seconds": 10.152201791934203,
+          "tp": 18,
+          "union": 58820
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 2,
+          "intersection": 21189,
+          "seconds": 10.267424333957024,
+          "tp": 18,
+          "union": 57970
+        }
+      ],
+      "refs": 22
+    },
+    {
+      "crop_benefit_estimate": [
+        1.2285458089068393,
+        1.109515277413702,
+        -0.19984355815357657,
+        0.7567915131193379
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 2,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0265",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 29,
+          "fp": 9,
+          "intersection": 125545,
+          "seconds": 1.7936740419827402,
+          "tp": 24,
+          "union": 182636
+        },
+        {
+          "calls": 5,
+          "fn": 26,
+          "fp": 9,
+          "intersection": 125495,
+          "seconds": 8.842285334016196,
+          "tp": 27,
+          "union": 182848
+        },
+        {
+          "calls": 4,
+          "fn": 28,
+          "fp": 9,
+          "intersection": 125495,
+          "seconds": 7.092307292972691,
+          "tp": 25,
+          "union": 182777
+        },
+        {
+          "calls": 4,
+          "fn": 27,
+          "fp": 9,
+          "intersection": 125268,
+          "seconds": 7.056219500023872,
+          "tp": 26,
+          "union": 182735
+        },
+        {
+          "calls": 4,
+          "fn": 26,
+          "fp": 9,
+          "intersection": 125495,
+          "seconds": 7.075480250001419,
+          "tp": 27,
+          "union": 182848
+        },
+        {
+          "calls": 4,
+          "fn": 26,
+          "fp": 9,
+          "intersection": 125772,
+          "seconds": 7.096523001033347,
+          "tp": 27,
+          "union": 183330
+        }
+      ],
+      "refs": 53
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8664115946271018,
+        1.2037182619790858,
+        0.4475260562210445,
+        0.4257520780875085
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 3
+      },
+      "id": "cmp_b0036",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 98496,
+          "seconds": 2.2707226250204258,
+          "tp": 13,
+          "union": 191310
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 121563,
+          "seconds": 10.013796665996779,
+          "tp": 15,
+          "union": 190168
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 121669,
+          "seconds": 7.757434874016326,
+          "tp": 15,
+          "union": 190343
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 121563,
+          "seconds": 8.171178749995306,
+          "tp": 15,
+          "union": 190168
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 121816,
+          "seconds": 8.214550040953327,
+          "tp": 15,
+          "union": 190989
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 98137,
+          "seconds": 8.168948958045803,
+          "tp": 13,
+          "union": 190244
+        }
+      ],
+      "refs": 18
+    },
+    {
+      "crop_benefit_estimate": [
+        1.115608539487914,
+        1.5098413939431214,
+        0.024957148289080577,
+        0.22316153980641884
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0010",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 10,
+          "fp": 0,
+          "intersection": 15409,
+          "seconds": 3.6108530000201426,
+          "tp": 9,
+          "union": 104903
+        },
+        {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32721,
+          "seconds": 14.519436708069406,
+          "tp": 11,
+          "union": 108714
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 0,
+          "intersection": 27936,
+          "seconds": 11.772945833043195,
+          "tp": 10,
+          "union": 108549
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 0,
+          "intersection": 20194,
+          "seconds": 11.700225750042591,
+          "tp": 10,
+          "union": 104889
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32721,
+          "seconds": 11.798773875052575,
+          "tp": 11,
+          "union": 108838
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32721,
+          "seconds": 11.89721766609,
+          "tp": 11,
+          "union": 108769
+        }
+      ],
+      "refs": 19
+    },
+    {
+      "crop_benefit_estimate": [
+        1.6160132979926192,
+        1.7941346967470233,
+        1.2327468607413488,
+        1.3562310938644466
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0079",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 39,
+          "fp": 5,
+          "intersection": 109784,
+          "seconds": 3.4818309160182253,
+          "tp": 43,
+          "union": 179963
+        },
+        {
+          "calls": 5,
+          "fn": 13,
+          "fp": 5,
+          "intersection": 147706,
+          "seconds": 14.731070082983933,
+          "tp": 69,
+          "union": 183800
+        },
+        {
+          "calls": 4,
+          "fn": 16,
+          "fp": 5,
+          "intersection": 144011,
+          "seconds": 11.594732708006632,
+          "tp": 66,
+          "union": 183550
+        },
+        {
+          "calls": 4,
+          "fn": 18,
+          "fp": 5,
+          "intersection": 140868,
+          "seconds": 11.813117040961515,
+          "tp": 64,
+          "union": 183263
+        },
+        {
+          "calls": 4,
+          "fn": 16,
+          "fp": 5,
+          "intersection": 142994,
+          "seconds": 12.10474120802246,
+          "tp": 66,
+          "union": 183218
+        },
+        {
+          "calls": 4,
+          "fn": 20,
+          "fp": 5,
+          "intersection": 136937,
+          "seconds": 12.162450207979418,
+          "tp": 62,
+          "union": 182532
+        }
+      ],
+      "refs": 82
+    },
+    {
+      "crop_benefit_estimate": [
+        1.0539111848721832,
+        1.585337810043617,
+        1.1791971954229528,
+        1.4853692207314126
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 2,
+        "learned": 0
+      },
+      "id": "cmp_b0216",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 3,
+          "intersection": 61038,
+          "seconds": 2.7472815830260515,
+          "tp": 32,
+          "union": 75680
+        },
+        {
+          "calls": 5,
+          "fn": 4,
+          "fp": 4,
+          "intersection": 62235,
+          "seconds": 12.027182165998966,
+          "tp": 32,
+          "union": 78619
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 4,
+          "intersection": 61753,
+          "seconds": 9.695445958001073,
+          "tp": 32,
+          "union": 78670
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 4,
+          "intersection": 61987,
+          "seconds": 9.897656165994704,
+          "tp": 32,
+          "union": 78148
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 3,
+          "intersection": 62235,
+          "seconds": 9.838598999020178,
+          "tp": 32,
+          "union": 76115
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 4,
+          "intersection": 62140,
+          "seconds": 9.397126958006993,
+          "tp": 32,
+          "union": 78764
+        }
+      ],
+      "refs": 36
+    },
+    {
+      "crop_benefit_estimate": [
+        1.6894095035358996,
+        1.63767052332389,
+        0.42596099274768756,
+        0.9579742853051776
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0210",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 55324,
+          "seconds": 3.2219138329965062,
+          "tp": 16,
+          "union": 80990
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 59605,
+          "seconds": 14.267782459035516,
+          "tp": 18,
+          "union": 81794
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 55324,
+          "seconds": 11.472047084011137,
+          "tp": 16,
+          "union": 80990
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 59605,
+          "seconds": 11.460652167035732,
+          "tp": 18,
+          "union": 81794
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 59605,
+          "seconds": 11.538098750053905,
+          "tp": 18,
+          "union": 81794
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 59605,
+          "seconds": 11.554463209002279,
+          "tp": 18,
+          "union": 81794
+        }
+      ],
+      "refs": 21
+    },
+    {
+      "crop_benefit_estimate": [
+        0.4971604091125995,
+        1.0973769240789704,
+        0.594555735104761,
+        1.7386098601942588
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 1,
+        "learned": 0
+      },
+      "id": "cmp_b0176",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 77888,
+          "seconds": 2.02070737502072,
+          "tp": 53,
+          "union": 105478
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 6,
+          "intersection": 89398,
+          "seconds": 9.868421165039763,
+          "tp": 60,
+          "union": 114228
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 6,
+          "intersection": 89282,
+          "seconds": 7.924660582037177,
+          "tp": 60,
+          "union": 114180
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 3,
+          "intersection": 89068,
+          "seconds": 7.895091123995371,
+          "tp": 60,
+          "union": 110433
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 5,
+          "intersection": 88102,
+          "seconds": 7.914441332046408,
+          "tp": 59,
+          "union": 112675
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 6,
+          "intersection": 80656,
+          "seconds": 7.891777832061052,
+          "tp": 54,
+          "union": 113533
+        }
+      ],
+      "refs": 61
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7548324793763297,
+        0.3895797574612296,
+        -0.2709768083556755,
+        -0.15421618920723024
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "cmp_b0376",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 11,
+          "fp": 4,
+          "intersection": 21680,
+          "seconds": 1.84117116604466,
+          "tp": 2,
+          "union": 64392
+        },
+        {
+          "calls": 5,
+          "fn": 8,
+          "fp": 18,
+          "intersection": 32345,
+          "seconds": 9.880044582125265,
+          "tp": 5,
+          "union": 73257
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 16,
+          "intersection": 28391,
+          "seconds": 7.365902957099024,
+          "tp": 4,
+          "union": 69259
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 8,
+          "intersection": 25832,
+          "seconds": 8.04698399908375,
+          "tp": 5,
+          "union": 69995
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 17,
+          "intersection": 32345,
+          "seconds": 8.040348957118113,
+          "tp": 4,
+          "union": 73186
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 18,
+          "intersection": 32147,
+          "seconds": 8.028068999119569,
+          "tp": 4,
+          "union": 71723
+        }
+      ],
+      "refs": 13
+    },
+    {
+      "crop_benefit_estimate": [
+        1.8927356257448036,
+        2.332960808406835,
+        0.7256868947513266,
+        1.3760197727548107
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0003",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 26,
+          "fp": 0,
+          "intersection": 15454,
+          "seconds": 2.2481907500186935,
+          "tp": 19,
+          "union": 60299
+        },
+        {
+          "calls": 5,
+          "fn": 17,
+          "fp": 0,
+          "intersection": 26119,
+          "seconds": 10.456631459062919,
+          "tp": 28,
+          "union": 71515
+        },
+        {
+          "calls": 4,
+          "fn": 18,
+          "fp": 0,
+          "intersection": 24949,
+          "seconds": 8.380468792049214,
+          "tp": 27,
+          "union": 68734
+        },
+        {
+          "calls": 4,
+          "fn": 19,
+          "fp": 0,
+          "intersection": 24598,
+          "seconds": 8.447019751067273,
+          "tp": 26,
+          "union": 69885
+        },
+        {
+          "calls": 4,
+          "fn": 19,
+          "fp": 0,
+          "intersection": 23717,
+          "seconds": 8.414479417027906,
+          "tp": 26,
+          "union": 67063
+        },
+        {
+          "calls": 4,
+          "fn": 21,
+          "fp": 0,
+          "intersection": 20584,
+          "seconds": 8.376117167063057,
+          "tp": 24,
+          "union": 69474
+        }
+      ],
+      "refs": 45
+    },
+    {
+      "crop_benefit_estimate": [
+        0.371416964172146,
+        0.8215968746975124,
+        -0.17662604663940706,
+        -2.9327416298589344
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "cmp_b0177",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 80603,
+          "seconds": 2.2924920420045964,
+          "tp": 42,
+          "union": 341288
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 80662,
+          "seconds": 10.484212209063116,
+          "tp": 42,
+          "union": 342088
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 80662,
+          "seconds": 8.484520042024087,
+          "tp": 42,
+          "union": 342088
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 80639,
+          "seconds": 8.327068084036,
+          "tp": 42,
+          "union": 341290
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 80662,
+          "seconds": 8.41848687606398,
+          "tp": 42,
+          "union": 342088
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 80662,
+          "seconds": 8.515053667069878,
+          "tp": 42,
+          "union": 342088
+        }
+      ],
+      "refs": 42
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6268613241123795,
+        0.7908877167192205,
+        -0.34915376406205734,
+        0.19002974815406265
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0333",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 3.2797842500149272,
+          "tp": 11,
+          "union": 64259
+        },
+        {
+          "calls": 5,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 12.820706499973312,
+          "tp": 11,
+          "union": 63869
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 10.337935582967475,
+          "tp": 11,
+          "union": 63869
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 10.491760750010144,
+          "tp": 11,
+          "union": 63869
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 10.380615833972115,
+          "tp": 11,
+          "union": 63869
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 39066,
+          "seconds": 10.53159158298513,
+          "tp": 11,
+          "union": 64259
+        }
+      ],
+      "refs": 24
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9693328649253573,
+        1.284182707894225,
+        0.11350916307407988,
+        0.27026152724235075
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0249",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 2.0421535830246285,
+          "tp": 19,
+          "union": 102618
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 10.383112834068015,
+          "tp": 19,
+          "union": 102618
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 8.259771459037438,
+          "tp": 19,
+          "union": 102618
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 8.276394959073514,
+          "tp": 19,
+          "union": 102618
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 8.227796750084963,
+          "tp": 19,
+          "union": 102618
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 83805,
+          "seconds": 8.42752891703276,
+          "tp": 19,
+          "union": 102618
+        }
+      ],
+      "refs": 19
+    },
+    {
+      "crop_benefit_estimate": [
+        1.102928093986104,
+        1.1079590671322885,
+        0.2905250053815337,
+        0.14145747549706233
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 3
+      },
+      "id": "cmp_b0119",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 16,
+          "intersection": 84448,
+          "seconds": 2.0662804999738,
+          "tp": 19,
+          "union": 203398
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 16,
+          "intersection": 84502,
+          "seconds": 10.162914541026112,
+          "tp": 21,
+          "union": 202880
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 16,
+          "intersection": 84448,
+          "seconds": 8.182638416008558,
+          "tp": 21,
+          "union": 203495
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 16,
+          "intersection": 84502,
+          "seconds": 8.184516832057852,
+          "tp": 20,
+          "union": 202783
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 16,
+          "intersection": 84502,
+          "seconds": 8.214160375006031,
+          "tp": 21,
+          "union": 202880
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 16,
+          "intersection": 84502,
+          "seconds": 7.973708499979693,
+          "tp": 21,
+          "union": 202880
+        }
+      ],
+      "refs": 21
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8322788284712038,
+        1.2712627352800485,
+        -0.34202138530428805,
+        0.24759189684343924
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0307",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 11,
+          "fp": 4,
+          "intersection": 11667,
+          "seconds": 1.788426083046943,
+          "tp": 8,
+          "union": 37087
+        },
+        {
+          "calls": 5,
+          "fn": 8,
+          "fp": 6,
+          "intersection": 15661,
+          "seconds": 8.910399624030106,
+          "tp": 11,
+          "union": 38183
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 6,
+          "intersection": 14676,
+          "seconds": 7.10048841603566,
+          "tp": 10,
+          "union": 37904
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 5,
+          "intersection": 15541,
+          "seconds": 7.113853041024413,
+          "tp": 11,
+          "union": 37735
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 6,
+          "intersection": 14825,
+          "seconds": 7.147137707041111,
+          "tp": 10,
+          "union": 38183
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 6,
+          "intersection": 15661,
+          "seconds": 7.158145791036077,
+          "tp": 11,
+          "union": 38096
+        }
+      ],
+      "refs": 19
+    },
+    {
+      "crop_benefit_estimate": [
+        0.401104536158859,
+        0.26839195561508544,
+        -0.5119981739073488,
+        -0.33390124983504343
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0110",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 11,
+          "intersection": 53696,
+          "seconds": 2.8261927499552257,
+          "tp": 6,
+          "union": 231361
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 10,
+          "intersection": 53696,
+          "seconds": 11.290106082975399,
+          "tp": 9,
+          "union": 225617
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 11,
+          "intersection": 53696,
+          "seconds": 9.06794949999312,
+          "tp": 7,
+          "union": 231361
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 10,
+          "intersection": 53696,
+          "seconds": 9.129912625008728,
+          "tp": 8,
+          "union": 225617
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 10,
+          "intersection": 53696,
+          "seconds": 9.201271915924735,
+          "tp": 9,
+          "union": 225617
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 10,
+          "intersection": 53696,
+          "seconds": 9.297376957954839,
+          "tp": 9,
+          "union": 225617
+        }
+      ],
+      "refs": 9
+    },
+    {
+      "crop_benefit_estimate": [
+        1.2552182462650516,
+        1.2657268415218925,
+        1.1564156864740163,
+        1.0410542812615553
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "cmp_b0225",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 14647,
+          "seconds": 2.8096550840418786,
+          "tp": 18,
+          "union": 22935
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16274,
+          "seconds": 12.152344959089532,
+          "tp": 22,
+          "union": 23299
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 15422,
+          "seconds": 9.924754000094254,
+          "tp": 20,
+          "union": 23139
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16274,
+          "seconds": 9.98010145907756,
+          "tp": 22,
+          "union": 23299
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16274,
+          "seconds": 10.000346501066815,
+          "tp": 22,
+          "union": 23299
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16274,
+          "seconds": 9.361488001071848,
+          "tp": 22,
+          "union": 23299
+        }
+      ],
+      "refs": 24
+    },
+    {
+      "crop_benefit_estimate": [
+        0.650209023743724,
+        1.3098688992907723,
+        0.40996235444365425,
+        0.9035590039530659
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0237",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 18,
+          "fp": 11,
+          "intersection": 99436,
+          "seconds": 3.1639300840324722,
+          "tp": 17,
+          "union": 145156
+        },
+        {
+          "calls": 5,
+          "fn": 12,
+          "fp": 13,
+          "intersection": 99745,
+          "seconds": 13.829967876023147,
+          "tp": 23,
+          "union": 155025
+        },
+        {
+          "calls": 4,
+          "fn": 17,
+          "fp": 13,
+          "intersection": 99696,
+          "seconds": 11.038078501005657,
+          "tp": 18,
+          "union": 153184
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 11,
+          "intersection": 99745,
+          "seconds": 11.37088320904877,
+          "tp": 23,
+          "union": 150927
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 13,
+          "intersection": 99657,
+          "seconds": 11.299521376029588,
+          "tp": 23,
+          "union": 154152
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 13,
+          "intersection": 99790,
+          "seconds": 10.945350626017898,
+          "tp": 23,
+          "union": 154668
+        }
+      ],
+      "refs": 35
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9338326191082599,
+        1.09889081572822,
+        0.08132874592367795,
+        -0.0377618525248391
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 3
+      },
+      "id": "cmp_b0269",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 8,
+          "intersection": 101233,
+          "seconds": 2.3510201669996604,
+          "tp": 29,
+          "union": 127349
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 10,
+          "intersection": 101276,
+          "seconds": 10.911236707994249,
+          "tp": 29,
+          "union": 135241
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 9,
+          "intersection": 101198,
+          "seconds": 8.716204207972623,
+          "tp": 29,
+          "union": 133805
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 10,
+          "intersection": 101276,
+          "seconds": 8.75679462502012,
+          "tp": 29,
+          "union": 135241
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 10,
+          "intersection": 101234,
+          "seconds": 8.776461667031981,
+          "tp": 29,
+          "union": 135536
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 9,
+          "intersection": 101353,
+          "seconds": 8.835269790957682,
+          "tp": 29,
+          "union": 128675
+        }
+      ],
+      "refs": 32
+    },
+    {
+      "crop_benefit_estimate": [
+        1.4845990625060193,
+        1.669251973691667,
+        1.3296431898331336,
+        1.1898791435900549
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 3
+      },
+      "id": "cmp_b0239",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 13,
+          "fp": 0,
+          "intersection": 52943,
+          "seconds": 3.411972667032387,
+          "tp": 36,
+          "union": 88386
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 65892,
+          "seconds": 12.458470833022147,
+          "tp": 44,
+          "union": 91815
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 65774,
+          "seconds": 10.1551919580088,
+          "tp": 44,
+          "union": 91639
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 0,
+          "intersection": 58916,
+          "seconds": 10.11147541704122,
+          "tp": 39,
+          "union": 90149
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 65797,
+          "seconds": 10.29130174900638,
+          "tp": 44,
+          "union": 91670
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 64492,
+          "seconds": 10.22941604204243,
+          "tp": 43,
+          "union": 91782
+        }
+      ],
+      "refs": 49
+    },
+    {
+      "crop_benefit_estimate": [
+        1.044782303702666,
+        1.4344062981008294,
+        0.5648871169021298,
+        0.39895833166950734
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "cmp_b0026",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 23465,
+          "seconds": 2.998821208020672,
+          "tp": 14,
+          "union": 93978
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 28622,
+          "seconds": 12.96082345803734,
+          "tp": 15,
+          "union": 110322
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 28545,
+          "seconds": 10.33793095801957,
+          "tp": 15,
+          "union": 110021
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 26440,
+          "seconds": 10.5912609580555,
+          "tp": 15,
+          "union": 101705
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 28622,
+          "seconds": 10.423631625075359,
+          "tp": 15,
+          "union": 110322
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 25724,
+          "seconds": 10.528468040982261,
+          "tp": 14,
+          "union": 102896
+        }
+      ],
+      "refs": 22
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6184175740386573,
+        0.9587548839503262,
+        -0.32345682427011735,
+        -0.1749452307238356
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "cmp_b0143",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 110855,
+          "seconds": 2.0821775830117986,
+          "tp": 9,
+          "union": 123265
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 111035,
+          "seconds": 9.014897791959811,
+          "tp": 9,
+          "union": 125634
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 111035,
+          "seconds": 7.2570454579545185,
+          "tp": 9,
+          "union": 125634
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 110855,
+          "seconds": 7.290497583977412,
+          "tp": 9,
+          "union": 123265
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 111035,
+          "seconds": 7.257387084013317,
+          "tp": 9,
+          "union": 125634
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 111035,
+          "seconds": 7.321940832945984,
+          "tp": 9,
+          "union": 125634
+        }
+      ],
+      "refs": 9
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9841773821330263,
+        1.2650963608376045,
+        -0.15806447324577788,
+        0.19097043179018353
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "cmp_b0022",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61457,
+          "seconds": 1.7224667499540374,
+          "tp": 16,
+          "union": 164072
+        },
+        {
+          "calls": 5,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61724,
+          "seconds": 8.454008207947481,
+          "tp": 16,
+          "union": 164624
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61950,
+          "seconds": 6.770836374955252,
+          "tp": 16,
+          "union": 164810
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61146,
+          "seconds": 6.748673124937341,
+          "tp": 16,
+          "union": 163682
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61724,
+          "seconds": 6.768236707954202,
+          "tp": 16,
+          "union": 164624
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 61724,
+          "seconds": 6.796745165949687,
+          "tp": 16,
+          "union": 164624
+        }
+      ],
+      "refs": 20
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9749595585889751,
+        1.0566066078968586,
+        0.6843247356827464,
+        1.0011935487811991
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0215",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 80781,
+          "seconds": 2.863856041978579,
+          "tp": 36,
+          "union": 114423
+        },
+        {
+          "calls": 5,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 92633,
+          "seconds": 11.82902191800531,
+          "tp": 39,
+          "union": 115655
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 92381,
+          "seconds": 9.394353418028913,
+          "tp": 39,
+          "union": 115144
+        },
+        {
+          "calls": 4,
+          "fn": 14,
+          "fp": 0,
+          "intersection": 83172,
+          "seconds": 9.635041375993751,
+          "tp": 37,
+          "union": 114933
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 92633,
+          "seconds": 9.638306459004525,
+          "tp": 39,
+          "union": 115655
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 92633,
+          "seconds": 9.68322054296732,
+          "tp": 39,
+          "union": 115655
+        }
+      ],
+      "refs": 51
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5608138029772286,
+        0.8772991249321364,
+        -0.29132290427971685,
+        0.053244413405519164
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "cmp_b0288",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 3.4371796660125256,
+          "tp": 23,
+          "union": 95264
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 16.863684874027967,
+          "tp": 23,
+          "union": 95316
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 14.327036041009706,
+          "tp": 23,
+          "union": 95316
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 13.948892957007047,
+          "tp": 23,
+          "union": 95316
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 14.380004374077544,
+          "tp": 23,
+          "union": 95264
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 47726,
+          "seconds": 11.372300916002132,
+          "tp": 23,
+          "union": 95316
+        }
+      ],
+      "refs": 26
+    },
+    {
+      "crop_benefit_estimate": [
+        2.0594838432871256,
+        2.1551335125637094,
+        0.82384890189415,
+        1.0107875445477044
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0377",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29362,
+          "seconds": 3.5230899999733083,
+          "tp": 39,
+          "union": 45424
+        },
+        {
+          "calls": 5,
+          "fn": 4,
+          "fp": 6,
+          "intersection": 29910,
+          "seconds": 13.267533791949973,
+          "tp": 40,
+          "union": 45849
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 6,
+          "intersection": 29910,
+          "seconds": 10.64081933395937,
+          "tp": 40,
+          "union": 45849
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 29881,
+          "seconds": 10.93158820795361,
+          "tp": 40,
+          "union": 45684
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 6,
+          "intersection": 29910,
+          "seconds": 10.88344679196598,
+          "tp": 40,
+          "union": 45849
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 29389,
+          "seconds": 10.869837041944265,
+          "tp": 39,
+          "union": 45559
+        }
+      ],
+      "refs": 44
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8126805478123366,
+        1.0141700571337684,
+        -0.0702110457982883,
+        0.2699712259821817
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0006",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 40259,
+          "seconds": 3.4181167089845985,
+          "tp": 19,
+          "union": 108341
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 40581,
+          "seconds": 14.16740454203682,
+          "tp": 20,
+          "union": 111978
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 40625,
+          "seconds": 11.479698167007882,
+          "tp": 20,
+          "union": 112202
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 40215,
+          "seconds": 11.659002209024038,
+          "tp": 19,
+          "union": 108366
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 40581,
+          "seconds": 11.133694667019881,
+          "tp": 20,
+          "union": 111978
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 40581,
+          "seconds": 11.647935292043258,
+          "tp": 20,
+          "union": 111779
+        }
+      ],
+      "refs": 20
+    },
+    {
+      "crop_benefit_estimate": [
+        1.1776034445208752,
+        1.6471272596841748,
+        0.7515324624245519,
+        0.792643545114521
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0274",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79787,
+          "seconds": 2.7270964159979485,
+          "tp": 33,
+          "union": 110327
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79894,
+          "seconds": 13.005826124979649,
+          "tp": 33,
+          "union": 110522
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79783,
+          "seconds": 10.3424989170162,
+          "tp": 33,
+          "union": 110553
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79898,
+          "seconds": 10.487920957966708,
+          "tp": 33,
+          "union": 110731
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79894,
+          "seconds": 10.458419624948874,
+          "tp": 33,
+          "union": 110087
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 79894,
+          "seconds": 10.455735291005112,
+          "tp": 33,
+          "union": 110522
+        }
+      ],
+      "refs": 40
+    },
+    {
+      "crop_benefit_estimate": [
+        0.15844110662560296,
+        0.2291931155989662,
+        -0.023316873295091134,
+        -0.39835059125337013
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 3
+      },
+      "id": "cmp_b0195",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 106356,
+          "seconds": 3.1990169580094516,
+          "tp": 7,
+          "union": 111507
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 105871,
+          "seconds": 15.963611207029317,
+          "tp": 7,
+          "union": 111184
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 105871,
+          "seconds": 13.137303499039263,
+          "tp": 7,
+          "union": 111184
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 106032,
+          "seconds": 13.156030249025207,
+          "tp": 7,
+          "union": 111127
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 106033,
+          "seconds": 12.130633457039949,
+          "tp": 7,
+          "union": 111512
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 106033,
+          "seconds": 12.665883373992983,
+          "tp": 7,
+          "union": 111236
+        }
+      ],
+      "refs": 7
+    },
+    {
+      "crop_benefit_estimate": [
+        -3.704653239602136,
+        -3.476732106500747,
+        -4.906348930435528,
+        -4.7459065262709785
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "cmp_b0066",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 270,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 3.158802207966801,
+          "tp": 0,
+          "union": 613444
+        },
+        {
+          "calls": 5,
+          "fn": 266,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 14.803859375009779,
+          "tp": 4,
+          "union": 613444
+        },
+        {
+          "calls": 4,
+          "fn": 266,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 11.193604000029154,
+          "tp": 4,
+          "union": 613444
+        },
+        {
+          "calls": 4,
+          "fn": 268,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 12.097093499964103,
+          "tp": 2,
+          "union": 613444
+        },
+        {
+          "calls": 4,
+          "fn": 266,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 12.150125999993179,
+          "tp": 4,
+          "union": 613444
+        },
+        {
+          "calls": 4,
+          "fn": 268,
+          "fp": 1,
+          "intersection": 191529,
+          "seconds": 12.129556833009701,
+          "tp": 2,
+          "union": 613444
+        }
+      ],
+      "refs": 270
+    },
+    {
+      "crop_benefit_estimate": [
+        1.2021424275491968,
+        1.5026500595620171,
+        0.4402187975836637,
+        1.2302156077305662
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 3,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0351",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 24,
+          "fp": 1,
+          "intersection": 16205,
+          "seconds": 2.4094208339811303,
+          "tp": 7,
+          "union": 94412
+        },
+        {
+          "calls": 5,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 20397,
+          "seconds": 12.014518668991514,
+          "tp": 8,
+          "union": 95328
+        },
+        {
+          "calls": 4,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 20397,
+          "seconds": 9.428328376961872,
+          "tp": 8,
+          "union": 95328
+        },
+        {
+          "calls": 4,
+          "fn": 23,
+          "fp": 2,
+          "intersection": 20397,
+          "seconds": 9.638833459990565,
+          "tp": 8,
+          "union": 95328
+        },
+        {
+          "calls": 4,
+          "fn": 24,
+          "fp": 2,
+          "intersection": 17323,
+          "seconds": 9.63484191900352,
+          "tp": 7,
+          "union": 95328
+        },
+        {
+          "calls": 4,
+          "fn": 23,
+          "fp": 1,
+          "intersection": 19279,
+          "seconds": 9.750973084999714,
+          "tp": 8,
+          "union": 94412
+        }
+      ],
+      "refs": 31
+    },
+    {
+      "crop_benefit_estimate": [
+        0.09917984234607968,
+        0.4908886575518482,
+        -0.17935754847897833,
+        0.03548887674353607
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "cmp_b0188",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 117076,
+          "seconds": 1.930397832999006,
+          "tp": 12,
+          "union": 275382
+        },
+        {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 117489,
+          "seconds": 9.657220332010183,
+          "tp": 12,
+          "union": 278582
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 117689,
+          "seconds": 7.718175332003739,
+          "tp": 12,
+          "union": 277994
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 116876,
+          "seconds": 7.728275956993457,
+          "tp": 12,
+          "union": 275970
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 117489,
+          "seconds": 7.752358416037168,
+          "tp": 12,
+          "union": 278582
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 117489,
+          "seconds": 7.703249123995192,
+          "tp": 12,
+          "union": 278582
+        }
+      ],
+      "refs": 23
+    },
+    {
+      "crop_benefit_estimate": [
+        1.1318423138917668,
+        1.91920051507604,
+        0.6330207534273915,
+        1.3051051699305833
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "cmp_b0275",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 89844,
+          "seconds": 1.9338367499876767,
+          "tp": 32,
+          "union": 126361
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 90668,
+          "seconds": 9.497294539934956,
+          "tp": 32,
+          "union": 128088
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 91242,
+          "seconds": 7.585514873964712,
+          "tp": 32,
+          "union": 128466
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 90536,
+          "seconds": 7.546313831931911,
+          "tp": 32,
+          "union": 128315
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 90449,
+          "seconds": 7.649951831961516,
+          "tp": 32,
+          "union": 127689
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 90345,
+          "seconds": 7.643939831934404,
+          "tp": 32,
+          "union": 128073
+        }
+      ],
+      "refs": 32
+    },
+    {
+      "crop_benefit_estimate": [
+        2.1488043223333184,
+        2.4677257421539576,
+        0.8536455283542506,
+        1.26826887912662
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0134",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 19494,
+          "seconds": 3.2717109590303153,
+          "tp": 31,
+          "union": 36797
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 5,
+          "intersection": 20352,
+          "seconds": 13.33878916798858,
+          "tp": 31,
+          "union": 43682
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 20253,
+          "seconds": 10.796866750984918,
+          "tp": 31,
+          "union": 42264
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 3,
+          "intersection": 19809,
+          "seconds": 10.793916126014665,
+          "tp": 31,
+          "union": 39609
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 5,
+          "intersection": 20385,
+          "seconds": 10.835043250990566,
+          "tp": 31,
+          "union": 43863
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 5,
+          "intersection": 20352,
+          "seconds": 10.862252335005905,
+          "tp": 31,
+          "union": 43610
+        }
+      ],
+      "refs": 34
+    },
+    {
+      "crop_benefit_estimate": [
+        1.6086341224807992,
+        1.2131988536384162,
+        0.9121631188108011,
+        0.9285723573469732
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "cmp_b0325",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 32,
+          "fp": 0,
+          "intersection": 12039,
+          "seconds": 2.281289166014176,
+          "tp": 9,
+          "union": 39064
+        },
+        {
+          "calls": 5,
+          "fn": 21,
+          "fp": 0,
+          "intersection": 25221,
+          "seconds": 10.433934207074344,
+          "tp": 20,
+          "union": 41633
+        },
+        {
+          "calls": 4,
+          "fn": 23,
+          "fp": 0,
+          "intersection": 22206,
+          "seconds": 8.377929332025815,
+          "tp": 18,
+          "union": 41262
+        },
+        {
+          "calls": 4,
+          "fn": 22,
+          "fp": 0,
+          "intersection": 24798,
+          "seconds": 8.415874707046896,
+          "tp": 19,
+          "union": 41272
+        },
+        {
+          "calls": 4,
+          "fn": 24,
+          "fp": 0,
+          "intersection": 18414,
+          "seconds": 8.396424249105621,
+          "tp": 17,
+          "union": 40906
+        },
+        {
+          "calls": 4,
+          "fn": 22,
+          "fp": 0,
+          "intersection": 24763,
+          "seconds": 8.392863499058876,
+          "tp": 19,
+          "union": 41428
+        }
+      ],
+      "refs": 41
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.3352044031500826,
+        -0.1044540378988027,
+        0.30506676126444193,
+        -0.06597090584001986
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 0
+      },
+      "id": "cmp_b0128",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 2,
+          "intersection": 168256,
+          "seconds": 2.581213249999564,
+          "tp": 14,
+          "union": 249370
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 2,
+          "intersection": 191171,
+          "seconds": 11.575635791989043,
+          "tp": 16,
+          "union": 250641
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 2,
+          "intersection": 191171,
+          "seconds": 9.404206459003035,
+          "tp": 16,
+          "union": 250641
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 2,
+          "intersection": 191171,
+          "seconds": 9.4444566249731,
+          "tp": 16,
+          "union": 250722
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 178004,
+          "seconds": 9.45567958400352,
+          "tp": 15,
+          "union": 250299
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 181423,
+          "seconds": 9.00377795798704,
+          "tp": 15,
+          "union": 249631
+        }
+      ],
+      "refs": 17
+    },
+    {
+      "crop_benefit_estimate": [
+        0.3432537710057869,
+        0.34863783952751226,
+        -0.22154149839043424,
+        -0.0013919429368637326
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "cmp_b0064",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 54722,
+          "seconds": 1.1961723749991506,
+          "tp": 26,
+          "union": 75678
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 57792,
+          "seconds": 5.918284459039569,
+          "tp": 28,
+          "union": 76892
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 57164,
+          "seconds": 4.77308166702278,
+          "tp": 28,
+          "union": 75723
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 54268,
+          "seconds": 4.765255167032592,
+          "tp": 26,
+          "union": 76794
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 57780,
+          "seconds": 4.77622879203409,
+          "tp": 28,
+          "union": 76893
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 1,
+          "intersection": 57941,
+          "seconds": 4.636460126028396,
+          "tp": 28,
+          "union": 77028
+        }
+      ],
+      "refs": 33
+    }
+  ],
+  "methods": {
+    "all": {
+      "calls": 200,
+      "fn": 501,
+      "fp": 141,
+      "intersection": 2965344,
+      "pixel_iou": 0.5395024635937212,
+      "precision": 0.8726287262872628,
+      "recall": 0.6584867075664622,
+      "seconds": 468.92425632855156,
+      "tp": 966,
+      "union": 5496442
+    },
+    "anchors": {
+      "calls": 160,
+      "fn": 534,
+      "fp": 135,
+      "intersection": 2877772,
+      "pixel_iou": 0.5250835766461981,
+      "precision": 0.8735955056179775,
+      "recall": 0.6359918200408998,
+      "seconds": 374.5624834946939,
+      "tp": 933,
+      "union": 5480598
+    },
+    "answer_key": {
+      "calls": 160,
+      "fn": 506,
+      "fp": 107,
+      "intersection": 2945751,
+      "pixel_iou": 0.5396337324872128,
+      "precision": 0.899812734082397,
+      "recall": 0.6550783912747103,
+      "seconds": 378.6353638274595,
+      "tp": 961,
+      "union": 5458797
+    },
+    "full": {
+      "calls": 40,
+      "fn": 614,
+      "fp": 89,
+      "intersection": 2756453,
+      "pixel_iou": 0.5129252290571654,
+      "precision": 0.9055201698513801,
+      "recall": 0.5814587593728698,
+      "seconds": 106.05436574917985,
+      "tp": 853,
+      "union": 5373986
+    },
+    "hash": {
+      "calls": 160,
+      "fn": 533,
+      "fp": 134,
+      "intersection": 2909585,
+      "pixel_iou": 0.5312258369597863,
+      "precision": 0.8745318352059925,
+      "recall": 0.6366734832992502,
+      "seconds": 378.64994958252646,
+      "tp": 934,
+      "union": 5477115
+    },
+    "learned": {
+      "calls": 160,
+      "fn": 520,
+      "fp": 137,
+      "intersection": 2909912,
+      "pixel_iou": 0.5321063674395181,
+      "precision": 0.8736162361623616,
+      "recall": 0.645535105657805,
+      "seconds": 379.63168770459015,
+      "tp": 947,
+      "union": 5468666
+    }
+  },
+  "model_sha256": "7ea672e252ac0111078edd11cfd894c214d295c2f1e123ee668aac35036614cb"
+}

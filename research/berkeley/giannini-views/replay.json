@@ -1,0 +1,25 @@
+{
+  "byte_identical_receipts": {
+    "2017-grade.json": "fa42986a74109d47c780310f1f2dac371c2395ed5e4fa6b69a8f5a47d456cfc9",
+    "construction.json": "f02c455c0609c74117f2dbda1941bbee270cdce460c5d8d86f7cb666d0240ef5",
+    "geographic-fit.json": "13302f9b0ec0e977c5577e55bfd6fcad55724dfe11f43645af059f0ad8d56146",
+    "geographic-grade.json": "1a73d62950a63f34aceec75a7fe4c5276fabf7c3f19f64fedee3c48468a6722b",
+    "results.json": "c4ebd395f29a37613350f54e2812ba59ca291f0e43524679da9997f4b4db659a"
+  },
+  "direct_control_and_studio_replay": {
+    "independent-grade.json": "b9514515d534a12297c8817951eb070bf7e9db4d02becd791446a0651be89e6c",
+    "studio-surface.json": "6b150e69cb301b527704105b63d7edbd41cae3bda6062ac65ba3bc8cdabc14dd",
+    "toe-fit.json": "f1d55649fc969e3ea51783d137e02d15a126a90dfa2ac61bb22de89439d2cbaa",
+    "toe-grade.json": "134bab0be9418dad5b5f62c4e02b6cd4c765167015bfbf4278042f3d44dcdbb9"
+  },
+  "geographic_geometry_hashes": {
+    "map-flat": "c617f6e304d1685e4a7f8c48324e4dfaf6c893d9e7d7dd0a771727421bc4084e",
+    "native-relief": "8ec9b211cf6806c214fb826e55142908cf027e5ffb85bf0d517d366b2225426c",
+    "support-flat": "8afa168f8f9c9d3ea17f24a08997c0bd8d5ac1f6a49d17a6570e6547be4b2bbd"
+  },
+  "geometry_hashes": {
+    "map-flat": "e0ce5278356f9907c2331eddca207191d62f9a818afc0bf31433a2de94180afb",
+    "native-relief": "d52d6c721be86b9168ada0a42a5edb93efca9cae2806bd1824ec63957817adec",
+    "support-flat": "30288aca21aac2fb0b6880cde98b0fa3dba1c31f5603ae95411e538e752f2b4e"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "berkeley-bike-stands": {
+    "stair_ways": 388,
+    "samples": 28050,
+    "missing": 0,
+    "buried_over_2cm": 6095,
+    "above_30cm": 61,
+    "supported": 21894,
+    "minimum_m": -0.40458306515769493,
+    "median_m": 0.027999573477480055
+  },
+  "berkeley-terrain-fit-stairs-cut-gated": {
+    "stair_ways": 388,
+    "samples": 28050,
+    "missing": 0,
+    "buried_over_2cm": 546,
+    "above_30cm": 11,
+    "supported": 27493,
+    "minimum_m": -0.25567970414658703,
+    "median_m": 0.04000091552734375
+  }
+}

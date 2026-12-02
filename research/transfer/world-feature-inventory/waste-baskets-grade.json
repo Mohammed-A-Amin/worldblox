@@ -1,0 +1,78 @@
+{
+  "berkeley": {
+    "ids": [
+      "n12333438466",
+      "n12446104782",
+      "n12674359597",
+      "n12755710228",
+      "n12796525810",
+      "n4824241362",
+      "n9426841929",
+      "n9426929729",
+      "n9438368512",
+      "n9526101021",
+      "n9553425664",
+      "n9553475031",
+      "n9553475032",
+      "n9553475033",
+      "n9553475034",
+      "n9553475035",
+      "n9555478747",
+      "n9555478752",
+      "n9555501393",
+      "n9555514236",
+      "n9555514241"
+    ],
+    "in_bounds_eligible": 21,
+    "before": {
+      "all_four_rims_within_2cm_of_expected_relief": 0
+    },
+    "after": {
+      "all_four_rims_within_2cm_of_expected_relief": 21
+    },
+    "floor_within_5cm_of_generated_support": 21,
+    "support_residuals_m": [
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "cambridge": {
+    "ids": [
+      "n11970737323",
+      "n13112342485",
+      "n13112441541"
+    ],
+    "in_bounds_eligible": 3,
+    "before": {
+      "all_four_rims_within_2cm_of_expected_relief": 0
+    },
+    "after": {
+      "all_four_rims_within_2cm_of_expected_relief": 3
+    },
+    "floor_within_5cm_of_generated_support": 3,
+    "support_residuals_m": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  }
+}

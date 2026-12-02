@@ -1,0 +1,1792 @@
+{
+  "all": {
+    "common_outline_sites": 42,
+    "edges_with_common_outline": 10,
+    "geometry_over_ground_cells": {
+      "apron_045m": 41,
+      "source_with_zero_fallback": 16,
+      "zero": 16
+    },
+    "observed_exterior_ground_cells": 393,
+    "outline": {
+      "apron_045m": {
+        "edges_improved_by_over_025m": 4,
+        "edges_worsened_by_over_025m": 5,
+        "equal_edge_mae_m": 0.7009528804157681,
+        "equal_parent_mae_m": 0.6532740053158703,
+        "site_p90_abs_m": 1.4500027257959953
+      },
+      "source_with_zero_fallback": {
+        "edges_improved_by_over_025m": 4,
+        "edges_worsened_by_over_025m": 1,
+        "equal_edge_mae_m": 0.39803535069031026,
+        "equal_parent_mae_m": 0.3996274320156751,
+        "site_p90_abs_m": 0.7499989801271778
+      },
+      "zero": {
+        "edges_improved_by_over_025m": 0,
+        "edges_worsened_by_over_025m": 0,
+        "equal_edge_mae_m": 0.6917859086648581,
+        "equal_parent_mae_m": 0.6418157632850228,
+        "site_p90_abs_m": 1.4999992333066254
+      }
+    },
+    "parents_with_common_outline": 8,
+    "registered_height": {
+      "interior": {
+        "common_intersections": 352,
+        "methods": {
+          "apron_045m": {
+            "common_mae_m": 0.06381423047047555,
+            "common_p90_m": 0.13249204436009523,
+            "gained_vs_zero": 22,
+            "intersections": 374,
+            "lost_vs_zero": 0,
+            "newly_covered_p90_m": 0.28685162744924275
+          },
+          "source_with_zero_fallback": {
+            "common_mae_m": 0.06382976755417386,
+            "common_p90_m": 0.13249263553640778,
+            "gained_vs_zero": 34,
+            "intersections": 386,
+            "lost_vs_zero": 0,
+            "newly_covered_p90_m": 0.4400679274239933
+          },
+          "zero": {
+            "common_mae_m": 0.0638082731261458,
+            "common_p90_m": 0.13249296906850108,
+            "gained_vs_zero": 0,
+            "intersections": 352,
+            "lost_vs_zero": 0,
+            "newly_covered_p90_m": null
+          }
+        },
+        "observed": 596
+      },
+      "near_outline": {
+        "common_intersections": 58,
+        "methods": {
+          "apron_045m": {
+            "common_mae_m": 0.07933969060027485,
+            "common_p90_m": 0.13230220321633457,
+            "gained_vs_zero": 9,
+            "intersections": 71,
+            "lost_vs_zero": 0,
+            "newly_covered_p90_m": 0.14777113469172753
+          },
+          "source_with_zero_fallback": {
+            "common_mae_m": 0.07931985860584714,
+            "common_p90_m": 0.13234550995878785,
+            "gained_vs_zero": 25,
+            "intersections": 83,
+            "lost_vs_zero": 4,
+            "newly_covered_p90_m": 0.8449597502630498
+          },
+          "zero": {
+            "common_mae_m": 0.07938343341574138,
+            "common_p90_m": 0.13191700689785932,
+            "gained_vs_zero": 0,
+            "intersections": 62,
+            "lost_vs_zero": 0,
+            "newly_covered_p90_m": null
+          }
+        },
+        "observed": 132
+      }
+    },
+    "selected_edges": 19,
+    "station_counts": {
+      "ambiguous_end_bands": 7,
+      "independent_contour_supported": 56,
+      "independent_stations": 123,
+      "low_or_ambiguous_interior": 7,
+      "missing_common_projected_outline": 14,
+      "missing_interior_or_observed_ground": 50,
+      "sparse_horizontal_bins": 3,
+      "stable_local_ground_unavailable": 2
+    }
+  },
+  "by_zone": {
+    "transfer": {
+      "common_outline_sites": 42,
+      "edges_with_common_outline": 10,
+      "geometry_over_ground_cells": {
+        "apron_045m": 41,
+        "source_with_zero_fallback": 16,
+        "zero": 16
+      },
+      "observed_exterior_ground_cells": 393,
+      "outline": {
+        "apron_045m": {
+          "edges_improved_by_over_025m": 4,
+          "edges_worsened_by_over_025m": 5,
+          "equal_edge_mae_m": 0.7009528804157681,
+          "equal_parent_mae_m": 0.6532740053158703,
+          "site_p90_abs_m": 1.4500027257959953
+        },
+        "source_with_zero_fallback": {
+          "edges_improved_by_over_025m": 4,
+          "edges_worsened_by_over_025m": 1,
+          "equal_edge_mae_m": 0.39803535069031026,
+          "equal_parent_mae_m": 0.3996274320156751,
+          "site_p90_abs_m": 0.7499989801271778
+        },
+        "zero": {
+          "edges_improved_by_over_025m": 0,
+          "edges_worsened_by_over_025m": 0,
+          "equal_edge_mae_m": 0.6917859086648581,
+          "equal_parent_mae_m": 0.6418157632850228,
+          "site_p90_abs_m": 1.4999992333066254
+        }
+      },
+      "parents_with_common_outline": 8,
+      "registered_height": {
+        "interior": {
+          "common_intersections": 352,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.06381423047047555,
+              "common_p90_m": 0.13249204436009523,
+              "gained_vs_zero": 22,
+              "intersections": 374,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.28685162744924275
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.06382976755417386,
+              "common_p90_m": 0.13249263553640778,
+              "gained_vs_zero": 34,
+              "intersections": 386,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.4400679274239933
+            },
+            "zero": {
+              "common_mae_m": 0.0638082731261458,
+              "common_p90_m": 0.13249296906850108,
+              "gained_vs_zero": 0,
+              "intersections": 352,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 596
+        },
+        "near_outline": {
+          "common_intersections": 58,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.07933969060027485,
+              "common_p90_m": 0.13230220321633457,
+              "gained_vs_zero": 9,
+              "intersections": 71,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.14777113469172753
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.07931985860584714,
+              "common_p90_m": 0.13234550995878785,
+              "gained_vs_zero": 25,
+              "intersections": 83,
+              "lost_vs_zero": 4,
+              "newly_covered_p90_m": 0.8449597502630498
+            },
+            "zero": {
+              "common_mae_m": 0.07938343341574138,
+              "common_p90_m": 0.13191700689785932,
+              "gained_vs_zero": 0,
+              "intersections": 62,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 132
+        }
+      },
+      "selected_edges": 19,
+      "station_counts": {
+        "ambiguous_end_bands": 7,
+        "independent_contour_supported": 56,
+        "independent_stations": 123,
+        "low_or_ambiguous_interior": 7,
+        "missing_common_projected_outline": 14,
+        "missing_interior_or_observed_ground": 50,
+        "sparse_horizontal_bins": 3,
+        "stable_local_ground_unavailable": 2
+      }
+    }
+  },
+  "construction_and_mesh_audit": {
+    "candidate_stations_with_cross_edge_overlap_discarded": 0,
+    "construction": {
+      "cropped_sha256": "0a104cccb2e425e318e3b47c5ca2441825f8de8d765ca579d004ff5194cd232e",
+      "dataset": "CA_AlamedaCo_2_2021",
+      "edge_point_assignments": 75423,
+      "raw_nodes_read": 33,
+      "seconds": 0.5622135839657858,
+      "snapshot_manifest_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3"
+    },
+    "construction_station_outcomes": {
+      "ambiguous_end_bands": 18,
+      "few_roof_cells_or_short_span": 1,
+      "low_or_ambiguous_interior": 6,
+      "missing_interior_or_observed_ground": 29,
+      "rough_roof": 7,
+      "sparse_horizontal_bins": 6,
+      "station_and_frozen_edge_disagree": 15,
+      "supported": 43,
+      "unsupported_outer_line": 6
+    },
+    "frozen_prediction_sha256": "198dda4c272596c716173db51afc3ce5f0606f7fc827c0d393d66d6d799a76d1",
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+      "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+    },
+    "outputs": {
+      "apron_045m": {
+        "both_stubs_emitted": 0,
+        "corner_distance_xy_m_min_median_max": [],
+        "corner_stub_height_delta_median_m": null,
+        "corners_synthesized": 0,
+        "discontinuities_separated": 0,
+        "min_deliberate_gap_m": null,
+        "roof_edges": 10,
+        "same_parent_different_edge_overlap_m2": 0.0,
+        "selected_adjacent_corner_pairs": 1,
+        "sha256": "dada522962716f4250593f7de44974eb132460647c225ee9d128627c09dc295c",
+        "shared_3d_seams": 29,
+        "triangles": 86
+      },
+      "source_with_zero_fallback": {
+        "both_stubs_emitted": 0,
+        "corner_distance_xy_m_min_median_max": [],
+        "corner_stub_height_delta_median_m": null,
+        "corners_synthesized": 0,
+        "discontinuities_separated": 0,
+        "min_deliberate_gap_m": null,
+        "roof_edges": 10,
+        "same_parent_different_edge_overlap_m2": 0.0,
+        "selected_adjacent_corner_pairs": 1,
+        "sha256": "c818eeb21945ab49d0530e9cdf7d20dbe8e464a6d0ba62dea79cf26365e975d4",
+        "shared_3d_seams": 29,
+        "triangles": 86
+      },
+      "zero": {
+        "both_stubs_emitted": 0,
+        "corner_distance_xy_m_min_median_max": [],
+        "corner_stub_height_delta_median_m": null,
+        "corners_synthesized": 0,
+        "discontinuities_separated": 0,
+        "min_deliberate_gap_m": null,
+        "roof_edges": 10,
+        "same_parent_different_edge_overlap_m2": 0.0,
+        "selected_adjacent_corner_pairs": 1,
+        "sha256": "e10b0d990c68799b4285b7773d0e8b059322b919cd006a88408bf10fb026cf8b",
+        "shared_3d_seams": 29,
+        "triangles": 86
+      }
+    },
+    "protocol_sha256": "d33b82c0abbfb920d2da2dc68dbfaf10e220bf93abe9213c695d937c9dd86df3",
+    "region": "oakland"
+  },
+  "edges": [
+    {
+      "counts": {
+        "independent_contour_supported": 2,
+        "independent_stations": 11,
+        "missing_common_projected_outline": 2,
+        "missing_interior_or_observed_ground": 8,
+        "sparse_horizontal_bins": 1,
+        "stable_local_ground_unavailable": 2
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w315842367-0",
+      "observed_exterior_ground_cells": 0,
+      "outline_sites": [],
+      "parent": "w315842367",
+      "registered_height": {},
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 9,
+        "independent_stations": 11,
+        "missing_common_projected_outline": 1,
+        "missing_interior_or_observed_ground": 2
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 4,
+        "source_with_zero_fallback": 4,
+        "zero": 0
+      },
+      "id": "w315842367-2",
+      "observed_exterior_ground_cells": 57,
+      "outline_sites": [
+        [
+          14.0,
+          0.0,
+          4.813409864269143e-06,
+          0.44999704699435,
+          0.49999923527044804
+        ],
+        [
+          17.0,
+          0.25,
+          -2.593232096358795e-06,
+          0.4500024589491282,
+          0.4999988934337468
+        ],
+        [
+          20.0,
+          0.0,
+          2.8180704685035596e-06,
+          0.44999505230747416,
+          0.5000043053903324
+        ],
+        [
+          23.0,
+          0.0,
+          -4.588569425538057e-06,
+          0.45000046360973245,
+          0.49999689875111697
+        ],
+        [
+          26.0,
+          0.0,
+          8.227310595775325e-07,
+          0.45000012007805656,
+          0.5000023100509233
+        ],
+        [
+          29.0,
+          0.0,
+          4.791994863945865e-07,
+          0.4499984688232603,
+          0.5000019665193772
+        ],
+        [
+          32.0,
+          -0.25,
+          -1.1720550169245234e-06,
+          0.44999812643608894,
+          0.5000003152649899
+        ],
+        [
+          35.0,
+          2.0,
+          -1.5161398324666409e-06,
+          0.4500035383902078,
+          0.4999999711800715
+        ]
+      ],
+      "parent": "w315842367",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 70,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.04481593733564629,
+              "common_p90_m": 0.07584648583544791,
+              "gained_vs_zero": 0,
+              "intersections": 70,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.04481778472815989,
+              "common_p90_m": 0.07584850785404243,
+              "gained_vs_zero": 0,
+              "intersections": 70,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.04479838499489404,
+              "common_p90_m": 0.0758488130250278,
+              "gained_vs_zero": 0,
+              "intersections": 70,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 94
+        },
+        "near_outline": {
+          "common_intersections": 19,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.0610268928593254,
+              "common_p90_m": 0.10924372613050223,
+              "gained_vs_zero": 1,
+              "intersections": 20,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.4657666892214323
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.061009736470248,
+              "common_p90_m": 0.10922286453269833,
+              "gained_vs_zero": 1,
+              "intersections": 20,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.4657024768466158
+            },
+            "zero": {
+              "common_mae_m": 0.061213737041904595,
+              "common_p90_m": 0.1094520687561271,
+              "gained_vs_zero": 0,
+              "intersections": 19,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 24
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 7,
+        "independent_stations": 7
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 24,
+        "source_with_zero_fallback": 4,
+        "zero": 13
+      },
+      "id": "w336955020-3",
+      "observed_exterior_ground_cells": 76,
+      "outline_sites": [
+        [
+          5.0,
+          -1.0,
+          1.8256808145350684e-07,
+          0.45000229195961233,
+          -0.5000033895628857
+        ],
+        [
+          8.0,
+          -1.0,
+          6.64608491070728e-07,
+          0.4500027740000378,
+          -0.5000029075224602
+        ],
+        [
+          11.0,
+          -1.0,
+          1.146648919327282e-06,
+          0.4500032560404633,
+          -0.500002425482032
+        ],
+        [
+          14.0,
+          -1.0,
+          1.6286893448027489e-06,
+          0.45000373792016746,
+          -0.5000019434416223
+        ],
+        [
+          17.0,
+          -0.5,
+          2.1107297572011113e-06,
+          0.44999720143137123,
+          -0.5000014614011968
+        ],
+        [
+          20.0,
+          -0.75,
+          2.592609604462719e-06,
+          0.44999618853737766,
+          -0.5000009795211023
+        ],
+        [
+          23.0,
+          -1.0,
+          1.581901175513943e-06,
+          0.44999667024085144,
+          -0.5000019902290023
+        ]
+      ],
+      "parent": "w336955020",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 38,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.06449743542229118,
+              "common_p90_m": 0.12981062927252635,
+              "gained_vs_zero": 0,
+              "intersections": 38,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.06453772211013224,
+              "common_p90_m": 0.12981069996089759,
+              "gained_vs_zero": 0,
+              "intersections": 38,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.06451321425057649,
+              "common_p90_m": 0.1298106167959686,
+              "gained_vs_zero": 0,
+              "intersections": 38,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 40
+        },
+        "near_outline": {
+          "common_intersections": 17,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.052476326069562665,
+              "common_p90_m": 0.13947878957089124,
+              "gained_vs_zero": 0,
+              "intersections": 17,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.052359532871652785,
+              "common_p90_m": 0.1395718875249571,
+              "gained_vs_zero": 0,
+              "intersections": 17,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.052436121596319565,
+              "common_p90_m": 0.13952302290347376,
+              "gained_vs_zero": 0,
+              "intersections": 17,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 17
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "ambiguous_end_bands": 1,
+        "independent_stations": 6,
+        "missing_interior_or_observed_ground": 5
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w336955022-0",
+      "observed_exterior_ground_cells": 0,
+      "outline_sites": [],
+      "parent": "w336955022",
+      "registered_height": {},
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "ambiguous_end_bands": 2,
+        "independent_contour_supported": 5,
+        "independent_stations": 9,
+        "missing_common_projected_outline": 2,
+        "missing_interior_or_observed_ground": 2
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 1,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587487-6",
+      "observed_exterior_ground_cells": 42,
+      "outline_sites": [
+        [
+          5.0,
+          0.25,
+          1.3102985711298688e-07,
+          0.4500027828407036,
+          1.3102985711298688e-07
+        ],
+        [
+          20.0,
+          0.0,
+          -9.054473015310893e-08,
+          0.4500025612687659,
+          -9.054473015310893e-08
+        ],
+        [
+          23.0,
+          -0.25,
+          -2.4637596941623615e-06,
+          0.4500001880556387,
+          -2.4637596941623615e-06
+        ]
+      ],
+      "parent": "w431587487",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 18,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.21366532631694687,
+              "common_p90_m": 0.3470091908175814,
+              "gained_vs_zero": 0,
+              "intersections": 18,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.21366530893492136,
+              "common_p90_m": 0.34700915764316775,
+              "gained_vs_zero": 0,
+              "intersections": 18,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.21366530893492136,
+              "common_p90_m": 0.34700915764316775,
+              "gained_vs_zero": 0,
+              "intersections": 18,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 34
+        },
+        "near_outline": {
+          "common_intersections": 4,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.4421394362465305,
+              "common_p90_m": 1.0860722809868184,
+              "gained_vs_zero": 0,
+              "intersections": 4,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.4421395175967442,
+              "common_p90_m": 1.086072469365905,
+              "gained_vs_zero": 0,
+              "intersections": 4,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.4421395175967442,
+              "common_p90_m": 1.086072469365905,
+              "gained_vs_zero": 0,
+              "intersections": 4,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 13
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 1,
+        "independent_stations": 3,
+        "missing_common_projected_outline": 1,
+        "missing_interior_or_observed_ground": 2
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587487-7",
+      "observed_exterior_ground_cells": 4,
+      "outline_sites": [],
+      "parent": "w431587487",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 13
+        },
+        "near_outline": {
+          "observed": 0
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "ambiguous_end_bands": 2,
+        "independent_contour_supported": 4,
+        "independent_stations": 7,
+        "missing_interior_or_observed_ground": 1
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587490-1",
+      "observed_exterior_ground_cells": 38,
+      "outline_sites": [
+        [
+          14.0,
+          1.0,
+          1.6939145277541777e-06,
+          0.45000318188097643,
+          0.25000252056255484
+        ],
+        [
+          17.0,
+          0.75,
+          -1.5560227285788897e-06,
+          0.44999993193824417,
+          0.2499992706222586
+        ],
+        [
+          20.0,
+          0.5,
+          -4.804529207108165e-06,
+          0.4499996241515668,
+          0.249996019600385
+        ],
+        [
+          23.0,
+          0.5,
+          6.0176749990970145e-06,
+          0.4499963741150541,
+          0.24999276857853214
+        ]
+      ],
+      "parent": "w431587490",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 39,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.02702466802810295,
+              "common_p90_m": 0.058993061041050524,
+              "gained_vs_zero": 1,
+              "intersections": 40,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.04786741288066665
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.0270330890099767,
+              "common_p90_m": 0.05899281394388895,
+              "gained_vs_zero": 1,
+              "intersections": 40,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.0480107672146417
+            },
+            "zero": {
+              "common_mae_m": 0.027058177764395088,
+              "common_p90_m": 0.05899314140215923,
+              "gained_vs_zero": 0,
+              "intersections": 39,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 57
+        },
+        "near_outline": {
+          "common_intersections": 1,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.012327322991961154,
+              "common_p90_m": 0.012327322991961154,
+              "gained_vs_zero": 5,
+              "intersections": 6,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.04774558636777329
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.012090979019070858,
+              "common_p90_m": 0.012090979019070858,
+              "gained_vs_zero": 3,
+              "intersections": 4,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.05768075390823029
+            },
+            "zero": {
+              "common_mae_m": 0.01179596869127053,
+              "common_p90_m": 0.01179596869127053,
+              "gained_vs_zero": 0,
+              "intersections": 1,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 11
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "ambiguous_end_bands": 1,
+        "independent_stations": 9,
+        "missing_interior_or_observed_ground": 7,
+        "sparse_horizontal_bins": 1
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587509-1",
+      "observed_exterior_ground_cells": 0,
+      "outline_sites": [],
+      "parent": "w431587509",
+      "registered_height": {},
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 2,
+        "independent_stations": 9,
+        "missing_common_projected_outline": 2,
+        "missing_interior_or_observed_ground": 7
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587517-3",
+      "observed_exterior_ground_cells": 7,
+      "outline_sites": [],
+      "parent": "w431587517",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 32
+        },
+        "near_outline": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 1
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 4,
+        "independent_stations": 6,
+        "missing_common_projected_outline": 4,
+        "missing_interior_or_observed_ground": 1,
+        "sparse_horizontal_bins": 1
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587519-13",
+      "observed_exterior_ground_cells": 22,
+      "outline_sites": [],
+      "parent": "w431587519",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 20
+        },
+        "near_outline": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 7
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 3,
+        "independent_stations": 7,
+        "missing_common_projected_outline": 1,
+        "missing_interior_or_observed_ground": 4
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 3,
+        "source_with_zero_fallback": 1,
+        "zero": 1
+      },
+      "id": "w431587522-11",
+      "observed_exterior_ground_cells": 29,
+      "outline_sites": [
+        [
+          11.0,
+          -0.5,
+          -1.799141702226966e-06,
+          0.45000593627520086,
+          -1.799141702226966e-06
+        ],
+        [
+          14.0,
+          -0.5,
+          -6.331027463401417e-07,
+          0.4500056653915355,
+          -6.331027463401417e-07
+        ]
+      ],
+      "parent": "w431587522",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 10,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.10936537422272004,
+              "common_p90_m": 0.27444112261086817,
+              "gained_vs_zero": 0,
+              "intersections": 10,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.1094017333250484,
+              "common_p90_m": 0.2744412772640352,
+              "gained_vs_zero": 0,
+              "intersections": 10,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.1094017333250484,
+              "common_p90_m": 0.2744412772640352,
+              "gained_vs_zero": 0,
+              "intersections": 10,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 24
+        },
+        "near_outline": {
+          "common_intersections": 5,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.08784943524408959,
+              "common_p90_m": 0.2022005463721172,
+              "gained_vs_zero": 0,
+              "intersections": 5,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.08779303021555193,
+              "common_p90_m": 0.20220057393585622,
+              "gained_vs_zero": 0,
+              "intersections": 5,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.08779303021555193,
+              "common_p90_m": 0.20220057393585622,
+              "gained_vs_zero": 0,
+              "intersections": 5,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 9
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 5,
+        "independent_stations": 7,
+        "low_or_ambiguous_interior": 1,
+        "missing_interior_or_observed_ground": 1
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587522-5",
+      "observed_exterior_ground_cells": 19,
+      "outline_sites": [
+        [
+          5.0,
+          1.75,
+          3.5239281184014284e-07,
+          0.4500049741776697,
+          1.4999973982415515
+        ],
+        [
+          8.0,
+          1.5,
+          6.599817840083737e-06,
+          0.44999709166856416,
+          1.5000036456641512
+        ],
+        [
+          11.0,
+          1.5,
+          1.538523420029905e-07,
+          0.45000477563981073,
+          1.4999971997010846
+        ],
+        [
+          20.0,
+          2.0,
+          -7.929409736884719e-06,
+          0.4499966945339169,
+          1.5000046856096623
+        ],
+        [
+          23.0,
+          1.5,
+          -2.453736029778812e-07,
+          0.45000437856411885,
+          1.499998239648963
+        ]
+      ],
+      "parent": "w431587522",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 61,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.03681719747259638,
+              "common_p90_m": 0.07572661838637629,
+              "gained_vs_zero": 13,
+              "intersections": 74,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.08363604064589511
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.03685772894950412,
+              "common_p90_m": 0.07588980174482884,
+              "gained_vs_zero": 22,
+              "intersections": 83,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.08884423915570068
+            },
+            "zero": {
+              "common_mae_m": 0.03679000232881709,
+              "common_p90_m": 0.075657865918906,
+              "gained_vs_zero": 0,
+              "intersections": 61,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 105
+        },
+        "near_outline": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 11,
+              "intersections": 11,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.09501661949226303
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 14
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 1,
+        "independent_stations": 3,
+        "missing_interior_or_observed_ground": 2
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587530-1",
+      "observed_exterior_ground_cells": 5,
+      "outline_sites": [
+        [
+          11.0,
+          1.0,
+          -4.02393285635957e-07,
+          0.4499971764213383,
+          0.7499979031016851
+        ]
+      ],
+      "parent": "w431587530",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 8,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.14441290983008992,
+              "common_p90_m": 0.1847134008461932,
+              "gained_vs_zero": 1,
+              "intersections": 9,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.16582165082514777
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.14441276498302758,
+              "common_p90_m": 0.18471315304752095,
+              "gained_vs_zero": 1,
+              "intersections": 9,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.165821346788384
+            },
+            "zero": {
+              "common_mae_m": 0.14441272827569573,
+              "common_p90_m": 0.18471302809947296,
+              "gained_vs_zero": 0,
+              "intersections": 8,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 18
+        },
+        "near_outline": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 2,
+              "intersections": 2,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.1649407617644684
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 3
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 3,
+        "independent_stations": 3
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 9,
+        "source_with_zero_fallback": 6,
+        "zero": 2
+      },
+      "id": "w431587530-3",
+      "observed_exterior_ground_cells": 42,
+      "outline_sites": [
+        [
+          5.0,
+          -0.5,
+          -8.487086032768205e-07,
+          0.44999673088964337,
+          0.25000092917634015
+        ],
+        [
+          8.0,
+          -0.5,
+          -1.4584346848585546e-06,
+          0.45000314624590865,
+          0.2500003185097351
+        ],
+        [
+          11.0,
+          -0.25,
+          1.9893082896168916e-06,
+          0.4499995681631135,
+          0.2499967411741299
+        ]
+      ],
+      "parent": "w431587530",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 28,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.03721295798004861,
+              "common_p90_m": 0.05234396949627893,
+              "gained_vs_zero": 0,
+              "intersections": 28,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.03720218599008174,
+              "common_p90_m": 0.052344067105303795,
+              "gained_vs_zero": 0,
+              "intersections": 28,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.03718604849898626,
+              "common_p90_m": 0.052344204976676245,
+              "gained_vs_zero": 0,
+              "intersections": 28,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 28
+        },
+        "near_outline": {
+          "common_intersections": 8,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.01846171491191617,
+              "common_p90_m": 0.03201129585675115,
+              "gained_vs_zero": 0,
+              "intersections": 8,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.01841797759668462,
+              "common_p90_m": 0.03200990801501717,
+              "gained_vs_zero": 0,
+              "intersections": 8,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.01835908319127255,
+              "common_p90_m": 0.03198433160348948,
+              "gained_vs_zero": 0,
+              "intersections": 8,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 8
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 1,
+        "independent_stations": 6,
+        "missing_common_projected_outline": 1,
+        "missing_interior_or_observed_ground": 5
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w431587553-2",
+      "observed_exterior_ground_cells": 2,
+      "outline_sites": [],
+      "parent": "w431587553",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 15
+        },
+        "near_outline": {
+          "common_intersections": 0,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": null,
+              "common_p90_m": null,
+              "gained_vs_zero": 0,
+              "intersections": 0,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 2
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_stations": 6,
+        "low_or_ambiguous_interior": 6
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w454050500-11",
+      "observed_exterior_ground_cells": 0,
+      "outline_sites": [],
+      "parent": "w454050500",
+      "registered_height": {},
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_contour_supported": 6,
+        "independent_stations": 6
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 1,
+        "zero": 0
+      },
+      "id": "w454050500-5",
+      "observed_exterior_ground_cells": 24,
+      "outline_sites": [
+        [
+          5.0,
+          1.25,
+          5.146741291315422e-06,
+          0.45000355846022283,
+          0.8750044257973149
+        ],
+        [
+          8.0,
+          1.5,
+          6.282262667243941e-06,
+          0.45000469398185317,
+          0.8750055613188368
+        ],
+        [
+          11.0,
+          1.0,
+          4.6317300685066835e-06,
+          0.45000304344961223,
+          0.8750039107864299
+        ],
+        [
+          14.0,
+          1.0,
+          5.767084594677144e-06,
+          0.45000417880378063,
+          0.8750050461407641
+        ],
+        [
+          17.0,
+          0.5,
+          4.116385034222522e-06,
+          0.45000252810396574,
+          0.875003395441063
+        ],
+        [
+          20.0,
+          1.0,
+          5.2519065221103474e-06,
+          0.45000366362570804,
+          0.8750045309626916
+        ]
+      ],
+      "parent": "w454050500",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 51,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.09538319310631856,
+              "common_p90_m": 0.19750187036976286,
+              "gained_vs_zero": 7,
+              "intersections": 58,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.5163711449879459
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.09539418596400506,
+              "common_p90_m": 0.19750188091796161,
+              "gained_vs_zero": 10,
+              "intersections": 61,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.7545351872580447
+            },
+            "zero": {
+              "common_mae_m": 0.09536744006926252,
+              "common_p90_m": 0.19750188705508265,
+              "gained_vs_zero": 0,
+              "intersections": 51,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 87
+        },
+        "near_outline": {
+          "common_intersections": 1,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.09708978506102994,
+              "common_p90_m": 0.09708978506102994,
+              "gained_vs_zero": 2,
+              "intersections": 3,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.06768590628187354
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.09709063466847567,
+              "common_p90_m": 0.09709063466847567,
+              "gained_vs_zero": 8,
+              "intersections": 9,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.9848244732621516
+            },
+            "zero": {
+              "common_mae_m": 0.09709112898529781,
+              "common_p90_m": 0.09709112898529781,
+              "gained_vs_zero": 0,
+              "intersections": 1,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 15
+        }
+      },
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "independent_stations": 3,
+        "missing_interior_or_observed_ground": 3
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w454050502-10",
+      "observed_exterior_ground_cells": 0,
+      "outline_sites": [],
+      "parent": "w454050502",
+      "registered_height": {},
+      "zone": "transfer"
+    },
+    {
+      "counts": {
+        "ambiguous_end_bands": 1,
+        "independent_contour_supported": 3,
+        "independent_stations": 4
+      },
+      "geometry_over_ground_cells": {
+        "apron_045m": 0,
+        "source_with_zero_fallback": 0,
+        "zero": 0
+      },
+      "id": "w475509346-20",
+      "observed_exterior_ground_cells": 26,
+      "outline_sites": [
+        [
+          5.0,
+          0.5,
+          -6.695946269204788e-06,
+          0.44999912647856827,
+          -0.2499991468704814
+        ],
+        [
+          8.0,
+          0.0,
+          -5.549422749604783e-06,
+          0.4500002730020616,
+          -0.24999800034698805
+        ],
+        [
+          11.0,
+          0.25,
+          -4.400955675759122e-06,
+          0.45000141952560746,
+          -0.24999685382344217
+        ]
+      ],
+      "parent": "w475509346",
+      "registered_height": {
+        "interior": {
+          "common_intersections": 29,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.05425314830014214,
+              "common_p90_m": 0.11170647083173149,
+              "gained_vs_zero": 0,
+              "intersections": 29,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.054266488440493164,
+              "common_p90_m": 0.11213121465574573,
+              "gained_vs_zero": 0,
+              "intersections": 29,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.05425587767520508,
+              "common_p90_m": 0.1119803744118826,
+              "gained_vs_zero": 0,
+              "intersections": 29,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 29
+        },
+        "near_outline": {
+          "common_intersections": 3,
+          "methods": {
+            "apron_045m": {
+              "common_mae_m": 0.02839259958376772,
+              "common_p90_m": 0.04733881503743902,
+              "gained_vs_zero": 1,
+              "intersections": 8,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": 0.0040518157322324555
+            },
+            "source_with_zero_fallback": {
+              "common_mae_m": 0.02906869715352182,
+              "common_p90_m": 0.04819238483523804,
+              "gained_vs_zero": 0,
+              "intersections": 3,
+              "lost_vs_zero": 4,
+              "newly_covered_p90_m": null
+            },
+            "zero": {
+              "common_mae_m": 0.02882702750263159,
+              "common_p90_m": 0.0478875601565548,
+              "gained_vs_zero": 0,
+              "intersections": 7,
+              "lost_vs_zero": 0,
+              "newly_covered_p90_m": null
+            }
+          },
+          "observed": 8
+        }
+      },
+      "zone": "transfer"
+    }
+  ],
+  "independent_flight": {
+    "cropped_sha256": "501473aec6bfa67b78848f5ab920cf099f554a3fad9462ee6ea655d8443c6e7d",
+    "dataset": "ARRA-CA_SanFranCoast_2010",
+    "edge_point_assignments": 5504,
+    "raw_nodes_read": 15,
+    "seconds": 0.30268079199595377,
+    "snapshot_manifest_sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5"
+  },
+  "outline_cross_section_halfwidth_m": 0.001,
+  "outline_site_column_order": [
+    "along_m",
+    "reference_offset_m",
+    "zero",
+    "apron_045m",
+    "source_with_zero_fallback"
+  ]
+}

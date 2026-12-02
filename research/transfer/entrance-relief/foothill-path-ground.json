@@ -1,0 +1,2287 @@
+[
+  {
+    "tags": {
+      "highway": "footway"
+    },
+    "sites": [
+      {
+        "distance_m": 0.0,
+        "xy": [
+          998.278988960033,
+          3.7610645900525
+        ],
+        "in_patch": false,
+        "terrain_m": 136.03548715894934,
+        "primary": {
+          "n": 1,
+          "median_ground_m": 136.05999999999995
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.07499999999982
+        }
+      },
+      {
+        "distance_m": 0.5,
+        "xy": [
+          997.7857368287737,
+          3.8429323798614323
+        ],
+        "in_patch": false,
+        "terrain_m": 136.04302827074363,
+        "primary": {
+          "n": 2,
+          "median_ground_m": 136.07999999999998
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.0699999999997
+        }
+      },
+      {
+        "distance_m": 1.0,
+        "xy": [
+          997.2924846975144,
+          3.9248001696703647
+        ],
+        "in_patch": false,
+        "terrain_m": 136.05056938253793,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 136.10000000000002
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 136.0699999999997
+        }
+      },
+      {
+        "distance_m": 1.5,
+        "xy": [
+          996.7992325662552,
+          4.006667959479297
+        ],
+        "in_patch": false,
+        "terrain_m": 136.05811049433225,
+        "primary": {
+          "n": 12,
+          "median_ground_m": 136.10500000000002
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 136.08499999999958
+        }
+      },
+      {
+        "distance_m": 2.0,
+        "xy": [
+          996.305980434996,
+          4.088535749288229
+        ],
+        "in_patch": false,
+        "terrain_m": 136.06565160612655,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 136.11
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 136.09999999999945
+        }
+      },
+      {
+        "distance_m": 2.5,
+        "xy": [
+          995.8127283037367,
+          4.170403539097162
+        ],
+        "in_patch": false,
+        "terrain_m": 136.07319271792085,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 136.11
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 3.0,
+        "xy": [
+          995.3194761724774,
+          4.252271328906094
+        ],
+        "in_patch": false,
+        "terrain_m": 136.08073382971517,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 136.11
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.0599999999995
+        }
+      },
+      {
+        "distance_m": 3.5,
+        "xy": [
+          994.8262240412182,
+          4.334139118715027
+        ],
+        "in_patch": false,
+        "terrain_m": 136.08827494150947,
+        "primary": {
+          "n": 10,
+          "median_ground_m": 136.10000000000002
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 136.0599999999995
+        }
+      },
+      {
+        "distance_m": 4.0,
+        "xy": [
+          994.3329719099589,
+          4.416006908523959
+        ],
+        "in_patch": false,
+        "terrain_m": 136.0927311963982,
+        "primary": {
+          "n": 6,
+          "median_ground_m": 136.10000000000002
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 136.07499999999982
+        }
+      },
+      {
+        "distance_m": 4.5,
+        "xy": [
+          993.8397197786996,
+          4.497874698332891
+        ],
+        "in_patch": false,
+        "terrain_m": 136.098032882949,
+        "primary": {
+          "n": 7,
+          "median_ground_m": 136.10000000000002
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 136.08500000000004
+        }
+      },
+      {
+        "distance_m": 5.0,
+        "xy": [
+          993.3464676474404,
+          4.579742488141823
+        ],
+        "in_patch": false,
+        "terrain_m": 136.10330122174673,
+        "primary": {
+          "n": 10,
+          "median_ground_m": 136.08499999999998
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 5.5,
+        "xy": [
+          992.8532155161811,
+          4.661610277950756
+        ],
+        "in_patch": false,
+        "terrain_m": 136.10856956054445,
+        "primary": {
+          "n": 13,
+          "median_ground_m": 136.09000000000003
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.09000000000015
+        }
+      },
+      {
+        "distance_m": 6.0,
+        "xy": [
+          992.3599633849219,
+          4.743478067759688
+        ],
+        "in_patch": false,
+        "terrain_m": 136.11383789934214,
+        "primary": {
+          "n": 13,
+          "median_ground_m": 136.10000000000002
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 6.5,
+        "xy": [
+          991.8667112536626,
+          4.825345857568621
+        ],
+        "in_patch": false,
+        "terrain_m": 136.11910623813986,
+        "primary": {
+          "n": 14,
+          "median_ground_m": 136.12
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.08500000000004
+        }
+      },
+      {
+        "distance_m": 7.0,
+        "xy": [
+          991.3734591224033,
+          4.907213647377553
+        ],
+        "in_patch": false,
+        "terrain_m": 136.12437457693756,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 136.12
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 7.5,
+        "xy": [
+          990.8802069911441,
+          4.989081437186486
+        ],
+        "in_patch": false,
+        "terrain_m": 136.12964291573527,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 136.13
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 8.0,
+        "xy": [
+          990.3869548598848,
+          5.070949226995418
+        ],
+        "in_patch": false,
+        "terrain_m": 136.13491125453297,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 136.14
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 8.5,
+        "xy": [
+          989.8937027286256,
+          5.152817016804351
+        ],
+        "in_patch": false,
+        "terrain_m": 136.14033568641295,
+        "primary": {
+          "n": 20,
+          "median_ground_m": 136.14
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.07999999999993
+        }
+      },
+      {
+        "distance_m": 9.0,
+        "xy": [
+          989.4004505973663,
+          5.2346848066132825
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1460173068704,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 136.14
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 136.09000000000015
+        }
+      },
+      {
+        "distance_m": 9.5,
+        "xy": [
+          988.907198466107,
+          5.316552596422215
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1491885238618,
+        "primary": {
+          "n": 20,
+          "median_ground_m": 136.14999999999998
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.0949999999998
+        }
+      },
+      {
+        "distance_m": 10.0,
+        "xy": [
+          988.4139463348478,
+          5.398420386231147
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1517987868767,
+        "primary": {
+          "n": 23,
+          "median_ground_m": 136.14999999999998
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.09999999999945
+        }
+      },
+      {
+        "distance_m": 10.5,
+        "xy": [
+          987.9206942035885,
+          5.48028817604008
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1544090498916,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 136.14999999999998
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.1300000000001
+        }
+      },
+      {
+        "distance_m": 11.0,
+        "xy": [
+          987.4274420723293,
+          5.562155965849012
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1570193129065,
+        "primary": {
+          "n": 17,
+          "median_ground_m": 136.16999999999996
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.13500000000022
+        }
+      },
+      {
+        "distance_m": 11.5,
+        "xy": [
+          986.93418994107,
+          5.644023755657945
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1596295759214,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 136.17999999999995
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 136.17000000000007
+        }
+      },
+      {
+        "distance_m": 12.0,
+        "xy": [
+          986.4409378098107,
+          5.725891545466877
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1622398389363,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 136.18999999999994
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 136.17000000000007
+        }
+      },
+      {
+        "distance_m": 12.5,
+        "xy": [
+          985.9476856785515,
+          5.80775933527581
+        ],
+        "in_patch": false,
+        "terrain_m": 136.16485010195117,
+        "primary": {
+          "n": 2,
+          "median_ground_m": 136.19499999999994
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.17000000000007
+        }
+      },
+      {
+        "distance_m": 13.0,
+        "xy": [
+          985.4544335472923,
+          5.889627125084742
+        ],
+        "in_patch": false,
+        "terrain_m": 136.16802656443562,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 136.16499999999996
+        }
+      },
+      {
+        "distance_m": 13.5,
+        "xy": [
+          984.961181416033,
+          5.9714949148936745
+        ],
+        "in_patch": false,
+        "terrain_m": 136.17255539515534,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 136.15999999999985
+        }
+      },
+      {
+        "distance_m": 14.0,
+        "xy": [
+          984.4679292847737,
+          6.053362704702606
+        ],
+        "in_patch": false,
+        "terrain_m": 136.17708422587503,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 14.5,
+        "xy": [
+          983.9746771535144,
+          6.135230494511539
+        ],
+        "in_patch": false,
+        "terrain_m": 136.18161305659476,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 1,
+          "median_ground_m": 136.14000000000033
+        }
+      },
+      {
+        "distance_m": 15.0,
+        "xy": [
+          983.4814250222552,
+          6.217098284320471
+        ],
+        "in_patch": false,
+        "terrain_m": 136.15346054726817,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.14000000000033
+        }
+      },
+      {
+        "distance_m": 15.5,
+        "xy": [
+          982.988172890996,
+          6.298966074129404
+        ],
+        "in_patch": false,
+        "terrain_m": 136.1227458315684,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.19500000000016
+        }
+      },
+      {
+        "distance_m": 16.0,
+        "xy": [
+          982.4949207597367,
+          6.380833863938336
+        ],
+        "in_patch": false,
+        "terrain_m": 136.09203111586862,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.21500000000015
+        }
+      },
+      {
+        "distance_m": 16.5,
+        "xy": [
+          982.0016686284774,
+          6.462701653747269
+        ],
+        "in_patch": false,
+        "terrain_m": 136.06131640016886,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 136.21500000000015
+        }
+      },
+      {
+        "distance_m": 17.0,
+        "xy": [
+          981.5084164972181,
+          6.544569443556201
+        ],
+        "in_patch": false,
+        "terrain_m": 136.03060168446908,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 17.5,
+        "xy": [
+          981.015164365959,
+          6.626437233365133
+        ],
+        "in_patch": false,
+        "terrain_m": 135.95278219566225,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 18.0,
+        "xy": [
+          980.5219122346997,
+          6.7083050231740655
+        ],
+        "in_patch": false,
+        "terrain_m": 135.70043930992227,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 18.5,
+        "xy": [
+          980.0342610322623,
+          6.811487537821744
+        ],
+        "in_patch": true,
+        "terrain_m": 135.45282491072635,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 19.0,
+        "xy": [
+          979.5644805871916,
+          6.982678464652307
+        ],
+        "in_patch": true,
+        "terrain_m": 135.22029758698298,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 19.5,
+        "xy": [
+          979.0947001421208,
+          7.1538693914828695
+        ],
+        "in_patch": true,
+        "terrain_m": 134.9877702632395,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 20.0,
+        "xy": [
+          978.62491969705,
+          7.325060318313431
+        ],
+        "in_patch": true,
+        "terrain_m": 134.75524293949601,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 20.5,
+        "xy": [
+          978.1551392519792,
+          7.496251245143994
+        ],
+        "in_patch": true,
+        "terrain_m": 134.52271561575253,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 21.0,
+        "xy": [
+          977.6853588069084,
+          7.667442171974557
+        ],
+        "in_patch": true,
+        "terrain_m": 134.32322996806963,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 21.5,
+        "xy": [
+          977.2155783618377,
+          7.8386330988051185
+        ],
+        "in_patch": true,
+        "terrain_m": 134.1306133935362,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 22.0,
+        "xy": [
+          976.745797916767,
+          8.009824025635682
+        ],
+        "in_patch": true,
+        "terrain_m": 133.93799681900276,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 22.5,
+        "xy": [
+          976.2760174716962,
+          8.181014952466244
+        ],
+        "in_patch": true,
+        "terrain_m": 133.7055716885721,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 23.0,
+        "xy": [
+          975.8062370266254,
+          8.352205879296806
+        ],
+        "in_patch": true,
+        "terrain_m": 133.4615755019618,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 23.5,
+        "xy": [
+          975.3364565815546,
+          8.52339680612737
+        ],
+        "in_patch": true,
+        "terrain_m": 133.2175793153515,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 24.0,
+        "xy": [
+          974.8666761364839,
+          8.694587732957931
+        ],
+        "in_patch": true,
+        "terrain_m": 132.9735831287412,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 24.5,
+        "xy": [
+          974.3968956914131,
+          8.865778659788493
+        ],
+        "in_patch": true,
+        "terrain_m": 132.72958694213094,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 25.0,
+        "xy": [
+          973.9271152463423,
+          9.036969586619056
+        ],
+        "in_patch": true,
+        "terrain_m": 132.48939832160497,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 25.5,
+        "xy": [
+          973.4573348012715,
+          9.208160513449618
+        ],
+        "in_patch": true,
+        "terrain_m": 132.25387068465932,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 26.0,
+        "xy": [
+          972.9875543562007,
+          9.379351440280182
+        ],
+        "in_patch": true,
+        "terrain_m": 132.01834304771367,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 26.5,
+        "xy": [
+          972.51777391113,
+          9.550542367110744
+        ],
+        "in_patch": true,
+        "terrain_m": 131.78281541076805,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 27.0,
+        "xy": [
+          972.0479934660592,
+          9.721733293941305
+        ],
+        "in_patch": true,
+        "terrain_m": 131.60301154450786,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 27.5,
+        "xy": [
+          971.7895626214171,
+          10.026357255348747
+        ],
+        "in_patch": true,
+        "terrain_m": 131.6019235535883,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 28.0,
+        "xy": [
+          971.8370198356332,
+          10.524099972843281
+        ],
+        "in_patch": true,
+        "terrain_m": 131.6018800756091,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 28.5,
+        "xy": [
+          971.8844770498494,
+          11.021842690337817
+        ],
+        "in_patch": true,
+        "terrain_m": 131.6018365976299,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 1,
+          "median_ground_m": 131.60999999999967
+        }
+      },
+      {
+        "distance_m": 29.0,
+        "xy": [
+          971.9319342640655,
+          11.51958540783235
+        ],
+        "in_patch": true,
+        "terrain_m": 131.6017931196507,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 131.60999999999967
+        }
+      },
+      {
+        "distance_m": 29.5,
+        "xy": [
+          971.9793914782816,
+          12.017328125326884
+        ],
+        "in_patch": true,
+        "terrain_m": 131.60174964167146,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 131.61499999999978
+        }
+      },
+      {
+        "distance_m": 30.0,
+        "xy": [
+          972.0268486924978,
+          12.515070842821418
+        ],
+        "in_patch": true,
+        "terrain_m": 131.60170616369228,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 131.58500000000004
+        }
+      },
+      {
+        "distance_m": 30.5,
+        "xy": [
+          972.0743059067139,
+          13.012813560315951
+        ],
+        "in_patch": true,
+        "terrain_m": 131.60166268571305,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 3,
+          "median_ground_m": 131.57999999999993
+        }
+      },
+      {
+        "distance_m": 31.0,
+        "xy": [
+          972.12176312093,
+          13.510556277810487
+        ],
+        "in_patch": false,
+        "terrain_m": 131.60146882091448,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.57999999999993
+        }
+      },
+      {
+        "distance_m": 31.5,
+        "xy": [
+          972.1692203351462,
+          14.00829899530502
+        ],
+        "in_patch": false,
+        "terrain_m": 131.60241059436865,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 131.57499999999982
+        }
+      },
+      {
+        "distance_m": 32.0,
+        "xy": [
+          972.2166775493623,
+          14.506041712799554
+        ],
+        "in_patch": false,
+        "terrain_m": 131.61805657166104,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 32.5,
+        "xy": [
+          972.2641347635785,
+          15.003784430294088
+        ],
+        "in_patch": false,
+        "terrain_m": 131.63370254895347,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 33.0,
+        "xy": [
+          972.3115919777946,
+          15.501527147788622
+        ],
+        "in_patch": false,
+        "terrain_m": 131.64934852624586,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 33.5,
+        "xy": [
+          972.3590491920107,
+          15.999269865283157
+        ],
+        "in_patch": false,
+        "terrain_m": 131.66499450353828,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 34.0,
+        "xy": [
+          972.4065064062269,
+          16.497012582777693
+        ],
+        "in_patch": false,
+        "terrain_m": 131.68064048083068,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 34.5,
+        "xy": [
+          972.453963620443,
+          16.994755300272224
+        ],
+        "in_patch": false,
+        "terrain_m": 131.69628645812307,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 35.0,
+        "xy": [
+          972.5014208346591,
+          17.492498017766756
+        ],
+        "in_patch": false,
+        "terrain_m": 131.7119324354155,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 35.5,
+        "xy": [
+          972.5488780488753,
+          17.990240735261295
+        ],
+        "in_patch": false,
+        "terrain_m": 131.67702546368932,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 36.0,
+        "xy": [
+          972.5963352630914,
+          18.487983452755827
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6919419847656,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 36.5,
+        "xy": [
+          972.6437924773076,
+          18.98572617025036
+        ],
+        "in_patch": false,
+        "terrain_m": 131.7068585058419,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 37.0,
+        "xy": [
+          972.6912496915237,
+          19.483468887744895
+        ],
+        "in_patch": false,
+        "terrain_m": 131.72177502691818,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 37.5,
+        "xy": [
+          972.7387069057398,
+          19.98121160523943
+        ],
+        "in_patch": false,
+        "terrain_m": 131.73669154799447,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 38.0,
+        "xy": [
+          972.786164119956,
+          20.478954322733962
+        ],
+        "in_patch": false,
+        "terrain_m": 131.75160806907078,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 38.5,
+        "xy": [
+          972.8336213341721,
+          20.976697040228498
+        ],
+        "in_patch": false,
+        "terrain_m": 131.76652459014707,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 39.0,
+        "xy": [
+          972.4177913604193,
+          20.736133437107735
+        ],
+        "in_patch": false,
+        "terrain_m": 131.66049686701842,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 39.5,
+        "xy": [
+          971.9902442544392,
+          20.47689711216857
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59458797883732,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 40.0,
+        "xy": [
+          971.5626971484589,
+          20.217660787229402
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59424877486666,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 0,
+          "median_ground_m": null
+        }
+      },
+      {
+        "distance_m": 40.5,
+        "xy": [
+          971.1351500424788,
+          19.958424462290235
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59390957089602,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 2,
+          "median_ground_m": 131.59000000000015
+        }
+      },
+      {
+        "distance_m": 41.0,
+        "xy": [
+          970.7076029364986,
+          19.699188137351072
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59357036692538,
+        "primary": {
+          "n": 0,
+          "median_ground_m": null
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.59000000000015
+        }
+      },
+      {
+        "distance_m": 41.5,
+        "xy": [
+          970.2800558305184,
+          19.439951812411906
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59258254195115,
+        "primary": {
+          "n": 4,
+          "median_ground_m": 131.61
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.58500000000004
+        }
+      },
+      {
+        "distance_m": 42.0,
+        "xy": [
+          969.8525087245382,
+          19.18071548747274
+        ],
+        "in_patch": false,
+        "terrain_m": 131.59100591682568,
+        "primary": {
+          "n": 9,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.55000000000018
+        }
+      },
+      {
+        "distance_m": 42.5,
+        "xy": [
+          969.424961618558,
+          18.921479162533572
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5894292917002,
+        "primary": {
+          "n": 11,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.54500000000007
+        }
+      },
+      {
+        "distance_m": 43.0,
+        "xy": [
+          968.9974145125778,
+          18.662242837594405
+        ],
+        "in_patch": false,
+        "terrain_m": 131.58785266657475,
+        "primary": {
+          "n": 10,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.55499999999984
+        }
+      },
+      {
+        "distance_m": 43.5,
+        "xy": [
+          968.5698674065976,
+          18.40300651265524
+        ],
+        "in_patch": false,
+        "terrain_m": 131.58627604144928,
+        "primary": {
+          "n": 8,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.55499999999984
+        }
+      },
+      {
+        "distance_m": 44.0,
+        "xy": [
+          968.1423203006175,
+          18.143770187716076
+        ],
+        "in_patch": false,
+        "terrain_m": 131.58469941632382,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 131.57999999999993
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.5699999999997
+        }
+      },
+      {
+        "distance_m": 44.5,
+        "xy": [
+          967.7147731946372,
+          17.88453386277691
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5835778189159,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 131.57999999999993
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.57499999999982
+        }
+      },
+      {
+        "distance_m": 45.0,
+        "xy": [
+          967.2872260886571,
+          17.625297537837742
+        ],
+        "in_patch": false,
+        "terrain_m": 131.57840137647392,
+        "primary": {
+          "n": 7,
+          "median_ground_m": 131.59000000000003
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.57999999999993
+        }
+      },
+      {
+        "distance_m": 45.5,
+        "xy": [
+          966.8596789826769,
+          17.366061212898575
+        ],
+        "in_patch": false,
+        "terrain_m": 131.57289710098314,
+        "primary": {
+          "n": 9,
+          "median_ground_m": 131.59000000000003
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.57999999999993
+        }
+      },
+      {
+        "distance_m": 46.0,
+        "xy": [
+          966.4321318766968,
+          17.10682488795941
+        ],
+        "in_patch": false,
+        "terrain_m": 131.56739282549233,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 131.57999999999993
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.5699999999997
+        }
+      },
+      {
+        "distance_m": 46.5,
+        "xy": [
+          966.0045847707165,
+          16.847588563020246
+        ],
+        "in_patch": false,
+        "terrain_m": 131.56188855000156,
+        "primary": {
+          "n": 6,
+          "median_ground_m": 131.55499999999995
+        },
+        "held": {
+          "n": 9,
+          "median_ground_m": 131.5599999999995
+        }
+      },
+      {
+        "distance_m": 47.0,
+        "xy": [
+          965.5770376647363,
+          16.58835223808108
+        ],
+        "in_patch": false,
+        "terrain_m": 131.55638427451078,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 131.52999999999997
+        },
+        "held": {
+          "n": 10,
+          "median_ground_m": 131.51999999999953
+        }
+      },
+      {
+        "distance_m": 47.5,
+        "xy": [
+          965.1494905587562,
+          16.329115913141912
+        ],
+        "in_patch": false,
+        "terrain_m": 131.55087999902,
+        "primary": {
+          "n": 8,
+          "median_ground_m": 131.52999999999997
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.51000000000022
+        }
+      },
+      {
+        "distance_m": 48.0,
+        "xy": [
+          964.7219434527759,
+          16.069879588202745
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5490811113911,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 131.54999999999995
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.48999999999978
+        }
+      },
+      {
+        "distance_m": 48.5,
+        "xy": [
+          964.2943963467958,
+          15.81064326326358
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5513311858592,
+        "primary": {
+          "n": 22,
+          "median_ground_m": 131.54999999999995
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.48000000000002
+        }
+      },
+      {
+        "distance_m": 49.0,
+        "xy": [
+          963.8668492408156,
+          15.551406938324414
+        ],
+        "in_patch": false,
+        "terrain_m": 131.55358126032732,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 131.54999999999995
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.47000000000025
+        }
+      },
+      {
+        "distance_m": 49.5,
+        "xy": [
+          963.520994730221,
+          15.430347652147795
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5543646142573,
+        "primary": {
+          "n": 22,
+          "median_ground_m": 131.55999999999995
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.4399999999996
+        }
+      },
+      {
+        "distance_m": 50.0,
+        "xy": [
+          963.5420585131612,
+          15.929903772166604
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5485602646826,
+        "primary": {
+          "n": 24,
+          "median_ground_m": 131.54999999999995
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.44999999999982
+        }
+      },
+      {
+        "distance_m": 50.5,
+        "xy": [
+          963.5631222961015,
+          16.429459892185417
+        ],
+        "in_patch": false,
+        "terrain_m": 131.54275591510788,
+        "primary": {
+          "n": 23,
+          "median_ground_m": 131.54999999999995
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.46000000000004
+        }
+      },
+      {
+        "distance_m": 51.0,
+        "xy": [
+          963.5841860790416,
+          16.929016012204226
+        ],
+        "in_patch": false,
+        "terrain_m": 131.53695156553314,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.53999999999996
+        },
+        "held": {
+          "n": 10,
+          "median_ground_m": 131.46500000000015
+        }
+      },
+      {
+        "distance_m": 51.5,
+        "xy": [
+          963.6052498619819,
+          17.42857213222304
+        ],
+        "in_patch": false,
+        "terrain_m": 131.53114721595844,
+        "primary": {
+          "n": 10,
+          "median_ground_m": 131.52999999999997
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.47000000000025
+        }
+      },
+      {
+        "distance_m": 52.0,
+        "xy": [
+          963.626313644922,
+          17.928128252241848
+        ],
+        "in_patch": false,
+        "terrain_m": 131.53041841654868,
+        "primary": {
+          "n": 4,
+          "median_ground_m": 131.485
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.47000000000025
+        }
+      },
+      {
+        "distance_m": 52.5,
+        "xy": [
+          963.6473774278622,
+          18.42768437226066
+        ],
+        "in_patch": false,
+        "terrain_m": 131.54096148815955,
+        "primary": {
+          "n": 5,
+          "median_ground_m": 131.51999999999998
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.47000000000025
+        }
+      },
+      {
+        "distance_m": 53.0,
+        "xy": [
+          963.6684412108024,
+          18.92724049227947
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5515045597704,
+        "primary": {
+          "n": 3,
+          "median_ground_m": 131.51999999999998
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.48999999999978
+        }
+      },
+      {
+        "distance_m": 53.5,
+        "xy": [
+          963.6895049937426,
+          19.426796612298283
+        ],
+        "in_patch": false,
+        "terrain_m": 131.56204763138126,
+        "primary": {
+          "n": 6,
+          "median_ground_m": 131.52499999999998
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.5
+        }
+      },
+      {
+        "distance_m": 54.0,
+        "xy": [
+          963.7105687766827,
+          19.926352732317092
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5725907029921,
+        "primary": {
+          "n": 13,
+          "median_ground_m": 131.56999999999994
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.5
+        }
+      },
+      {
+        "distance_m": 54.5,
+        "xy": [
+          963.731632559623,
+          20.4259088523359
+        ],
+        "in_patch": false,
+        "terrain_m": 131.58313377460297,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 131.57999999999993
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.51000000000022
+        }
+      },
+      {
+        "distance_m": 55.0,
+        "xy": [
+          963.7526963425631,
+          20.925464972354714
+        ],
+        "in_patch": false,
+        "terrain_m": 131.5936768462138,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 131.59000000000003
+        },
+        "held": {
+          "n": 9,
+          "median_ground_m": 131.51999999999953
+        }
+      },
+      {
+        "distance_m": 55.5,
+        "xy": [
+          963.7737601255034,
+          21.425021092373523
+        ],
+        "in_patch": false,
+        "terrain_m": 131.60421991782468,
+        "primary": {
+          "n": 11,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.54500000000007
+        }
+      },
+      {
+        "distance_m": 56.0,
+        "xy": [
+          963.7948239084435,
+          21.924577212392336
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6132391677418,
+        "primary": {
+          "n": 10,
+          "median_ground_m": 131.61
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.55000000000018
+        }
+      },
+      {
+        "distance_m": 56.5,
+        "xy": [
+          963.8158876913838,
+          22.424133332411145
+        ],
+        "in_patch": false,
+        "terrain_m": 131.61728807382516,
+        "primary": {
+          "n": 15,
+          "median_ground_m": 131.63
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.5599999999995
+        }
+      },
+      {
+        "distance_m": 57.0,
+        "xy": [
+          963.8369514743239,
+          22.923689452429958
+        ],
+        "in_patch": false,
+        "terrain_m": 131.62429378585355,
+        "primary": {
+          "n": 20,
+          "median_ground_m": 131.64999999999998
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.58499999999958
+        }
+      },
+      {
+        "distance_m": 57.5,
+        "xy": [
+          963.8580152572641,
+          23.423245572448767
+        ],
+        "in_patch": false,
+        "terrain_m": 131.63129949788194,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.65999999999997
+        },
+        "held": {
+          "n": 6,
+          "median_ground_m": 131.59999999999945
+        }
+      },
+      {
+        "distance_m": 58.0,
+        "xy": [
+          964.0000969096488,
+          23.88349461760895
+        ],
+        "in_patch": false,
+        "terrain_m": 131.63779784453848,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.67999999999995
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.6300000000001
+        }
+      },
+      {
+        "distance_m": 58.5,
+        "xy": [
+          964.2766004017147,
+          24.300082926224785
+        ],
+        "in_patch": false,
+        "terrain_m": 131.64373262990455,
+        "primary": {
+          "n": 17,
+          "median_ground_m": 131.68999999999994
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.64000000000033
+        }
+      },
+      {
+        "distance_m": 59.0,
+        "xy": [
+          964.5531038937805,
+          24.71667123484062
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6496674152706,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 131.69999999999993
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.64000000000033
+        }
+      },
+      {
+        "distance_m": 59.5,
+        "xy": [
+          964.8296073858463,
+          25.133259543456457
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6556022006367,
+        "primary": {
+          "n": 19,
+          "median_ground_m": 131.68999999999994
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.6300000000001
+        }
+      },
+      {
+        "distance_m": 60.0,
+        "xy": [
+          965.1061108779122,
+          25.549847852072297
+        ],
+        "in_patch": false,
+        "terrain_m": 131.64544709190102,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.67999999999995
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.625
+        }
+      },
+      {
+        "distance_m": 60.5,
+        "xy": [
+          965.382614369978,
+          25.966436160688133
+        ],
+        "in_patch": false,
+        "terrain_m": 131.63201977179813,
+        "primary": {
+          "n": 25,
+          "median_ground_m": 131.64999999999998
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.6199999999999
+        }
+      },
+      {
+        "distance_m": 61.0,
+        "xy": [
+          965.6591178620438,
+          26.38302446930397
+        ],
+        "in_patch": false,
+        "terrain_m": 131.61859245169518,
+        "primary": {
+          "n": 22,
+          "median_ground_m": 131.64
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.59000000000015
+        }
+      },
+      {
+        "distance_m": 61.5,
+        "xy": [
+          965.9356213541097,
+          26.799612777919805
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6051651315923,
+        "primary": {
+          "n": 22,
+          "median_ground_m": 131.62
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.57999999999993
+        }
+      },
+      {
+        "distance_m": 62.0,
+        "xy": [
+          966.2121248461755,
+          27.216201086535644
+        ],
+        "in_patch": false,
+        "terrain_m": 131.6605648360422,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.53999999999996
+        }
+      },
+      {
+        "distance_m": 62.5,
+        "xy": [
+          966.4886283382413,
+          27.63278939515148
+        ],
+        "in_patch": false,
+        "terrain_m": 131.73242139779998,
+        "primary": {
+          "n": 20,
+          "median_ground_m": 131.57999999999993
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.53999999999996
+        }
+      },
+      {
+        "distance_m": 63.0,
+        "xy": [
+          966.7651318303072,
+          28.04937770376732
+        ],
+        "in_patch": false,
+        "terrain_m": 131.7726343099393,
+        "primary": {
+          "n": 25,
+          "median_ground_m": 131.59000000000003
+        },
+        "held": {
+          "n": 9,
+          "median_ground_m": 131.52999999999975
+        }
+      },
+      {
+        "distance_m": 63.5,
+        "xy": [
+          967.0416353223729,
+          28.465966012383156
+        ],
+        "in_patch": false,
+        "terrain_m": 131.75831746301134,
+        "primary": {
+          "n": 25,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 9,
+          "median_ground_m": 131.53999999999996
+        }
+      },
+      {
+        "distance_m": 64.0,
+        "xy": [
+          967.3181388144388,
+          28.88255432099899
+        ],
+        "in_patch": false,
+        "terrain_m": 131.74400061608338,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 131.60000000000002
+        },
+        "held": {
+          "n": 5,
+          "median_ground_m": 131.5599999999995
+        }
+      },
+      {
+        "distance_m": 64.5,
+        "xy": [
+          967.5946423065046,
+          29.299142629614828
+        ],
+        "in_patch": false,
+        "terrain_m": 131.72968376915546,
+        "primary": {
+          "n": 19,
+          "median_ground_m": 131.61
+        },
+        "held": {
+          "n": 9,
+          "median_ground_m": 131.5599999999995
+        }
+      },
+      {
+        "distance_m": 65.0,
+        "xy": [
+          967.8711457985704,
+          29.715730938230664
+        ],
+        "in_patch": false,
+        "terrain_m": 131.74639738025976,
+        "primary": {
+          "n": 21,
+          "median_ground_m": 131.62
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.5899999999997
+        }
+      },
+      {
+        "distance_m": 65.5,
+        "xy": [
+          968.1476492906363,
+          30.132319246846503
+        ],
+        "in_patch": false,
+        "terrain_m": 131.77696789193712,
+        "primary": {
+          "n": 22,
+          "median_ground_m": 131.62
+        },
+        "held": {
+          "n": 7,
+          "median_ground_m": 131.59000000000015
+        }
+      },
+      {
+        "distance_m": 66.0,
+        "xy": [
+          968.4241527827021,
+          30.54890755546234
+        ],
+        "in_patch": false,
+        "terrain_m": 131.8075384036145,
+        "primary": {
+          "n": 18,
+          "median_ground_m": 131.615
+        },
+        "held": {
+          "n": 8,
+          "median_ground_m": 131.57499999999982
+        }
+      },
+      {
+        "distance_m": 66.5,
+        "xy": [
+          968.7006562747679,
+          30.96549586407818
+        ],
+        "in_patch": false,
+        "terrain_m": 131.78197513261023,
+        "primary": {
+          "n": 16,
+          "median_ground_m": 131.61
+        },
+        "held": {
+          "n": 4,
+          "median_ground_m": 131.57999999999993
+        }
+      }
+    ]
+  }
+]

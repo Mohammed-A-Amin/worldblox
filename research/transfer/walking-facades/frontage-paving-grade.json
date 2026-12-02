@@ -1,0 +1,26 @@
+{
+  "affected_depth_range_m": [
+    5.112785800767866,
+    10.84132777348233
+  ],
+  "affected_station_range_m": [
+    2.462633212829386,
+    35.67236037716496
+  ],
+  "construction": {
+    "mae_after_m": 0.08302183038987848,
+    "mae_before_m": 0.22195777997542224,
+    "samples": 560
+  },
+  "extra_grid_changed_samples": 3849,
+  "extra_grid_min_clearance_m": 0.020001446634694275,
+  "fitted_lowering_m": 0.13999714193434046,
+  "min_clearance_m": 0.020001566983168573,
+  "older": {
+    "mae_after_m": 0.14088147319325361,
+    "mae_before_m": 0.27980787660433226,
+    "samples": 555
+  },
+  "samples": 560,
+  "vertices_changed": 80
+}

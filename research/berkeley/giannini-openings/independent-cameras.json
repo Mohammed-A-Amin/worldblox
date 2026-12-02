@@ -1,0 +1,32 @@
+{
+ "31": {
+  "angular_difference_at_opening_deg": 2.649648398490547,
+  "baseline_over_test_range": 0.4719107074971656,
+  "nearest_source_camera_center": 223,
+  "separation_source_units": 2.7908513666521104
+ },
+ "204": {
+  "angular_difference_at_opening_deg": 8.170153058437828,
+  "baseline_over_test_range": 0.16799191173858513,
+  "nearest_source_camera_center": 223,
+  "separation_source_units": 0.5841001086018407
+ },
+ "240": {
+  "angular_difference_at_opening_deg": 5.3025377826880025,
+  "baseline_over_test_range": 0.1798968176265396,
+  "nearest_source_camera_center": 236,
+  "separation_source_units": 0.3933854863781422
+ },
+ "251": {
+  "angular_difference_at_opening_deg": 6.334636524276878,
+  "baseline_over_test_range": 0.8597087051232031,
+  "nearest_source_camera_center": 236,
+  "separation_source_units": 1.1709032612094388
+ },
+ "458": {
+  "angular_difference_at_opening_deg": 6.485632944493597,
+  "baseline_over_test_range": 0.39125523329250095,
+  "nearest_source_camera_center": 194,
+  "separation_source_units": 1.9007055072278434
+ }
+}

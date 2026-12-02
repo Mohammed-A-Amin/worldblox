@@ -1,0 +1,5 @@
+{
+ "status":"Follow-up after the original core restriction dropped a real arch. DSC_0291/0300 and older outcomes informed this selector. DSC_0293 and DSC_0307 are reserved by file order before their pixels/labels are inspected.",
+ "route":"Apply the grid core only to two previously accepted opening quads when their projected overlap exceeds 5% of the smaller visible aperture in at least two distinct construction cameras, their wall normals agree within 15 degrees, and their centers are on the same facade within 0.75 m normal distance. If core coverage is insufficient, keep the prior validated geometry and flag an unresolved conflict. No edit is made to sole-view or non-conflicting confirmations.",
+ "multi_origin_control":"Separately allow any previously unused detector box in each construction camera to seed a new candidate on the already estimated common upright facade. Use the unaltered frozen F17 41-depth sweep, crop/peer contrast agreement and unique peer reservations. Give previously verified apertures priority. No new forward pass, per-object prompt or clicked point. Compare conflict-only vs multi-origin plus conflict using the same held-out rubric."
+}

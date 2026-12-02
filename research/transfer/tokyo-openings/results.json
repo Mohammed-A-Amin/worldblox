@@ -1,0 +1,753 @@
+{
+  "development": {
+    "duplicate_buildings": [],
+    "file": "53394509.gml",
+    "inventory": {
+      "buildings": 897,
+      "door_instances": 61,
+      "window_instances": 886,
+      "with_lod3": 15
+    },
+    "masks": {
+      "east_strip": {
+        "per_building": [
+          {
+            "building": "bldg_1f070abe-a9aa-4d6f-b6b6-1e7d82e22050",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 12
+          },
+          {
+            "building": "bldg_2389849d-90eb-4633-9585-d497e2e9bf90",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 1,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 0
+          },
+          {
+            "building": "bldg_2d8e3f73-090c-4ac8-9886-cb7d03641f85",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 6,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 10
+          },
+          {
+            "building": "bldg_a87ca39c-c817-4ea5-aa9a-86c4a9a86c5b",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 5,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 6
+          },
+          {
+            "building": "bldg_ae3a0cf9-a70d-4181-9205-15f761ef42ff",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 7,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 34
+          },
+          {
+            "building": "bldg_cc11e633-a77d-486c-b690-42e85c569984",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 4,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 7
+          },
+          {
+            "building": "bldg_d05e33f9-21d5-48ab-b6b9-1949cff6353e",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 6,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 52
+          },
+          {
+            "building": "bldg_d2805332-fe0e-48b6-a544-49f6aa860dc9",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 5
+            },
+            "hidden": 129,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 11
+            },
+            "visible": 237
+          },
+          {
+            "building": "bldg_e11bfca9-1576-40ea-ad2b-67bade10de0f",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 8,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 31
+          },
+          {
+            "building": "bldg_e816b120-bcc4-40b5-aa20-c9a158bb97e2",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 20,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 28
+          },
+          {
+            "building": "bldg_eaba33c4-4ac3-494f-8189-4b5a57342191",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 25
+          },
+          {
+            "building": "bldg_fb6ec863-5418-4302-9f9a-6882e17e5094",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 14
+            },
+            "hidden": 20,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 28
+            },
+            "visible": 238
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_predictions": 2,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": 0.0,
+            "predicted": 19,
+            "recall": 0.0
+          },
+          "hidden": 206,
+          "same_row": {
+            "buildings_with_predictions": 2,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": 0.0,
+            "predicted": 39,
+            "recall": 0.0
+          },
+          "visible": 680
+        }
+      },
+      "id_dropout": {
+        "per_building": [
+          {
+            "building": "bldg_1f070abe-a9aa-4d6f-b6b6-1e7d82e22050",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 3,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 9
+          },
+          {
+            "building": "bldg_2389849d-90eb-4633-9585-d497e2e9bf90",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 1
+          },
+          {
+            "building": "bldg_2d8e3f73-090c-4ac8-9886-cb7d03641f85",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 5,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 11
+          },
+          {
+            "building": "bldg_a87ca39c-c817-4ea5-aa9a-86c4a9a86c5b",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 5,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 6
+          },
+          {
+            "building": "bldg_ae3a0cf9-a70d-4181-9205-15f761ef42ff",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 6,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 35
+          },
+          {
+            "building": "bldg_cc11e633-a77d-486c-b690-42e85c569984",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 6,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 5
+          },
+          {
+            "building": "bldg_d05e33f9-21d5-48ab-b6b9-1949cff6353e",
+            "cross_row": {
+              "errors_m": [
+                0.16429346987905324
+              ],
+              "matched": 1,
+              "predicted": 1
+            },
+            "hidden": 17,
+            "same_row": {
+              "errors_m": [
+                0.16429346987905324
+              ],
+              "matched": 1,
+              "predicted": 2
+            },
+            "visible": 41
+          },
+          {
+            "building": "bldg_d2805332-fe0e-48b6-a544-49f6aa860dc9",
+            "cross_row": {
+              "errors_m": [
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                7.64116291657677e-10,
+                7.64116291657677e-10,
+                7.64116291657677e-10,
+                8.282635973285488e-10,
+                8.282635973285488e-10,
+                3.0510791475622128e-06,
+                5.085413261609389e-06,
+                5.086091744655312e-06,
+                5.086192686576396e-06,
+                5.086192686576396e-06,
+                5.0864782804074376e-06,
+                5.086864837301529e-06,
+                5.086954848803053e-06,
+                5.087244063955361e-06,
+                6.103117822010103e-06,
+                6.10408279673704e-06,
+                7.628697858728283e-06,
+                7.62961463113617e-06,
+                7.62961463113617e-06,
+                7.629852049062783e-06,
+                7.629952070499491e-06,
+                7.629952070499491e-06,
+                1.0172234408367307e-05,
+                1.017232170852627e-05,
+                1.0172624576764509e-05,
+                1.0172719164213432e-05,
+                1.0172719164213432e-05,
+                1.0172997469591997e-05,
+                1.0173006558700205e-05,
+                1.0173099329327196e-05,
+                1.0788788780690116e-05,
+                1.220705053670868e-05,
+                1.5258890026169652e-05,
+                0.17295938391799692,
+                0.17295938448499712,
+                0.21619297431719034,
+                0.21619297431719034,
+                0.34591251208968643
+              ],
+              "matched": 53,
+              "predicted": 56
+            },
+            "hidden": 116,
+            "same_row": {
+              "errors_m": [
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                2.412356475211389e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                5.393610316366596e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                6.694276425848639e-10,
+                7.64116291657677e-10,
+                7.64116291657677e-10,
+                7.64116291657677e-10,
+                8.282635973285488e-10,
+                8.282635973285488e-10,
+                3.0510791475622128e-06,
+                5.085413261609389e-06,
+                5.086091744655312e-06,
+                5.086192686576396e-06,
+                5.086192686576396e-06,
+                5.0864782804074376e-06,
+                5.086864837301529e-06,
+                5.086954848803053e-06,
+                5.087244063955361e-06,
+                6.103117822010103e-06,
+                6.10408279673704e-06,
+                7.628697858728283e-06,
+                7.62961463113617e-06,
+                7.62961463113617e-06,
+                7.629852049062783e-06,
+                7.629952070499491e-06,
+                7.629952070499491e-06,
+                1.0172234408367307e-05,
+                1.017232170852627e-05,
+                1.0172624576764509e-05,
+                1.0172719164213432e-05,
+                1.0172719164213432e-05,
+                1.0172997469591997e-05,
+                1.0173006558700205e-05,
+                1.0173099329327196e-05,
+                1.0788788780690116e-05,
+                1.220705053670868e-05,
+                1.5258890026169652e-05,
+                0.17295938391799692,
+                0.17295938448499712,
+                0.21619297431719034,
+                0.21619297431719034,
+                0.34591251208968643
+              ],
+              "matched": 53,
+              "predicted": 66
+            },
+            "visible": 250
+          },
+          {
+            "building": "bldg_e11bfca9-1576-40ea-ad2b-67bade10de0f",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 11,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 28
+          },
+          {
+            "building": "bldg_e816b120-bcc4-40b5-aa20-c9a158bb97e2",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 13,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 35
+          },
+          {
+            "building": "bldg_eaba33c4-4ac3-494f-8189-4b5a57342191",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 7,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 18
+          },
+          {
+            "building": "bldg_fb6ec863-5418-4302-9f9a-6882e17e5094",
+            "cross_row": {
+              "errors_m": [
+                0.11438287519415247
+              ],
+              "matched": 1,
+              "predicted": 4
+            },
+            "hidden": 81,
+            "same_row": {
+              "errors_m": [
+                0.0115638530909308,
+                0.11438287519415247
+              ],
+              "matched": 2,
+              "predicted": 25
+            },
+            "visible": 177
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_predictions": 3,
+            "matched": 55,
+            "median_matched_center_error_m": 5.086954848803053e-06,
+            "precision": 0.9016393442622951,
+            "predicted": 61,
+            "recall": 0.2037037037037037
+          },
+          "hidden": 270,
+          "same_row": {
+            "buildings_with_predictions": 3,
+            "matched": 56,
+            "median_matched_center_error_m": 5.087099456379207e-06,
+            "precision": 0.6021505376344086,
+            "predicted": 93,
+            "recall": 0.2074074074074074
+          },
+          "visible": 616
+        }
+      }
+    },
+    "sha256": "a5694b9ed97fa19fc61d6f55a92eaec16300ec1450304ca8bd65a1fdc4fc5d09",
+    "with_geometry_after_dedup": 12
+  },
+  "transfer": {
+    "duplicate_buildings": [],
+    "file": "53394600.gml",
+    "inventory": {
+      "buildings": 1214,
+      "door_instances": 52,
+      "window_instances": 110,
+      "with_lod3": 6
+    },
+    "masks": {
+      "east_strip": {
+        "per_building": [
+          {
+            "building": "bldg_2a6488b2-ef95-4d36-a1d4-75783ee72983",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 1,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 0
+          },
+          {
+            "building": "bldg_5ebb6a04-02ac-47f2-8ad3-9d805481cbb4",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 3
+          },
+          {
+            "building": "bldg_6995255a-3d72-4993-97b9-88b6a70bb6b5",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 30,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 25
+          },
+          {
+            "building": "bldg_7e563966-0b92-4a8a-a7d1-f09191581088",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 3,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 25
+          },
+          {
+            "building": "bldg_91c3e9e7-9b1e-47f1-8b14-c297240697ae",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 23
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_predictions": 0,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": null,
+            "predicted": 0,
+            "recall": 0.0
+          },
+          "hidden": 34,
+          "same_row": {
+            "buildings_with_predictions": 0,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": null,
+            "predicted": 0,
+            "recall": 0.0
+          },
+          "visible": 76
+        }
+      },
+      "id_dropout": {
+        "per_building": [
+          {
+            "building": "bldg_2a6488b2-ef95-4d36-a1d4-75783ee72983",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 0,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 1
+          },
+          {
+            "building": "bldg_5ebb6a04-02ac-47f2-8ad3-9d805481cbb4",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 1,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 2
+          },
+          {
+            "building": "bldg_6995255a-3d72-4993-97b9-88b6a70bb6b5",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 19,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 2
+            },
+            "visible": 36
+          },
+          {
+            "building": "bldg_7e563966-0b92-4a8a-a7d1-f09191581088",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 4,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 24
+          },
+          {
+            "building": "bldg_91c3e9e7-9b1e-47f1-8b14-c297240697ae",
+            "cross_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "hidden": 8,
+            "same_row": {
+              "errors_m": [],
+              "matched": 0,
+              "predicted": 0
+            },
+            "visible": 15
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_predictions": 0,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": null,
+            "predicted": 0,
+            "recall": 0.0
+          },
+          "hidden": 32,
+          "same_row": {
+            "buildings_with_predictions": 1,
+            "matched": 0,
+            "median_matched_center_error_m": null,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0
+          },
+          "visible": 78
+        }
+      }
+    },
+    "sha256": "37a6b704405654c2301743826cc7ef4b622c0e0d4838f7a252566c757a1e85cd",
+    "with_geometry_after_dedup": 5
+  }
+}

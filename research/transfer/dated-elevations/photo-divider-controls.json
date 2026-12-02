@@ -1,0 +1,7 @@
+{
+  "image": "worldblox/data/facades/w24024509-wall.jpg",
+  "description": "Seven visually identified upper openings and five inter-window masonry strips on the rectified South Hall photograph. Central divider x read at the upper part of the glass before running the detector. One-pixel reading tolerance. The rectangles are supplied; this tests localization, not discovery.",
+  "upper_windows": [[64,112,88],[189,236,212],[312,360,336],[443,491,467],[520,567,544],[651,699,675],[778,825,802]],
+  "masonry": [[118,159],[245,286],[369,410],[577,618],[709,750]],
+  "vertical_extent": [96,190]
+}

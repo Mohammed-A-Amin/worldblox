@@ -1,0 +1,137 @@
+{
+  "1011972752": {
+    "area_m2": 39.52013335402707,
+    "tags": {
+      "fixme": "position",
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 32,
+      "ring": 48,
+      "median_inner": 92.21499633789062,
+      "median_ring": 88.75,
+      "upper_inner": 92.58000183105469,
+      "ring_span": 2.3600006103515625
+    },
+    "current": {
+      "inside": 32,
+      "ring": 48,
+      "median_inner": 92.47000122070312,
+      "median_ring": 90.69999694824219,
+      "upper_inner": 92.80799865722656,
+      "ring_span": 3.194000244140625
+    }
+  },
+  "1011972753": {
+    "area_m2": 39.239121476028416,
+    "tags": {
+      "fixme": "position",
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 31,
+      "ring": 50,
+      "median_inner": 92.18000030517578,
+      "median_ring": 90.02999877929688,
+      "upper_inner": 92.51000213623047,
+      "ring_span": 2.279998779296875
+    },
+    "current": {
+      "inside": 31,
+      "ring": 50,
+      "median_inner": 92.45999908447266,
+      "median_ring": 90.37999725341797,
+      "upper_inner": 92.79000091552734,
+      "ring_span": 3.5279998779296875
+    }
+  },
+  "1011972754": {
+    "area_m2": 40.0511505826064,
+    "tags": {
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 31,
+      "ring": 50,
+      "median_inner": 92.19000244140625,
+      "median_ring": 89.26499938964844,
+      "upper_inner": 92.5999984741211,
+      "ring_span": 1.9319992065429688
+    },
+    "current": {
+      "inside": 31,
+      "ring": 50,
+      "median_inner": 92.5199966430664,
+      "median_ring": 89.43499755859375,
+      "upper_inner": 92.81999969482422,
+      "ring_span": 2.16400146484375
+    }
+  },
+  "1011972755": {
+    "area_m2": 36.16000280408834,
+    "tags": {
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 28,
+      "ring": 48,
+      "median_inner": 92.16000366210938,
+      "median_ring": 90.375,
+      "upper_inner": 92.51799774169922,
+      "ring_span": 1.1880035400390625
+    },
+    "current": {
+      "inside": 28,
+      "ring": 48,
+      "median_inner": 92.5250015258789,
+      "median_ring": 90.69499969482422,
+      "upper_inner": 92.8489990234375,
+      "ring_span": 1.8539962768554688
+    }
+  },
+  "1011972762": {
+    "area_m2": 49.49764192220666,
+    "tags": {
+      "location": "roof",
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 37,
+      "ring": 47,
+      "median_inner": 97.72000122070312,
+      "median_ring": 95.12000274658203,
+      "upper_inner": 98.1520004272461,
+      "ring_span": 0.06999969482421875
+    },
+    "current": {
+      "inside": 40,
+      "ring": 47,
+      "median_inner": 97.92500305175781,
+      "median_ring": 95.23999786376953,
+      "upper_inner": 98.3790054321289,
+      "ring_span": 0.8779983520507812
+    }
+  },
+  "1033362950": {
+    "area_m2": 10.551739616010266,
+    "tags": {
+      "window": "skylight"
+    },
+    "older": {
+      "inside": 7,
+      "ring": 29,
+      "median_inner": 103.02999877929688,
+      "median_ring": 102.44000244140625,
+      "upper_inner": 103.90599822998047,
+      "ring_span": 1.4940032958984375
+    },
+    "current": {
+      "inside": 7,
+      "ring": 29,
+      "median_inner": 104.19000244140625,
+      "median_ring": 103.25,
+      "upper_inner": 104.3499984741211,
+      "ring_span": 2.2459945678710938
+    }
+  }
+}

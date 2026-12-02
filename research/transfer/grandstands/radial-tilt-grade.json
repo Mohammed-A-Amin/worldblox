@@ -1,0 +1,80 @@
+{
+  "r1734979.0": {
+    "blocks": 72,
+    "arc_radius_m": 85.3317787535369,
+    "center": [
+      1408.1895020315803,
+      464.6775073750279
+    ],
+    "area_m2": 4846.136920032585,
+    "faces": 42180,
+    "volume": true,
+    "older_points": 24374,
+    "scored": 24374,
+    "previous": {
+      "mae_m": 0.7481207778620952,
+      "median_m": 0.11644882999360817
+    },
+    "rake": {
+      "mae_m": 0.11662928630803679,
+      "median_m": 0.07708582778083439
+    },
+    "tiers": {
+      "mae_m": 0.12172984222462757,
+      "median_m": 0.080035293747315
+    }
+  },
+  "w1068362916": {
+    "blocks": 0,
+    "reason": "no supported footprint arc"
+  },
+  "w109189907": {
+    "blocks": 0,
+    "arc_radius_m": 29.984093107587427,
+    "center": [
+      347.90813603903916,
+      616.6882801588918
+    ]
+  },
+  "w109189909": {
+    "blocks": 0,
+    "reason": "no supported footprint arc"
+  },
+  "w109189912": {
+    "blocks": 0,
+    "reason": "no supported footprint arc"
+  },
+  "w24025050.0": {
+    "blocks": 44,
+    "arc_radius_m": 43.94269662498436,
+    "center": [
+      1115.3365160790815,
+      194.8032715156271
+    ],
+    "area_m2": 1475.8739668039525,
+    "faces": 20380,
+    "volume": true,
+    "older_points": 7581,
+    "scored": 7581,
+    "previous": {
+      "mae_m": 1.8312376252525182,
+      "median_m": 1.4698676434252178
+    },
+    "rake": {
+      "mae_m": 0.11275864461135346,
+      "median_m": 0.0804318965623736
+    },
+    "tiers": {
+      "mae_m": 0.14099434993775944,
+      "median_m": 0.0985167744908324
+    }
+  },
+  "w24025430": {
+    "blocks": 0,
+    "reason": "no supported footprint arc"
+  },
+  "w621412774": {
+    "blocks": 0,
+    "reason": "no supported footprint arc"
+  }
+}

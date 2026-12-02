@@ -1,0 +1,19 @@
+{
+  "w1345304264": {
+    "area_m2": 198.97999999999985,
+    "unfiltered_classified_ground_points": 574,
+    "ground_disagreements_over_half_meter": 0,
+    "unfiltered_ground_mae_m": 0.08216974501377487,
+    "primary_returns": 16580,
+    "interpolated_cells": 21,
+    "interpolated_reference_count": 14,
+    "interpolated_mae_m": 0.06519019015311654,
+    "reference_in_height_band": 817,
+    "reference_in_footprint": 596,
+    "additional_reference_beyond_ribbons": 525,
+    "reference_mae_m": 0.08148779970719781,
+    "reference_p90_m": 0.09585381830896011,
+    "baseline_same_points_mae_m": 2.3636151368610916,
+    "faces": 14980
+  }
+}

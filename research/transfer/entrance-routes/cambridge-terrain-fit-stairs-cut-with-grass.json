@@ -1,0 +1,22 @@
+{
+  "cambridge-bike-stands": {
+    "stair_ways": 98,
+    "samples": 3755,
+    "missing": 0,
+    "buried_over_2cm": 0,
+    "above_30cm": 47,
+    "supported": 3708,
+    "minimum_m": 0.05839188301007425,
+    "median_m": 0.2001246731526436
+  },
+  "cambridge-terrain-fit-stairs-cut": {
+    "stair_ways": 98,
+    "samples": 3755,
+    "missing": 0,
+    "buried_over_2cm": 0,
+    "above_30cm": 27,
+    "supported": 3728,
+    "minimum_m": 0.13881476214103117,
+    "median_m": 0.21199989318847656
+  }
+}

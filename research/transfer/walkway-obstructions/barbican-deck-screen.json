@@ -1,0 +1,530 @@
+{
+  "bounds": [
+    -0.0968,
+    51.5182,
+    -0.0911,
+    51.5218
+  ],
+  "buildings": 206,
+  "eligible": {},
+  "paths": [
+    [
+      "w1181461146",
+      {
+        "covered": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Breton Highwalk",
+        "name:etymology:wikidata": "Q1984811",
+        "ref:GB:usrn": "8100621"
+      }
+    ],
+    [
+      "w1181461147",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Breton Highwalk",
+        "name:etymology:wikidata": "Q1984811",
+        "ref:GB:usrn": "8100621"
+      }
+    ],
+    [
+      "w1181461148",
+      {
+        "covered": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Breton Highwalk",
+        "name:etymology:wikidata": "Q1984811",
+        "ref:GB:usrn": "8100621"
+      }
+    ],
+    [
+      "w1181461149",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Breton Highwalk",
+        "name:etymology:wikidata": "Q1984811",
+        "ref:GB:usrn": "8100621"
+      }
+    ],
+    [
+      "w1181485929",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "John Wesley Highwalk"
+      }
+    ],
+    [
+      "w1181485940",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "John Wesley Highwalk"
+      }
+    ],
+    [
+      "w1181488838",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "incline": "up",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w1181488971",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "name": "White Lyon Court"
+      }
+    ],
+    [
+      "w1181502236",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "name": "The Postern"
+      }
+    ],
+    [
+      "w1181877793",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2"
+      }
+    ],
+    [
+      "w1182029132",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    ],
+    [
+      "w1412161710",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1"
+      }
+    ],
+    [
+      "w1412262608",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1"
+      }
+    ],
+    [
+      "w1467662618",
+      {
+        "bridge": "yes",
+        "highway": "footway"
+      }
+    ],
+    [
+      "w1467918023",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway"
+      }
+    ],
+    [
+      "w1467918033",
+      {
+        "access": "private",
+        "highway": "footway",
+        "level": "2"
+      }
+    ],
+    [
+      "w1468791697",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "2"
+      }
+    ],
+    [
+      "w1473674911",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "name": "Andrewes Highwalk",
+        "name:etymology:wikidata": "Q1801816",
+        "surface": "tiles"
+      }
+    ],
+    [
+      "w1473674912",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "name": "Andrewes Highwalk",
+        "name:etymology:wikidata": "Q1801816",
+        "surface": "tiles"
+      }
+    ],
+    [
+      "w1525535339",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "White Lyon Court"
+      }
+    ],
+    [
+      "w1525535340",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "name": "White Lyon Court"
+      }
+    ],
+    [
+      "w1525881419",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway"
+      }
+    ],
+    [
+      "w1525904776",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "name": "White Lyon Court"
+      }
+    ],
+    [
+      "w1525904782",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway"
+      }
+    ],
+    [
+      "w1526508863",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "3",
+        "level": "2"
+      }
+    ],
+    [
+      "w1526520619",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "level": "1"
+      }
+    ],
+    [
+      "w1526520620",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "level": "2"
+      }
+    ],
+    [
+      "w1526520621",
+      {
+        "highway": "footway",
+        "layer": "2",
+        "level": "1"
+      }
+    ],
+    [
+      "w154416963",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "level": "1",
+        "lit": "yes",
+        "name": "Seddon Highwalk",
+        "surface": "paving_stones"
+      }
+    ],
+    [
+      "w156268370",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156268384",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156268394",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156268395",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156268398",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156268399",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "source": "Bing;photographic_survey"
+      }
+    ],
+    [
+      "w156402691",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "surface": "paved"
+      }
+    ],
+    [
+      "w238977106",
+      {
+        "bicycle": "no",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "paving_stones"
+      }
+    ],
+    [
+      "w238977109",
+      {
+        "bicycle": "no",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "ramp:wheelchair": "yes",
+        "surface": "paving_stones"
+      }
+    ],
+    [
+      "w246108043",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    ],
+    [
+      "w34040008",
+      {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    ],
+    [
+      "w34040016",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    ],
+    [
+      "w368735156",
+      {
+        "bicycle": "no",
+        "bridge": "yes",
+        "highway": "footway",
+        "incline": "up",
+        "layer": "1",
+        "surface": "concrete"
+      }
+    ],
+    [
+      "w49776817",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Speed Highwalk",
+        "name:etymology:wikidata": "Q1245028"
+      }
+    ],
+    [
+      "w49776818",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Brandon Mews",
+        "note": "Fairly wide path, the west side is in the open air, the east side is covered"
+      }
+    ],
+    [
+      "w6246407",
+      {
+        "bicycle": "no",
+        "highway": "footway",
+        "layer": "1",
+        "name": "Cromwell Highwalk"
+      }
+    ],
+    [
+      "w680791421",
+      {
+        "bicycle": "no",
+        "dog": "leashed",
+        "highway": "footway",
+        "horse": "no",
+        "level": "2",
+        "name": "Upper Frobisher Crescent"
+      }
+    ],
+    [
+      "w680791422",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Breton Highwalk",
+        "name:etymology:wikidata": "Q1984811",
+        "ref:GB:usrn": "8100621"
+      }
+    ],
+    [
+      "w834826776",
+      {
+        "covered": "yes",
+        "highway": "footway",
+        "level": "2",
+        "surface": "paved"
+      }
+    ],
+    [
+      "w834826777",
+      {
+        "highway": "footway",
+        "level": "2",
+        "surface": "paved"
+      }
+    ],
+    [
+      "w834826781",
+      {
+        "covered": "yes",
+        "highway": "footway",
+        "level": "2",
+        "surface": "paved"
+      }
+    ],
+    [
+      "w834826784",
+      {
+        "bicycle": "no",
+        "highway": "footway",
+        "layer": "1",
+        "level": "1",
+        "name": "Defoe Place",
+        "note": "Path at podium level",
+        "surface": "paving_stones"
+      }
+    ],
+    [
+      "w834826786",
+      {
+        "highway": "footway",
+        "incline": "up",
+        "level": "1",
+        "surface": "paving_stones"
+      }
+    ],
+    [
+      "w899526349",
+      {
+        "access": "private",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      }
+    ],
+    [
+      "w958584425",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "name": "Willoughby Highwalk",
+        "name:etymology:wikidata": "Q5482808",
+        "source": "Bing;photographic_survey",
+        "surface": "paved"
+      }
+    ],
+    [
+      "w98663271",
+      {
+        "highway": "footway",
+        "layer": "1",
+        "name": "Moorfields Highwalk"
+      }
+    ]
+  ]
+}

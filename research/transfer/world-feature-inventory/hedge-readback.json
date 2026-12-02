@@ -1,0 +1,12 @@
+{
+  "berkeley-campus-hedges": {
+    "features": 28,
+    "within_2cm": 28,
+    "largest_error_m": 1.5716261430043232e-06
+  },
+  "cambridge-hedges-verified": {
+    "features": 6,
+    "within_2cm": 6,
+    "largest_error_m": 2.3497979384501377e-07
+  }
+}

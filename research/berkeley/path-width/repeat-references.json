@@ -1,0 +1,121 @@
+[
+ {
+  "id": "22370941",
+  "region": "ohlone",
+  "left": 0.15,
+  "right": 3.05,
+  "context": "open"
+ },
+ {
+  "id": "1365831324",
+  "region": "campus",
+  "left": 0.4,
+  "right": 1.65,
+  "context": "open"
+ },
+ {
+  "id": "6347096",
+  "region": "campus",
+  "left": -4.2,
+  "right": 1.95,
+  "context": "open"
+ },
+ {
+  "id": "1033362965",
+  "region": "campus",
+  "left": -0.55,
+  "right": 1.3,
+  "context": "open"
+ },
+ {
+  "id": "476005550",
+  "region": "marina",
+  "left": -0.05,
+  "right": 2.2,
+  "context": "open_bare_trail"
+ },
+ {
+  "id": "1277787515",
+  "region": "ohlone",
+  "left": -2.45,
+  "right": null,
+  "context": "partly_canopied"
+ },
+ {
+  "id": "41871659",
+  "region": "ohlone",
+  "left": -0.95,
+  "right": 0.3,
+  "context": "open"
+ },
+ {
+  "id": "1366091163",
+  "region": "campus",
+  "left": null,
+  "right": null,
+  "context": "shade_or_roof"
+ },
+ {
+  "id": "10320860",
+  "region": "marina",
+  "left": null,
+  "right": null,
+  "context": "ambiguous_rut_extent"
+ },
+ {
+  "id": "10320611",
+  "region": "marina",
+  "left": null,
+  "right": null,
+  "context": "plaza"
+ },
+ {
+  "id": "41871663",
+  "region": "ohlone",
+  "left": -2.1,
+  "right": null,
+  "context": "partly_canopied"
+ },
+ {
+  "id": "1578389934",
+  "region": "campus",
+  "left": -0.4,
+  "right": 0.5,
+  "context": "open"
+ },
+ {
+  "id": "10320610",
+  "region": "marina",
+  "left": 0.4,
+  "right": 2.85,
+  "context": "open_bare_trail"
+ },
+ {
+  "id": "41871664",
+  "region": "ohlone",
+  "left": null,
+  "right": 0.65,
+  "context": "ambiguous_left_edge"
+ },
+ {
+  "id": "10320616",
+  "region": "marina",
+  "left": -0.65,
+  "right": 0.15,
+  "context": "open_bare_trail"
+ },
+ {
+  "id": "146421361",
+  "region": "campus",
+  "left": -3.6,
+  "right": 0.25,
+  "context": "near_vehicles"
+ },
+ {
+  "id": "10320614",
+  "region": "marina",
+  "left": 0.3,
+  "right": 2.7,
+  "context": "open_bare_trail"
+ }
+]

@@ -1,0 +1,78 @@
+{
+  "12": {
+    "sha256": "30f0eedb007677c44c053a7a1c6c5173ba8a52b82e577e91edd825345b458c09",
+    "groups": {
+      "V": {
+        "features": 905,
+        "area_m2": 416049,
+        "tiles_with_area": 61,
+        "exposed_sample_count": 8143,
+        "median_ndvi": 0.045
+      }
+    }
+  },
+  "14": {
+    "sha256": "437bdb52d3a508510169bb5a9a02810eca98536c4212bec8f3011f10034f3ee9",
+    "groups": {
+      "Lawn": {
+        "features": 7,
+        "area_m2": 30673,
+        "tiles_with_area": 15,
+        "exposed_sample_count": 1003,
+        "median_ndvi": 0.188
+      },
+      "Sport": {
+        "features": 8,
+        "area_m2": 59470,
+        "tiles_with_area": 15,
+        "exposed_sample_count": 2844,
+        "median_ndvi": 0.033
+      },
+      "Garden": {
+        "features": 2,
+        "area_m2": 29122,
+        "tiles_with_area": 8,
+        "exposed_sample_count": 172,
+        "median_ndvi": 0.042
+      }
+    }
+  },
+  "18": {
+    "sha256": "d638d0a7dfa41dbfa1035d8cb0e8a811db6723066df707e353d42691dbdf91c2",
+    "groups": {
+      "Swimming Pool": {
+        "features": 4,
+        "area_m2": 1849,
+        "tiles_with_area": 5,
+        "exposed_sample_count": 54,
+        "median_ndvi": 0.077
+      },
+      "Landscape Pond": {
+        "features": 5,
+        "area_m2": 349,
+        "tiles_with_area": 5,
+        "exposed_sample_count": 7,
+        "median_ndvi": -0.179
+      },
+      "None": {
+        "features": 1,
+        "area_m2": 37,
+        "tiles_with_area": 1,
+        "exposed_sample_count": 1,
+        "median_ndvi": -0.197
+      }
+    }
+  },
+  "38": {
+    "sha256": "61b33ae0fe58062bc5d95b1ad39ce35da6da05876acdbaaca662e9a4db13b2e3",
+    "groups": {
+      "street polygon": {
+        "features": 1,
+        "area_m2": 310227,
+        "tiles_with_area": 65,
+        "exposed_sample_count": 12191,
+        "median_ndvi": -0.085
+      }
+    }
+  }
+}

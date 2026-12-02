@@ -1,0 +1,115 @@
+{
+  "campus": {
+    "features": 28,
+    "independent_sites": 3275,
+    "native_with_fallback": {
+      "better_than_original_over_5cm": 13,
+      "mean_building_median_m": 0.43051854793510036,
+      "mean_building_p90_m": 1.1282087074894978,
+      "over_2m": 1,
+      "total_triangles": 18726,
+      "worse_than_original_over_5cm": 4
+    },
+    "native_with_fallback_hits": 3211,
+    "original_hits": 3275,
+    "paired": 3211,
+    "scored": 22,
+    "selector": {
+      "better_than_original_over_5cm": 2,
+      "mean_building_median_m": 0.1908979987324719,
+      "mean_building_p90_m": 0.929846652750534,
+      "over_2m": 0,
+      "total_triangles": 36442,
+      "worse_than_original_over_5cm": 0
+    },
+    "selector_hits": 3274,
+    "source_selection": {
+      "retain": 26,
+      "use_native": 2
+    },
+    "worldblox": {
+      "better_than_original_over_5cm": 0,
+      "mean_building_median_m": 0.20774401905508844,
+      "mean_building_p90_m": 0.9680478194664285,
+      "over_2m": 0,
+      "total_triangles": 38084,
+      "worse_than_original_over_5cm": 0
+    }
+  },
+  "construction_snapshot": {
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "east": {
+    "features": 12,
+    "independent_sites": 691,
+    "native_with_fallback": {
+      "better_than_original_over_5cm": 9,
+      "mean_building_median_m": 0.07499342368639167,
+      "mean_building_p90_m": 0.3863293337158527,
+      "over_2m": 0,
+      "total_triangles": 1990,
+      "worse_than_original_over_5cm": 2
+    },
+    "native_with_fallback_hits": 689,
+    "original_hits": 691,
+    "paired": 689,
+    "scored": 11,
+    "selector": {
+      "better_than_original_over_5cm": 2,
+      "mean_building_median_m": 0.19950673696052945,
+      "mean_building_p90_m": 0.649667866858309,
+      "over_2m": 0,
+      "total_triangles": 6342,
+      "worse_than_original_over_5cm": 0
+    },
+    "selector_hits": 690,
+    "source_selection": {
+      "retain": 10,
+      "use_native": 2
+    },
+    "worldblox": {
+      "better_than_original_over_5cm": 0,
+      "mean_building_median_m": 0.23319877760576252,
+      "mean_building_p90_m": 0.7260702002900984,
+      "over_2m": 0,
+      "total_triangles": 7984,
+      "worse_than_original_over_5cm": 0
+    }
+  },
+  "evaluation_snapshot": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+  "feature_decisions": {
+    "r11307388": "retain",
+    "r21101411": "retain",
+    "w1013163022": "retain",
+    "w1013182110": "retain",
+    "w1371942534": "use_native",
+    "w1460053152": "retain",
+    "w24024680": "retain",
+    "w24025027": "retain",
+    "w24025042": "retain",
+    "w267565292": "retain",
+    "w28997604": "retain",
+    "w319200451": "retain",
+    "w37061251": "retain",
+    "w410353241": "retain",
+    "w417682513": "retain",
+    "w431328517": "retain",
+    "w431329071": "retain",
+    "w431330064": "retain",
+    "w431330066": "retain",
+    "w473598418": "retain",
+    "w473598462": "retain",
+    "w473598493": "retain",
+    "w473598508": "use_native",
+    "w473598572": "retain",
+    "w473599692": "retain",
+    "w826209321": "retain",
+    "w826209326": "retain",
+    "w826209383": "retain"
+  },
+  "input": "raw"
+}

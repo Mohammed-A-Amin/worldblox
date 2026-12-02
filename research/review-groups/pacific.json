@@ -1,0 +1,32 @@
+{
+  "assembly_sha256": "7029aebadacef5b5917bdc3a7b1f8b51ff4c4709da509015b28d6aa546cd043a",
+  "development_tiles": [
+    "r00_c00",
+    "r01_c00"
+  ],
+  "distinct_buildings_or_tiles_in_examples": 0,
+  "evidence_gaps": {
+    "canopy_tiles_no_assessable_reference": 2,
+    "terrain_tiles_no_reference": 2
+  },
+  "independent_roof_survey_available": false,
+  "interpretation": "Cases propose a shared rule and measure specific discrepancies. Neither packet count nor passing controls establish repair, total accuracy, or agent calls saved. A single failure fills both example roles. A null control means no comparable passing development case.",
+  "measured_case_counts": {
+    "terrain_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 2
+    }
+  },
+  "packet_count": 0,
+  "packets": [],
+  "rules": {
+    "case_units": "one OSM parent for roofs, one development tile for each environment test",
+    "ground_min_hits": 20,
+    "ground_p90_discrepancy_m": 0.5,
+    "roof_p90_discrepancy_m": 2.0,
+    "roof_screened_min_hits": 20,
+    "surface_value": "flagged fraction at observed locations"
+  },
+  "schema": 1,
+  "source_mode": "global_coarse_fallback"
+}

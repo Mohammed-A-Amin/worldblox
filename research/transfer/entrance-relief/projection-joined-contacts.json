@@ -1,0 +1,56 @@
+[
+  {
+    "name": "North Gate Hall",
+    "key": "w24025048-patch-0",
+    "perimeter_m": 40.17881722362585,
+    "contact_10cm_m": 19.31644552688789,
+    "near_10_to_75cm_m": 18.76290251661337,
+    "min_distance_m": 0.0,
+    "median_distance_m": 0.520759881645972
+  },
+  {
+    "name": "Haviland Hall",
+    "key": "w24025038-patch-0",
+    "perimeter_m": 63.18384159386184,
+    "contact_10cm_m": 28.411836396624665,
+    "near_10_to_75cm_m": 1.7108644463924185,
+    "min_distance_m": 0.0,
+    "median_distance_m": 1.360484119551984
+  },
+  {
+    "name": "Haviland Hall",
+    "key": "w24025038-patch-1",
+    "perimeter_m": 34.39993376227775,
+    "contact_10cm_m": 9.651610946987661,
+    "near_10_to_75cm_m": 6.069292898940015,
+    "min_distance_m": 0.0,
+    "median_distance_m": 0.954406638737522
+  },
+  {
+    "name": "Haviland Hall",
+    "key": "w24025038-patch-2",
+    "perimeter_m": 36.115614542848775,
+    "contact_10cm_m": 14.77770383649653,
+    "near_10_to_75cm_m": 1.9829280585242957,
+    "min_distance_m": 0.0,
+    "median_distance_m": 1.1211913398765485
+  },
+  {
+    "name": "Bancroft Library",
+    "key": "w24024508-patch-0",
+    "perimeter_m": 32.33098557402469,
+    "contact_10cm_m": 0.0,
+    "near_10_to_75cm_m": 0.0,
+    "min_distance_m": 1.8944288085327903,
+    "median_distance_m": 4.441986034856355
+  },
+  {
+    "name": "Bancroft Library",
+    "key": "w24024508-patch-1",
+    "perimeter_m": 30.177792930742708,
+    "contact_10cm_m": 0.45784089489188917,
+    "near_10_to_75cm_m": 2.34308346775871,
+    "min_distance_m": 2.1825602763523073e-07,
+    "median_distance_m": 3.3074455113521872
+  }
+]

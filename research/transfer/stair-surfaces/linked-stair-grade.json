@@ -1,0 +1,38 @@
+{
+  "grade-layout-variable": {
+    "primary": {
+      "points": 85,
+      "mae_m": 0.03221647058823377,
+      "within15cm": 84
+    },
+    "older": {
+      "points": 19,
+      "mae_m": 0.09804210526315901,
+      "within15cm": 15
+    }
+  },
+  "mosswood-linked-stair-check": {
+    "primary": {
+      "points": 85,
+      "mae_m": 0.037354117647058,
+      "within15cm": 83
+    },
+    "older": {
+      "points": 19,
+      "mae_m": 0.10758947368420997,
+      "within15cm": 14
+    }
+  },
+  "mosswood-terminal-stair-check": {
+    "primary": {
+      "points": 85,
+      "mae_m": 0.04881176470588237,
+      "within15cm": 82
+    },
+    "older": {
+      "points": 19,
+      "mae_m": 0.09673684210526433,
+      "within15cm": 15
+    }
+  }
+}

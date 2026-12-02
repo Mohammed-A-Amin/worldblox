@@ -1,0 +1,298 @@
+{
+ "decision": "Retain class widths for normal generation. Keep independently corroborated relative-NIR estimates as candidate widths in calibrated, grassy neighborhoods and preserve the mapped center. The waterfront and Ohlone did not substantiate a general optical width correction. Missing boundaries must remain unknown to graders; additional agent reviews cannot measure invisible ground.",
+ "evidence": {
+  "2017_repeat_sites": 17,
+  "2020_labels": 90,
+  "repeat_side_agreement_m": {
+   "mean_m": 0.4,
+   "median_m": 0.35,
+   "n": 21,
+   "p90_m": 0.75
+  },
+  "repeat_width_agreement_m": {
+   "mean_m": 0.456,
+   "median_m": 0.2,
+   "n": 9,
+   "p90_m": 0.96
+  }
+ },
+ "regions": {
+  "campus": {
+   "all_station_acceptance": {
+    "agreement": 28,
+    "agreement_laser": 12,
+    "contrast": 123,
+    "relative": 61,
+    "relative_laser": 28,
+    "vegetation": 1
+   },
+   "eligible_way_midpoints": 517,
+   "random_incomplete_reference_reasons": {
+    "canopy": 12,
+    "canopy_possible_adjacent_path": 2,
+    "merging_plaza": 2,
+    "multiple_possible_paths": 1,
+    "partly_canopied": 1,
+    "plaza": 2,
+    "plaza_or_canopy": 1,
+    "roof_occlusion": 2
+   },
+   "random_reference_visibility": {
+    "both_edges": 7,
+    "one_edge": 2,
+    "zero_edges": 21
+   },
+   "random_width_error_change_vs_default_by_way": {
+    "agreement": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "agreement_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "agreement_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "contrast": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.443,
+      2.286
+     ],
+     "n": 7,
+     "paired_mean_difference_m": 0.614
+    },
+    "relative": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "relative_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "relative_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.214,
+      0.129
+     ],
+     "n": 7,
+     "paired_mean_difference_m": -0.029
+    },
+    "vegetation": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 7,
+     "paired_mean_difference_m": 0.0
+    }
+   }
+  },
+  "marina": {
+   "all_station_acceptance": {
+    "agreement": 3,
+    "agreement_laser": 1,
+    "contrast": 3,
+    "relative": 3,
+    "relative_laser": 1,
+    "vegetation": 0
+   },
+   "eligible_way_midpoints": 41,
+   "random_incomplete_reference_reasons": {
+    "ambiguous_rut_extent": 1,
+    "indistinct_grass": 2,
+    "indistinct_left_edge": 2,
+    "indistinct_scrub": 1,
+    "indistinct_shore": 1,
+    "obscured_or_multiple": 1,
+    "partly_canopied": 2,
+    "plaza": 3
+   },
+   "random_reference_visibility": {
+    "both_edges": 11,
+    "one_edge": 5,
+    "zero_edges": 8
+   },
+   "random_width_error_change_vs_default_by_way": {
+    "agreement": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "agreement_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "agreement_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "contrast": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "relative": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "relative_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "relative_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    },
+    "vegetation": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 11,
+     "paired_mean_difference_m": 0.0
+    }
+   }
+  },
+  "ohlone": {
+   "all_station_acceptance": {
+    "agreement": 0,
+    "agreement_laser": 0,
+    "contrast": 3,
+    "relative": 2,
+    "relative_laser": 0,
+    "vegetation": 0
+   },
+   "eligible_way_midpoints": 13,
+   "random_incomplete_reference_reasons": {
+    "canopy": 4,
+    "canopy_near_crossing": 1,
+    "partly_canopied": 5
+   },
+   "random_reference_visibility": {
+    "both_edges": 3,
+    "one_edge": 5,
+    "zero_edges": 5
+   },
+   "random_width_error_change_vs_default_by_way": {
+    "agreement": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.0
+    },
+    "agreement_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.0
+    },
+    "agreement_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.0
+    },
+    "contrast": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.7
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.233
+    },
+    "relative": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.7,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": -0.233
+    },
+    "relative_centered": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      -0.7,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": -0.233
+    },
+    "relative_laser": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.0
+    },
+    "vegetation": {
+     "descriptive_way_bootstrap_p025_p975_m": [
+      0.0,
+      0.0
+     ],
+     "n": 3,
+     "paired_mean_difference_m": 0.0
+    }
+   }
+  }
+ },
+ "replay": [
+  "From repo root, create build/path-width. For each campus, ohlone, marina run paths.py REGION followed by laser.py REGION with PYTHONPATH=. and this repo geo dependencies.",
+  "reference.py (campus and Ohlone), reference.py --region marina to fetch the 2020 native 3-inch chips used by the blinded annotations; tif SHA-256 is retained per station.",
+  "grade.py; repeat_reference.py for 2017 city chips; repeat_grade.py; decision.py. Numerical annotations live in references.json, marina-references.json and repeat-references.json."
+ ],
+ "scope": "571 eligible ordinary pedestrian way midpoints in three local grids. One station per way. Scores compare offline local cross-sections; the production mesh is unchanged. The 2020 city aerial and 2022 NAIP are distinct acquisitions. Two seasons and provider horizontal reference can shift pavement edges. A repeat study uses City 2017 imagery. Way-level bootstrap represents only conditional sample spread, ignores spatial and capture correlation; partial, occluded and off-image pairs remain missing. The same interpreter marked all three grids. The two park selections share one city/imagery provider."
+}

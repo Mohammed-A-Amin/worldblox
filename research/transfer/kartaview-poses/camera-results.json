@@ -1,0 +1,100 @@
+{
+  "w24026114": [
+    {
+      "variant": "shared",
+      "components": [],
+      "held_camera_tests": []
+    },
+    {
+      "variant": "forward",
+      "components": [
+        {
+          "cameras": 5,
+          "points": 181,
+          "reprojection_error_px": 0.3383158500288369
+        }
+      ],
+      "held_camera_tests": [
+        {
+          "photo": "521244681.png",
+          "matches": 24,
+          "fit_inliers": 16,
+          "unused_matches": 8,
+          "unused_ok_4px": 7,
+          "unused_median_error_px": 0.6725309336366172
+        },
+        {
+          "photo": "521244693.png",
+          "matches": 26,
+          "fit_inliers": 16,
+          "unused_matches": 9,
+          "unused_ok_4px": 9,
+          "unused_median_error_px": 0.5584732962808294
+        },
+        {
+          "photo": "521244705.png",
+          "matches": 38,
+          "fit_inliers": 23,
+          "unused_matches": 13,
+          "unused_ok_4px": 13,
+          "unused_median_error_px": 1.033755691799372
+        },
+        {
+          "photo": "521244713.png",
+          "matches": 46,
+          "fit_inliers": 30,
+          "unused_matches": 16,
+          "unused_ok_4px": 14,
+          "unused_median_error_px": 0.7509316180131431
+        },
+        {
+          "photo": "521244721.png",
+          "matches": 40,
+          "fit_inliers": 26,
+          "unused_matches": 14,
+          "unused_ok_4px": 13,
+          "unused_median_error_px": 1.1654980960002042
+        }
+      ]
+    }
+  ],
+  "w312181848": [
+    {
+      "variant": "shared",
+      "components": [],
+      "held_camera_tests": []
+    },
+    {
+      "variant": "forward",
+      "components": [
+        {
+          "cameras": 4,
+          "points": 108,
+          "reprojection_error_px": 0.30486274912317385
+        }
+      ],
+      "held_camera_tests": [
+        {
+          "photo": "556857574.png",
+          "matches": 0
+        },
+        {
+          "photo": "556857578.png",
+          "matches": 0
+        },
+        {
+          "photo": "556857582.png",
+          "matches": 0
+        },
+        {
+          "photo": "556857586.png",
+          "matches": 0
+        },
+        {
+          "photo": "556857590.png",
+          "matches": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "construction": [
+    {
+      "file": "BMW/california/02/0000.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "3f65961d814550795e5f822ad758cb3ce1fa94ec",
+      "sha256": "0992b029f2293dacc3c95f16877d2101178503a91a36c3d54ed9f6db522cc95a",
+      "vantage": 0
+    },
+    {
+      "file": "BMW/california/02/0001.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "f4c5c527f8d0ad5591c74e11638fd4eeaa1efa60",
+      "sha256": "293316e98cfded2f7dcc10fc4c6db5478b787e5ee3d997ca7b8765eee0d7f153",
+      "vantage": 1
+    },
+    {
+      "file": "BMW/california/02/0002.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "2e8e002ff8fc0589fdd1ba6ba0434152be69cd98",
+      "sha256": "cd128d79feb2f7d54fccbc54c974c974cda4e390e797d8986d03303b7a6d1e7e",
+      "vantage": 2
+    },
+    {
+      "file": "BMW/california/02/0004.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "839e752a5456fb434dce6db30d4cd3d91e1437a4",
+      "sha256": "2471d717c5ef5b00bb43f9f5eea19232866b3c26d89936f95b5c32dfc913fa41",
+      "vantage": 4
+    },
+    {
+      "file": "BMW/california/02/0005.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "d6c1baac7860ef25b57596e9e538cf9a475f848b",
+      "sha256": "21898f8579ec8e92e548fe7c6c6574896b8e3c43b61d01bc3d3e2afdefdfe05b",
+      "vantage": 5
+    },
+    {
+      "file": "BMW/california/02/0006.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "6b613b94ec1819e10f7c3febbd0aaa83905f44a0",
+      "sha256": "1fa308146da2549cef87ba072f0bf8d228f5a67b43eab37d8da3dc28aec50819",
+      "vantage": 6
+    },
+    {
+      "file": "BMW/california/02/0008.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "5716f3013afc2774dd40e986616b9f3fd3379d7f",
+      "sha256": "f34998a0c94a066f1ca9cdff5010d33071aa242fe58e4b7798e45100a7d2d6d1",
+      "vantage": 8
+    },
+    {
+      "file": "BMW/california/02/0009.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "f27f50135a741763ef2bece533574e24d46180f4",
+      "sha256": "f144ab9d92207b51881d09d16d3bc7786c8dfa470834e03ffef154763fd55596",
+      "vantage": 9
+    },
+    {
+      "file": "BMW/california/02/0010.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "318653421ddb44818473fa9cd48a172da5e47a40",
+      "sha256": "a60024bb8dc7a6d7e0a9145d7fadb453ce64ae6cd4e740c09efa5079b4b87e43",
+      "vantage": 10
+    },
+    {
+      "file": "BMW/california/02/0012.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "16623a61d5a259ba3e9ca7ff529b13ab5c5145a1",
+      "sha256": "6b3ffdc9149572303216ced016ba9b68e3c3bf53b458b7a83f0ea287053d00c1",
+      "vantage": 12
+    },
+    {
+      "file": "BMW/california/02/0013.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "983ec5d7cf2e712427f661b8d66dd059bfdd5483",
+      "sha256": "f85335ee00e89bd2405e14c7e3fbe555861fa3f8689bb6483b5e28085f4f1e06",
+      "vantage": 13
+    },
+    {
+      "file": "BMW/california/02/0014.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "8a2a3d0d84fdc2d736adf2877b6ca32727262e79",
+      "sha256": "f3f80daf71892cc3af5753d7fcb891467d594f2c33d252da2382e89bd32fd164",
+      "vantage": 14
+    }
+  ],
+  "feature_id": "California Hall",
+  "protocol_sha256": "69f306cc3977053930846668d53b72bdfa2d679a4f8acd46e01fa4693df401b6",
+  "reserved_for_future_review": [
+    {
+      "file": "BMW/california/00/0003.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 0,
+      "sha1": "1099537cfbc3170322cb1c741fa186bb0a4fdb79",
+      "sha256": "c29d833c4ef9b2b72c4418231a9891b304ebae73656ac01aebe932a8450e0e2a",
+      "vantage": 3
+    },
+    {
+      "file": "BMW/california/00/0007.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 0,
+      "sha1": "4a339a2883324019c1ed88d92f156f3cbbf63e58",
+      "sha256": "defa2dfd36e785a998f8bfa6fcf12881bcdfd54c71faf7f617a853d6c19a1276",
+      "vantage": 7
+    },
+    {
+      "file": "BMW/california/00/0011.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 0,
+      "sha1": "ad147ea83cfb278977bcb15d8171b30f04bdf765",
+      "sha256": "17a4dafe4abd1ff866a4ee3a1f922ba51b7f03b57808b9139110cbe2745df256",
+      "vantage": 11
+    },
+    {
+      "file": "BMW/california/00/0015.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 0,
+      "sha1": "5fe8c34db8e1431ec673fda83729b1b083a5a23a",
+      "sha256": "57fc208eb4b3e39a00e21d3dd71c50dc0b981aaab32fe1d1a3726cbb85eb583f",
+      "vantage": 15
+    },
+    {
+      "file": "BMW/california/01/0003.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 1,
+      "sha1": "7ee92240d227c0f980c162481644dcfd77542e23",
+      "sha256": "32a52167d7a4c4256e8e6573951540c92b491ec15c3fcbeb35798da1b12681d8",
+      "vantage": 3
+    },
+    {
+      "file": "BMW/california/01/0007.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 1,
+      "sha1": "c2906aa1b74c8bd813de715822a28bf2cd71db86",
+      "sha256": "e6ae7310d997ddeebcf7bad02b709b1cc0d3dbaf05687af3ef426fb6af997250",
+      "vantage": 7
+    },
+    {
+      "file": "BMW/california/01/0011.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 1,
+      "sha1": "8cd88a7ff966171c3d8e59ffac382c3b72f860bd",
+      "sha256": "555d9f234a4c0533bd989af4adbc2a7fff072d836f666b66d1c63bd072df396d",
+      "vantage": 11
+    },
+    {
+      "file": "BMW/california/01/0015.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 1,
+      "sha1": "ece78498452c8d947d96c788c6fbbec234a48641",
+      "sha256": "c5949714133b8e7fb41b543ef4857ef4687771f8ca4083637d09ab5962380513",
+      "vantage": 15
+    },
+    {
+      "file": "BMW/california/02/0003.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "c4627c681008517b2b6612b98b64538c9156ebf6",
+      "sha256": "8c1ec98a069b5ef528f10efff8482641c58b499ea217b029d8afae1c06744480",
+      "vantage": 3
+    },
+    {
+      "file": "BMW/california/02/0007.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "dd41b25bbfa3cb85a7d2d0d0798c92b07391709f",
+      "sha256": "7135e745a9be34c6ea5ac0258f57b102d1f67157c5ca1923c2f51dc5a9b8cda0",
+      "vantage": 7
+    },
+    {
+      "file": "BMW/california/02/0011.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "131249a872c4117f4f585e598b854bde94ec7136",
+      "sha256": "621399ef5e02c33ffc1953271e5d34a904b33f8ac0c82c2bf2d2b60ba06405eb",
+      "vantage": 11
+    },
+    {
+      "file": "BMW/california/02/0015.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 2,
+      "sha1": "6edba951e3e64ac60fba702a0cc38cd0261098ad",
+      "sha256": "dfc824a64ce6aa08f0b2a310dd1ca40f823b8adea9f55274a25a76f7de1ade47",
+      "vantage": 15
+    },
+    {
+      "file": "BMW/california/03/0003.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 3,
+      "sha1": "c6482d6aab1f08bd8147839c2fbc46997046de22",
+      "sha256": "5db6798d474a250ae1168341fcd93b8fd062f7ac6cc7171ab871cdc41aaa19b1",
+      "vantage": 3
+    },
+    {
+      "file": "BMW/california/03/0007.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 3,
+      "sha1": "c56bdc23dd2825e27e94fe5b9176e5425fbb00a4",
+      "sha256": "12ae496230ee936e577a764ff823d654fa1c9db0df473b93f20115454682fa19",
+      "vantage": 7
+    },
+    {
+      "file": "BMW/california/03/0011.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 3,
+      "sha1": "23256021d0546c513ab29e679812183f41a1b7f9",
+      "sha256": "e91b71e84441f903b3260058e71caa84cdd32da885d74153d484dcf24137b6ba",
+      "vantage": 11
+    },
+    {
+      "file": "BMW/california/03/0015.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 3,
+      "sha1": "7ebac6746195e4dd5977bfaff655998788705441",
+      "sha256": "d5892d093a8212a679c2da0c85126df28fe1beadb2fffa7c48a84f71f0e97221",
+      "vantage": 15
+    },
+    {
+      "file": "BMW/california/04/0003.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 4,
+      "sha1": "e127313eccd0941a4be2ed35afa547bfdf72b290",
+      "sha256": "a1ea2e9ad60cf0936031f996686a3c240a2bbfe620db302495fff70215b658f0",
+      "vantage": 3
+    },
+    {
+      "file": "BMW/california/04/0007.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 4,
+      "sha1": "2060c13dc9714742329ab29bddafd6708c2b1750",
+      "sha256": "c1f25bd33cd1122b01b80784397f3b71bc3294f6ae70b2b7b899022823b1a79a",
+      "vantage": 7
+    },
+    {
+      "file": "BMW/california/04/0011.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 4,
+      "sha1": "3d078c03f17d02fec2315ab75afac3c33521153a",
+      "sha256": "ab70b1953204f7ba7491f56160c519b0c24ae7374fefa2ea977c29b71643ca10",
+      "vantage": 11
+    },
+    {
+      "file": "BMW/california/04/0015.jpg",
+      "original": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+      "sensor": 4,
+      "sha1": "af10ed53feeb1aa58c0e77649a83e580be3a5136",
+      "sha256": "2161addc3b3f519330c9498c5e986cfdedd28614f5d6cdd62c7be627a0a519ef",
+      "vantage": 15
+    }
+  ],
+  "source_archive_sha256": "9d920f545e7a5e9a0df73a082a5bfeef7e3b0006e239e784a32ebf6af039e38b"
+}

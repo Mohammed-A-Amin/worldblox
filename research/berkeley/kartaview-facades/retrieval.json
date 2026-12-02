@@ -1,0 +1,452 @@
+{
+  "photos": [
+    {
+      "attribution": {},
+      "errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "file": "332130129.jpg",
+      "id": "332130129",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332130129",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L2x0aC8xMzA5NDY1XzcyN2U1XzEwOC5qcGc",
+      "prior_errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "retrieved_via": "imageLthUrl",
+      "sequence": "1309465",
+      "sha1": "939be65277d76e106a8e2e1a1e16ffc3c0239dd1",
+      "sha256": "b70fe7e42fffc4ec990535c78db643f8911c2b4f68ae94357e5b6887b6d728d9",
+      "size_bytes": 179158,
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "file": "332130131.jpg",
+      "id": "332130131",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332130131",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L2x0aC8xMzA5NDY1XzcyN2U1XzEwOS5qcGc",
+      "prior_errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "retrieved_via": "imageLthUrl",
+      "sequence": "1309465",
+      "sha1": "30c4c91dd905022f893c73cca1917d4ac52c535b",
+      "sha256": "ddf9e332788b70a3e3216b426e0dc7343affb473b09a53c46c07cf72acd23244",
+      "size_bytes": 180989,
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332130133.jpg",
+      "id": "332130133",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332130133",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV83MjdlNV8xMTAuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "0a03e0d687aa8b255c2f910f2d520a81015c1a51",
+      "sha256": "08e792424827a8175a6c5b7ae74410571aa746292cf2f580c549a8567590d2c2",
+      "size_bytes": 834866,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "file": "332130135.jpg",
+      "id": "332130135",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332130135",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L2x0aC8xMzA5NDY1XzcyN2U1XzExMS5qcGc",
+      "prior_errors": [
+        "imageProcUrl: HTTP Error 500: Internal Server Error",
+        "fileurlProc: <urlopen error timed out>"
+      ],
+      "retrieved_via": "imageLthUrl",
+      "sequence": "1309465",
+      "sha1": "058b4eb3cb24ed6525ef5dc697c6faf2154773ee",
+      "sha256": "54f20c197df8220e4af78b81196518363a3bc3646ffe466909d072000382b6df",
+      "size_bytes": 171960,
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332130137.jpg",
+      "id": "332130137",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332130137",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV83MjdlNV8xMTIuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "3e2fc9f47aa5ae7ed4bd20809fbd0778fd23b95f",
+      "sha256": "2039d5d860491c35416eca550c01c23b104eba37ef7476df7c608f5da0e59221",
+      "size_bytes": 643853,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "521244681.jpg",
+      "id": "521244681",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/521244681",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTIub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMC82L3Byb2MvMjAzMjgwMV83ZjI1YV8zNTUuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2032801",
+      "sha1": "a505400236d68b5cacd6711f693e6e8167559027",
+      "sha256": "ea58759983c9a2cad1df4053a88cecb7cdd561d4b89ad6883d873104f7a2b6d6",
+      "size_bytes": 886652,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "521244693.jpg",
+      "id": "521244693",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/521244693",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTIub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMC82L3Byb2MvMjAzMjgwMV83ZjI1YV8zNTYuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2032801",
+      "sha1": "23d279141bcf22ce21eae56f75ac2d6a632717e5",
+      "sha256": "86989a0bf1b19b756ac06e7b073a24229722697e90fb40f5ce3f6ef6f9138f09",
+      "size_bytes": 952636,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "521244705.jpg",
+      "id": "521244705",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/521244705",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTIub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMC82L3Byb2MvMjAzMjgwMV83ZjI1YV8zNTcuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2032801",
+      "sha1": "b833575c70c9eacdea035fd21303fd03c36e69db",
+      "sha256": "413c1fcd6f3b63d50e3ae015bdc23554624b43356696c0f21ef26fe95162ce55",
+      "size_bytes": 909004,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "521244713.jpg",
+      "id": "521244713",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/521244713",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTIub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMC82L3Byb2MvMjAzMjgwMV83ZjI1YV8zNTguanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2032801",
+      "sha1": "011cff2a936a6664c5a73d5fc4a1d290c9854b4a",
+      "sha256": "0f892a9d31ce7cbe5f5975ac630332e7f2901c95340aa7cd1ac8a109294b2e21",
+      "size_bytes": 883280,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "521244721.jpg",
+      "id": "521244721",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/521244721",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTIub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMC82L3Byb2MvMjAzMjgwMV83ZjI1YV8zNTkuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2032801",
+      "sha1": "94afffc0263fb601863486bab28d5a5aa8565816",
+      "sha256": "db95f1de9681e878160d5a080bd6d52ff472fed1cc00f5d48842f05018bb0fa6",
+      "size_bytes": 912569,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332129531.jpg",
+      "id": "332129531",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332129531",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjAuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309457",
+      "sha1": "e509dedbeb2dbccbb0d75a9d41318fbf5e4392a8",
+      "sha256": "5e4407a6f8643fa084483dc57e7912394e30ce645a797f6026ec7050a1dc5d31",
+      "size_bytes": 872931,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332129533.jpg",
+      "id": "332129533",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332129533",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjEuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309457",
+      "sha1": "450151430263dcfca6fde8b2bf72038e2dae3bbf",
+      "sha256": "8b7896e7018851407800ffd1b25b3f49085cb7a539cff8cf0d4f7ef2832e8d4b",
+      "size_bytes": 849043,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332129535.jpg",
+      "id": "332129535",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332129535",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjIuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309457",
+      "sha1": "fe6e8ede17e327f0e37cafa1a4df5298719b5230",
+      "sha256": "5d887f46eec50b56520400d3eb42c6204b8832a0510d5a1caaf49f753dc4b793",
+      "size_bytes": 849089,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332129537.jpg",
+      "id": "332129537",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332129537",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjMuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309457",
+      "sha1": "baef1c64a0d53e56ef6a9b22d710f6005e3c859e",
+      "sha256": "804c7afcffe724c34faafdf5a16cd30b58fcfa679ab221cad9aabd9e2bba17c0",
+      "size_bytes": 843538,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332129539.jpg",
+      "id": "332129539",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332129539",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjQuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309457",
+      "sha1": "e31368f8235dc556b7bcae5ddb32912689462274",
+      "sha256": "ac2739bc236776e482cd40bb0a10cfb10ca7c112bbcc8c0226af03acb0f6eae5",
+      "size_bytes": 840818,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332134467.jpg",
+      "id": "332134467",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332134467",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV8wYWIxMl8xOTUuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "eb11f14e1dde87e819407c2420ed4415fd624115",
+      "sha256": "16670bac952abaff60ae6b9c9ac96c41af7f58fba960c6bb735618a32be239d3",
+      "size_bytes": 606989,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332134471.jpg",
+      "id": "332134471",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332134471",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV8wYWIxMl8xOTYuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "1749f08312165f02c22a5d589633cd3301c7898e",
+      "sha256": "431da4e4be7944296a6ed9844699e6a88c3a0dc067fd3a72b1fd961714469d29",
+      "size_bytes": 678096,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332134473.jpg",
+      "id": "332134473",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332134473",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV8wYWIxMl8xOTcuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "022e9feebecc9e1b8476e0d4f622f63aae196cdf",
+      "sha256": "5b222515a1e7ad98ff23eec072dafdceda9e2d137d894989b4b7b4343c2c3fbe",
+      "size_bytes": 710209,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332134477.jpg",
+      "id": "332134477",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332134477",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV8wYWIxMl8xOTguanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "21fc6313dd2567a81998488a7901b3b1b09bf70c",
+      "sha256": "59d5b40bcbebc1c9dc728d5565a5f7a0a387c60d7df84ea38cdcc3fddb6fe21a",
+      "size_bytes": 665701,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "332134483.jpg",
+      "id": "332134483",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/332134483",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ2NV8wYWIxMl8xOTkuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "1309465",
+      "sha1": "8c6f3c033f40aa9028db373875e2d8e50e01d823",
+      "sha256": "2328df4eff80fe55d6a8aa20da0d91417b5e53237871ff2425d278aa030310cc",
+      "size_bytes": 759720,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "556857574.jpg",
+      "id": "556857574",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/556857574",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMS8yNS9wcm9jLzIwNTc1MDZfMzI4MzJfODEuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2057506",
+      "sha1": "c8a28093d313b6143434c17a8975e19608a5bc96",
+      "sha256": "3b0e78030045ad183275a47873dadfefab5a794b7d083461d510d862469e3202",
+      "size_bytes": 1329582,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "556857578.jpg",
+      "id": "556857578",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/556857578",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMS8yNS9wcm9jLzIwNTc1MDZfMzI4MzJfODIuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2057506",
+      "sha1": "00d2f8edc814ca567b369c65264944bbbbcb444f",
+      "sha256": "103f45d3a98f43b0abae2d7d68998dd3c3ef678e3aa7e78f8841b3353cd24389",
+      "size_bytes": 1327847,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "556857582.jpg",
+      "id": "556857582",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/556857582",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMS8yNS9wcm9jLzIwNTc1MDZfMzI4MzJfODMuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2057506",
+      "sha1": "1896e7a08fcc0fcb02d85ad7161e0e703bb91b10",
+      "sha256": "1d4837fa354badf70c34e6cb837d490f62ff9ce1f73b866817fb989b6a38cb42",
+      "size_bytes": 1173885,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "556857586.jpg",
+      "id": "556857586",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/556857586",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMS8yNS9wcm9jLzIwNTc1MDZfMzI4MzJfODQuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2057506",
+      "sha1": "ceed8ec4198a06570e1e87c0c2e1c08a1bf402e2",
+      "sha256": "73710e6efe839c9848804aec29cfad1dfac92887107ceff792cd4a2d039b8401",
+      "size_bytes": 1115084,
+      "size_px": [
+        3072,
+        1728
+      ]
+    },
+    {
+      "attribution": {},
+      "errors": [],
+      "file": "556857590.jpg",
+      "id": "556857590",
+      "metadata_url": "https://api.kartaview.org/2.0/photo/556857590",
+      "original": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8xMS8yNS9wcm9jLzIwNTc1MDZfMzI4MzJfODUuanBn",
+      "retrieved_via": "imageProcUrl",
+      "sequence": "2057506",
+      "sha1": "a8cfb634e90c2c58174d4409bc0d318158792055",
+      "sha256": "82b62c66597f33cbafb6a54883baa18f509267b4d6ab4bc3fa8a28c2b691f043",
+      "size_bytes": 1185259,
+      "size_px": [
+        3072,
+        1728
+      ]
+    }
+  ],
+  "provider": "KartaView and its contributors",
+  "terms": "https://kartaview.org/terms"
+}

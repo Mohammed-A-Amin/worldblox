@@ -1,0 +1,252 @@
+[
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w225253274",
+    "kind": "road",
+    "node": 2340594737,
+    "passage": "w148215553",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w225253275",
+    "kind": "road",
+    "node": 2340594735,
+    "passage": "w148215553",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w148880438",
+    "kind": "road",
+    "node": 1619379677,
+    "passage": "w1546268693",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w148880430",
+    "kind": "road",
+    "node": 1619379317,
+    "passage": "w1546268693",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "node": 1620674771,
+    "passage": "w1546268694",
+    "status": "no attached pedestrian way on graded layers"
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w148880414",
+    "kind": "road",
+    "node": 1619379331,
+    "passage": "w1546268694",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w148880428",
+    "kind": "road",
+    "node": 1619379692,
+    "passage": "w1546268704",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w148880424",
+    "kind": "steps",
+    "node": 1619379688,
+    "passage": "w1546268704",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w157588935",
+    "kind": "road",
+    "node": 1698310648,
+    "passage": "w1546274777",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "node": 14063851311,
+    "passage": "w1546274777",
+    "status": "outside selection"
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w225253275",
+    "kind": "road",
+    "node": 2340594738,
+    "passage": "w225253273",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w225253276",
+    "kind": "road",
+    "node": 2340594736,
+    "passage": "w225253273",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      0,
+      0
+    ],
+    "1.6": [
+      0,
+      0
+    ],
+    "2.2": [
+      0,
+      0
+    ],
+    "approach": "w680891102",
+    "kind": "road",
+    "node": 1776359368,
+    "passage": "w779386753",
+    "probes_per_height": 183,
+    "ungraded": 0
+  },
+  {
+    "0.6": [
+      61,
+      0
+    ],
+    "1.6": [
+      61,
+      0
+    ],
+    "2.2": [
+      61,
+      0
+    ],
+    "approach": "w681114801",
+    "kind": "road",
+    "node": 6375852045,
+    "passage": "w779386753",
+    "probes_per_height": 183,
+    "ungraded": 0
+  }
+]

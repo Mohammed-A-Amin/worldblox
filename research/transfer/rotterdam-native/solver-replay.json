@@ -1,0 +1,13 @@
+{
+  "identical_classified_crop_sha": true,
+  "fit0_run_sha256": "96b3b6edced8de70ba49712ebfaea4a29687d0ffbf89a5c29a8a2dc07950f909",
+  "fit1_run_sha256": "31891c76c61ceac96e079ee9e9e69a8316d9add785b43b575b891fa0ca3a67db",
+  "shared_export_count": 16,
+  "identical_native_glb_bytes": 3,
+  "same_coverage_and_source_choices": true,
+  "largest_change_per_parent_native_p90_m": 0.0004752740731168714,
+  "mean_native_p90_m": [
+    0.40917834110157775,
+    0.40918275016148475
+  ]
+}

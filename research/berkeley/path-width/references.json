@@ -1,0 +1,517 @@
+{
+ "source_role": "2020 city orthophoto independently interpreted at midpoint cross-section by one assistant. Original chips plus fixed metric ruler only. No candidate overlays or predicted widths shown. Null means either the route could not be distinguished from adjacent surfaces or the individual boundary was occluded. Numerical marks reflect image edges, approximate to 0.2\u20130.5 m depending on contrast; no field accuracy calibration.",
+ "rows": [
+  {
+   "id": "943750924",
+   "region": "campus",
+   "blind_sheet_number": 0,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1377087127",
+   "region": "campus",
+   "blind_sheet_number": 1,
+   "left": -0.9,
+   "right": 0.55,
+   "context": "open"
+  },
+  {
+   "id": "1364196431",
+   "region": "campus",
+   "blind_sheet_number": 2,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "41871664",
+   "region": "ohlone",
+   "blind_sheet_number": 3,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1013176546",
+   "region": "campus",
+   "blind_sheet_number": 4,
+   "left": null,
+   "right": null,
+   "context": "steps_or_occlusion"
+  },
+  {
+   "id": "1375717939",
+   "region": "campus",
+   "blind_sheet_number": 5,
+   "left": -1.45,
+   "right": 0.6,
+   "context": "open"
+  },
+  {
+   "id": "25928003",
+   "region": "campus",
+   "blind_sheet_number": 6,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "1033736260",
+   "region": "campus",
+   "blind_sheet_number": 7,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "128463207",
+   "region": "campus",
+   "blind_sheet_number": 8,
+   "left": -1.85,
+   "right": -0.15,
+   "context": "open_near_junction"
+  },
+  {
+   "id": "1277787515",
+   "region": "ohlone",
+   "blind_sheet_number": 9,
+   "left": -2.25,
+   "right": -0.4,
+   "context": "open"
+  },
+  {
+   "id": "1366091163",
+   "region": "campus",
+   "blind_sheet_number": 10,
+   "left": null,
+   "right": null,
+   "context": "shadow_obscured"
+  },
+  {
+   "id": "263159509",
+   "region": "campus",
+   "blind_sheet_number": 11,
+   "left": -2.1,
+   "right": 1.05,
+   "context": "open"
+  },
+  {
+   "id": "1318022269",
+   "region": "campus",
+   "blind_sheet_number": 12,
+   "left": null,
+   "right": null,
+   "context": "plaza"
+  },
+  {
+   "id": "234529357",
+   "region": "campus",
+   "blind_sheet_number": 13,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1277787516",
+   "region": "ohlone",
+   "blind_sheet_number": 14,
+   "left": -1.95,
+   "right": null,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "1033362963",
+   "region": "campus",
+   "blind_sheet_number": 15,
+   "left": -0.7,
+   "right": 1.25,
+   "context": "open"
+  },
+  {
+   "id": "109190448",
+   "region": "campus",
+   "blind_sheet_number": 16,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "312023655",
+   "region": "campus",
+   "blind_sheet_number": 17,
+   "left": null,
+   "right": null,
+   "context": "plaza_or_canopy"
+  },
+  {
+   "id": "1382160069",
+   "region": "campus",
+   "blind_sheet_number": 18,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "25947080",
+   "region": "campus",
+   "blind_sheet_number": 19,
+   "left": null,
+   "right": null,
+   "context": "ambiguous_road_boundary"
+  },
+  {
+   "id": "183450091",
+   "region": "ohlone",
+   "blind_sheet_number": 20,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1365831324",
+   "region": "campus",
+   "blind_sheet_number": 21,
+   "left": 0.75,
+   "right": 2.05,
+   "context": "open"
+  },
+  {
+   "id": "311861383",
+   "region": "campus",
+   "blind_sheet_number": 22,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1377092855",
+   "region": "campus",
+   "blind_sheet_number": 23,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "319201337",
+   "region": "campus",
+   "blind_sheet_number": 24,
+   "left": -1.2,
+   "right": 1.8,
+   "context": "open"
+  },
+  {
+   "id": "1377094838",
+   "region": "campus",
+   "blind_sheet_number": 25,
+   "left": null,
+   "right": null,
+   "context": "canopy_possible_adjacent_path"
+  },
+  {
+   "id": "1032757235",
+   "region": "campus",
+   "blind_sheet_number": 26,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "7841703",
+   "region": "ohlone",
+   "blind_sheet_number": 27,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "38939476",
+   "region": "campus",
+   "blind_sheet_number": 28,
+   "left": null,
+   "right": 1.9,
+   "context": "junction_or_stairs"
+  },
+  {
+   "id": "1383472080",
+   "region": "ohlone",
+   "blind_sheet_number": 29,
+   "left": -2.4,
+   "right": null,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "1234807512",
+   "region": "campus",
+   "blind_sheet_number": 30,
+   "left": -0.95,
+   "right": 1.6,
+   "context": "open"
+  },
+  {
+   "id": "1373511399",
+   "region": "campus",
+   "blind_sheet_number": 31,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1318022266",
+   "region": "campus",
+   "blind_sheet_number": 32,
+   "left": null,
+   "right": null,
+   "context": "canopy_possible_adjacent_path"
+  },
+  {
+   "id": "1367997060",
+   "region": "campus",
+   "blind_sheet_number": 33,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "258412107",
+   "region": "campus",
+   "blind_sheet_number": 34,
+   "left": -0.35,
+   "right": 1.35,
+   "context": "open"
+  },
+  {
+   "id": "1033362965",
+   "region": "campus",
+   "blind_sheet_number": 35,
+   "left": -0.2,
+   "right": 1.35,
+   "context": "shadow_visible"
+  },
+  {
+   "id": "1013182114",
+   "region": "campus",
+   "blind_sheet_number": 36,
+   "left": -0.65,
+   "right": 1.55,
+   "context": "open"
+  },
+  {
+   "id": "1118147753",
+   "region": "ohlone",
+   "blind_sheet_number": 37,
+   "left": null,
+   "right": null,
+   "context": "canopy_near_crossing"
+  },
+  {
+   "id": "41871662",
+   "region": "ohlone",
+   "blind_sheet_number": 38,
+   "left": null,
+   "right": 0.0,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "1155220420",
+   "region": "ohlone",
+   "blind_sheet_number": 39,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "6347096",
+   "region": "campus",
+   "blind_sheet_number": 40,
+   "left": -4.0,
+   "right": 2.1,
+   "context": "open"
+  },
+  {
+   "id": "31146013",
+   "region": "campus",
+   "blind_sheet_number": 41,
+   "left": -1.2,
+   "right": 1.1,
+   "context": "open"
+  },
+  {
+   "id": "1364161874",
+   "region": "campus",
+   "blind_sheet_number": 42,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1031891204",
+   "region": "campus",
+   "blind_sheet_number": 43,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "25932425",
+   "region": "campus",
+   "blind_sheet_number": 44,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1460053150",
+   "region": "campus",
+   "blind_sheet_number": 45,
+   "left": null,
+   "right": 0.7,
+   "context": "merging_plaza"
+  },
+  {
+   "id": "1377094038",
+   "region": "campus",
+   "blind_sheet_number": 46,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "1362759264",
+   "region": "campus",
+   "blind_sheet_number": 47,
+   "left": null,
+   "right": null,
+   "context": "roof_occlusion"
+  },
+  {
+   "id": "1365856725",
+   "region": "campus",
+   "blind_sheet_number": 48,
+   "left": null,
+   "right": null,
+   "context": "plaza"
+  },
+  {
+   "id": "1377094035",
+   "region": "campus",
+   "blind_sheet_number": 49,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1578389934",
+   "region": "campus",
+   "blind_sheet_number": 50,
+   "left": -0.8,
+   "right": 0.65,
+   "context": "open"
+  },
+  {
+   "id": "1082022432",
+   "region": "campus",
+   "blind_sheet_number": 51,
+   "left": -2.55,
+   "right": null,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "234529348",
+   "region": "campus",
+   "blind_sheet_number": 52,
+   "left": null,
+   "right": 1.45,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "908588733",
+   "region": "campus",
+   "blind_sheet_number": 53,
+   "left": null,
+   "right": null,
+   "context": "multiple_possible_paths"
+  },
+  {
+   "id": "41871663",
+   "region": "ohlone",
+   "blind_sheet_number": 54,
+   "left": -1.25,
+   "right": null,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "7840630",
+   "region": "ohlone",
+   "blind_sheet_number": 55,
+   "left": -0.5,
+   "right": null,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "1031891228",
+   "region": "campus",
+   "blind_sheet_number": 56,
+   "left": null,
+   "right": 2.1,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "35894456",
+   "region": "campus",
+   "blind_sheet_number": 57,
+   "left": null,
+   "right": null,
+   "context": "merging_plaza"
+  },
+  {
+   "id": "430890037",
+   "region": "campus",
+   "blind_sheet_number": 58,
+   "left": null,
+   "right": null,
+   "context": "canopy_or_bare_soil"
+  },
+  {
+   "id": "146421361",
+   "region": "campus",
+   "blind_sheet_number": 59,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "41871659",
+   "region": "ohlone",
+   "blind_sheet_number": 60,
+   "left": -0.55,
+   "right": 0.7,
+   "context": "open"
+  },
+  {
+   "id": "22370941",
+   "region": "ohlone",
+   "blind_sheet_number": 61,
+   "left": -0.55,
+   "right": 2.55,
+   "context": "open"
+  },
+  {
+   "id": "1365849294",
+   "region": "campus",
+   "blind_sheet_number": 62,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "1037015075",
+   "region": "campus",
+   "blind_sheet_number": 63,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  }
+ ]
+}

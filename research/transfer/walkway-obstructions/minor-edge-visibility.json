@@ -1,0 +1,68 @@
+{
+  "CA_AlamedaCo_3_2021": {
+    "beams": 67187,
+    "segments": [
+      {
+        "under_cap_rays": 6,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 5,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 4,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 4,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 17,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 4,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 83,
+        "strips": 2
+      }
+    ]
+  },
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+    "beams": 3682,
+    "segments": [
+      {
+        "under_cap_rays": 3,
+        "strips": 2
+      },
+      {
+        "under_cap_rays": 1,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 1,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 1,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 3,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 3,
+        "strips": 1
+      },
+      {
+        "under_cap_rays": 13,
+        "strips": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "0": {
+    "projections": [
+      {
+        "depth_m": 3.943,
+        "area_m2": 201.5,
+        "measured_cells": 298,
+        "bounds": [
+          0.75,
+          111.25,
+          40.25,
+          119.75
+        ],
+        "strips": [
+          604,
+          612
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7334326135517498,
+          "conflicting_fraction": 0.011913626209977662,
+          "accepted": true
+        },
+        "modeled_area_m2": 335.75
+      }
+    ],
+    "primary_consensus": true,
+    "evaluations": {
+      "0": {
+        "spatial_votes": {
+          "604": {
+            "blocks": 75,
+            "median_gain_m": 0.9449941136769253,
+            "fraction_improved": 0.7333333333333333
+          },
+          "612": {
+            "blocks": 76,
+            "median_gain_m": 0.889734692768363,
+            "fraction_improved": 0.7368421052631579
+          }
+        },
+        "common": 31219,
+        "changed": 8032,
+        "changes_by_strip": {
+          "604": 3923,
+          "612": 4109
+        },
+        "changed_mae_m": [
+          0.948874166574238,
+          1.196128544905054
+        ]
+      },
+      "1": {
+        "spatial_votes": {
+          "3730": {
+            "blocks": 64,
+            "median_gain_m": 0.8668038585391985,
+            "fraction_improved": 0.640625
+          },
+          "3731": {
+            "blocks": 21,
+            "median_gain_m": -0.9620968516327029,
+            "fraction_improved": 0.047619047619047616
+          }
+        },
+        "common": 1942,
+        "changed": 690,
+        "changes_by_strip": {
+          "3730": 367,
+          "3731": 323
+        },
+        "changed_mae_m": [
+          0.9616794023724218,
+          1.3901017080198954
+        ]
+      }
+    },
+    "faces": [
+      3026,
+      2430
+    ]
+  },
+  "1": {
+    "projections": []
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  }
+}

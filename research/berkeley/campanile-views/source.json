@@ -1,0 +1,85 @@
+{
+  "archive_lfs_pointer": [
+    "version https://git-lfs.github.com/spec/v1",
+    "oid sha256:305968b56b32e9ace233720c5b1f079ead88063ec93f0edc9eaef3ed871d0bc5",
+    "size 1296597578"
+  ],
+  "camera_centers_vs_NGP": {
+    "fitted_COLMAP_to_NGP_scale": 0.9625127054659284,
+    "max_residual_normalized_units": 1.1093602365972682e-10,
+    "poses": 305
+  },
+  "current_git_tree_files": [
+    "README.md",
+    "psnr.py"
+  ],
+  "current_main": "7c1936f60e38efc594cac32b08f0d5fb27044cea",
+  "frames": {
+    "0010.jpeg": "be9879729fc1084a205325b568e6c6415376c1f5a8ed79cd626ad5530ee714e9",
+    "0040.jpeg": "706b49114e57f0f59b0139ad84fe03766844b3b1e9f15b8ede2249b7b52ae661",
+    "0070.jpeg": "2a447cb26da6f59b98b08ebe2882dece4ce985a2c47ae0d79b5b58eeb2583a65",
+    "0100.jpeg": "22707f302242d8250dd7b75eec49489e2a3f00fb4b050138f8ee4c193f0a622a",
+    "0130.jpeg": "bcce7c9951f08eb77e5009abda711381bda1515d9b7f8e4e85cffc597d78486f",
+    "0160.jpeg": "e9551b387fb14b346f9f862939795fb4a5db4eb466e2023e6355516025559119",
+    "0190.jpeg": "fe8eab476cb8faa2b431de65e622e4c44f49d5e4a331d17954f32df7aa90ce66",
+    "0220.jpeg": "4510acb7195c7130eae50830a3bc8429e3a97667fad2afc7620bd7b33d2d3eba",
+    "0250.jpeg": "95e729d5fd16cc96f15177dd591b02e0f3ed9ea2e9b07d7da57df70903724745",
+    "0280.jpeg": "43a62d6cc23366074372fb7c859e3115629375772b8f6a8c8fd18c7964cd4aed",
+    "0300.jpeg": "9b778e1ce41686c8f5c99e988b4f70b0083e8f1ec330dad2ce3c001613d2ff04"
+  },
+  "historical_commit": "572aadac799f2ed3b05f5a9aeb2e8e9abb7da908",
+  "panorama": {
+    "EXIF_GPSStatus": "V",
+    "XMP_GpsStatus": "Invalid",
+    "reported_absolute_altitude_m": 169.399,
+    "reported_lat_lon": [
+      37.872074032,
+      -122.257826301
+    ],
+    "size_px": [
+      8192,
+      4096
+    ],
+    "use_as_registration": false
+  },
+  "pixel_dimensions": [
+    3757,
+    2110
+  ],
+  "public_drive_id": "1VJcLBrlGQo2qbym8NGFahQZS8-1FFnQJ",
+  "public_drive_status": "Titled folder returned HTTP 200, no child rows in either public embedded list or standard HTML listing.",
+  "repository": "https://github.com/jingweim/campanile-data",
+  "rights": "Neither current nor historical published Git tree lists a data license. Current README contains no dataset license. Issue 1 asks for one and had zero replies. Redistribution of raw media and source point cloud is unverified.",
+  "source_files": {
+    "images.bin": {
+      "bytes": 75829090,
+      "git_blob_sha1": "78589864270e3cbd2d8c780ed7b6c47a2bf56dc6",
+      "path": "models/instant-ngp/train_colmap_sparse/0/images.bin",
+      "sha256": "8f678178803ebe45406db8a3ba9e3532d5c253bd45cba001ebfe9868798e5a64"
+    },
+    "intrinsics": {
+      "bytes": 64,
+      "git_blob_sha1": "112dd8b0797c5b683dc9bee0c9bbf1edb884fba6",
+      "path": "models/instant-ngp/train_colmap_sparse/0/cameras.bin",
+      "sha256": "b883525d0b0d8c2d404a015d191c606efcec11e62656457449f951c8914ed343"
+    },
+    "panorama": {
+      "bytes": 11297343,
+      "git_blob_sha1": "d5fe73acb6e1939b478d40ba5ec10ad643032e94",
+      "path": "extra-drone-videos/PANORAMA/DJI_0073.JPG",
+      "sha256": "94c250d27bc72e96ea901279e15c13024c2e8ecf07079608d1e0db63d2ae7ed4"
+    },
+    "points": {
+      "bytes": 39791198,
+      "git_blob_sha1": "94da5902f1b75ac3c2741b00f6509fa9574844f7",
+      "path": "models/instant-ngp/train_colmap_sparse/0/points3D.bin",
+      "sha256": "34940c233109548e33c962bc9d8fd37ef3f0b6b85d69540462e6c0d3e8752ca4"
+    },
+    "poses": {
+      "bytes": 194673,
+      "git_blob_sha1": "c450c159ea6f5d21463dd46af9b54e594e762b9a",
+      "path": "models/instant-ngp/train_transforms.json",
+      "sha256": "23641fb9aedf158d922afb3e29c3d293981ae18293829007188a062f8c020fe7"
+    }
+  }
+}

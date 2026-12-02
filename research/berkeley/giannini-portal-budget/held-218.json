@@ -1,0 +1,37 @@
+{
+ "frame": 218,
+ "sha256": "c1a7b2cb5fbc5ec1abeb1a56d0f3241fc7b6dd79605041924a6b79b9740461e3",
+ "image_size": [
+  1050,
+  698
+ ],
+ "scope": "Trial evaluator reserved before pixels. The camera looks across the lawn. Only the right edge of the right-hand portico window falls inside the leftmost portion of the image. The door and left-hand window are outside the frame. No complete opening is visible; score only individually visible boundary corners. Labels frozen before constructing any W13 geometry or seeing W12 grades.",
+ "labels": {
+  "right_window": {
+   "mouth": {
+    "TR": [
+     82,
+     218
+    ],
+    "BR": [
+     43,
+     362
+    ]
+   },
+   "rear": {
+    "TR": [
+     71,
+     225
+    ],
+    "BR": [
+     33,
+     351
+    ]
+   }
+  }
+ },
+ "annotation_uncertainty_px": {
+  "mouth": 5,
+  "rear": 4
+ }
+}

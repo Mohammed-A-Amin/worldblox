@@ -1,0 +1,520 @@
+[
+  {
+    "name": "Earl Warren Hall",
+    "id": "w31871980",
+    "key": "w31871980-patch-0",
+    "owner": "r00_c00",
+    "faces": 76,
+    "area_m2": 5.214999570893807,
+    "height_range_m": [
+      80.81499999999994,
+      80.96000000000004
+    ],
+    "strong_strips": 4,
+    "primary_median_top_gain_m": 13.50222480122163,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 23,
+      "hits": 0,
+      "median": 13.400121802609931,
+      "mae": 13.394571947275715
+    },
+    "after": {
+      "n": 23,
+      "hits": 23,
+      "median": 0.07305447814151478,
+      "mae": 0.07381377894516931
+    },
+    "join": {
+      "added_strips": 14,
+      "added_plan_area_m2": 1.1317387976450815,
+      "triangles": 280
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.021629944547910895,
+      "added_m2": 0.16549599999999662,
+      "removed_m2": 0.00168338487873047,
+      "original_triangles": 280,
+      "new_triangles": 96
+    }
+  },
+  {
+    "name": "Foothill Hillside 4",
+    "id": "w24907719",
+    "key": "w24907719-patch-0",
+    "owner": "r00_c06",
+    "faces": 132,
+    "area_m2": 11.751415717697991,
+    "height_range_m": [
+      142.73749999999995,
+      143.7
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 7.359490441553177,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 76,
+      "hits": 17,
+      "median": 7.1174818113487675,
+      "mae": 5.284878096376039
+    },
+    "after": {
+      "n": 76,
+      "hits": 46,
+      "median": 0.14237538094627666,
+      "mae": 2.0376665662348956
+    },
+    "join": {
+      "added_strips": 5,
+      "added_plan_area_m2": 0.41605530132257684,
+      "triangles": 416
+    },
+    "straightened": null
+  },
+  {
+    "name": "Foothill Hillside 4",
+    "id": "w24907719",
+    "key": "w24907719-patch-1",
+    "owner": "r00_c06",
+    "faces": 472,
+    "area_m2": 38.3558260739784,
+    "height_range_m": [
+      136.16249999999997,
+      136.655
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 3.471820814902429,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 193,
+      "hits": 9,
+      "median": 3.540547302853639,
+      "mae": 3.3336050677368623
+    },
+    "after": {
+      "n": 193,
+      "hits": 176,
+      "median": 0.0677531768847075,
+      "mae": 0.47943906053339064
+    },
+    "join": {
+      "added_strips": 16,
+      "added_plan_area_m2": 3.0489279131379443,
+      "triangles": 1164
+    },
+    "straightened": null
+  },
+  {
+    "name": "Berkleyan Apartments",
+    "id": "w42638919",
+    "key": "w42638919-patch-0",
+    "owner": "r01_c00",
+    "faces": 145,
+    "area_m2": 12.343610641611274,
+    "height_range_m": [
+      82.70749999999998,
+      84.09500000000003
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 16.527740849870696,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 67,
+      "hits": 18,
+      "median": 14.256414664770034,
+      "mae": 10.540086405635645
+    },
+    "after": {
+      "n": 67,
+      "hits": 30,
+      "median": 2.3727789706849762,
+      "mae": 5.955723171934009
+    },
+    "join": {
+      "added_strips": 27,
+      "added_plan_area_m2": 2.215424457240462,
+      "triangles": 540
+    },
+    "straightened": null
+  },
+  {
+    "name": "Berkleyan Apartments",
+    "id": "w42638919",
+    "key": "w42638919-patch-1",
+    "owner": "r01_c00",
+    "faces": 241,
+    "area_m2": 19.336931839371154,
+    "height_range_m": [
+      70.05499999999995,
+      70.12
+    ],
+    "strong_strips": 4,
+    "primary_median_top_gain_m": 5.464662707624498,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 103,
+      "hits": 0,
+      "median": 5.483918973660565,
+      "mae": 8.499824689516588
+    },
+    "after": {
+      "n": 103,
+      "hits": 68,
+      "median": 0.09989430763150153,
+      "mae": 3.1669933408518065
+    },
+    "join": {
+      "added_strips": 30,
+      "added_plan_area_m2": 10.260707032895981,
+      "triangles": 708
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.017505909353572238,
+      "added_m2": 0.18351399999999826,
+      "removed_m2": 0.0027711228997191976,
+      "original_triangles": 708,
+      "new_triangles": 112
+    }
+  },
+  {
+    "name": "Pimentel Hall",
+    "id": "w24024504",
+    "key": "w24024504-patch-0",
+    "owner": "r01_c06",
+    "faces": 332,
+    "area_m2": 23.881035476051693,
+    "height_range_m": [
+      112.72750000000002,
+      112.92750000000001
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 6.1206454781923725,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 145,
+      "hits": 0,
+      "median": 6.095325366804445,
+      "mae": 5.844612633501577
+    },
+    "after": {
+      "n": 145,
+      "hits": 145,
+      "median": 0.053240127279408966,
+      "mae": 0.05017164485893773
+    },
+    "join": {
+      "added_strips": 67,
+      "added_plan_area_m2": 5.9632678496891804,
+      "triangles": 1248
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.06591380482815623,
+      "added_m2": 1.0232680000002614,
+      "removed_m2": 0.008346019561596574,
+      "original_triangles": 1248,
+      "new_triangles": 372
+    }
+  },
+  {
+    "name": "Minor Hall Addition",
+    "id": "w1090888144",
+    "key": "w1090888144-patch-0",
+    "owner": "r02_c07",
+    "faces": 113,
+    "area_m2": 8.701924615970787,
+    "height_range_m": [
+      103.36250000000001,
+      103.45249999999999
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 2.602521280248567,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 70,
+      "hits": 11,
+      "median": 2.5179522393211897,
+      "mae": 2.1270199049877774
+    },
+    "after": {
+      "n": 70,
+      "hits": 59,
+      "median": 0.07767641586573149,
+      "mae": 0.47478750449571877
+    },
+    "join": {
+      "added_strips": 6,
+      "added_plan_area_m2": 1.7321474063564652,
+      "triangles": 324
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.016415150264987233,
+      "added_m2": 0.23941000000010937,
+      "removed_m2": 0.0030069844803003697,
+      "original_triangles": 324,
+      "new_triangles": 104
+    }
+  },
+  {
+    "name": "Valley Life Sciences Building",
+    "id": "r94099",
+    "key": "r94099-patch-0",
+    "owner": "r03_c02",
+    "faces": 123,
+    "area_m2": 9.12215167500527,
+    "height_range_m": [
+      85.76749999999998,
+      86.02999999999997
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 13.637749275200889,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 43,
+      "hits": 4,
+      "median": 13.445873269723833,
+      "mae": 10.813425674784606
+    },
+    "after": {
+      "n": 43,
+      "hits": 31,
+      "median": 0.06385636918227533,
+      "mae": 2.822930539388529
+    },
+    "join": {
+      "added_strips": 32,
+      "added_plan_area_m2": 3.3442608946129284,
+      "triangles": 516
+    },
+    "straightened": null
+  },
+  {
+    "name": "Durant Hall",
+    "id": "w24025026",
+    "key": "w24025026-patch-0",
+    "owner": "r03_c04",
+    "faces": 339,
+    "area_m2": 30.434282108808034,
+    "height_range_m": [
+      94.86999999999998,
+      95.80249999999995
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 12.688680034689732,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 83,
+      "hits": 0,
+      "median": 12.791017770553424,
+      "mae": 12.644177329903956
+    },
+    "after": {
+      "n": 83,
+      "hits": 80,
+      "median": 0.06493549318727787,
+      "mae": 0.22433167727691988
+    },
+    "join": {
+      "added_strips": 47,
+      "added_plan_area_m2": 4.1864601948394125,
+      "triangles": 1152
+    },
+    "straightened": null
+  },
+  {
+    "name": "Social Sciences Building",
+    "id": "r11307388",
+    "key": "r11307388-patch-0",
+    "owner": "r04_c05",
+    "faces": 379,
+    "area_m2": 29.220823678671927,
+    "height_range_m": [
+      121.86749999999998,
+      122.10000000000002
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 31.9880700340059,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 96,
+      "hits": 1,
+      "median": 31.92492998296224,
+      "mae": 31.669111139063546
+    },
+    "after": {
+      "n": 96,
+      "hits": 95,
+      "median": 0.08453971321608833,
+      "mae": 0.4238578529489396
+    },
+    "join": {
+      "added_strips": 39,
+      "added_plan_area_m2": 1.994057876090692,
+      "triangles": 1148
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.021577424774856982,
+      "added_m2": 0.3884479999999372,
+      "removed_m2": 0.009410993242596569,
+      "original_triangles": 1148,
+      "new_triangles": 256
+    }
+  },
+  {
+    "name": "\u0394\u0394\u0394",
+    "id": "w270518509",
+    "key": "w270518509-patch-0",
+    "owner": "r04_c09",
+    "faces": 99,
+    "area_m2": 8.482468273676862,
+    "height_range_m": [
+      131.1275,
+      131.66999999999996
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 10.408653361930618,
+    "low_ndvi_well_lit_fraction": 1.0,
+    "installed": true,
+    "before": {
+      "n": 107,
+      "hits": 0,
+      "median": 8.286894861405841,
+      "mae": 7.5330230420777085
+    },
+    "after": {
+      "n": 107,
+      "hits": 53,
+      "median": 2.347253065787129,
+      "mae": 2.89785982829503
+    },
+    "join": {
+      "added_strips": 18,
+      "added_plan_area_m2": 1.665905035518423,
+      "triangles": 372
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.06542617747341808,
+      "added_m2": 0.26268200000001607,
+      "removed_m2": 0.003702314434502994,
+      "original_triangles": 372,
+      "new_triangles": 144
+    }
+  },
+  {
+    "name": "Davis House",
+    "id": "w185769363",
+    "key": "w185769363-patch-0",
+    "owner": "r04_c10",
+    "faces": 320,
+    "area_m2": 25.42824306259584,
+    "height_range_m": [
+      137.47249999999997,
+      138.49
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 6.278628149368586,
+    "low_ndvi_well_lit_fraction": 0.9716981132075472,
+    "installed": true,
+    "before": {
+      "n": 195,
+      "hits": 14,
+      "median": 5.795028810531392,
+      "mae": 5.276016701854025
+    },
+    "after": {
+      "n": 195,
+      "hits": 131,
+      "median": 0.09313918644005525,
+      "mae": 1.2731339333640237
+    },
+    "join": {
+      "added_strips": 38,
+      "added_plan_area_m2": 2.5121401826692304,
+      "triangles": 1012
+    },
+    "straightened": null
+  },
+  {
+    "name": "Durant Food Court",
+    "id": "w37061262",
+    "key": "w37061262-patch-0",
+    "owner": "r05_c05",
+    "faces": 401,
+    "area_m2": 30.26072933382848,
+    "height_range_m": [
+      84.875,
+      85.20749999999998
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 3.5109844586584558,
+    "low_ndvi_well_lit_fraction": 0.9844961240310077,
+    "installed": true,
+    "before": {
+      "n": 107,
+      "hits": 0,
+      "median": 3.4257658808337936,
+      "mae": 3.4258068142336406
+    },
+    "after": {
+      "n": 107,
+      "hits": 107,
+      "median": 0.08837172983920993,
+      "mae": 0.08342497455899898
+    },
+    "join": {
+      "added_strips": 48,
+      "added_plan_area_m2": 3.866433125932806,
+      "triangles": 1236
+    },
+    "straightened": {
+      "plane_residual_p90_m": 0.03968914312888502,
+      "added_m2": 0.2878300000000276,
+      "removed_m2": 0.005086685561155505,
+      "original_triangles": 1236,
+      "new_triangles": 268
+    }
+  },
+  {
+    "name": "Freeborn Hall",
+    "id": "w40413745",
+    "key": "w40413745-patch-0",
+    "owner": "r05_c07",
+    "faces": 70,
+    "area_m2": 5.613406995655779,
+    "height_range_m": [
+      121.09749999999997,
+      121.88499999999999
+    ],
+    "strong_strips": 2,
+    "primary_median_top_gain_m": 28.932215655091376,
+    "low_ndvi_well_lit_fraction": 0.8653846153846154,
+    "installed": true,
+    "before": {
+      "n": 74,
+      "hits": 5,
+      "median": 23.375408188363593,
+      "mae": 20.445854336178922
+    },
+    "after": {
+      "n": 74,
+      "hits": 21,
+      "median": 5.6437810701991395,
+      "mae": 8.574902174413085
+    },
+    "join": {
+      "added_strips": 9,
+      "added_plan_area_m2": 0.8163099280105969,
+      "triangles": 248
+    },
+    "straightened": null
+  }
+]

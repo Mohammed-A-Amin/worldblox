@@ -1,0 +1,55 @@
+{
+  "assembly": "c183c8cac9b711e3aae078fae56ac3680b9a226125682a3cabf3a77232e4df46",
+  "reference": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "components": 2,
+  "records": [
+    {
+      "way": 188434943,
+      "height_above_buried_base_m": 7.692005157470703,
+      "profile_all": {
+        "count": 40,
+        "mean_m": 0.07598666879091248,
+        "p90_m": 0.14875221800038138
+      },
+      "prism_all": {
+        "count": 40,
+        "mean_m": 0.30623088283896416,
+        "p90_m": 0.46565057373090896
+      },
+      "profile_shaft": {
+        "count": 2,
+        "mean_m": 0.20377861165450603,
+        "p90_m": 0.20704719615970915
+      },
+      "prism_shaft": {
+        "count": 2,
+        "mean_m": 0.9637642615980834,
+        "p90_m": 0.9670329216054593
+      }
+    },
+    {
+      "way": 188434945,
+      "height_above_buried_base_m": 7.697757720947266,
+      "profile_all": {
+        "count": 33,
+        "mean_m": 0.06784137432098274,
+        "p90_m": 0.1479987792967222
+      },
+      "prism_all": {
+        "count": 33,
+        "mean_m": 0.24515926887496833,
+        "p90_m": 0.44599877929704235
+      },
+      "profile_shaft": {
+        "count": 1,
+        "mean_m": 0.175197078014947,
+        "p90_m": 0.175197078014947
+      },
+      "prism_shaft": {
+        "count": 1,
+        "mean_m": 0.9303434761454503,
+        "p90_m": 0.9303434761454503
+      }
+    }
+  ]
+}

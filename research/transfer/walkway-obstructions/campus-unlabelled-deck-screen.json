@@ -1,0 +1,79 @@
+[
+  {
+    "way": "w1013182109",
+    "building": "w24025050.0",
+    "name": "Hearst Greek Theatre",
+    "exposed_ground_cells": 38,
+    "level_m": 122.85499572753906,
+    "approach_support": 38,
+    "route_agreement": 0.6482412060301508,
+    "building_agreement": 0.13757885250826074,
+    "median_ground_offset_m": -3.9366683959960938
+  },
+  {
+    "way": "w1034706057",
+    "building": "w1034706054",
+    "name": null,
+    "exposed_ground_cells": 13,
+    "level_m": 89.44999694824219,
+    "approach_support": 7,
+    "route_agreement": 0.0,
+    "building_agreement": 0.0,
+    "median_ground_offset_m": 0.0319976806640625
+  },
+  {
+    "way": "w1363267892",
+    "building": "w24025426",
+    "name": "C\u00e9sar E. Chavez Student Center",
+    "exposed_ground_cells": 4,
+    "level_m": 83.33000183105469,
+    "approach_support": 4,
+    "route_agreement": 0.0,
+    "building_agreement": 0.0007399186089530152,
+    "median_ground_offset_m": 3.9567489624023438
+  },
+  {
+    "way": "w1363968732",
+    "building": "w24025430",
+    "name": "Zellerbach Hall",
+    "exposed_ground_cells": 8,
+    "level_m": 75.8499984741211,
+    "approach_support": 8,
+    "route_agreement": 0.0,
+    "building_agreement": 0.0,
+    "median_ground_offset_m": -1.4435806274414062
+  },
+  {
+    "way": "w1365664060",
+    "building": "w24024499.0",
+    "name": "Campbell Hall",
+    "exposed_ground_cells": 24,
+    "level_m": 103.22500610351562,
+    "approach_support": 23,
+    "route_agreement": 0.10204081632653061,
+    "building_agreement": 0.0130475302889096,
+    "median_ground_offset_m": 0.02262115478515625
+  },
+  {
+    "way": "w1367993903",
+    "building": "w24025426",
+    "name": "C\u00e9sar E. Chavez Student Center",
+    "exposed_ground_cells": 11,
+    "level_m": 80.0999984741211,
+    "approach_support": 11,
+    "route_agreement": 0.0,
+    "building_agreement": 0.005179430262671106,
+    "median_ground_offset_m": 0.72674560546875
+  },
+  {
+    "way": "w910274512",
+    "building": "r6411209",
+    "name": "Evans Hall",
+    "exposed_ground_cells": 11,
+    "level_m": 103.16000366210938,
+    "approach_support": 11,
+    "route_agreement": 0.0,
+    "building_agreement": 0.0,
+    "median_ground_offset_m": 2.4538650512695312
+  }
+]

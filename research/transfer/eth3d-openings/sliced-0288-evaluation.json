@@ -1,0 +1,90 @@
+{
+  "entries": [
+    {
+      "best_heldout_box_index": 1,
+      "center_error_px_on_visible_bbox": 3.8017169547281737,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.03501972532953047,
+        "p90_m": 0.1669657839680873,
+        "within_0_1m_fraction": 0.7485029940119761
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.9228795971770818,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.49313081294832484,
+        "p90_m": 0.5082111153328344,
+        "within_0_1m_fraction": 0.023952095808383235
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.23546335916934427,
+        "p90_m": 0.30603570367718547,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.041407388286632305,
+        "p90_m": 0.3040839616641503,
+        "within_0_1m_fraction": 0.5688622754491018
+      },
+      "perimeter_samples": 167,
+      "projected_xy": [
+        [
+          390.41116796066973,
+          43.64033436067356
+        ],
+        [
+          547.6144828532493,
+          47.42533258811512
+        ],
+        [
+          559.5267619829766,
+          280.35641210273735
+        ],
+        [
+          403.48926989374866,
+          282.2615887124733
+        ]
+      ],
+      "projection_iou": 0.9228795971770818,
+      "visible_projected_area_px2": 36915.61403397905
+    }
+  ],
+  "exported_quads": 1,
+  "heldout_matched_boxes_at_iou_0_5": 1,
+  "heldout_photo_sha256": "e7f3d4f8e22995748ff68ad1891650ab2625c023c3d974e7b8245ecb98b11803",
+  "heldout_reference_boxes": 4,
+  "heldout_reference_boxes_clipped_by_photo": 1,
+  "heldout_source": "DSC_0288.JPG",
+  "labels_sha256": "5f73dff4188686ea7ad5d31c2ffa8e87795b561e0041031dba5ff9d9afbdb455",
+  "one_to_one_pairs_at_iou_0_5": [
+    [
+      0,
+      1
+    ]
+  ],
+  "reconstruction_sha256": "64732b45e7f0a61230602ae54ef5838a8e15bb632a3be85f5cd2294a321c7564",
+  "scan": {
+    "files": [
+      {
+        "name": "scan2.ply",
+        "sha256": "fc7a9e3171c5379b09853f641189d3ec19f80ebe348120fd66dd1d676e4e1937",
+        "vertices": 17489909
+      },
+      {
+        "name": "scan1.ply",
+        "sha256": "9981e7043925d7844de435478d176ade202593ddbefe69f689e6b741c32d62fc",
+        "vertices": 16964565
+      }
+    ],
+    "neighborhood_points": 1575726,
+    "registered_scan_points": 34454474
+  },
+  "solid_control_hits": 0,
+  "solid_control_total": 6,
+  "unmatched_reference_boxes": 3,
+  "unmatched_visible_projected_quads": 0
+}

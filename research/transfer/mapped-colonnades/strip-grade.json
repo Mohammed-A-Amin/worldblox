@@ -1,0 +1,20 @@
+[
+  {
+    "group": 603,
+    "fit": true,
+    "piers": 11,
+    "returns": 117,
+    "in_predicted_spans": 106,
+    "piers_with_returns": 11,
+    "facade_fraction_in_spans": 0.2708751147916103
+  },
+  {
+    "group": 611,
+    "fit": true,
+    "piers": 11,
+    "returns": 141,
+    "in_predicted_spans": 131,
+    "piers_with_returns": 11,
+    "facade_fraction_in_spans": 0.27273972758573495
+  }
+]

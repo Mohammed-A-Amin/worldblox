@@ -1,0 +1,376 @@
+{
+  "eligible": 831,
+  "candidates": 38,
+  "rows": [
+    {
+      "edge": "w109189911-e0003",
+      "features": [
+        {
+          "start_m": 1.625,
+          "end_m": 32.375,
+          "height_m": 76.20999908447266,
+          "outward_m": 0.9919741153717041,
+          "stations": 41
+        }
+      ],
+      "host": "w109189911",
+      "older_matches": 46,
+      "older_stations": 30
+    },
+    {
+      "edge": "w109190447-e0001",
+      "features": [
+        {
+          "start_m": 1.625,
+          "end_m": 24.125,
+          "height_m": 110.4800033569336,
+          "outward_m": 1.2401979565620422,
+          "stations": 30
+        }
+      ],
+      "host": "w109190447",
+      "older_matches": 55,
+      "older_stations": 27
+    },
+    {
+      "edge": "w185769363-e0003",
+      "features": [
+        {
+          "start_m": 1.625,
+          "end_m": 12.125,
+          "height_m": 137.80500030517578,
+          "outward_m": 1.1788986325263977,
+          "stations": 14
+        }
+      ],
+      "host": "w185769363",
+      "older_matches": 45,
+      "older_stations": 12
+    },
+    {
+      "edge": "w24025437-e0004",
+      "features": [
+        {
+          "start_m": 1.625,
+          "end_m": 26.375,
+          "height_m": 117.69999694824219,
+          "outward_m": 1.044697880744934,
+          "stations": 33
+        }
+      ],
+      "host": "w24025437",
+      "older_matches": 44,
+      "older_stations": 28
+    },
+    {
+      "edge": "w473599694-e0022",
+      "features": [
+        {
+          "start_m": 13.625,
+          "end_m": 21.875,
+          "height_m": 138.33999633789062,
+          "outward_m": 0.9253063797950745,
+          "stations": 11
+        }
+      ],
+      "host": "w473599694",
+      "older_matches": 15,
+      "older_stations": 8
+    },
+    {
+      "edge": "w826209393-e0008",
+      "features": [
+        {
+          "start_m": 1.625,
+          "end_m": 33.125,
+          "height_m": 83.19000244140625,
+          "outward_m": 1.5705158710479736,
+          "stations": 42
+        }
+      ],
+      "host": "w826209393",
+      "older_matches": 111,
+      "older_stations": 39
+    }
+  ],
+  "diagnostics": [
+    {
+      "edge": "r1734951-e0023",
+      "inside_fraction": 0.875,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.2716081770187131,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -5.030335085291643
+    },
+    {
+      "edge": "w1007177038-e0011",
+      "inside_fraction": 0.6428571428571429,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.05042245593543271
+    },
+    {
+      "edge": "w1007177038-e0015",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.022655961393695634,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.00019142371419506344
+    },
+    {
+      "edge": "w109189911-e0003",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.037378862175302174,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.001585583899575478
+    },
+    {
+      "edge": "w109190447-e0001",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.04893614584022998,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.034548854911175854
+    },
+    {
+      "edge": "w124123327-e0001",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.10838975448848487,
+      "wall_hit_fraction": 0.5625
+    },
+    {
+      "edge": "w1321995816-e0001",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.07371701870202685,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -4.1177501797805145e-07
+    },
+    {
+      "edge": "w185769353-e0009",
+      "inside_fraction": 0.2857142857142857,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.5699083135538956
+    },
+    {
+      "edge": "w185769363-e0003",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.013558443570502732,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.0003197988846861229
+    },
+    {
+      "edge": "w24024349-e0002",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.19489599492567322,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.678145464193529
+    },
+    {
+      "edge": "w24024349-e0002",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.1567976792551775,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.5917443958245419
+    },
+    {
+      "edge": "w24025427-e0008",
+      "inside_fraction": 0.8571428571428571,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.0050668322645890385,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 1.098535461085604
+    },
+    {
+      "edge": "w24025428-e0004",
+      "inside_fraction": 0.8666666666666667,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.05540533790802726,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -0.00375036922059364
+    },
+    {
+      "edge": "w24025428-e0015",
+      "inside_fraction": 0.9333333333333333,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.19641393343454183,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.000954900611357416
+    },
+    {
+      "edge": "w24025437-e0004",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.014201146873560333,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.009668189523952877
+    },
+    {
+      "edge": "w24025440-e0012",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.30976327199579856,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 1.099994642632451e-06
+    },
+    {
+      "edge": "w24025440-e0014",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.30419657743492223,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -1.2952906035422578e-06
+    },
+    {
+      "edge": "w24025440-e0015",
+      "inside_fraction": 0.46153846153846156,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.4020671347212357
+    },
+    {
+      "edge": "w24025440-e0017",
+      "inside_fraction": 0.7391304347826086,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.292593959134706
+    },
+    {
+      "edge": "w313189108-e0004",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.019552205162895575,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 3.9546216637223333e-07
+    },
+    {
+      "edge": "w31871980-e0006",
+      "inside_fraction": 0.7,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.0986890465229564
+    },
+    {
+      "edge": "w37060577-e0001",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.0323583387274482,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.026514990920554975
+    },
+    {
+      "edge": "w37060577-e0001",
+      "inside_fraction": 0.8666666666666667,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.06033316902400543,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.062001541293336945
+    },
+    {
+      "edge": "w37060577-e0011",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.07454978449339933,
+      "wall_hit_fraction": 0.9512195121951219
+    },
+    {
+      "edge": "w37060577-e0011",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.10269580961326596,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -8.367186054879463
+    },
+    {
+      "edge": "w40413745-e0003",
+      "inside_fraction": 0.0625,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.601875220344958
+    },
+    {
+      "edge": "w431329214-e0001",
+      "inside_fraction": 0.14814814814814814,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 1.761941338820236
+    },
+    {
+      "edge": "w431329214-e0010",
+      "inside_fraction": 0.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 5.974505551466024
+    },
+    {
+      "edge": "w431330064-e0008",
+      "inside_fraction": 0.5333333333333333,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.3228374601503674
+    },
+    {
+      "edge": "w431330068-e0002",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.08055860297197626,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 1.1899496613440037e-06
+    },
+    {
+      "edge": "w473598423-e0003",
+      "inside_fraction": 0.9,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.06617693494295196,
+      "wall_hit_fraction": 0.9
+    },
+    {
+      "edge": "w473598465-e0013",
+      "inside_fraction": 0.9166666666666666,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.03239943357711894,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 0.7571397717419731
+    },
+    {
+      "edge": "w473599694-e0017",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.09968001764012513,
+      "wall_hit_fraction": 0.5
+    },
+    {
+      "edge": "w473599694-e0022",
+      "inside_fraction": 1.0,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.07961664654516198,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": 4.174081183430323e-05
+    },
+    {
+      "edge": "w482840642-e0004",
+      "inside_fraction": 0.7727272727272727,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.2729472030606317
+    },
+    {
+      "edge": "w826209258-e0004",
+      "inside_fraction": 0.625,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": -0.0988016242183889
+    },
+    {
+      "edge": "w826209262-e0014",
+      "inside_fraction": 0.8666666666666667,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.1934973107314164,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -6.004343364101071e-09
+    },
+    {
+      "edge": "w826209393-e0008",
+      "inside_fraction": 0.9285714285714286,
+      "outside_missing": 1.0,
+      "median_roof_offset_m": 0.035637047674008215,
+      "wall_hit_fraction": 1.0,
+      "median_wall_depth_m": -2.535895238254825e-07
+    }
+  ]
+}

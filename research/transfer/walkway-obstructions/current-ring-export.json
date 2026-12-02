@@ -1,0 +1,7 @@
+{
+  "node": "r01_c05_r6411209_0_0_0_building",
+  "prior_faces": 2840,
+  "gallery_faces": 6340,
+  "max_retained_roof_uv_fit_error": 1.0198757083301757e-07,
+  "method": "mapped_covered_ring"
+}

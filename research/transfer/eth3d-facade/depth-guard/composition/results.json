@@ -1,0 +1,599 @@
+{
+  "movements": {
+    "a-16": {
+      "before_after_scan1_input_returns": [
+        21160,
+        20881
+      ],
+      "before_after_triangles": [
+        581,
+        703
+      ],
+      "corner_moves_m": [
+        0.09518728159622478,
+        0.25829338206332764,
+        1.3269046776536342,
+        1.261820355171257
+      ],
+      "opening_center_move_m": 0.7344044406553671
+    },
+    "a-17": {
+      "before_after_scan1_input_returns": [
+        35454,
+        29892
+      ],
+      "before_after_triangles": [
+        1231,
+        960
+      ],
+      "corner_moves_m": [
+        0.38060313258444745,
+        0.859489562769108,
+        1.2817517187560068,
+        0.29545358874365063
+      ],
+      "opening_center_move_m": 0.5135396056906102
+    }
+  },
+  "seal_sha256": "07f9b25f6fa238f1f6dd047ec37b57f22ed0a6557600cb4624641faf87468d77",
+  "stations": {
+    "scan2.ply": {
+      "all_patch_assignments": {
+        "beams": {
+          "after_any_intersection": 267,
+          "after_early_over_8cm": 0,
+          "before_any_intersection": 203,
+          "before_early_over_8cm": 0,
+          "new_early": 0,
+          "resolved_early": 0,
+          "supported_through_rays": 486
+        },
+        "depth": {
+          "after": {
+            "correct_fraction_of_all_observed": 0.4759404005862237,
+            "correct_within_5cm": 3897,
+            "hit": 3900,
+            "mae_m": 0.0030850330773932975,
+            "median_abs_m": 0.002356954736482787,
+            "missing": 4288,
+            "observed": 8188,
+            "p90_abs_m": 0.004913830918562122
+          },
+          "before": {
+            "correct_fraction_of_all_observed": 0.4822911577918906,
+            "correct_within_5cm": 3949,
+            "hit": 3949,
+            "mae_m": 0.0019160762722008912,
+            "median_abs_m": 0.001545771089092165,
+            "missing": 4239,
+            "observed": 8188,
+            "p90_abs_m": 0.003646756792704757
+          },
+          "paired_site_changes": {
+            "common": 2570,
+            "common_mae_control_candidate_m": [
+              0.0019160566975157142,
+              0.002689751337485226
+            ],
+            "corrected_within_5cm_including_new_hits": 1327,
+            "error_harmed_over_5cm": 0,
+            "error_improved_over_5cm": 0,
+            "formerly_correct_now_incorrect_hit": 0,
+            "formerly_correct_now_missing": 1379,
+            "lost_hits": 1379,
+            "net_correct_within_5cm": -52,
+            "new_hits": 1330
+          }
+        }
+      },
+      "patches": {
+        "a-16": {
+          "beams": {
+            "after_any_intersection": 0,
+            "after_early_over_8cm": 0,
+            "before_any_intersection": 0,
+            "before_early_over_8cm": 0,
+            "new_early": 0,
+            "resolved_early": 0,
+            "supported_through_rays": 0
+          },
+          "common_reference": {
+            "basis": [
+              [
+                0.2008283882171417,
+                -0.9796264382335264,
+                -0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.9796264382335264,
+                0.2008283882171417,
+                0.0
+              ]
+            ],
+            "depth_range_m": [
+              -1.36,
+              0.6
+            ],
+            "key": "a-16",
+            "methods": {
+              "after": {
+                "node": "a-16",
+                "removed_zero_3d_faces": 0,
+                "triangles": 703
+              },
+              "before": {
+                "node": "a-16",
+                "removed_zero_3d_faces": 0,
+                "triangles": 581
+              }
+            },
+            "origin": [
+              10.976613947205678,
+              3.170922494196044,
+              7.703731639932351
+            ],
+            "size": [
+              2.72,
+              3.96
+            ]
+          },
+          "depth": {
+            "after": {
+              "correct_fraction_of_all_observed": 0.6934749620637329,
+              "correct_within_5cm": 1371,
+              "hit": 1371,
+              "mae_m": 0.003211498017745158,
+              "median_abs_m": 0.002640439883398014,
+              "missing": 606,
+              "observed": 1977,
+              "p90_abs_m": 0.005370888004108612
+            },
+            "before": {
+              "correct_fraction_of_all_observed": 0.5619625695498229,
+              "correct_within_5cm": 1111,
+              "hit": 1111,
+              "mae_m": 0.002092104171556132,
+              "median_abs_m": 0.0018033514461288837,
+              "missing": 866,
+              "observed": 1977,
+              "p90_abs_m": 0.003679419111163606
+            },
+            "paired_site_changes": {
+              "common": 836,
+              "common_mae_control_candidate_m": [
+                0.0019895629287664473,
+                0.0030777954920804197
+              ],
+              "corrected_within_5cm_including_new_hits": 535,
+              "error_harmed_over_5cm": 0,
+              "error_improved_over_5cm": 0,
+              "formerly_correct_now_incorrect_hit": 0,
+              "formerly_correct_now_missing": 275,
+              "lost_hits": 275,
+              "net_correct_within_5cm": 260,
+              "new_hits": 535
+            }
+          },
+          "filtered_cloud_points": 12743,
+          "ray_selection": {
+            "all_accepted_direction_assignments": 2227,
+            "cells_only_one_or_two_positive": 0,
+            "cells_with_mixed_evidence_rejected": 0,
+            "cells_without_directions": 6186,
+            "directions_rejected_for_grazing": 14058,
+            "grid_cells": 6732,
+            "observed_cells_no_positive": 546,
+            "patch_rejected_scanner_side": 0,
+            "positive_cells": 0,
+            "raw_positive_ray_assignments": 0
+          },
+          "valid_depth_cells": 1977
+        },
+        "a-17": {
+          "beams": {
+            "after_any_intersection": 267,
+            "after_early_over_8cm": 0,
+            "before_any_intersection": 203,
+            "before_early_over_8cm": 0,
+            "new_early": 0,
+            "resolved_early": 0,
+            "supported_through_rays": 486
+          },
+          "common_reference": {
+            "basis": [
+              [
+                0.20016682755183818,
+                -0.9797618287868908,
+                -0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.9797618287868908,
+                0.20016682755183818,
+                -0.0
+              ]
+            ],
+            "depth_range_m": [
+              -1.32,
+              0.96
+            ],
+            "key": "a-17",
+            "methods": {
+              "after": {
+                "node": "a-17",
+                "removed_zero_3d_faces": 1,
+                "triangles": 960
+              },
+              "before": {
+                "node": "a-17",
+                "removed_zero_3d_faces": 0,
+                "triangles": 1231
+              }
+            },
+            "origin": [
+              10.26305601940786,
+              6.594982319444233,
+              7.753118433283686
+            ],
+            "size": [
+              3.8,
+              4.16
+            ]
+          },
+          "depth": {
+            "after": {
+              "correct_fraction_of_all_observed": 0.40669779423603286,
+              "correct_within_5cm": 2526,
+              "hit": 2529,
+              "mae_m": 0.003016474978056642,
+              "median_abs_m": 0.0021979256512483494,
+              "missing": 3682,
+              "observed": 6211,
+              "p90_abs_m": 0.004579318812131177
+            },
+            "before": {
+              "correct_fraction_of_all_observed": 0.4569312510062792,
+              "correct_within_5cm": 2838,
+              "hit": 2838,
+              "mae_m": 0.001847166125554072,
+              "median_abs_m": 0.0014435123457295941,
+              "missing": 3373,
+              "observed": 6211,
+              "p90_abs_m": 0.003629897172929793
+            },
+            "paired_site_changes": {
+              "common": 1734,
+              "common_mae_control_candidate_m": [
+                0.0018806177071318544,
+                0.0025026666124324105
+              ],
+              "corrected_within_5cm_including_new_hits": 792,
+              "error_harmed_over_5cm": 0,
+              "error_improved_over_5cm": 0,
+              "formerly_correct_now_incorrect_hit": 0,
+              "formerly_correct_now_missing": 1104,
+              "lost_hits": 1104,
+              "net_correct_within_5cm": -312,
+              "new_hits": 795
+            }
+          },
+          "filtered_cloud_points": 41964,
+          "ray_selection": {
+            "all_accepted_direction_assignments": 32427,
+            "cells_only_one_or_two_positive": 155,
+            "cells_with_mixed_evidence_rejected": 17,
+            "cells_without_directions": 4479,
+            "directions_rejected_for_grazing": 10002,
+            "grid_cells": 9880,
+            "observed_cells_no_positive": 4743,
+            "patch_rejected_scanner_side": 0,
+            "positive_cells": 486,
+            "raw_positive_ray_assignments": 2849
+          },
+          "valid_depth_cells": 6211
+        }
+      },
+      "reference": {
+        "source_vertices": 11853490,
+        "station": "scan2.ply",
+        "station_origin_m": [
+          0.0402504,
+          13.0087,
+          0.124426
+        ],
+        "station_sha256": "ea7dc3efd49cb72ae7cb9eac2e0c8075356a216daf9d258af3104b07c754d5a5"
+      },
+      "site_arrays_sha256": "2a2744e5e25597705daee9dcdd6b1e637a5cbea16926982f9654794b7206f679"
+    },
+    "scan3.ply": {
+      "all_patch_assignments": {
+        "beams": {
+          "after_any_intersection": 44,
+          "after_early_over_8cm": 0,
+          "before_any_intersection": 5,
+          "before_early_over_8cm": 0,
+          "new_early": 0,
+          "resolved_early": 0,
+          "supported_through_rays": 66
+        },
+        "depth": {
+          "after": {
+            "correct_fraction_of_all_observed": 0.5045278137128072,
+            "correct_within_5cm": 2340,
+            "hit": 2340,
+            "mae_m": 0.0021136243184944423,
+            "median_abs_m": 0.0015365174594485602,
+            "missing": 2298,
+            "observed": 4638,
+            "p90_abs_m": 0.004018477268915965
+          },
+          "before": {
+            "correct_fraction_of_all_observed": 0.46377749029754206,
+            "correct_within_5cm": 2151,
+            "hit": 2151,
+            "mae_m": 0.0016100995749453136,
+            "median_abs_m": 0.001138266786837928,
+            "missing": 2487,
+            "observed": 4638,
+            "p90_abs_m": 0.0029853518761154144
+          },
+          "paired_site_changes": {
+            "common": 1527,
+            "common_mae_control_candidate_m": [
+              0.0017223176530702664,
+              0.0021191371866475
+            ],
+            "corrected_within_5cm_including_new_hits": 813,
+            "error_harmed_over_5cm": 0,
+            "error_improved_over_5cm": 0,
+            "formerly_correct_now_incorrect_hit": 0,
+            "formerly_correct_now_missing": 624,
+            "lost_hits": 624,
+            "net_correct_within_5cm": 189,
+            "new_hits": 813
+          }
+        }
+      },
+      "patches": {
+        "a-16": {
+          "beams": {
+            "after_any_intersection": 44,
+            "after_early_over_8cm": 0,
+            "before_any_intersection": 5,
+            "before_early_over_8cm": 0,
+            "new_early": 0,
+            "resolved_early": 0,
+            "supported_through_rays": 66
+          },
+          "common_reference": {
+            "basis": [
+              [
+                0.2008283882171417,
+                -0.9796264382335264,
+                -0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.9796264382335264,
+                0.2008283882171417,
+                0.0
+              ]
+            ],
+            "depth_range_m": [
+              -1.36,
+              0.6
+            ],
+            "key": "a-16",
+            "methods": {
+              "after": {
+                "node": "a-16",
+                "removed_zero_3d_faces": 0,
+                "triangles": 703
+              },
+              "before": {
+                "node": "a-16",
+                "removed_zero_3d_faces": 0,
+                "triangles": 581
+              }
+            },
+            "origin": [
+              10.976613947205678,
+              3.170922494196044,
+              7.703731639932351
+            ],
+            "size": [
+              2.72,
+              3.96
+            ]
+          },
+          "depth": {
+            "after": {
+              "correct_fraction_of_all_observed": 0.6168466522678185,
+              "correct_within_5cm": 1428,
+              "hit": 1428,
+              "mae_m": 0.001900343095620554,
+              "median_abs_m": 0.0012887469376271076,
+              "missing": 887,
+              "observed": 2315,
+              "p90_abs_m": 0.00389527345296712
+            },
+            "before": {
+              "correct_fraction_of_all_observed": 0.5447084233261339,
+              "correct_within_5cm": 1261,
+              "hit": 1261,
+              "mae_m": 0.0013251713745085574,
+              "median_abs_m": 0.0009959546981808398,
+              "missing": 1054,
+              "observed": 2315,
+              "p90_abs_m": 0.002608323480387439
+            },
+            "paired_site_changes": {
+              "common": 875,
+              "common_mae_control_candidate_m": [
+                0.001371129656284489,
+                0.0018429965265040111
+              ],
+              "corrected_within_5cm_including_new_hits": 553,
+              "error_harmed_over_5cm": 0,
+              "error_improved_over_5cm": 0,
+              "formerly_correct_now_incorrect_hit": 0,
+              "formerly_correct_now_missing": 386,
+              "lost_hits": 386,
+              "net_correct_within_5cm": 167,
+              "new_hits": 553
+            }
+          },
+          "filtered_cloud_points": 14844,
+          "ray_selection": {
+            "all_accepted_direction_assignments": 8897,
+            "cells_only_one_or_two_positive": 36,
+            "cells_with_mixed_evidence_rejected": 0,
+            "cells_without_directions": 4683,
+            "directions_rejected_for_grazing": 8760,
+            "grid_cells": 6732,
+            "observed_cells_no_positive": 1947,
+            "patch_rejected_scanner_side": 0,
+            "positive_cells": 66,
+            "raw_positive_ray_assignments": 346
+          },
+          "valid_depth_cells": 2315
+        },
+        "a-17": {
+          "beams": {
+            "after_any_intersection": 0,
+            "after_early_over_8cm": 0,
+            "before_any_intersection": 0,
+            "before_early_over_8cm": 0,
+            "new_early": 0,
+            "resolved_early": 0,
+            "supported_through_rays": 0
+          },
+          "common_reference": {
+            "basis": [
+              [
+                0.20016682755183818,
+                -0.9797618287868908,
+                -0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.9797618287868908,
+                0.20016682755183818,
+                -0.0
+              ]
+            ],
+            "depth_range_m": [
+              -1.32,
+              0.96
+            ],
+            "key": "a-17",
+            "methods": {
+              "after": {
+                "node": "a-17",
+                "removed_zero_3d_faces": 1,
+                "triangles": 960
+              },
+              "before": {
+                "node": "a-17",
+                "removed_zero_3d_faces": 0,
+                "triangles": 1231
+              }
+            },
+            "origin": [
+              10.26305601940786,
+              6.594982319444233,
+              7.753118433283686
+            ],
+            "size": [
+              3.8,
+              4.16
+            ]
+          },
+          "depth": {
+            "after": {
+              "correct_fraction_of_all_observed": 0.39259578131726214,
+              "correct_within_5cm": 912,
+              "hit": 912,
+              "mae_m": 0.002447577812204874,
+              "median_abs_m": 0.0019214913178158474,
+              "missing": 1411,
+              "observed": 2323,
+              "p90_abs_m": 0.004222044019095169
+            },
+            "before": {
+              "correct_fraction_of_all_observed": 0.38312526904864397,
+              "correct_within_5cm": 890,
+              "hit": 890,
+              "mae_m": 0.0020138012162382903,
+              "median_abs_m": 0.0013635473196457319,
+              "missing": 1433,
+              "observed": 2323,
+              "p90_abs_m": 0.0033940182775699487
+            },
+            "paired_site_changes": {
+              "common": 652,
+              "common_mae_control_candidate_m": [
+                0.0021936205628671304,
+                0.002489724729017979
+              ],
+              "corrected_within_5cm_including_new_hits": 260,
+              "error_harmed_over_5cm": 0,
+              "error_improved_over_5cm": 0,
+              "formerly_correct_now_incorrect_hit": 0,
+              "formerly_correct_now_missing": 238,
+              "lost_hits": 238,
+              "net_correct_within_5cm": 22,
+              "new_hits": 260
+            }
+          },
+          "filtered_cloud_points": 14855,
+          "ray_selection": {
+            "all_accepted_direction_assignments": 7,
+            "cells_only_one_or_two_positive": 0,
+            "cells_with_mixed_evidence_rejected": 0,
+            "cells_without_directions": 9876,
+            "directions_rejected_for_grazing": 22931,
+            "grid_cells": 9880,
+            "observed_cells_no_positive": 4,
+            "patch_rejected_scanner_side": 0,
+            "positive_cells": 0,
+            "raw_positive_ray_assignments": 0
+          },
+          "valid_depth_cells": 2323
+        }
+      },
+      "reference": {
+        "source_vertices": 8477617,
+        "station": "scan3.ply",
+        "station_origin_m": [
+          4.83443,
+          -12.4482,
+          0.155515
+        ],
+        "station_sha256": "8ff1af767082ca3a7f56c2c2859bd9df627a59fc2eb403937447194bad47ead0"
+      },
+      "site_arrays_sha256": "00d503bf1dedc19c28b52b5992dc7d39cb7f44a9ac22123a05ae51ce2a759d30"
+    }
+  },
+  "total_before_after_triangles": [
+    34834,
+    34685
+  ]
+}

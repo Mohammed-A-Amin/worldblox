@@ -59,6 +59,7 @@ class Building:
     wall_rgb: tuple
     roof_rgb: tuple
     roof_color_source: str
+    fallback_profile: str | None = None
 
 
 def _meters(value):
@@ -165,6 +166,33 @@ def _triangulate(poly):
     return xy, faces, edges[first[counts == 1]]
 
 
+def _dome_surface(poly):
+    """Trace a half-ellipsoid from the mapped eave to one shared apex."""
+    rim = np.asarray(shapely.orient_polygons(poly, exterior_cw=True).exterior.coords)[
+        :-1
+    ]
+    center = np.asarray(poly.centroid.coords[0])
+    angles = np.arange(6) * np.pi / 12
+    xy = np.vstack(
+        [center + (rim - center) * np.cos(a) for a in angles] + [center[None]]
+    )
+    count = len(rim)
+    edge = np.column_stack((np.arange(count), np.roll(np.arange(count), -1)))
+    triangles = []
+    for level in range(len(angles) - 1):
+        a, b = (edge + level * count).T
+        triangles.extend(
+            (
+                np.column_stack((a, b, a + count)),
+                np.column_stack((b, b + count, a + count)),
+            )
+        )
+    a, b = (edge + (len(angles) - 1) * count).T
+    triangles.append(np.column_stack((a, b, np.full(count, len(xy) - 1))))
+    profile = np.r_[np.repeat(np.sin(angles), count), 1.0]
+    return xy, np.vstack(triangles), edge, profile
+
+
 def _colors_at(survey, xy):
     if not len(xy) or not hasattr(survey, "color"):
         return None, np.zeros(len(xy))
@@ -181,6 +209,16 @@ def _colors_at(survey, xy):
             nir = np.asarray(nir, dtype=float)
             ndvi = (nir - rgb[:, 0]) / np.maximum(nir + rgb[:, 0], 1)
     return rgb, np.nan_to_num(ndvi)
+
+
+def _roof_rise(tags):
+    measured = _meters(tags.get("roof:height"))
+    if measured is not None and measured >= 0:
+        return measured
+    levels = str(tags.get("roof:levels", "")).strip()
+    if re.fullmatch(r"[1-9][0-9]?", levels):
+        return 3.2 * int(levels)
+    return None
 
 
 def _fallback_top(poly, xy, tags, ground, bottom, tag_height):
@@ -202,22 +240,26 @@ def _fallback_top(poly, xy, tags, ground, bottom, tag_height):
     if np.min(lengths) < 1e-5:
         return np.full(len(xy), top)
     uv = ((xy - rectangle[0]) @ (axes / lengths[:, None]).T) / lengths
-    along = int(np.argmin(lengths))
-    across = np.clip(uv[:, along], 0, 1)
+    slope_axis = int(np.argmin(lengths))
+    if shape == "gabled" and tags.get("roof:orientation") == "across":
+        slope_axis = int(np.argmax(lengths))
+    across = np.clip(uv[:, slope_axis], 0, 1)
     profile = 1 - np.abs(across * 2 - 1)
     if shape in {"pyramidal", "hipped"}:
         profile = np.minimum(
             profile,
-            (1 - np.abs(np.clip(uv[:, 1 - along], 0, 1) * 2 - 1))
+            (1 - np.abs(np.clip(uv[:, 1 - slope_axis], 0, 1) * 2 - 1))
             * (1 if shape == "pyramidal" else max(lengths) / min(lengths)),
         )
     if shape == "skillion":
         profile = across
-    relief = _meters(tags.get("roof:height")) or min(height * 0.26, min(lengths) * 0.32)
+    relief = _roof_rise(tags)
+    if relief is None:
+        relief = min(height * 0.26, min(lengths) * 0.32)
     return top - min(relief, (top - bottom) * 0.7) * (1 - profile)
 
 
-def prepare_building(poly, tags, survey):
+def prepare_building(poly, tags, survey, *, complete_footprint=True):
     if (
         not isinstance(poly, Polygon)
         or poly.is_empty
@@ -227,7 +269,17 @@ def prepare_building(poly, tags, survey):
         raise ValueError(
             "Expected a valid nonempty footprint polygon of at least 0.01 m²"
         )
-    xy, faces, boundary = _triangulate(poly)
+    dome = None
+    if (
+        complete_footprint
+        and tags.get("roof:shape") == "dome"
+        and not poly.interiors
+        and 8 <= len(poly.exterior.coords) - 1 <= 160
+        and poly.equals(poly.convex_hull)
+    ):
+        xy, faces, boundary, dome = _dome_surface(poly)
+    else:
+        xy, faces, boundary = _triangulate(poly)
     border = xy[np.unique(boundary)]
     ground = np.asarray(survey.ground(border[:, 0], border[:, 1]), dtype=float)
     ground = ground[np.isfinite(ground)]
@@ -244,7 +296,7 @@ def prepare_building(poly, tags, survey):
         levels = _meters(tags.get("building:levels"))
         if levels is not None:
             # OSM floor counts include any levels skipped below an elevated part.
-            tag_height = levels * 3.2 + (_meters(tags.get("roof:height")) or 0)
+            tag_height = levels * 3.2 + (_roof_rise(tags) or 0)
     sample_xy = _lattice(poly, max(1.25, math.sqrt(poly.area / 6500)))
     if not len(sample_xy):
         sample_xy = np.asarray(poly.representative_point().coords)
@@ -276,6 +328,7 @@ def prepare_building(poly, tags, survey):
     material = {
         "brick": (155, 96, 75),
         "stone": (180, 170, 149),
+        "limestone": (180, 170, 149),
         "concrete": (183, 181, 171),
         "glass": (110, 143, 149),
         "wood": (165, 139, 108),
@@ -284,6 +337,27 @@ def prepare_building(poly, tags, survey):
     wall_color = _rgb(tags.get("building:colour")) or material.get(
         tags.get("building:material"), (195, 184, 163)
     )
+    fallback = _fallback_top(poly, xy, tags, ground_base, bottom, tag_height)
+    if dome is not None:
+        rise = _roof_rise(tags)
+        if rise is None:
+            rise = (
+                0.5
+                * np.linalg.norm(
+                    np.diff(
+                        np.asarray(poly.minimum_rotated_rectangle.exterior.coords),
+                        axis=0,
+                    ),
+                    axis=1,
+                ).min()
+            )
+            if (
+                _meters(tags.get("height")) is None
+                and _meters(tags.get("building:levels")) is not None
+            ):
+                fallback += rise
+        rise = min(rise, max(0, fallback.max() - bottom - 0.1))
+        fallback = fallback - rise * (1 - dome)
     return Building(
         xy,
         faces,
@@ -291,11 +365,12 @@ def prepare_building(poly, tags, survey):
         bottom,
         ground_base,
         tag_height,
-        _fallback_top(poly, xy, tags, ground_base, bottom, tag_height),
+        fallback,
         samples,
         wall_color,
         roof_color or (112, 112, 104),
         color_source,
+        "mapped dome, estimated half-ellipsoid" if dome is not None else None,
     )
 
 
@@ -366,12 +441,21 @@ def shell(building, top):
     return mesh
 
 
-def build_building(poly, tags, survey, policy=DEFAULT_POLICY):
-    building = prepare_building(poly, tags, survey)
+def build_building(
+    poly, tags, survey, policy=DEFAULT_POLICY, *, complete_footprint=True
+):
+    building = prepare_building(
+        poly, tags, survey, complete_footprint=complete_footprint
+    )
     top, source, count = roof_heights(building, policy)
     mesh = shell(building, top)
     return [("building", mesh)], {
         "roof_method": source,
+        **(
+            {"roof_profile": building.fallback_profile}
+            if building.fallback_profile and source == "tag or height prior"
+            else {}
+        ),
         "roof_samples": int(count),
         "policy": policy.name,
         "roof_color": building.roof_color_source,
@@ -380,3 +464,40 @@ def build_building(poly, tags, survey, policy=DEFAULT_POLICY):
         "min_roof_elevation_m": float(top.min()),
         "max_roof_elevation_m": float(top.max()),
     }
+
+def open_pillar_shelter(poly, tags, survey, mesh):
+    """Construct an estimated post layout only for simple mapped open shelters."""
+    if tags.get("amenity") != "shelter" or tags.get("building") != "roof":
+        return None
+    if any(k in tags for k in ("min_height", "building:min_level", "building:part", "wall", "walls", "support", "location")):
+        return None
+    if tags.get("layer", "0") not in {"0", "1"} or tags.get("level", "0") != "0":
+        return None
+    ring = poly.buffer(-0.30, join_style="mitre")
+    if (poly.interiors or len(poly.exterior.coords) != 5 or ring.geom_type != "Polygon"
+            or ring.is_empty or len(ring.exterior.coords) != 5
+            or poly.area < 6 or poly.area / poly.minimum_rotated_rectangle.area < 0.97):
+        return None
+    corners = np.array(ring.exterior.coords[:-1])
+    spans = np.linalg.norm(corners - np.roll(corners, 1, axis=0), axis=1)
+    if min(spans) < 1.5 or max(spans) > 10:
+        return None
+    count = len(mesh.vertices) // 2
+    heights = mesh.vertices[:count, 1]
+    if np.ptp(heights) > 0.001:
+        return None
+    underside = heights[0] - 0.25
+    grade = survey.ground(*corners.T)
+    if not np.isfinite(grade).all() or min(underside - grade) < 2.1:
+        return None
+    roof = mesh.copy()
+    roof.vertices[count:, 1] = underside
+    posts = []
+    for (x, z), y in zip(corners, grade):
+        bottom = y - 0.15
+        post = trimesh.creation.cylinder(radius=0.09, height=underside-bottom, sections=12)
+        post.apply_transform(trimesh.transformations.rotation_matrix(-np.pi/2, (1,0,0)))
+        post.apply_translation((x, (underside+bottom)/2, z))
+        post.visual.face_colors = (113, 118, 115, 255)
+        posts.append(post)
+    return roof, trimesh.util.concatenate(posts)

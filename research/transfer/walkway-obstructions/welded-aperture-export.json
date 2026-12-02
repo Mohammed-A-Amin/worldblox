@@ -1,0 +1,8 @@
+{
+  "node": "r01_c05_r6411209_0_0_0_building",
+  "collapsed_triangles": 8,
+  "prior_faces": 6260,
+  "gallery_faces": 6252,
+  "max_retained_roof_uv_fit_error": 7.055540485190193e-08,
+  "method": "survey_ray_openings"
+}

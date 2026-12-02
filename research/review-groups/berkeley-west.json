@@ -1,0 +1,327 @@
+{
+  "assembly_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "development_tiles": [
+    "r00_c00",
+    "r00_c01",
+    "r00_c02",
+    "r00_c03",
+    "r01_c00",
+    "r01_c01",
+    "r01_c02",
+    "r01_c03",
+    "r02_c00",
+    "r02_c01",
+    "r02_c02",
+    "r02_c03",
+    "r03_c00",
+    "r03_c01",
+    "r03_c02",
+    "r03_c03",
+    "r04_c00",
+    "r04_c01",
+    "r04_c02",
+    "r04_c03",
+    "r05_c00",
+    "r05_c01",
+    "r05_c02",
+    "r05_c03"
+  ],
+  "distinct_buildings_or_tiles_in_examples": 15,
+  "evidence_gaps": {
+    "facade_features_no_registered_view": 102,
+    "roof_feature_sparse": 26,
+    "roof_feature_ungraded_insufficient_paired_ground": 1,
+    "roof_feature_ungraded_no_screened_independent_returns": 4,
+    "roof_parents_clipped_or_cross_boundary": 32
+  },
+  "independent_roof_survey_available": true,
+  "interpretation": "Cases propose a shared rule and measure specific discrepancies. Neither packet count nor passing controls establish repair, total accuracy, or agent calls saved. A single failure fills both example roles. A null control means no comparable passing development case.",
+  "measured_case_counts": {
+    "bridge_buried": {
+      "flagged_cases": 1,
+      "measured_cases": 8
+    },
+    "bridge_material_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 8
+    },
+    "canopy_missing_proxy": {
+      "flagged_cases": 17,
+      "measured_cases": 17
+    },
+    "canopy_outside_proxy": {
+      "flagged_cases": 20,
+      "measured_cases": 24
+    },
+    "groundcover_buried": {
+      "flagged_cases": 0,
+      "measured_cases": 23
+    },
+    "groundcover_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 23
+    },
+    "road_buried": {
+      "flagged_cases": 0,
+      "measured_cases": 24
+    },
+    "road_material_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 24
+    },
+    "roof_epoch_or_geometry": {
+      "flagged_cases": 10,
+      "measured_cases": 71
+    },
+    "steps_buried": {
+      "flagged_cases": 7,
+      "measured_cases": 17
+    },
+    "steps_material_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 17
+    },
+    "terrain_elevation": {
+      "flagged_cases": 1,
+      "measured_cases": 24
+    },
+    "terrain_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 24
+    },
+    "water_buried": {
+      "flagged_cases": 9,
+      "measured_cases": 13
+    },
+    "water_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 13
+    }
+  },
+  "packet_count": 7,
+  "packets": [
+    {
+      "evidence": "exported_mesh_consistency",
+      "flagged_cases": 1,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 3,
+        "id": "r03_c02",
+        "samples": 11,
+        "tile": "r03_c02",
+        "value": 0.2727272727272727
+      },
+      "investigation": "Check deck and abutment heights against a survey that distinguishes the deck from the ground.",
+      "mechanism": "bridge_buried",
+      "passing_control": {
+        "failed": false,
+        "flagged_samples": 0,
+        "id": "r03_c03",
+        "samples": 10,
+        "tile": "r03_c03",
+        "value": 0.0
+      },
+      "representative": {
+        "failed": true,
+        "flagged_samples": 3,
+        "id": "r03_c02",
+        "samples": 11,
+        "tile": "r03_c02",
+        "value": 0.2727272727272727
+      },
+      "value_unit": "fraction"
+    },
+    {
+      "evidence": "independent_survey_proxy",
+      "flagged_cases": 17,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 3,
+        "id": "r04_c03",
+        "samples": 3,
+        "tile": "r04_c03",
+        "value": 1.0
+      },
+      "investigation": "Check the construction flight and season for canopy supported by the earlier tall-green proxy.",
+      "mechanism": "canopy_missing_proxy",
+      "passing_control": null,
+      "representative": {
+        "failed": true,
+        "flagged_samples": 35,
+        "id": "r01_c03",
+        "samples": 39,
+        "tile": "r01_c03",
+        "value": 0.8974358974358975
+      },
+      "value_unit": "fraction"
+    },
+    {
+      "evidence": "independent_survey_proxy",
+      "flagged_cases": 20,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 224,
+        "id": "r03_c01",
+        "samples": 1246,
+        "tile": "r03_c01",
+        "value": 0.1797752808988764
+      },
+      "investigation": "Check visibility, season and the construction flight before moving or removing any canopy.",
+      "mechanism": "canopy_outside_proxy",
+      "passing_control": {
+        "failed": false,
+        "flagged_samples": 0,
+        "id": "r04_c02",
+        "samples": 1286,
+        "tile": "r04_c02",
+        "value": 0.0
+      },
+      "representative": {
+        "failed": true,
+        "flagged_samples": 24,
+        "id": "r02_c03",
+        "samples": 1272,
+        "tile": "r02_c03",
+        "value": 0.018867924528301886
+      },
+      "value_unit": "fraction"
+    },
+    {
+      "evidence": "independent_survey_proxy",
+      "flagged_cases": 10,
+      "hard_case": {
+        "failed": true,
+        "feature": "w1460048471",
+        "id": "w1460048471",
+        "measured_siblings": 1,
+        "samples": 727,
+        "tile": "r00_c02",
+        "total_siblings": 1,
+        "value": 19.349280487531942
+      },
+      "investigation": "Check the construction and reference acquisition dates, vegetation, and local registration before changing a shared roof rule.",
+      "mechanism": "roof_epoch_or_geometry",
+      "passing_control": {
+        "failed": false,
+        "feature": "w24025442",
+        "id": "w24025442",
+        "measured_siblings": 1,
+        "samples": 671,
+        "tile": "r05_c02",
+        "total_siblings": 1,
+        "value": 1.0265726284253134
+      },
+      "representative": {
+        "failed": true,
+        "feature": "r6632465",
+        "id": "r6632465",
+        "measured_siblings": 1,
+        "samples": 22,
+        "tile": "r04_c00",
+        "total_siblings": 1,
+        "value": 4.490441176440106
+      },
+      "value_unit": "p90_absolute_m"
+    },
+    {
+      "evidence": "exported_mesh_consistency",
+      "flagged_cases": 7,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 2,
+        "id": "r00_c03",
+        "samples": 3,
+        "tile": "r00_c03",
+        "value": 0.6666666666666666
+      },
+      "investigation": "Compare the tread elevation and landing transitions with the finer terrain survey.",
+      "mechanism": "steps_buried",
+      "passing_control": {
+        "failed": false,
+        "flagged_samples": 0,
+        "id": "r00_c02",
+        "samples": 4,
+        "tile": "r00_c02",
+        "value": 0.0
+      },
+      "representative": {
+        "failed": true,
+        "flagged_samples": 2,
+        "id": "r02_c03",
+        "samples": 13,
+        "tile": "r02_c03",
+        "value": 0.15384615384615385
+      },
+      "value_unit": "fraction"
+    },
+    {
+      "evidence": "independent_survey_proxy",
+      "flagged_cases": 1,
+      "hard_case": {
+        "failed": true,
+        "id": "r05_c02",
+        "samples": 427,
+        "tile": "r05_c02",
+        "value": 2.8846405303256977
+      },
+      "investigation": "Compare exported terrain with independent ground elevations and verify datum and acquisition dates.",
+      "mechanism": "terrain_elevation",
+      "passing_control": {
+        "failed": false,
+        "id": "r05_c00",
+        "samples": 434,
+        "tile": "r05_c00",
+        "value": 0.15884459942106513
+      },
+      "representative": {
+        "failed": true,
+        "id": "r05_c02",
+        "samples": 427,
+        "tile": "r05_c02",
+        "value": 2.8846405303256977
+      },
+      "value_unit": "p90_absolute_m"
+    },
+    {
+      "evidence": "exported_mesh_consistency",
+      "flagged_cases": 9,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 8,
+        "id": "r03_c03",
+        "samples": 11,
+        "tile": "r03_c03",
+        "value": 0.7272727272727273
+      },
+      "investigation": "Inspect mapped channel, water surface and terrain heights together.",
+      "mechanism": "water_buried",
+      "passing_control": {
+        "failed": false,
+        "flagged_samples": 0,
+        "id": "r03_c00",
+        "samples": 3,
+        "tile": "r03_c00",
+        "value": 0.0
+      },
+      "representative": {
+        "failed": true,
+        "flagged_samples": 13,
+        "id": "r03_c02",
+        "samples": 34,
+        "tile": "r03_c02",
+        "value": 0.38235294117647056
+      },
+      "value_unit": "fraction"
+    }
+  ],
+  "rules": {
+    "case_units": "one OSM parent for roofs, one development tile for each environment test",
+    "ground_min_hits": 20,
+    "ground_p90_discrepancy_m": 0.5,
+    "roof_p90_discrepancy_m": 2.0,
+    "roof_screened_min_hits": 20,
+    "surface_value": "flagged fraction at observed locations"
+  },
+  "schema": 1,
+  "source_mode": "regional_survey"
+}

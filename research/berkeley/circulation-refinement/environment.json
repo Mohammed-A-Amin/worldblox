@@ -1,0 +1,47 @@
+{
+  "candidate_ground": {
+    "exported_ground_hits": 79576,
+    "grid_samples": 79576,
+    "independent_ground": {
+      "compared_samples": 50105,
+      "median_absolute_m": 0.06611602531290828,
+      "median_signed_m": 0.04416260132208549,
+      "p90_absolute_m": 0.2573155819231031
+    },
+    "input_ground_consistency": {
+      "compared_samples": 79576,
+      "median_absolute_m": 0.03104086780285087,
+      "median_signed_m": 0.00023440385701434252,
+      "p90_absolute_m": 0.19789138943212237
+    },
+    "input_ground_samples": 79576,
+    "reference_ground_samples": 50105
+  },
+  "candidate_groundcover": 17961,
+  "candidate_sha256": "dc0b18712483b9763434944a1de0e1a93660d7b30df8e4dd66a029c5aff6c593",
+  "groundcover_mapped_positions": 17961,
+  "source_ground": {
+    "exported_ground_hits": 79576,
+    "grid_samples": 79576,
+    "independent_ground": {
+      "compared_samples": 50105,
+      "median_absolute_m": 0.0661171121737425,
+      "median_signed_m": 0.04416651620506684,
+      "p90_absolute_m": 0.257559429940778
+    },
+    "input_ground_consistency": {
+      "compared_samples": 79576,
+      "median_absolute_m": 0.03104391282145258,
+      "median_signed_m": 0.0002345326769273015,
+      "p90_absolute_m": 0.19790025398146582
+    },
+    "input_ground_samples": 79576,
+    "reference_ground_samples": 50105
+  },
+  "source_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "totals_equal_for": [
+    "groundcover",
+    "vegetation",
+    "water"
+  ]
+}

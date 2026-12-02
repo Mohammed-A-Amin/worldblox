@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "w1013176555",
+    "count": 58,
+    "supported_span": 56,
+    "primary": {
+      "points": 509,
+      "baseline_mae_m": 0.5567332023575631,
+      "candidate_mae_m": 0.010628683693517195
+    }
+  },
+  {
+    "feature": "w1013176568",
+    "count": 35,
+    "supported_span": 35,
+    "primary": {
+      "points": 126,
+      "baseline_mae_m": 0.27156190476190495,
+      "candidate_mae_m": 0.021587301587300788
+    },
+    "older": {
+      "points": 65,
+      "baseline_mae_m": 0.32092615384615286,
+      "candidate_mae_m": 0.17546153846153892
+    }
+  },
+  {
+    "feature": "w311059231",
+    "count": 63,
+    "supported_span": 63,
+    "primary": {
+      "points": 128,
+      "baseline_mae_m": 0.26785624999999946,
+      "candidate_mae_m": 0.03917875744047672
+    },
+    "older": {
+      "points": 35,
+      "baseline_mae_m": 0.20875714285714286,
+      "candidate_mae_m": 0.09525170068026552
+    }
+  }
+]

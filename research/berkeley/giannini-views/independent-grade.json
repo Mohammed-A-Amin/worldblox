@@ -1,0 +1,101 @@
+{
+  "main_reference_ambiguity": "Another pale parallel line could be a different tread or trim; the documented main boundary is used for all variants.",
+  "methods": {
+    "five_ground": {
+      "all": {
+        "max_horizontal_m": 0.9251058851922547,
+        "mean_horizontal_m": 0.5707381281648541,
+        "n": 7
+      },
+      "brick_crossings": {
+        "max_horizontal_m": 0.4260077435815393,
+        "mean_horizontal_m": 0.3405475749658294,
+        "n": 3
+      },
+      "door_jamb_horizontal_m": 2.548071095279887,
+      "individual_horizontal_errors_m": {
+        "center": 0.26112961964691705,
+        "left": 0.33450536166903194,
+        "low_left_front": 0.6112365928417482,
+        "low_left_outer": 0.8272442522913116,
+        "low_right_front": 0.6099374419311765,
+        "low_right_outer": 0.9251058851922547,
+        "right": 0.4260077435815393
+      },
+      "lower_outer_horizontal_m": 14.688835108320248,
+      "lower_straight_horizontal_m": 9.78745105370173,
+      "toe": {
+        "max_horizontal_m": 0.9251058851922547,
+        "mean_horizontal_m": 0.7433810430641228,
+        "n": 4
+      }
+    },
+    "map_width": {
+      "all": {
+        "max_horizontal_m": 4.5839393538745625,
+        "mean_horizontal_m": 4.3185364039953855,
+        "n": 7
+      },
+      "brick_crossings": {
+        "max_horizontal_m": 4.5839393538745625,
+        "mean_horizontal_m": 4.575656461316799,
+        "n": 3
+      },
+      "door_jamb_horizontal_m": 2.6314160768935406,
+      "individual_horizontal_errors_m": {
+        "center": 4.570831434214122,
+        "left": 4.572198595861712,
+        "low_left_front": 4.097313196052002,
+        "low_left_outer": 3.9618812719650713,
+        "low_right_front": 4.362581369940353,
+        "low_right_outer": 4.081009606059873,
+        "right": 4.5839393538745625
+      },
+      "lower_outer_horizontal_m": 15.183564976439543,
+      "lower_straight_horizontal_m": 10.116835554667679,
+      "toe": {
+        "max_horizontal_m": 4.362581369940353,
+        "mean_horizontal_m": 4.125696361004325,
+        "n": 4
+      }
+    },
+    "stereo_toe": {
+      "all": {
+        "max_horizontal_m": 0.5752789817941415,
+        "mean_horizontal_m": 0.4623001787064176,
+        "n": 7
+      },
+      "brick_crossings": {
+        "max_horizontal_m": 0.4714789573525382,
+        "mean_horizontal_m": 0.45161568593995954,
+        "n": 3
+      },
+      "door_jamb_horizontal_m": 2.702653757393114,
+      "individual_horizontal_errors_m": {
+        "center": 0.4467116541938521,
+        "left": 0.4714789573525382,
+        "low_left_front": 0.3929477660618597,
+        "low_left_outer": 0.4724401119147971,
+        "low_right_front": 0.44058733335424644,
+        "low_right_outer": 0.5752789817941415,
+        "right": 0.43665644627348826
+      },
+      "lower_outer_horizontal_m": 15.58004345868226,
+      "lower_straight_horizontal_m": 10.381277432522959,
+      "toe": {
+        "max_horizontal_m": 0.5752789817941415,
+        "mean_horizontal_m": 0.4703135482812612,
+        "n": 4
+      }
+    }
+  },
+  "reference_lower_outer_m": 15.550080385644327,
+  "reference_lower_straight_m": 10.200000000000026,
+  "seals": {
+    "2014-check.json": "ebf307b5a4c6d1ad94cb196219d473dd7a6a4778e511544b2e193eff7b43dd15",
+    "construction.json": "f02c455c0609c74117f2dbda1941bbee270cdce460c5d8d86f7cb666d0240ef5",
+    "geographic-fit.json": "13302f9b0ec0e977c5577e55bfd6fcad55724dfe11f43645af059f0ad8d56146",
+    "stair-check/results.json": "6c83705e18f319d5a8bc060c7d5ce0324b0e8c1279ddf8d371c53ec126d4e3cb",
+    "toe-fit.json": "f1d55649fc969e3ea51783d137e02d15a126a90dfa2ac61bb22de89439d2cbaa"
+  }
+}

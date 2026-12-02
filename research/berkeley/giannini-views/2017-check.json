@@ -1,0 +1,7 @@
+{
+ "image": "turn-aerial-2017.jpg",
+ "chip_units_m": 0.05,
+ "comparison_scope": "Different municipal acquisition. Same geographic reference frame. Checked after W08 transform was sealed. Ground points are the centers of the paired pavement stripes and the two visible bends in the lowest step. Roof parallax and tree occlusion prevent using this image to measure windows or doorway heights.",
+ "points_in_geographic_marks_order": [[368.5,298],[453,298],[535.5,298],[345.5,212],[558,213]],
+ "independent_horizontal_stair_contour": {"outer_left":[295,184],"straight_left":[345.5,212],"straight_right":[558,213],"outer_right":[612,183],"interpretation":"Aerial outline of the lowest broad stair against the landing. Edge selection is approximately 2–4 resampled chip pixels at each end. The south/east open-air image supplies plan distances; a different survey epoch, optical blur and stair replacement can contribute to discrepancies."}
+}

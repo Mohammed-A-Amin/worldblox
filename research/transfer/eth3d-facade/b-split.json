@@ -1,0 +1,34 @@
+{
+  "calibration_image_metadata_sha256": "87a937f712de8173979fadff7b844d45f61b62927b85ebd5fbf81eb0d41718be",
+  "candidate_camera_count": 76,
+  "construction": [
+    "DSC_0393.JPG",
+    "DSC_0392.JPG",
+    "DSC_0390.JPG"
+  ],
+  "evaluation_image": "DSC_0328.JPG",
+  "protocol_sha256": "6ef6fb811bf56fde38263ccf942f3a82611fb94e9f5edb7386a352d54af71a30",
+  "selection": [
+    {
+      "angle_degrees": 22.87474755764946,
+      "cost": 0.9788912418665145,
+      "distance_m": 2.063901339560536,
+      "fallback": false,
+      "image": "DSC_0392.JPG"
+    },
+    {
+      "angle_degrees": 32.44834050988151,
+      "cost": 2.9674217657193194,
+      "distance_m": 3.669488145324059,
+      "fallback": false,
+      "image": "DSC_0390.JPG"
+    },
+    {
+      "angle_degrees": 27.54988285851809,
+      "cost": 3.2992798837183592,
+      "distance_m": 4.1972845693776355,
+      "fallback": false,
+      "image": "DSC_0328.JPG"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "CA_AlamedaCo_3_2021": [
+    {
+      "ray_count": 5496,
+      "blocked": 1761,
+      "body_echoes": 2640,
+      "echoes_near_surface": 1240,
+      "median_echo_distance_m": 0.27593058647123125
+    },
+    {
+      "ray_count": 5496,
+      "blocked": 1192,
+      "body_echoes": 2640,
+      "echoes_near_surface": 1246,
+      "median_echo_distance_m": 0.2735797636740259
+    }
+  ],
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+    {
+      "ray_count": 112,
+      "blocked": 52,
+      "body_echoes": 28,
+      "echoes_near_surface": 11,
+      "median_echo_distance_m": 0.30620325287945194
+    },
+    {
+      "ray_count": 112,
+      "blocked": 41,
+      "body_echoes": 28,
+      "echoes_near_surface": 11,
+      "median_echo_distance_m": 0.30620325287945194
+    }
+  ],
+  "frontage": [
+    {
+      "side": 0,
+      "samples": 198,
+      "before": 110,
+      "after": 120
+    },
+    {
+      "side": 1,
+      "samples": 134,
+      "before": 7,
+      "after": 7
+    },
+    {
+      "side": 2,
+      "samples": 198,
+      "before": 61,
+      "after": 84
+    },
+    {
+      "side": 3,
+      "samples": 134,
+      "before": 0,
+      "after": 0
+    }
+  ]
+}

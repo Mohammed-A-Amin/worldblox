@@ -1,0 +1,11 @@
+{
+  "DSC_0308.JPG": {
+    "size": [1000,666],
+    "scope": "Two rows of outside-frame glazing envelopes on the entire visible gray elevation; exclude the adjoining multicolored brick wall at right. First bay on each row is clipped left. Lower far-right arch includes a glazed door above an opaque kick panel; separately report omission of this category-ambiguous instance (index 7). Envelopes include mullions and outer frame.",
+    "boxes": [[0,65,206,259],[223,65,473,255],[495,65,737,248],[755,65,903,238],[0,383,94,601],[279,366,423,581],[591,351,731,550],[864,348,974,523]],
+    "audit": [[0,5],[823,5],[999,513],[999,585],[0,630]],
+    "solids": [[[120,284],[770,266],[770,323],[120,342]],[[115,402],[255,395],[247,559],[97,572]],[[438,395],[564,387],[578,523],[437,529]],[[741,381],[840,372],[872,494],[757,500]],[[262,13],[695,13],[695,50],[262,50]],[[470,102],[487,102],[493,224],[477,224]]],
+    "clipped_indices": [0,4],
+    "glazed_door_index": 7
+  }
+}

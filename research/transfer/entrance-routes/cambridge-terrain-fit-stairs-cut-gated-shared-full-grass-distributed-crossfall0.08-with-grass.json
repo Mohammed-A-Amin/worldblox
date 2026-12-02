@@ -1,0 +1,26 @@
+{
+  "cambridge-bike-stands": {
+    "stair_ways": 98,
+    "samples": 3755,
+    "missing": 0,
+    "buried_over_2cm": 0,
+    "above_30cm": 47,
+    "supported": 3708,
+    "minimum_m": 0.05839188301007425,
+    "median_m": 0.2001246731526436,
+    "buried_ways": 0,
+    "buried_within_15cm_of_end": 0
+  },
+  "cambridge-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-crossfall0.08": {
+    "stair_ways": 98,
+    "samples": 3755,
+    "missing": 0,
+    "buried_over_2cm": 0,
+    "above_30cm": 12,
+    "supported": 3743,
+    "minimum_m": 0.016365817978650554,
+    "median_m": 0.1286570288060851,
+    "buried_ways": 0,
+    "buried_within_15cm_of_end": 0
+  }
+}

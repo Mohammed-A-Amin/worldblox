@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Allston Place",
+    "feature": "w37060599",
+    "flights": {
+      "CA_AlamedaCo_3_2021": {
+        "cells": 228,
+        "coherent_upper": 153,
+        "near_walking_level": 0,
+        "known_fraction": 0.9891678624339876,
+        "upper_fraction": 0.6715390356082213
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "cells": 197,
+        "coherent_upper": 164,
+        "near_walking_level": 0,
+        "known_fraction": 0.9188805502580651,
+        "upper_fraction": 0.8303203156889881
+      }
+    }
+  },
+  {
+    "name": "Undergraduate Academic Building",
+    "feature": "w1460053153",
+    "flights": {
+      "CA_AlamedaCo_3_2021": {
+        "cells": 63,
+        "coherent_upper": 0,
+        "near_walking_level": 56,
+        "known_fraction": 0.9935716647042215,
+        "upper_fraction": 0.0
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "cells": 54,
+        "coherent_upper": 0,
+        "near_walking_level": 51,
+        "known_fraction": 0.9441544183271516,
+        "upper_fraction": 0.0
+      }
+    }
+  }
+]

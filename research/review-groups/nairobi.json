@@ -1,0 +1,107 @@
+{
+  "assembly_sha256": "52104d1f387083e7c791c769e956338b12eefef8f9290dfaea8aad93b0a212ab",
+  "development_tiles": [
+    "r00_c00",
+    "r01_c00"
+  ],
+  "distinct_buildings_or_tiles_in_examples": 2,
+  "evidence_gaps": {
+    "canopy_tiles_no_assessable_reference": 2,
+    "facade_features_no_registered_view": 3,
+    "roof_feature_ungraded_no_independent_survey": 3,
+    "roof_parents_clipped_or_cross_boundary": 5,
+    "terrain_tiles_no_reference": 2
+  },
+  "independent_roof_survey_available": false,
+  "interpretation": "Cases propose a shared rule and measure specific discrepancies. Neither packet count nor passing controls establish repair, total accuracy, or agent calls saved. A single failure fills both example roles. A null control means no comparable passing development case.",
+  "measured_case_counts": {
+    "groundcover_buried": {
+      "flagged_cases": 2,
+      "measured_cases": 2
+    },
+    "groundcover_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 2
+    },
+    "road_buried": {
+      "flagged_cases": 1,
+      "measured_cases": 2
+    },
+    "road_material_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 2
+    },
+    "terrain_missing": {
+      "flagged_cases": 0,
+      "measured_cases": 2
+    }
+  },
+  "packet_count": 2,
+  "packets": [
+    {
+      "evidence": "exported_mesh_consistency",
+      "flagged_cases": 2,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 9,
+        "id": "r00_c00",
+        "samples": 84,
+        "tile": "r00_c00",
+        "value": 0.10714285714285714
+      },
+      "investigation": "Compare underlying terrain triangles with the ground-cover surface.",
+      "mechanism": "groundcover_buried",
+      "passing_control": null,
+      "representative": {
+        "failed": true,
+        "flagged_samples": 3,
+        "id": "r01_c00",
+        "samples": 243,
+        "tile": "r01_c00",
+        "value": 0.012345679012345678
+      },
+      "value_unit": "fraction"
+    },
+    {
+      "evidence": "exported_mesh_consistency",
+      "flagged_cases": 1,
+      "hard_case": {
+        "failed": true,
+        "flagged_samples": 2,
+        "id": "r00_c00",
+        "samples": 192,
+        "tile": "r00_c00",
+        "value": 0.010416666666666666
+      },
+      "investigation": "Compare the road or path surface with the terrain triangle it crosses.",
+      "mechanism": "road_buried",
+      "passing_control": {
+        "failed": false,
+        "flagged_samples": 0,
+        "id": "r01_c00",
+        "samples": 34,
+        "tile": "r01_c00",
+        "value": 0.0
+      },
+      "representative": {
+        "failed": true,
+        "flagged_samples": 2,
+        "id": "r00_c00",
+        "samples": 192,
+        "tile": "r00_c00",
+        "value": 0.010416666666666666
+      },
+      "value_unit": "fraction"
+    }
+  ],
+  "rules": {
+    "case_units": "one OSM parent for roofs, one development tile for each environment test",
+    "ground_min_hits": 20,
+    "ground_p90_discrepancy_m": 0.5,
+    "roof_p90_discrepancy_m": 2.0,
+    "roof_screened_min_hits": 20,
+    "surface_value": "flagged fraction at observed locations"
+  },
+  "schema": 1,
+  "source_mode": "global_coarse_fallback"
+}

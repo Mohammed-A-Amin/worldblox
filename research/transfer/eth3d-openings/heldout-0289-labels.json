@@ -1,0 +1,11 @@
+{
+ "image":"DSC_0289.JPG","size":[1000,666],
+ "scope":"Assistant marked the accessible glass area/envelope of all four visible arched bays on the brick facade before projecting the frozen candidates into this camera. The right-hand bay is cut off by the photograph, furnishings occlude the second bay's base and the third has objects on its sill. Other areas are outside the semantic audit.",
+ "boxes":[
+ {"box":[37,33,213,282],"clipped":false,"center_probe":[126,153]},
+ {"box":[350,37,511,279],"clipped":false,"center_probe":[428,156],"occluded_base":true},
+ {"box":[650,40,805,280],"clipped":false,"center_probe":[728,153],"occluded_base":true},
+ {"box":[924,49,1000,276],"clipped":true,"center_probe":[972,156]}
+ ],
+ "solid_probes":[[20,161],[277,145],[581,153],[863,159],[303,236],[821,229]]
+}

@@ -1,0 +1,7 @@
+{
+  "node": "r01_c05_r6411209_0_0_0_building",
+  "prior_faces": 6242,
+  "gallery_faces": 6338,
+  "max_retained_roof_uv_fit_error": 6.966330090563133e-08,
+  "method": "experimental_stair_access"
+}

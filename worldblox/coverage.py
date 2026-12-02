@@ -147,7 +147,7 @@ def main():
     manifest = json.loads((args.directory / "manifest.json").read_text())
     expected = json.loads((args.directory / "sources.json").read_text())["survey"]
     grid = Grid(manifest["bounds_wsen"], manifest["tile_size_m"])
-    survey = prepare_survey(grid, args.cache)
+    survey = prepare_survey(grid, args.cache, source="global" if "snapshot_sha256" in expected else "auto")
     if survey.provenance != expected:
         raise ValueError("Survey snapshot differs from the exported build")
     report = observation_report(manifest, survey)

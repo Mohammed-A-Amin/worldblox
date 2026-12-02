@@ -1,0 +1,267 @@
+{
+  "doors": 23,
+  "buildings": 17,
+  "median_abs_m": [
+    0.19999930672352662,
+    4.338948826898559e-07
+  ],
+  "max_abs_m": [
+    0.2775688171386719,
+    2.971358043168948e-06
+  ],
+  "rows": [
+    {
+      "building": "w24025038",
+      "name": "Haviland Hall",
+      "door": 2334715048,
+      "way": "w1411037931",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.2541465759277344,
+        0.0
+      ]
+    },
+    {
+      "building": "w24025038",
+      "name": "Haviland Hall",
+      "door": 12752956755,
+      "way": "w1377291592",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999989581583577,
+        8.671236173540819e-07
+      ]
+    },
+    {
+      "building": "w24025037",
+      "name": "Gilman Hall",
+      "door": 12648598723,
+      "way": "w1365852208",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.1999989497101069,
+        1.813229346225853e-06
+      ]
+    },
+    {
+      "building": "w24025448",
+      "name": "Faculty Club",
+      "door": 12251571619,
+      "way": "w1323978024",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.227508544921875,
+        0.0
+      ]
+    },
+    {
+      "building": "w874446648",
+      "name": "Physics South",
+      "door": 8436435884,
+      "way": "w908588759",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.22033309936523438,
+        0.0
+      ]
+    },
+    {
+      "building": "w874446648",
+      "name": "Physics South",
+      "door": 8436435886,
+      "way": "w1371002797",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.2130889892578125,
+        0.0
+      ]
+    },
+    {
+      "building": "w1379450170",
+      "name": null,
+      "door": 12773351544,
+      "way": "w964557913",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999915762140574,
+        1.605318047381843e-06
+      ]
+    },
+    {
+      "building": "w25887540",
+      "name": "Senior Hall",
+      "door": 12251571601,
+      "way": "w1323978021",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.1999983122804565,
+        2.4506589966222236e-06
+      ]
+    },
+    {
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "door": 1419647326,
+      "way": "w128463518",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.1675701141357422,
+        0.0
+      ]
+    },
+    {
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "door": 12313157283,
+      "way": "w1368012853",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.18457794189453125,
+        0.0
+      ]
+    },
+    {
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "door": 12629801918,
+      "way": "w1363968755",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.1838970184326172,
+        0.0
+      ]
+    },
+    {
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "door": 12385509505,
+      "way": "w1365834911",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.2775688171386719,
+        0.0
+      ]
+    },
+    {
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "door": 12669301685,
+      "way": "w1368012859",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.1999993590921747,
+        -5.035013543874811e-07
+      ]
+    },
+    {
+      "building": "r7981332",
+      "name": "Wheeler Hall",
+      "door": 8451378160,
+      "way": "w910274537",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999779158140996,
+        2.971358043168948e-06
+      ]
+    },
+    {
+      "building": "r7981332",
+      "name": "Wheeler Hall",
+      "door": 12632518271,
+      "way": "w1364194340",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999910773532292,
+        1.655204130202037e-06
+      ]
+    },
+    {
+      "building": "w24024509",
+      "name": "South Hall",
+      "door": 12632518269,
+      "way": "w1364194337",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.1999999463066615,
+        8.166327916114824e-07
+      ]
+    },
+    {
+      "building": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "door": 12374918480,
+      "way": "w1337845060",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.1999982893755714,
+        2.4735638817219296e-06
+      ]
+    },
+    {
+      "building": "w308186254",
+      "name": null,
+      "door": 12333503601,
+      "way": "w1333103011",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.20000053001749052,
+        2.3292196260626952e-07
+      ]
+    },
+    {
+      "building": "w313188630",
+      "name": "\u03a3\u039d",
+      "door": 12597161459,
+      "way": "w1360767590",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.20000032904457044,
+        4.338948826898559e-07
+      ]
+    },
+    {
+      "building": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "door": 12597161462,
+      "way": "w1360767595",
+      "kind": "steps",
+      "sill_minus_pavement_m": [
+        -0.17379379272460938,
+        0.0
+      ]
+    },
+    {
+      "building": "w24025442",
+      "name": "Recreational Sports Facility",
+      "door": 1419619773,
+      "way": "w128461826",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.20000095411188568,
+        -1.9117243255095673e-07
+      ]
+    },
+    {
+      "building": "r1734952.0",
+      "name": "Spieker Aquatics Complex",
+      "door": 12900768289,
+      "way": "w1393711416",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999930672352662,
+        -4.5113270630281477e-07
+      ]
+    },
+    {
+      "building": "w24025033",
+      "name": "Bakar BioEnginuity Hub",
+      "door": 12717371068,
+      "way": "w1373543301",
+      "kind": "road",
+      "sill_minus_pavement_m": [
+        -0.19999859673445997,
+        2.1662049931592264e-06
+      ]
+    }
+  ]
+}

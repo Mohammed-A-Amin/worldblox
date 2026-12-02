@@ -1,0 +1,113 @@
+{
+  "w1365665765": {
+    "large_changes": [
+      {
+        "lane": 0,
+        "station_index": 300,
+        "xy": [
+          [
+            788.222016350631,
+            197.51468018769378
+          ],
+          [
+            788.3224323023202,
+            197.84996609053846
+          ]
+        ],
+        "floor": [
+          103.19999694824219,
+          96.17433049794704
+        ],
+        "predicted": [
+          103.19999999999993,
+          103.19999999999993
+        ],
+        "distance_m": 0.35000000000003134,
+        "spacing_m": 0.04375000000000392,
+        "fine_samples": 9,
+        "fine_max_change_m": 7.025870180504313,
+        "body_hits": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "lane": 0,
+        "station_index": 301,
+        "xy": [
+          [
+            788.3224323023202,
+            197.84996609053846
+          ],
+          [
+            788.4228482540093,
+            198.1852519933831
+          ]
+        ],
+        "floor": [
+          96.17433049794704,
+          103.08000183105469
+        ],
+        "predicted": [
+          103.19999999999993,
+          103.19999999999993
+        ],
+        "distance_m": 0.3499999999999715,
+        "spacing_m": 0.04999999999999593,
+        "fine_samples": 8,
+        "fine_max_change_m": 6.905671333107648,
+        "body_hits": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "samples": 1452,
+    "supported": 1452,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      1,
+      1,
+      1
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.629663931772356,
+    "height_changes_over_20cm": 2,
+    "max_adjacent_change_m": 7.025666450295148
+  },
+  "w1365665764": {
+    "large_changes": [],
+    "samples": 15,
+    "supported": 15,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      0,
+      0,
+      0
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.6468238045231374,
+    "height_changes_over_20cm": 0,
+    "max_adjacent_change_m": 0.008067804813009616
+  },
+  "w910274512": {
+    "large_changes": [],
+    "samples": 33,
+    "supported": 33,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      0,
+      0,
+      0
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.638612648950314,
+    "height_changes_over_20cm": 0,
+    "max_adjacent_change_m": 0.031437308903861094
+  }
+}

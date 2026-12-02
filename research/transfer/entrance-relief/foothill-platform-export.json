@@ -1,0 +1,13 @@
+{
+  "added_area_m2": 9.529937020271305,
+  "additional_triangles": 936,
+  "held_returns": 52,
+  "before": {
+    "hits": 9,
+    "mae": 3.7455240557310927
+  },
+  "after": {
+    "hits": 28,
+    "mae": 1.6894220278641638
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "pages": [
+    {
+      "block": 1,
+      "url": "https://api.3dbag.nl/collections/pand/items?bbox=91300,435000,91400,435100&limit=1000",
+      "sha256": "6a364b9cccd90c06b4158e3be6986ebe0429f661b4be0f0ac04f9501d1c44cd8",
+      "features": 0
+    },
+    {
+      "block": 2,
+      "url": "https://api.3dbag.nl/collections/pand/items?bbox=93000,436750,93100,436850&limit=1000",
+      "sha256": "9520aa80cbd5b828b60ad721ccd93e1c369337c0d3e421e820b0ebd81aa2f05f",
+      "features": 14
+    },
+    {
+      "block": 3,
+      "url": "https://api.3dbag.nl/collections/pand/items?bbox=93800,433950,93900,434050&limit=1000",
+      "sha256": "3d9aa2a34b711402f7d3ccf81bb938cabe1c0fea633944c68f898285ed00b02d",
+      "features": 50
+    },
+    {
+      "block": 3,
+      "url": "https://api.3dbag.nl/collections/pand/items?bbox=93800.0,433950.0,93900.0,434050.0&offset=101&limit=100",
+      "sha256": "b0db41c848faa267a1fe8120148f52c1e821ffb25a9c241cda2bfeb081c42abd",
+      "features": 22
+    }
+  ],
+  "unique_returned_buildings": 86,
+  "excluded_other_source": {
+    "ahn4": 6,
+    "ahn3": 3
+  },
+  "operating_points": [
+    {
+      "threshold_m": 1,
+      "cutoff_m": 0.8928244882134831,
+      "eligible_source_buildings": 77,
+      "routed_before_seeing_evaluation": 2,
+      "automatic_before_seeing_evaluation": 63,
+      "missing_construction_score": 12,
+      "known_failures_without_construction_score": 0,
+      "independently_scored_with_signal": 65,
+      "routed_with_evaluation": 2,
+      "known_failures_with_signal": 7,
+      "caught": 2,
+      "missed": 5,
+      "false_alerts_with_evaluation": 0,
+      "known_miss_ids": [
+        "NL.IMBAG.Pand.0599100000628569",
+        "NL.IMBAG.Pand.0599100000750223",
+        "NL.IMBAG.Pand.0599100100015923",
+        "NL.IMBAG.Pand.0599100000611039",
+        "NL.IMBAG.Pand.0599100000645711"
+      ],
+      "chance_expected_caught_at_same_measured_workload": 0.2153846153846154
+    },
+    {
+      "threshold_m": 2,
+      "cutoff_m": 1.8174287214939442,
+      "eligible_source_buildings": 77,
+      "routed_before_seeing_evaluation": 2,
+      "automatic_before_seeing_evaluation": 63,
+      "missing_construction_score": 12,
+      "known_failures_without_construction_score": 0,
+      "independently_scored_with_signal": 65,
+      "routed_with_evaluation": 2,
+      "known_failures_with_signal": 4,
+      "caught": 2,
+      "missed": 2,
+      "false_alerts_with_evaluation": 0,
+      "known_miss_ids": [
+        "NL.IMBAG.Pand.0599100000750223",
+        "NL.IMBAG.Pand.0599100100015923"
+      ],
+      "chance_expected_caught_at_same_measured_workload": 0.12307692307692308
+    }
+  ],
+  "records": [
+    {
+      "parent": "NL.IMBAG.Pand.0599100000628569",
+      "block": 2,
+      "primary_p90_m": 0.4149289596289118,
+      "evaluation_p90_m": 1.284144254021744,
+      "paired_sites": 5037
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000639667",
+      "block": 2,
+      "primary_p90_m": 0.2250419823021274,
+      "evaluation_p90_m": 0.5383037742874321,
+      "paired_sites": 620
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000670907",
+      "block": 2,
+      "primary_p90_m": 0.06368397739744053,
+      "evaluation_p90_m": 0.094749236997556,
+      "paired_sites": 656
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000700403",
+      "block": 2,
+      "primary_p90_m": 0.06907303676078341,
+      "evaluation_p90_m": 0.08149098651642026,
+      "paired_sites": 6015
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000700684",
+      "block": 2,
+      "primary_p90_m": 0.28987751989335564,
+      "evaluation_p90_m": 0.2842764383079235,
+      "paired_sites": 561
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000700994",
+      "block": 2,
+      "primary_p90_m": 0.12167641103353041,
+      "evaluation_p90_m": 0.14950938618756793,
+      "paired_sites": 2283
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000750223",
+      "block": 2,
+      "primary_p90_m": 0.6163235811744983,
+      "evaluation_p90_m": 3.9864876836248584,
+      "paired_sites": 4391
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000750224",
+      "block": 2,
+      "primary_p90_m": 3.146145116000822,
+      "evaluation_p90_m": 10.813191878903424,
+      "paired_sites": 3041
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000750660",
+      "block": 2,
+      "primary_p90_m": 3.8857271025721767,
+      "evaluation_p90_m": 50.820096342755136,
+      "paired_sites": 864
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000755827",
+      "block": 2,
+      "primary_p90_m": 0.03280650931319186,
+      "evaluation_p90_m": 0.048946941008478004,
+      "paired_sites": 2885
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100100015923",
+      "block": 2,
+      "primary_p90_m": 0.19733133245895593,
+      "evaluation_p90_m": 5.7591446213357855,
+      "paired_sites": 1805
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000046096",
+      "block": 3,
+      "primary_p90_m": 0.027467181379176253,
+      "evaluation_p90_m": 0.04363338359558,
+      "paired_sites": 171
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000052629",
+      "block": 3,
+      "primary_p90_m": 0.2841552038835124,
+      "evaluation_p90_m": 0.1025363315471256,
+      "paired_sites": 110
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000058735",
+      "block": 3,
+      "primary_p90_m": 0.2693292517048045,
+      "evaluation_p90_m": 0.10958691111448238,
+      "paired_sites": 99
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000108574",
+      "block": 3,
+      "primary_p90_m": 0.02076562054112448,
+      "evaluation_p90_m": 0.04123811785601666,
+      "paired_sites": 174
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000114049",
+      "block": 3,
+      "primary_p90_m": 0.2618744988616811,
+      "evaluation_p90_m": 0.1714041028628725,
+      "paired_sites": 137
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000126336",
+      "block": 3,
+      "primary_p90_m": 0.7152542093346105,
+      "evaluation_p90_m": 0.5051510185451494,
+      "paired_sites": 108
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000136591",
+      "block": 3,
+      "primary_p90_m": 0.3169527063222926,
+      "evaluation_p90_m": 0.2127488535506736,
+      "paired_sites": 137
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000150334",
+      "block": 3,
+      "primary_p90_m": 0.3910347082497841,
+      "evaluation_p90_m": 0.21863529903891324,
+      "paired_sites": 107
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000195870",
+      "block": 3,
+      "primary_p90_m": 0.02092155938599056,
+      "evaluation_p90_m": 0.04763669094693999,
+      "paired_sites": 173
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000200507",
+      "block": 3,
+      "primary_p90_m": 0.08057007624435544,
+      "evaluation_p90_m": 0.043854004387583245,
+      "paired_sites": 204
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000221612",
+      "block": 3,
+      "primary_p90_m": 0.37151640291714677,
+      "evaluation_p90_m": 0.15002864547606207,
+      "paired_sites": 108
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000224194",
+      "block": 3,
+      "primary_p90_m": 0.2644168733654698,
+      "evaluation_p90_m": 0.14285059783045284,
+      "paired_sites": 138
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000226790",
+      "block": 3,
+      "primary_p90_m": 0.019758762101758975,
+      "evaluation_p90_m": 0.038864382109462525,
+      "paired_sites": 171
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000265231",
+      "block": 3,
+      "primary_p90_m": 0.34340637766235,
+      "evaluation_p90_m": 0.08230895549578206,
+      "paired_sites": 104
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000271362",
+      "block": 3,
+      "primary_p90_m": 0.14908822218921308,
+      "evaluation_p90_m": 0.054674491919306956,
+      "paired_sites": 187
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000310211",
+      "block": 3,
+      "primary_p90_m": 0.25528945853018303,
+      "evaluation_p90_m": 0.1165267874128233,
+      "paired_sites": 81
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000310212",
+      "block": 3,
+      "primary_p90_m": 0.42494297838038725,
+      "evaluation_p90_m": 0.4214782472667301,
+      "paired_sites": 55
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000310213",
+      "block": 3,
+      "primary_p90_m": 0.4786396299574993,
+      "evaluation_p90_m": 0.4437897478316448,
+      "paired_sites": 56
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000611010",
+      "block": 3,
+      "primary_p90_m": 0.3824484859899863,
+      "evaluation_p90_m": 0.3436959110529239,
+      "paired_sites": 139
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000611039",
+      "block": 3,
+      "primary_p90_m": 0.3258055168140098,
+      "evaluation_p90_m": 1.200223000484367,
+      "paired_sites": 80
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000611044",
+      "block": 3,
+      "primary_p90_m": 0.6910913540021539,
+      "evaluation_p90_m": 0.6071551899163161,
+      "paired_sites": 91
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000611046",
+      "block": 3,
+      "primary_p90_m": 0.569235121769519,
+      "evaluation_p90_m": 0.3391874410155174,
+      "paired_sites": 118
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000643180",
+      "block": 3,
+      "primary_p90_m": 0.37242285864214075,
+      "evaluation_p90_m": 0.18871673854112286,
+      "paired_sites": 97
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645699",
+      "block": 3,
+      "primary_p90_m": 0.026738287604072486,
+      "evaluation_p90_m": 0.04494371048226542,
+      "paired_sites": 176
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645711",
+      "block": 3,
+      "primary_p90_m": 0.8592297254556609,
+      "evaluation_p90_m": 1.8057740330328513,
+      "paired_sites": 180
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645713",
+      "block": 3,
+      "primary_p90_m": 0.02481712641068423,
+      "evaluation_p90_m": 0.043351474175475246,
+      "paired_sites": 156
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645715",
+      "block": 3,
+      "primary_p90_m": 0.06300399865607488,
+      "evaluation_p90_m": 0.48139539697745026,
+      "paired_sites": 199
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645717",
+      "block": 3,
+      "primary_p90_m": 0.018965074675500487,
+      "evaluation_p90_m": 0.04263373255688272,
+      "paired_sites": 148
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645720",
+      "block": 3,
+      "primary_p90_m": 0.03374019854616819,
+      "evaluation_p90_m": 0.047399688074200516,
+      "paired_sites": 142
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645722",
+      "block": 3,
+      "primary_p90_m": 0.03573841043721266,
+      "evaluation_p90_m": 0.06420907761417319,
+      "paired_sites": 143
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645724",
+      "block": 3,
+      "primary_p90_m": 0.01694172872732498,
+      "evaluation_p90_m": 0.032940826132953314,
+      "paired_sites": 144
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645726",
+      "block": 3,
+      "primary_p90_m": 0.13637775733234858,
+      "evaluation_p90_m": 0.1271871147271135,
+      "paired_sites": 173
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645728",
+      "block": 3,
+      "primary_p90_m": 0.3064493634404123,
+      "evaluation_p90_m": 0.247267838855362,
+      "paired_sites": 137
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645732",
+      "block": 3,
+      "primary_p90_m": 0.28983749764609446,
+      "evaluation_p90_m": 0.19994262995082224,
+      "paired_sites": 156
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645734",
+      "block": 3,
+      "primary_p90_m": 0.3183583072693675,
+      "evaluation_p90_m": 0.18431225798755252,
+      "paired_sites": 142
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645736",
+      "block": 3,
+      "primary_p90_m": 0.3100745439841898,
+      "evaluation_p90_m": 0.3911487889692617,
+      "paired_sites": 135
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645738",
+      "block": 3,
+      "primary_p90_m": 0.29476788842518825,
+      "evaluation_p90_m": 0.2061513051369904,
+      "paired_sites": 137
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645745",
+      "block": 3,
+      "primary_p90_m": 0.29961346302200714,
+      "evaluation_p90_m": 0.25179360649580734,
+      "paired_sites": 160
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645747",
+      "block": 3,
+      "primary_p90_m": 0.6065302383903955,
+      "evaluation_p90_m": 0.6838715682972195,
+      "paired_sites": 160
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645749",
+      "block": 3,
+      "primary_p90_m": 0.3249127932685073,
+      "evaluation_p90_m": 0.17001362196037456,
+      "paired_sites": 165
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645751",
+      "block": 3,
+      "primary_p90_m": 0.33443100943222187,
+      "evaluation_p90_m": 0.10516101581535267,
+      "paired_sites": 127
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645753",
+      "block": 3,
+      "primary_p90_m": 0.21917796347797103,
+      "evaluation_p90_m": 0.14164345523294203,
+      "paired_sites": 279
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000645755",
+      "block": 3,
+      "primary_p90_m": 0.03166880613968317,
+      "evaluation_p90_m": 0.04649254863368135,
+      "paired_sites": 155
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658226",
+      "block": 3,
+      "primary_p90_m": 0.721426556719554,
+      "evaluation_p90_m": 0.5846832131819502,
+      "paired_sites": 83
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658247",
+      "block": 3,
+      "primary_p90_m": 0.34480936185100486,
+      "evaluation_p90_m": 0.17679604860782216,
+      "paired_sites": 111
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658248",
+      "block": 3,
+      "primary_p90_m": 0.36689740341736105,
+      "evaluation_p90_m": 0.24003956026261586,
+      "paired_sites": 109
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658249",
+      "block": 3,
+      "primary_p90_m": 0.29429598143395513,
+      "evaluation_p90_m": 0.14159002603820953,
+      "paired_sites": 99
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658250",
+      "block": 3,
+      "primary_p90_m": 0.2924801757937176,
+      "evaluation_p90_m": 0.1533577635849301,
+      "paired_sites": 122
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658253",
+      "block": 3,
+      "primary_p90_m": 0.27935985331186053,
+      "evaluation_p90_m": 0.10603433146135856,
+      "paired_sites": 114
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658254",
+      "block": 3,
+      "primary_p90_m": 0.24591888254200764,
+      "evaluation_p90_m": 0.08153529152168346,
+      "paired_sites": 103
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658255",
+      "block": 3,
+      "primary_p90_m": 0.2599779044241188,
+      "evaluation_p90_m": 0.08696327398864521,
+      "paired_sites": 100
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658258",
+      "block": 3,
+      "primary_p90_m": 0.23315789331170872,
+      "evaluation_p90_m": 0.08706879055928242,
+      "paired_sites": 94
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000658259",
+      "block": 3,
+      "primary_p90_m": 0.36083484368443586,
+      "evaluation_p90_m": 0.33997954265901237,
+      "paired_sites": 103
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010009641",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010010254",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010018629",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010025534",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010041011",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010041346",
+      "block": 3,
+      "primary_p90_m": 0.014268161244238985,
+      "evaluation_p90_m": 0.040470494766170734,
+      "paired_sites": 24
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010044572",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010045584",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010052386",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010058867",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010070412",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 4
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010071914",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100100010111",
+      "block": 3,
+      "primary_p90_m": null,
+      "evaluation_p90_m": null,
+      "paired_sites": 17
+    }
+  ]
+}

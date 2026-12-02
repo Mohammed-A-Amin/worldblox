@@ -1,0 +1,106 @@
+{
+  "selected": {
+    "false_openings": 0,
+    "opening_hits": 8,
+    "pitch": 0.21,
+    "radius": 0.055,
+    "score": 8
+  },
+  "training": [
+    100,
+    190
+  ],
+  "trials": [
+    {
+      "false_openings": 4,
+      "opening_hits": 8,
+      "pitch": 0.265,
+      "radius": 0.105,
+      "score": 4
+    },
+    {
+      "false_openings": 2,
+      "opening_hits": 8,
+      "pitch": 0.265,
+      "radius": 0.09,
+      "score": 6
+    },
+    {
+      "false_openings": 1,
+      "opening_hits": 7,
+      "pitch": 0.265,
+      "radius": 0.075,
+      "score": 6
+    },
+    {
+      "false_openings": 3,
+      "opening_hits": 8,
+      "pitch": 0.235,
+      "radius": 0.105,
+      "score": 5
+    },
+    {
+      "false_openings": 1,
+      "opening_hits": 8,
+      "pitch": 0.235,
+      "radius": 0.09,
+      "score": 7
+    },
+    {
+      "false_openings": 0,
+      "opening_hits": 5,
+      "pitch": 0.265,
+      "radius": 0.055,
+      "score": 5
+    },
+    {
+      "false_openings": 1,
+      "opening_hits": 8,
+      "pitch": 0.235,
+      "radius": 0.075,
+      "score": 7
+    },
+    {
+      "false_openings": 2,
+      "opening_hits": 8,
+      "pitch": 0.21,
+      "radius": 0.09,
+      "score": 6
+    },
+    {
+      "false_openings": 0,
+      "opening_hits": 7,
+      "pitch": 0.235,
+      "radius": 0.055,
+      "score": 7
+    },
+    {
+      "false_openings": 1,
+      "opening_hits": 8,
+      "pitch": 0.21,
+      "radius": 0.075,
+      "score": 7
+    },
+    {
+      "false_openings": 0,
+      "opening_hits": 8,
+      "pitch": 0.21,
+      "radius": 0.055,
+      "score": 8
+    },
+    {
+      "false_openings": 3,
+      "opening_hits": 8,
+      "pitch": 0.18,
+      "radius": 0.075,
+      "score": 5
+    },
+    {
+      "false_openings": 1,
+      "opening_hits": 7,
+      "pitch": 0.18,
+      "radius": 0.055,
+      "score": 6
+    }
+  ]
+}

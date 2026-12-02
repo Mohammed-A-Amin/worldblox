@@ -1,0 +1,13 @@
+{
+  "adjusted_shell_nodes": 355,
+  "assembly_sha256": "bc6a4a33b4a4d5e9abb473b9a637f8723bffc517cd126c5602c715fcf44b85e0",
+  "closed_outward_adjusted_shells": 355,
+  "features": 399,
+  "max_vertex_shift_m": 1.5000019073486328,
+  "maximum_difference_from_receipt_in_p90_m": 0.0,
+  "mesh_nodes": 1066,
+  "min_shell_roof_above_floor_m": 0.40000152587890625,
+  "original_assembly_sha256": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+  "scored_features": 275,
+  "sites": 43477
+}

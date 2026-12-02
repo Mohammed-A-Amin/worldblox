@@ -1,0 +1,26 @@
+{
+  "archival_raster_sha256": "c64ef2f3fad3c8758ad81adb6c0ee9ccccee5ee0c372f2e108dcdb6ab0bf2963",
+  "probes_sha256": "aa913195821958ea4e0449019180be9111304a0038e304ebeeb59818addd5ec2",
+  "surfaces": {
+    "hilgard-3": {
+      "graded": false,
+      "historic_xy_span_px": [
+        497.97906494140625,
+        423.89691162109375
+      ],
+      "mutual_ties": 8,
+      "p90_inlier_reprojection_px": 0.0,
+      "registration_inliers": 4
+    },
+    "hilgard-4": {
+      "graded": false,
+      "historic_xy_span_px": [
+        197.86187744140625,
+        605.1698608398438
+      ],
+      "mutual_ties": 6,
+      "p90_inlier_reprojection_px": 0.0,
+      "registration_inliers": 4
+    }
+  }
+}

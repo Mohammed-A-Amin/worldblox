@@ -1,0 +1,8 @@
+{
+ "construction": ["DSC_0286.JPG","DSC_0290.JPG","DSC_0294.JPG"],
+ "evaluation_image": "DSC_0292.JPG",
+ "view_choice": "First courtyard sweep, approximately 0, 2.6 and 5.1 metres along the path. Withhold the intervening 3.7-metre view. Chosen from file order and pose metadata before any detector, pixel labels or laser scoring.",
+ "construction_inputs": ["three undistorted first-sweep JPEGs","ETH3D-supplied metric camera intrinsics and extrinsics"],
+ "excluded_from_fitting": ["evaluation image", "evaluation-image keypoints", "provided COLMAP sparse points and image tracks", "laser scans, depth and occlusion geometry"],
+ "acceptance": "Three masked-image baselines, reference detections from first camera; preliminary plane within 0.15m supported by >=12 SIFT triangulations with >=1 degree parallax and <=1.5px reprojection; accept only openings matching two other camera detections above IoU 0.42. Single reference camera limits coverage."
+}

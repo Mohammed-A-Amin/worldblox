@@ -1,0 +1,358 @@
+{
+  "evans": [
+    {
+      "pair": [
+        0,
+        603,
+        0,
+        611
+      ],
+      "aligned": {
+        "cells": 3973,
+        "rank_correlation": 0.591,
+        "dark_repeat": 0.67,
+        "dark_prevalence": 0.2
+      },
+      "shift_1m": {
+        "cells": 3485,
+        "rank_correlation": 0.338,
+        "dark_repeat": 0.476,
+        "dark_prevalence": 0.2
+      },
+      "shift_minus_1m": {
+        "cells": 3476,
+        "rank_correlation": 0.335,
+        "dark_repeat": 0.485,
+        "dark_prevalence": 0.2
+      }
+    },
+    {
+      "pair": [
+        0,
+        603,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        611,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    }
+  ],
+  "davis": [
+    {
+      "pair": [
+        0,
+        603,
+        0,
+        604
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        603,
+        0,
+        611
+      ],
+      "aligned": {
+        "cells": 1829,
+        "rank_correlation": 0.227,
+        "dark_repeat": 0.306,
+        "dark_prevalence": 0.2
+      },
+      "shift_1m": {
+        "cells": 1617,
+        "rank_correlation": 0.15,
+        "dark_repeat": 0.253,
+        "dark_prevalence": 0.2
+      },
+      "shift_minus_1m": {
+        "cells": 1620,
+        "rank_correlation": 0.158,
+        "dark_repeat": 0.231,
+        "dark_prevalence": 0.2
+      }
+    },
+    {
+      "pair": [
+        0,
+        603,
+        0,
+        612
+      ],
+      "aligned": {
+        "cells": 7
+      },
+      "shift_1m": {
+        "cells": 6
+      },
+      "shift_minus_1m": {
+        "cells": 5
+      }
+    },
+    {
+      "pair": [
+        0,
+        603,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        604,
+        0,
+        611
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        604,
+        0,
+        612
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        604,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        611,
+        0,
+        612
+      ],
+      "aligned": {
+        "cells": 7
+      },
+      "shift_1m": {
+        "cells": 6
+      },
+      "shift_minus_1m": {
+        "cells": 5
+      }
+    },
+    {
+      "pair": [
+        0,
+        611,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        612,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    }
+  ],
+  "latimer": [
+    {
+      "pair": [
+        0,
+        604,
+        0,
+        612
+      ],
+      "aligned": {
+        "cells": 72,
+        "rank_correlation": 0.408,
+        "dark_repeat": 0.6,
+        "dark_prevalence": 0.208
+      },
+      "shift_1m": {
+        "cells": 56,
+        "rank_correlation": -0.312,
+        "dark_repeat": 0.091,
+        "dark_prevalence": 0.196
+      },
+      "shift_minus_1m": {
+        "cells": 56,
+        "rank_correlation": -0.217,
+        "dark_repeat": 0.182,
+        "dark_prevalence": 0.196
+      }
+    },
+    {
+      "pair": [
+        0,
+        604,
+        1,
+        3730
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        604,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        612,
+        1,
+        3730
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        0,
+        612,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    },
+    {
+      "pair": [
+        1,
+        3730,
+        1,
+        3731
+      ],
+      "aligned": {
+        "cells": 0
+      },
+      "shift_1m": {
+        "cells": 0
+      },
+      "shift_minus_1m": {
+        "cells": 0
+      }
+    }
+  ]
+}

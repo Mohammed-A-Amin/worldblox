@@ -12,6 +12,8 @@ from shapely.geometry import Polygon
 import shapely
 import trimesh
 
+from .portico import portico_profiles
+
 
 @lru_cache(maxsize=1)
 def _registry():
@@ -57,7 +59,7 @@ def _extrude(poly, axis, normal, origin, ground, near, far, color):
     if mesh.volume < 0:
         mesh.invert()
     mesh.visual.face_colors = [*color, 255]
-    return mesh
+    return trimesh.graph.smooth_shade(mesh, angle=np.deg2rad(30), facet_minarea=None)
 
 
 def _observed_texture(mesh, origin, axis, grade, bounds, material):
@@ -100,12 +102,11 @@ def apply_facade(fid, grid, survey, pieces, meta):
         if not isinstance(outline, Polygon) or outline.is_empty:
             continue
         solid = textured_solids if support.covers(outline) else plain_solids
-        solid.append(
-            _extrude(
-                outline, axis, normal, origin, grade, -0.045, 0.11, (161, 155, 140)
-            )
-        )
         inner = outline.buffer(-0.075, join_style="mitre")
+        frame = outline.difference(inner) if isinstance(inner, Polygon) else outline
+        solid.append(
+            _extrude(frame, axis, normal, origin, grade, 0.015, 0.125, (161, 155, 140))
+        )
         if isinstance(inner, Polygon) and not inner.is_empty:
             solid.append(
                 _extrude(
@@ -114,8 +115,8 @@ def apply_facade(fid, grid, survey, pieces, meta):
                     normal,
                     origin,
                     grade,
-                    0.105,
-                    0.125,
+                    0.035,
+                    0.065,
                     tuple(record["observed_rgb"]),
                 )
             )
@@ -143,6 +144,21 @@ def apply_facade(fid, grid, survey, pieces, meta):
             ),
         )
     )
+    if portico := data.get("portico"):
+        for part, profile, near, far in portico_profiles(portico):
+            solid = _extrude(
+                profile, axis, normal, origin, grade, near, far, (174, 166, 150)
+            )
+            additions.append(("portico_" + part, solid))
+        meta = {
+            **meta,
+            "portico": {
+                "evidence": portico["basis"],
+                "points_m": portico["points_m"],
+                "reprojection_max_px": portico["reprojection_max_px"],
+                "estimates": "Hidden face thickness, unmeasured tread count and intermediate landing transitions are procedural estimates.",
+            },
+        }
     for name, mesh in pieces:
         # Restrict the photograph-derived masonry color to walls facing the observed direction.
         normals = mesh.face_normals

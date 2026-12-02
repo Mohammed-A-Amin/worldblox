@@ -1,0 +1,66 @@
+{
+  "rectangle_consensus": null,
+  "planes": [],
+  "projections": [
+    {
+      "depth_m": 3.943,
+      "area_m2": 201.5,
+      "measured_cells": 298,
+      "bounds": [
+        0.75,
+        111.25,
+        40.25,
+        118.75
+      ],
+      "strips": [
+        604,
+        612
+      ],
+      "rectangle": {
+        "supported_fraction": 0.7334326135517498,
+        "conflicting_fraction": 0.011913626209977662,
+        "accepted": true
+      },
+      "modeled_area_m2": 296.25
+    }
+  ],
+  "ledges": [],
+  "faces": 2380,
+  "older_total": 2192,
+  "pieces": 0,
+  "scores": {
+    "whole_wall": {
+      "count": 1942,
+      "mae": [
+        1.798718215612728,
+        1.798718215612728,
+        1.6502369786056474
+      ]
+    },
+    "below_old_cut": {
+      "count": 401,
+      "mae": [
+        1.2383198255741759,
+        1.2383198255741759,
+        1.2383198302733918
+      ]
+    },
+    "old_interval": {
+      "count": 1041,
+      "mae": [
+        1.002430029684007,
+        1.002430029684007,
+        0.7254362177219755
+      ]
+    },
+    "above_old_cut": {
+      "count": 500,
+      "mae": [
+        3.9060297275272355,
+        3.9060297275272355,
+        3.9060297157279096
+      ]
+    }
+  },
+  "layered": true
+}

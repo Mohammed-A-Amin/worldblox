@@ -1,0 +1,20 @@
+{
+  "join": {
+    "node": 12865714328,
+    "way": "w1289039502",
+    "inferred_area_m2": 0.35435136418784674,
+    "join_depth_m": 0.40000000000000013
+  },
+  "surface_measurements": {
+    "CA_AlamedaCo_3_2021": {
+      "returns": 0,
+      "strip_ids": [],
+      "mean_abs_m": null
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "returns": 0,
+      "strip_ids": [],
+      "mean_abs_m": null
+    }
+  }
+}

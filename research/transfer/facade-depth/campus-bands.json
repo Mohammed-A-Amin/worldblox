@@ -1,0 +1,860 @@
+{
+  "mapped_runs": 1040,
+  "screened_runs": 708,
+  "proposals": [
+    {
+      "edge": "r18935-e0003",
+      "name": "Cory Hall",
+      "members": [
+        "r18935"
+      ],
+      "levels": [
+        {
+          "z": 121.86000061035156,
+          "side": -2.3645429611206055,
+          "stations": 11,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 126.68000030517578,
+          "side": -2.3353142738342285,
+          "stations": 15,
+          "older_returns": 4,
+          "older_stations": 4
+        },
+        {
+          "z": 131.5,
+          "side": -0.8399022817611694,
+          "stations": 10,
+          "older_returns": 3,
+          "older_stations": 3
+        }
+      ]
+    },
+    {
+      "edge": "r21101411-e0002",
+      "name": "Doe Memorial Library",
+      "members": [
+        "r21101411"
+      ],
+      "levels": [
+        {
+          "z": 91.02999877929688,
+          "side": -0.7518713474273682,
+          "stations": 6,
+          "older_returns": 12,
+          "older_stations": 5
+        },
+        {
+          "z": 96.2300033569336,
+          "side": -1.3338509798049927,
+          "stations": 7,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 101.53500366210938,
+          "side": -1.4356648921966553,
+          "stations": 5,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w1007177038-e0005",
+      "name": "The Durant",
+      "members": [
+        "w1007177038"
+      ],
+      "levels": [
+        {
+          "z": 94.13999938964844,
+          "side": -1.5935394763946533,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 97.0,
+          "side": -1.603193759918213,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 99.83999633789062,
+          "side": -1.6088601350784302,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w1007177038-e0011",
+      "name": "The Durant",
+      "members": [
+        "w1007177038"
+      ],
+      "levels": [
+        {
+          "z": 94.19000244140625,
+          "side": 1.4627352952957153,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 95.20999908447266,
+          "side": 1.4472362995147705,
+          "stations": 6,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 97.04000091552734,
+          "side": 1.4708582162857056,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 98.06500244140625,
+          "side": 1.456310510635376,
+          "stations": 5,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 99.87999725341797,
+          "side": 1.4672452211380005,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 100.91000366210938,
+          "side": 1.464105248451233,
+          "stations": 5,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w1007177038-e0015",
+      "name": "The Durant",
+      "members": [
+        "w1007177038"
+      ],
+      "levels": [
+        {
+          "z": 94.16000366210938,
+          "side": 1.1623555421829224,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 97.01000213623047,
+          "side": 1.1544543504714966,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 99.87999725341797,
+          "side": 1.1401365995407104,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w202361277-e0001",
+      "name": "Innovative Genomics Institute",
+      "members": [
+        "w202361277"
+      ],
+      "levels": [
+        {
+          "z": 76.79000091552734,
+          "side": 0.05477304011583328,
+          "stations": 14,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 81.66999816894531,
+          "side": 0.11522385478019714,
+          "stations": 17,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 86.5199966430664,
+          "side": 0.13847091794013977,
+          "stations": 18,
+          "older_returns": 3,
+          "older_stations": 3
+        }
+      ]
+    },
+    {
+      "edge": "w202361277-e0006",
+      "name": "Innovative Genomics Institute",
+      "members": [
+        "w202361277"
+      ],
+      "levels": [
+        {
+          "z": 75.44000244140625,
+          "side": 0.9458731412887573,
+          "stations": 23,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 80.30999755859375,
+          "side": 0.9832674264907837,
+          "stations": 23,
+          "older_returns": 6,
+          "older_stations": 6
+        },
+        {
+          "z": 85.19000244140625,
+          "side": 0.981658935546875,
+          "stations": 23,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 90.06999969482422,
+          "side": 1.0453581809997559,
+          "stations": 23,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024499-e0003",
+      "name": "Campbell Hall",
+      "members": [
+        "w24024499.0",
+        "w903602692"
+      ],
+      "levels": [
+        {
+          "z": 108.73999786376953,
+          "side": 0.8818021416664124,
+          "stations": 13,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 110.37000274658203,
+          "side": 0.794991672039032,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 111.27499389648438,
+          "side": 0.7644010186195374,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 112.7300033569336,
+          "side": 0.8105909824371338,
+          "stations": 12,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 114.31999969482422,
+          "side": 0.8131482601165771,
+          "stations": 11,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 115.27999877929688,
+          "side": 0.7942758202552795,
+          "stations": 9,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 116.69000244140625,
+          "side": 0.7767711281776428,
+          "stations": 13,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 118.29000091552734,
+          "side": 0.7870320081710815,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 119.33999633789062,
+          "side": 0.7845814824104309,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 120.6500015258789,
+          "side": 0.7981827259063721,
+          "stations": 12,
+          "older_returns": 1,
+          "older_stations": 1
+        }
+      ]
+    },
+    {
+      "edge": "w24024499-e0004",
+      "name": "Campbell Hall",
+      "members": [
+        "w24024499.0",
+        "w903602692"
+      ],
+      "levels": [
+        {
+          "z": 107.23999786376953,
+          "side": 1.026930332183838,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 108.7699966430664,
+          "side": 0.9231047630310059,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 110.37000274658203,
+          "side": 0.8701602816581726,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 111.56999969482422,
+          "side": 0.8565500378608704,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 112.73999786376953,
+          "side": 0.8438231945037842,
+          "stations": 16,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 114.33000183105469,
+          "side": 0.8729231357574463,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 115.51000213623047,
+          "side": 0.8597190976142883,
+          "stations": 16,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 116.69999694824219,
+          "side": 0.8469445109367371,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 118.29000091552734,
+          "side": 0.8826552629470825,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 119.5199966430664,
+          "side": 0.8430907130241394,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 120.66000366210938,
+          "side": 0.8637045621871948,
+          "stations": 17,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024499-e0005",
+      "name": "Campbell Hall",
+      "members": [
+        "w24024499.0",
+        "w903602692"
+      ],
+      "levels": [
+        {
+          "z": 110.33000183105469,
+          "side": 0.5171025991439819,
+          "stations": 7,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 114.30999755859375,
+          "side": 0.544466495513916,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 118.26000213623047,
+          "side": 0.5611035823822021,
+          "stations": 11,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024499-e0008",
+      "name": "Campbell Hall",
+      "members": [
+        "w24024499.0",
+        "w903602692"
+      ],
+      "levels": [
+        {
+          "z": 107.5,
+          "side": -1.4928901195526123,
+          "stations": 9,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 109.33000183105469,
+          "side": -1.489160418510437,
+          "stations": 9,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 110.81999969482422,
+          "side": -1.4991377592086792,
+          "stations": 9,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 112.31999969482422,
+          "side": -1.491544246673584,
+          "stations": 8,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 114.25,
+          "side": -1.490199089050293,
+          "stations": 9,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 115.3499984741211,
+          "side": -1.4952611923217773,
+          "stations": 9,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 116.94000244140625,
+          "side": -1.4920259714126587,
+          "stations": 9,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 118.45999908447266,
+          "side": -1.492967128753662,
+          "stations": 9,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 120.88999938964844,
+          "side": -1.5184884071350098,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024501-e0001",
+      "name": "Birge Hall",
+      "members": [
+        "w24024501"
+      ],
+      "levels": [
+        {
+          "z": 101.01000213623047,
+          "side": -1.1544930934906006,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 102.55999755859375,
+          "side": -1.0825735330581665,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 105.2300033569336,
+          "side": -1.1706490516662598,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 106.69000244140625,
+          "side": -1.1788687705993652,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 107.7699966430664,
+          "side": -1.1737149953842163,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 108.77999877929688,
+          "side": -1.178350567817688,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 110.16999816894531,
+          "side": -1.2144944667816162,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 112.23999786376953,
+          "side": -1.184856653213501,
+          "stations": 12,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024501-e0003",
+      "name": "Birge Hall",
+      "members": [
+        "w24024501"
+      ],
+      "levels": [
+        {
+          "z": 104.1500015258789,
+          "side": 0.14880946278572083,
+          "stations": 9,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 106.68000030517578,
+          "side": 0.16773922741413116,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 108.77999877929688,
+          "side": 0.16760535538196564,
+          "stations": 9,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 110.16000366210938,
+          "side": 0.1742611825466156,
+          "stations": 10,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 112.25,
+          "side": 0.1480792760848999,
+          "stations": 10,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 113.62999725341797,
+          "side": 0.15729230642318726,
+          "stations": 10,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 115.69000244140625,
+          "side": 0.1663818061351776,
+          "stations": 10,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024679-e0003",
+      "name": "Weill Hall",
+      "members": [
+        "w24024679"
+      ],
+      "levels": [
+        {
+          "z": 80.72000122070312,
+          "side": 0.9962205290794373,
+          "stations": 28,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 83.30500030517578,
+          "side": 1.0156612396240234,
+          "stations": 28,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 84.22000122070312,
+          "side": 0.9900007843971252,
+          "stations": 30,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 87.5,
+          "side": 1.0124874114990234,
+          "stations": 28,
+          "older_returns": 3,
+          "older_stations": 3
+        },
+        {
+          "z": 91.68000030517578,
+          "side": 1.0093905925750732,
+          "stations": 29,
+          "older_returns": 6,
+          "older_stations": 6
+        }
+      ]
+    },
+    {
+      "edge": "w24024679-e0004",
+      "name": "Weill Hall",
+      "members": [
+        "w24024679"
+      ],
+      "levels": [
+        {
+          "z": 76.63999938964844,
+          "side": 1.0504589080810547,
+          "stations": 6,
+          "older_returns": 2,
+          "older_stations": 2
+        },
+        {
+          "z": 84.2699966430664,
+          "side": 1.0632117986679077,
+          "stations": 6,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 91.81999969482422,
+          "side": 1.0680913925170898,
+          "stations": 6,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w24024682-e0003",
+      "name": "Koshland Hall",
+      "members": [
+        "w24024682"
+      ],
+      "levels": [
+        {
+          "z": 78.16000366210938,
+          "side": 1.8244154453277588,
+          "stations": 11,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 80.5999984741211,
+          "side": 1.8054193258285522,
+          "stations": 13,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 82.8499984741211,
+          "side": 1.9091532230377197,
+          "stations": 8,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 84.55000305175781,
+          "side": 1.8269895315170288,
+          "stations": 13,
+          "older_returns": 1,
+          "older_stations": 1
+        },
+        {
+          "z": 87.33000183105469,
+          "side": 1.8939586877822876,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 88.51000213623047,
+          "side": 1.8417396545410156,
+          "stations": 13,
+          "older_returns": 2,
+          "older_stations": 2
+        }
+      ]
+    },
+    {
+      "edge": "w24024683-e0001",
+      "name": "Barker Hall",
+      "members": [
+        "w24024683"
+      ],
+      "levels": [
+        {
+          "z": 76.88999938964844,
+          "side": 0.2526526153087616,
+          "stations": 14,
+          "older_returns": 6,
+          "older_stations": 6
+        },
+        {
+          "z": 81.01000213623047,
+          "side": 0.2553539574146271,
+          "stations": 14,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 85.12000274658203,
+          "side": 0.26928508281707764,
+          "stations": 14,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    },
+    {
+      "edge": "w319200451-e0005",
+      "name": "National Energy Research Scientific Computing Center (NERSC)",
+      "members": [
+        "w319200451"
+      ],
+      "levels": [
+        {
+          "z": 199.7100067138672,
+          "side": 2.08931040763855,
+          "stations": 9,
+          "older_returns": 7,
+          "older_stations": 4
+        },
+        {
+          "z": 202.88999938964844,
+          "side": 1.3924843072891235,
+          "stations": 9,
+          "older_returns": 10,
+          "older_stations": 5
+        },
+        {
+          "z": 205.86000061035156,
+          "side": 1.4137144088745117,
+          "stations": 9,
+          "older_returns": 2,
+          "older_stations": 2
+        }
+      ]
+    },
+    {
+      "edge": "w40413757-e0001",
+      "name": "Cheney Hall",
+      "members": [
+        "w40413757"
+      ],
+      "levels": [
+        {
+          "z": 99.47000122070312,
+          "side": -0.9726239442825317,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 102.45500183105469,
+          "side": -0.967330813407898,
+          "stations": 10,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 105.62999725341797,
+          "side": -1.2439805269241333,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        },
+        {
+          "z": 111.61000061035156,
+          "side": -1.2523306608200073,
+          "stations": 8,
+          "older_returns": 0,
+          "older_stations": 0
+        }
+      ]
+    }
+  ]
+}

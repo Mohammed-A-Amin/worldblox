@@ -1,0 +1,30 @@
+{
+  "eligible_pairs": 321,
+  "observed_pairs": 119,
+  "observed_ways": 119,
+  "source": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "trials": {
+    "berkeley-service-junctions": {
+      "samples": 119,
+      "median_m": 0.11316680908203125,
+      "p90_m": 0.4092746310948201,
+      "mean_m": 0.21560505133535066
+    },
+    "berkeley-low-paving-cli": {
+      "samples": 119,
+      "median_m": 0.11316680908203125,
+      "p90_m": 0.4092745740389774,
+      "mean_m": 0.21553512322383733
+    }
+  },
+  "tagged_rise_screen": {
+    "samples": 31,
+    "last_export_mean_error_m": 0.09705465530993389,
+    "count_prior_mean_errors_m": {
+      "0.12": 0.5349446788329678,
+      "0.15": 0.43922033199139243,
+      "0.18": 0.46945574591518163
+    },
+    "direction_agrees": 30
+  }
+}

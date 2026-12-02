@@ -7,6 +7,12 @@ from trimesh.visual.material import PBRMaterial
 from trimesh.visual.texture import TextureVisuals
 
 
+def _aerial_faces(mesh):
+    if "aerial_roof" in mesh.face_attributes:
+        return mesh.face_attributes["aerial_roof"]
+    return mesh.face_normals[:, 1] > 1e-8
+
+
 class RoofAtlas:
     def __init__(self, tile, pieces, survey):
         # Ownership can extend beyond the tile. Include complete roofs in one atlas.
@@ -19,7 +25,7 @@ class RoofAtlas:
                 tuple(color)
                 for m in pieces
                 for color in np.unique(
-                    m.visual.face_colors[m.face_normals[:, 1] <= 1e-8, :3], axis=0
+                    m.visual.face_colors[~_aerial_faces(m), :3], axis=0
                 )
             }
         )
@@ -50,8 +56,7 @@ class RoofAtlas:
         )
 
     def apply(self, mesh):
-        normals = mesh.face_normals
-        upward = normals[:, 1] > 1e-8
+        upward = _aerial_faces(mesh)
         roof = mesh.submesh([np.nonzero(upward)[0]], append=True, repair=False)
         sides = mesh.submesh([np.nonzero(~upward)[0]], append=True, repair=False)
         # A corner can have several UVs and normals at one physical vertex in glTF.

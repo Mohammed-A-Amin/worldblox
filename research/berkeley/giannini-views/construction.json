@@ -1,0 +1,80 @@
+{
+  "construction_ground_sites": 6,
+  "exports": {
+    "map-flat": "e0ce5278356f9907c2331eddca207191d62f9a818afc0bf31433a2de94180afb",
+    "native-relief": "d52d6c721be86b9168ada0a42a5edb93efca9cae2806bd1824ec63957817adec",
+    "support-flat": "30288aca21aac2fb0b6880cde98b0fa3dba1c31f5603ae95411e538e752f2b4e"
+  },
+  "flat_depth_m": 0.09222109772806575,
+  "height_axis": [
+    -0.04262631690438659,
+    -0.9846905488301229,
+    0.1690192892891179
+  ],
+  "local_axes": [
+    [
+      0.15575186297029495,
+      0.16055533262130586,
+      0.9746606293208648
+    ],
+    [
+      -0.04262631690438659,
+      -0.9846905488301229,
+      0.1690192892891179
+    ],
+    [
+      0.9868760582203063,
+      -0.0678712620443554,
+      -0.14652350494052888
+    ]
+  ],
+  "map_edge": "w24025042-e0006",
+  "masonry_eligible_tracks": 48,
+  "masonry_plane_inliers": 21,
+  "metric_scale": 3.297512401823403,
+  "pavement_east_south": [
+    435.53906984695504,
+    233.0694881853021
+  ],
+  "pavement_m": 81.03526306152344,
+  "pavement_tracks": 23,
+  "point_origin": [
+    -3.6680123935523414,
+    -3.296746302387997,
+    -0.43137397269454136
+  ],
+  "pose_frame": "frame_00230.jpeg",
+  "registered_views": 458,
+  "source": {
+    "cameras.bin": "a67f2823fe53cd7f722ffaed17282d404a21764334644f5ddb147a15a902d0ee",
+    "images.bin": "9fa4a6c987b64faacc33b158ed7de48e1f584f477a2685e083730e1c1ce4c2c5",
+    "points3D.bin": "a514413a7a81891d833fa0cd3faab019d7354ebd41282d3c90a0d612b5554f44"
+  },
+  "source_eligible_tracks": 17464,
+  "source_ground_sha256": "8c60f411c56f72a54b9b2a25ef6aa36f5776740c439b324de2b3de2357db8a46",
+  "source_points": 212187,
+  "span_m": 24.346831854543353,
+  "triangles": 9974,
+  "world_axes": [
+    [
+      0.4726883815564166,
+      0.0,
+      -0.881229648809875
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.881229648809875,
+      0.0,
+      0.4726883815564166
+    ]
+  ],
+  "world_origin": [
+    427.0449810399124,
+    92.32000736974543,
+    236.3451827897065
+  ]
+}

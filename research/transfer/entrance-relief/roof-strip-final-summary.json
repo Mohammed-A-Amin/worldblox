@@ -1,0 +1,10 @@
+{
+  "graded": 42,
+  "trial_entries": 50,
+  "accepted": 35,
+  "older_cells": 26734,
+  "improved": 34,
+  "base_mae_m": 1.7577919110443985,
+  "final_mae_m": 1.590034687119608,
+  "mesh_arrays_verified": 1047
+}

@@ -1,0 +1,363 @@
+{
+  "source_glb_sha256": "6af0808a9e38949694c690910fdb5ffeadf1dfd04ffe41bcbdc9e9a6063fd946",
+  "roofs_glb_sha256": {
+    "survey": "3e0cc27e68acc4584aa4117ec94e3724e8f9d9405d181a16f0df0174a5dfe312",
+    "flat": "1684555b06809a4626995e3317e09174292d291fe8eb1d6d392a7354d45d598f",
+    "refit": "46066152ec676dd56a4dacfab59e05e365dd5d7dd6f4953796afe259a383039d"
+  },
+  "source_surfaces_sha256": {
+    "construction": "e73d84adbb7dc73adfad1cb6ccbecaea2d59d7f60e97435d43156d16d327c74c",
+    "evaluation": "a6fd3932806c6beb5850caf304d44843b2498506765b92a6c18ad7cfeee2d75c"
+  },
+  "recorded_3dbag_source_sha256": "db8daf9a3c67528aa97dc16d2332534c2ccf0251f76643e0ddbff9f96cc6d70d",
+  "excluded_source_parents": {},
+  "returned_source_parents": 17,
+  "triangles": {
+    "survey": 304,
+    "flat": 304,
+    "refit": 304
+  },
+  "scored_parents": 16,
+  "scored_common_sites": 3445,
+  "mean_building_p90_m": {
+    "survey": 0.40467516970433215,
+    "flat": 2.011386777460576,
+    "refit": 0.4934392440366758
+  },
+  "above_2m": {
+    "survey": 1,
+    "flat": 3,
+    "refit": 1
+  },
+  "refit_improved_by_5cm": 1,
+  "refit_worsened_by_5cm": 12,
+  "per_part_fit": {
+    "NL.IMBAG.Pand.0599100000064286-0_RoofSurface": {
+      "primary_sites": 51,
+      "primary_p90_m": 0.2301622290353329,
+      "changed_vertices_fraction": 0.8333333333333334,
+      "max_shift_m": 0.1959729840448622
+    },
+    "NL.IMBAG.Pand.0599100000064295-0_RoofSurface": {
+      "primary_sites": 99,
+      "primary_p90_m": 0.394092791919476,
+      "changed_vertices_fraction": 0.375,
+      "max_shift_m": 0.5777057967492176
+    },
+    "NL.IMBAG.Pand.0599100000106031-0_RoofSurface": {
+      "primary_sites": 84,
+      "primary_p90_m": 1.8174287214939442,
+      "changed_vertices_fraction": 0.38461538461538464,
+      "max_shift_m": 1.1241957611271292
+    },
+    "NL.IMBAG.Pand.0599100000106032-0_RoofSurface": {
+      "primary_sites": 50,
+      "primary_p90_m": 0.18816663387963325,
+      "changed_vertices_fraction": 1.0,
+      "max_shift_m": 0.14614924663087372
+    },
+    "NL.IMBAG.Pand.0599100000106032-1_RoofSurface": {
+      "primary_sites": 0,
+      "primary_p90_m": null,
+      "changed_vertices_fraction": 0.0,
+      "max_shift_m": 0.0
+    },
+    "NL.IMBAG.Pand.0599100000662434-0_RoofSurface": {
+      "primary_sites": 186,
+      "primary_p90_m": 0.21173925191746612,
+      "changed_vertices_fraction": 0.5769230769230769,
+      "max_shift_m": 0.26760626102990265
+    },
+    "NL.IMBAG.Pand.0599100000662436-0_RoofSurface": {
+      "primary_sites": 253,
+      "primary_p90_m": 0.23950470054622813,
+      "changed_vertices_fraction": 0.6,
+      "max_shift_m": 0.2128290227281575
+    },
+    "NL.IMBAG.Pand.0599100000687270-0_RoofSurface": {
+      "primary_sites": 217,
+      "primary_p90_m": 0.20644675542451232,
+      "changed_vertices_fraction": 0.5,
+      "max_shift_m": 0.35071219150866617
+    },
+    "NL.IMBAG.Pand.0599100000687287-0_RoofSurface": {
+      "primary_sites": 190,
+      "primary_p90_m": 0.5506355394005458,
+      "changed_vertices_fraction": 0.8666666666666667,
+      "max_shift_m": 0.632091888048941
+    },
+    "NL.IMBAG.Pand.0599100000723642-0_RoofSurface": {
+      "primary_sites": 139,
+      "primary_p90_m": 0.6959961310816273,
+      "changed_vertices_fraction": 0.4090909090909091,
+      "max_shift_m": 0.5299158630958757
+    },
+    "NL.IMBAG.Pand.0599100000763297-0_RoofSurface": {
+      "primary_sites": 145,
+      "primary_p90_m": 0.2510895212005628,
+      "changed_vertices_fraction": 0.5714285714285714,
+      "max_shift_m": 0.4773918085359648
+    },
+    "NL.IMBAG.Pand.0599100000763299-0_RoofSurface": {
+      "primary_sites": 1376,
+      "primary_p90_m": 0.2790386930284168,
+      "changed_vertices_fraction": 0.9375,
+      "max_shift_m": 0.598907341235567
+    },
+    "NL.IMBAG.Pand.0599100000763309-0_RoofSurface": {
+      "primary_sites": 56,
+      "primary_p90_m": 0.16727315644448204,
+      "changed_vertices_fraction": 1.0,
+      "max_shift_m": 0.34040262635230084
+    },
+    "NL.IMBAG.Pand.0599100000763310-0_RoofSurface": {
+      "primary_sites": 63,
+      "primary_p90_m": 0.2879334925611994,
+      "changed_vertices_fraction": 0.5714285714285714,
+      "max_shift_m": 0.6235225168964913
+    },
+    "NL.IMBAG.Pand.0599100010002813-0_RoofSurface": {
+      "primary_sites": 0,
+      "primary_p90_m": null,
+      "changed_vertices_fraction": 0.0,
+      "max_shift_m": 0.0
+    },
+    "NL.IMBAG.Pand.0599100010006768-0_RoofSurface": {
+      "primary_sites": 305,
+      "primary_p90_m": 0.40963896584642184,
+      "changed_vertices_fraction": 0.75,
+      "max_shift_m": 0.350767810033104
+    },
+    "NL.IMBAG.Pand.0599100100004479-0_RoofSurface": {
+      "primary_sites": 179,
+      "primary_p90_m": 0.2799484756913972,
+      "changed_vertices_fraction": 0.5094339622641509,
+      "max_shift_m": 0.8602318260332902
+    },
+    "NL.IMBAG.Pand.0599100100005200-0_RoofSurface": {
+      "primary_sites": 63,
+      "primary_p90_m": 0.24170809844384317,
+      "changed_vertices_fraction": 0.875,
+      "max_shift_m": 0.2263963973805032
+    }
+  },
+  "buildings": [
+    {
+      "parent": "NL.IMBAG.Pand.0599100000064286",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000064286-0_RoofSurface"
+      ],
+      "paired": 51,
+      "eligible_interior_sites": 51,
+      "p90_absolute_m": {
+        "survey": 0.11443365450454479,
+        "flat": 1.0025997161865234,
+        "refit": 0.2336457059435464
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000064295",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000064295-0_RoofSurface"
+      ],
+      "paired": 99,
+      "eligible_interior_sites": 99,
+      "p90_absolute_m": {
+        "survey": 0.24570789368540355,
+        "flat": 0.7476604461669922,
+        "refit": 0.22761817259573008
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000106031",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000106031-0_RoofSurface"
+      ],
+      "paired": 84,
+      "eligible_interior_sites": 84,
+      "p90_absolute_m": {
+        "survey": 2.8698239928550393,
+        "flat": 7.697349858283997,
+        "refit": 3.1250498813838443
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000106032",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000106032-0_RoofSurface",
+        "NL.IMBAG.Pand.0599100000106032-1_RoofSurface"
+      ],
+      "paired": 50,
+      "eligible_interior_sites": 50,
+      "p90_absolute_m": {
+        "survey": 0.07991431179788223,
+        "flat": 0.6565196990966797,
+        "refit": 0.18912644333443202
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000662434",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000662434-0_RoofSurface"
+      ],
+      "paired": 186,
+      "eligible_interior_sites": 186,
+      "p90_absolute_m": {
+        "survey": 0.11291444319678767,
+        "flat": 0.8023500442504883,
+        "refit": 0.2565845322366762
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000662436",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000662436-0_RoofSurface"
+      ],
+      "paired": 253,
+      "eligible_interior_sites": 254,
+      "p90_absolute_m": {
+        "survey": 0.13003088174772515,
+        "flat": 1.2341798782348636,
+        "refit": 0.2428721670014987
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000687270",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000687270-0_RoofSurface"
+      ],
+      "paired": 217,
+      "eligible_interior_sites": 218,
+      "p90_absolute_m": {
+        "survey": 0.10500846118916628,
+        "flat": 0.654299545288086,
+        "refit": 0.16282158324821658
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000687287",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000687287-0_RoofSurface"
+      ],
+      "paired": 189,
+      "eligible_interior_sites": 190,
+      "p90_absolute_m": {
+        "survey": 0.9925373444299334,
+        "flat": 8.748999309539796,
+        "refit": 0.9234918593225255
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000723642",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000723642-0_RoofSurface"
+      ],
+      "paired": 136,
+      "eligible_interior_sites": 139,
+      "p90_absolute_m": {
+        "survey": 0.5427472768926389,
+        "flat": 1.530949592590332,
+        "refit": 0.6098383748198781
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000763297",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000763297-0_RoofSurface"
+      ],
+      "paired": 145,
+      "eligible_interior_sites": 145,
+      "p90_absolute_m": {
+        "survey": 0.23669905510740738,
+        "flat": 1.450840377807617,
+        "refit": 0.2551718388799621
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000763299",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000763299-0_RoofSurface"
+      ],
+      "paired": 1371,
+      "eligible_interior_sites": 1376,
+      "p90_absolute_m": {
+        "survey": 0.15624858624237703,
+        "flat": 1.3694000244140625,
+        "refit": 0.29185730062565796
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000763309",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000763309-0_RoofSurface"
+      ],
+      "paired": 56,
+      "eligible_interior_sites": 56,
+      "p90_absolute_m": {
+        "survey": 0.0877553790037906,
+        "flat": 0.859400749206543,
+        "refit": 0.23588396160857883
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100000763310",
+      "parts": [
+        "NL.IMBAG.Pand.0599100000763310-0_RoofSurface"
+      ],
+      "paired": 63,
+      "eligible_interior_sites": 63,
+      "p90_absolute_m": {
+        "survey": 0.1176845327428734,
+        "flat": 0.7594799041748047,
+        "refit": 0.22783980918970387
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010002813",
+      "parts": [
+        "NL.IMBAG.Pand.0599100010002813-0_RoofSurface"
+      ],
+      "paired": 0,
+      "eligible_interior_sites": 0
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100010006768",
+      "parts": [
+        "NL.IMBAG.Pand.0599100010006768-0_RoofSurface"
+      ],
+      "paired": 305,
+      "eligible_interior_sites": 305,
+      "p90_absolute_m": {
+        "survey": 0.3125106343369919,
+        "flat": 1.748240661621094,
+        "refit": 0.402385703407693
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100100004479",
+      "parts": [
+        "NL.IMBAG.Pand.0599100100004479-0_RoofSurface"
+      ],
+      "paired": 177,
+      "eligible_interior_sites": 179,
+      "p90_absolute_m": {
+        "survey": 0.29835516199452156,
+        "flat": 2.304239082336435,
+        "refit": 0.29580898558951285
+      }
+    },
+    {
+      "parent": "NL.IMBAG.Pand.0599100100005200",
+      "parts": [
+        "NL.IMBAG.Pand.0599100100005200-0_RoofSurface"
+      ],
+      "paired": 63,
+      "eligible_interior_sites": 63,
+      "p90_absolute_m": {
+        "survey": 0.07243110554223194,
+        "flat": 0.6156795501708985,
+        "refit": 0.21503158539935546
+      }
+    }
+  ]
+}

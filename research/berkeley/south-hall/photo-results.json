@@ -1,0 +1,76 @@
+{
+  "frozen_reference_sha256": "3f141359090ceba565b95a3b88f52b530f31d103dfe02c0af1712052f2e1763e",
+  "camera_controls": {
+    "fit_points": 15,
+    "median_reprojection_px": 2.8696087044477347,
+    "p90_reprojection_px": 7.072839364151386
+  },
+  "baseline": {
+    "model_sha256": "aedadb269c4f01dc2daa912c1edb410f20a2deb3109933b388f99b45c4d972d2",
+    "roofline_columns": 51,
+    "roofline_hits": 51,
+    "roofline_median_absolute_px": 15.0,
+    "roofline_p90_absolute_px": 31.0,
+    "roofline_mean_absolute_px": 19.470588235294116,
+    "probe_counts": {
+      "facade_window_glass_px": {
+        "matches": 11,
+        "probes": 16
+      },
+      "dormer_glass_px": {
+        "matches": 0,
+        "probes": 8
+      },
+      "solid_wall_or_roof_px": {
+        "matches": 12,
+        "probes": 12
+      }
+    }
+  },
+  "first_blind_candidate": {
+    "model_sha256": "f38835b4ff9ff26cfd862af47c095aff3ecb76ff149ceaf628f574c2eb2b594c",
+    "roofline_columns": 51,
+    "roofline_hits": 51,
+    "roofline_median_absolute_px": 2.0,
+    "roofline_p90_absolute_px": 8.0,
+    "roofline_mean_absolute_px": 3.3333333333333335,
+    "probe_counts": {
+      "facade_window_glass_px": {
+        "matches": 14,
+        "probes": 16
+      },
+      "dormer_glass_px": {
+        "matches": 3,
+        "probes": 8
+      },
+      "solid_wall_or_roof_px": {
+        "matches": 12,
+        "probes": 12
+      }
+    }
+  },
+  "units": "pixels at 1000 x 750 for skyline and camera; counts for ray probes",
+  "sampling": "51 roofline columns, 16 visible facade window, 8 dormer glass and 12 masonry/roof image positions. Model path is set by GLB digest. Reference and aperture counts refer to the visible east side only.",
+  "final_candidate_replay": {
+    "model_sha256": "24b243aff1d3c027f4ec7ccfc54822d403e4a3568120150bf2cfdc26020996ef",
+    "roofline_columns": 51,
+    "roofline_hits": 51,
+    "roofline_median_absolute_px": 2.0,
+    "roofline_p90_absolute_px": 8.0,
+    "roofline_mean_absolute_px": 3.5098039215686274,
+    "probe_counts": {
+      "facade_window_glass_px": {
+        "matches": 14,
+        "probes": 16
+      },
+      "dormer_glass_px": {
+        "matches": 3,
+        "probes": 8
+      },
+      "solid_wall_or_roof_px": {
+        "matches": 12,
+        "probes": 12
+      }
+    }
+  }
+}

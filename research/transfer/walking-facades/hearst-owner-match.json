@@ -1,0 +1,81 @@
+{
+  "owner_to_street": {
+    "332128939": {
+      "inliers": 4,
+      "matches": 12,
+      "source_support_fraction": 0.10285511849286075
+    },
+    "332128941": {
+      "inliers": 4,
+      "matches": 8,
+      "source_support_fraction": 0.07405894550994638
+    },
+    "332128943": {
+      "inliers": 5,
+      "matches": 12,
+      "source_support_fraction": 0.1307834837617904
+    },
+    "332133635": {
+      "inliers": 5,
+      "matches": 12,
+      "source_support_fraction": 0.10009435460630332
+    },
+    "332133637": {
+      "inliers": 4,
+      "matches": 10,
+      "source_support_fraction": 0.3702139615547466
+    },
+    "332133639": {
+      "inliers": 4,
+      "matches": 8,
+      "source_support_fraction": 0.11109006828193882
+    },
+    "521206289": {
+      "inliers": 4,
+      "matches": 9,
+      "source_support_fraction": 0.0480953424008054
+    },
+    "521206293": {
+      "inliers": 4,
+      "matches": 9,
+      "source_support_fraction": 0.10276535552154728
+    },
+    "521243597": {
+      "inliers": 4,
+      "matches": 9,
+      "source_support_fraction": 0.11091839312261677
+    },
+    "521243605": {
+      "inliers": 4,
+      "matches": 13,
+      "source_support_fraction": 0.00714201358131731
+    },
+    "556860382": {
+      "inliers": 4,
+      "matches": 9,
+      "source_support_fraction": 0.12551618613268634
+    },
+    "556861558": {
+      "inliers": 4,
+      "matches": 8,
+      "source_support_fraction": 0.03084527757572269
+    }
+  },
+  "street_controls": {
+    "332128941-332128939": {
+      "inliers": 99,
+      "matches": 283,
+      "source_support_fraction": 0.234137752925797
+    },
+    "332133637-332133635": {
+      "inliers": 76,
+      "matches": 214,
+      "source_support_fraction": 0.035809122631021054
+    },
+    "521243597-521243605": {
+      "inliers": 53,
+      "matches": 171,
+      "source_support_fraction": 0.09351351636513525
+    }
+  }
+}

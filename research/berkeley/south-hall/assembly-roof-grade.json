@@ -1,0 +1,55 @@
+{
+  "frozen_reference_sha256": "9920f20ac23bf82bd2d96497fc4e853c5c46579cb00837c1a79db5e8c42e40a6",
+  "glb_sha256": "24b243aff1d3c027f4ec7ccfc54822d403e4a3568120150bf2cfdc26020996ef",
+  "origin_east_up_south_m": [
+    752.9421727664688,
+    92.52558898925781,
+    448.70455112827244
+  ],
+  "eligible_points": 121,
+  "paired_points": 120,
+  "on_common_hits": {
+    "campus": {
+      "all_hits": 121,
+      "median_m": 0.43608450000000687,
+      "p90_m": 1.3750046000000014,
+      "mean_absolute_m": 0.7532442000000013
+    },
+    "roofer": {
+      "all_hits": 120,
+      "median_m": 0.13289100000000076,
+      "p90_m": 1.7323215000000058,
+      "mean_absolute_m": 0.6000292500000004
+    },
+    "landmark": {
+      "all_hits": 121,
+      "median_m": 0.1500136860868082,
+      "p90_m": 1.0807495748348444,
+      "mean_absolute_m": 0.47329034534591585
+    }
+  },
+  "geometry": {
+    "dormer_counts": {
+      "east_center": 8,
+      "north_end": 4,
+      "south_end": 4,
+      "west_center": 7,
+      "wing_ox_eyes": 8
+    },
+    "eave_elevation_m": 107.2,
+    "estimated": "Material colors, individual slate pattern, dormer section depth, cresting motif, hidden flashing and small trim dimensions",
+    "frame": "regional X east / Y NAVD88 height / Z south, meters",
+    "geometry": "Three mansard and shallow-hip sections, dormer recesses and surrounds, actual roof crest geometry and chimney housings",
+    "highest_elevation_m": 114.88,
+    "source": "2021 USGS Alameda LiDAR sections, Daderot 2013 east image pair, c.1885 west archive elevation and UC Berkeley School of Information building description",
+    "triangles": {
+      "roof_brick": 768,
+      "roof_copper": 288,
+      "roof_glass": 2024,
+      "roof_iron": 11144,
+      "roof_slate": 1804,
+      "roof_stone": 4764,
+      "roof_wood": 7972
+    }
+  }
+}

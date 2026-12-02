@@ -1,0 +1,18 @@
+{
+  "campus_assemblies": {
+    "berkeley-joined-landings": {
+      "cells": 643,
+      "median_m": 0.29209408109973367,
+      "mae_m": 0.7442910392925005,
+      "p90_m": 1.8438384514335697
+    },
+    "magnes-measured-eave": {
+      "cells": 643,
+      "median_m": 0.10627373969001042,
+      "mae_m": 0.16464149847884327,
+      "p90_m": 0.26230976471241835
+    }
+  },
+  "changed_vertex_entries": 142,
+  "roof_level_m": 66.79999999999995
+}

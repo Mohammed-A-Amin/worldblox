@@ -1,0 +1,50 @@
+{
+  "w24024509": {
+    "primary": {
+      "name": "South Hall",
+      "returns": 113814,
+      "plane_cells": 492,
+      "multi_return_fraction": 0.07202980301193175,
+      "area_m2": 767.8802609747676
+    },
+    "reference": {
+      "name": "South Hall",
+      "returns": 2648,
+      "plane_cells": 540,
+      "multi_return_fraction": 0.138595166163142,
+      "area_m2": 767.8802609747676
+    }
+  },
+  "w24025048": {
+    "primary": {
+      "name": "North Gate Hall",
+      "returns": 192273,
+      "plane_cells": 1175,
+      "multi_return_fraction": 0.03966755602710729,
+      "area_m2": 1448.0185063852418
+    },
+    "reference": {
+      "name": "North Gate Hall",
+      "returns": 4307,
+      "plane_cells": 1074,
+      "multi_return_fraction": 0.07197585326213142,
+      "area_m2": 1448.0185063852418
+    }
+  },
+  "w25887540": {
+    "primary": {
+      "name": "Senior Hall",
+      "returns": 26875,
+      "plane_cells": 157,
+      "multi_return_fraction": 0.40093023255813953,
+      "area_m2": 308.38624213184863
+    },
+    "reference": {
+      "name": "Senior Hall",
+      "returns": 2631,
+      "plane_cells": 103,
+      "multi_return_fraction": 0.8658304827061953,
+      "area_m2": 308.38624213184863
+    }
+  }
+}

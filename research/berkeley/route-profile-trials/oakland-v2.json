@@ -1,0 +1,986 @@
+{
+  "assembly_checks": {
+    "observed_surface": {
+      "changed_nodes": 0,
+      "equal_triangle_indices_and_horizontal_vertices": true,
+      "matched_nodes": 58
+    },
+    "supported": {
+      "changed_nodes": 2,
+      "equal_triangle_indices_and_horizontal_vertices": true,
+      "matched_nodes": 58
+    },
+    "unrestricted": {
+      "changed_nodes": 2,
+      "equal_triangle_indices_and_horizontal_vertices": true,
+      "matched_nodes": 58
+    }
+  },
+  "metrics": {
+    "observed_surface": {
+      "centerline": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3277569231525447,
+              "after_p90": 0.3949617664452432,
+              "before_mean": 0.3277569231525447,
+              "before_p90": 0.3949617664452432,
+              "improved_over_1cm": 0,
+              "samples": 208,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 306
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3078831091598958,
+              "after_p90": 0.3893811471179095,
+              "before_mean": 0.3078831091598958,
+              "before_p90": 0.3893811471179095,
+              "improved_over_1cm": 0,
+              "samples": 52,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 82
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.33438152781676106,
+              "after_p90": 0.3950731168332482,
+              "before_mean": 0.33438152781676106,
+              "before_p90": 0.3950731168332482,
+              "improved_over_1cm": 0,
+              "samples": 156,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 224
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 7,
+            "baseline_deep": 0,
+            "candidate_buried": 7,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 35
+          },
+          "east": {
+            "baseline_buried": 2,
+            "baseline_deep": 0,
+            "candidate_buried": 2,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 7
+          },
+          "west": {
+            "baseline_buried": 5,
+            "baseline_deep": 0,
+            "candidate_buried": 5,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 28
+          }
+        }
+      },
+      "offset": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3269510015718631,
+              "after_p90": 0.3936545703770856,
+              "before_mean": 0.3269510015718631,
+              "before_p90": 0.3936545703770856,
+              "improved_over_1cm": 0,
+              "samples": 919,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1390
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.30473441811557367,
+              "after_p90": 0.38295931352784296,
+              "before_mean": 0.30473441811557367,
+              "before_p90": 0.38295931352784296,
+              "improved_over_1cm": 0,
+              "samples": 238,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 377
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3347153875668659,
+              "after_p90": 0.39774641234913544,
+              "before_mean": 0.3347153875668659,
+              "before_p90": 0.39774641234913544,
+              "improved_over_1cm": 0,
+              "samples": 681,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1013
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 29,
+            "baseline_deep": 5,
+            "candidate_buried": 29,
+            "candidate_deep": 5,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.30515272957938055,
+              "after_p90": 0.3819305896759033,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 146
+          },
+          "east": {
+            "baseline_buried": 13,
+            "baseline_deep": 1,
+            "candidate_buried": 13,
+            "candidate_deep": 1,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 32
+          },
+          "west": {
+            "baseline_buried": 16,
+            "baseline_deep": 4,
+            "candidate_buried": 16,
+            "candidate_deep": 4,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.30515272957938055,
+              "after_p90": 0.3819305896759033,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 114
+          }
+        }
+      }
+    },
+    "supported": {
+      "centerline": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3277569231525447,
+              "after_p90": 0.3949617664452432,
+              "before_mean": 0.3277569231525447,
+              "before_p90": 0.3949617664452432,
+              "improved_over_1cm": 0,
+              "samples": 208,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 306
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3078831091598958,
+              "after_p90": 0.3893811471179095,
+              "before_mean": 0.3078831091598958,
+              "before_p90": 0.3893811471179095,
+              "improved_over_1cm": 0,
+              "samples": 52,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 82
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.33438152781676106,
+              "after_p90": 0.3950731168332482,
+              "before_mean": 0.33438152781676106,
+              "before_p90": 0.3950731168332482,
+              "improved_over_1cm": 0,
+              "samples": 156,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 224
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 7,
+            "baseline_deep": 0,
+            "candidate_buried": 7,
+            "candidate_deep": 0,
+            "changed_heights": 4,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 35
+          },
+          "east": {
+            "baseline_buried": 2,
+            "baseline_deep": 0,
+            "candidate_buried": 2,
+            "candidate_deep": 0,
+            "changed_heights": 3,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 7
+          },
+          "west": {
+            "baseline_buried": 5,
+            "baseline_deep": 0,
+            "candidate_buried": 5,
+            "candidate_deep": 0,
+            "changed_heights": 1,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 28
+          }
+        }
+      },
+      "offset": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3269510015718631,
+              "after_p90": 0.3936545703770856,
+              "before_mean": 0.3269510015718631,
+              "before_p90": 0.3936545703770856,
+              "improved_over_1cm": 0,
+              "samples": 919,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1390
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.30473441811557367,
+              "after_p90": 0.38295931352784296,
+              "before_mean": 0.30473441811557367,
+              "before_p90": 0.38295931352784296,
+              "improved_over_1cm": 0,
+              "samples": 238,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 377
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3347153875668659,
+              "after_p90": 0.39774641234913544,
+              "before_mean": 0.3347153875668659,
+              "before_p90": 0.39774641234913544,
+              "improved_over_1cm": 0,
+              "samples": 681,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1013
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 29,
+            "baseline_deep": 5,
+            "candidate_buried": 27,
+            "candidate_deep": 5,
+            "changed_heights": 12,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3056852885654994,
+              "after_p90": 0.3841048240661621,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 1
+            },
+            "older_height_changed_only": {
+              "after_mean": 0.39333295822143555,
+              "after_p90": 0.39333295822143555,
+              "before_mean": 0.3746933937072754,
+              "before_p90": 0.3746933937072754,
+              "improved_over_1cm": 0,
+              "samples": 1,
+              "worse_over_1cm": 1
+            },
+            "resolved": 2,
+            "samples": 146
+          },
+          "east": {
+            "baseline_buried": 13,
+            "baseline_deep": 1,
+            "candidate_buried": 12,
+            "candidate_deep": 1,
+            "changed_heights": 8,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 1,
+            "samples": 32
+          },
+          "west": {
+            "baseline_buried": 16,
+            "baseline_deep": 4,
+            "candidate_buried": 15,
+            "candidate_deep": 4,
+            "changed_heights": 4,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3056852885654994,
+              "after_p90": 0.3841048240661621,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 1
+            },
+            "older_height_changed_only": {
+              "after_mean": 0.39333295822143555,
+              "after_p90": 0.39333295822143555,
+              "before_mean": 0.3746933937072754,
+              "before_p90": 0.3746933937072754,
+              "improved_over_1cm": 0,
+              "samples": 1,
+              "worse_over_1cm": 1
+            },
+            "resolved": 1,
+            "samples": 114
+          }
+        }
+      }
+    },
+    "unrestricted": {
+      "centerline": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3277569231525447,
+              "after_p90": 0.3949617664452432,
+              "before_mean": 0.3277569231525447,
+              "before_p90": 0.3949617664452432,
+              "improved_over_1cm": 0,
+              "samples": 208,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 306
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3078831091598958,
+              "after_p90": 0.3893811471179095,
+              "before_mean": 0.3078831091598958,
+              "before_p90": 0.3893811471179095,
+              "improved_over_1cm": 0,
+              "samples": 52,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 82
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.33438152781676106,
+              "after_p90": 0.3950731168332482,
+              "before_mean": 0.33438152781676106,
+              "before_p90": 0.3950731168332482,
+              "improved_over_1cm": 0,
+              "samples": 156,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 224
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 7,
+            "baseline_deep": 0,
+            "candidate_buried": 5,
+            "candidate_deep": 0,
+            "changed_heights": 15,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 2,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 2,
+            "samples": 35
+          },
+          "east": {
+            "baseline_buried": 2,
+            "baseline_deep": 0,
+            "candidate_buried": 2,
+            "candidate_deep": 0,
+            "changed_heights": 5,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 7
+          },
+          "west": {
+            "baseline_buried": 5,
+            "baseline_deep": 0,
+            "candidate_buried": 3,
+            "candidate_deep": 0,
+            "changed_heights": 10,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 2,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.34073077307807076,
+              "after_p90": 0.4763572692871094,
+              "before_mean": 0.34073077307807076,
+              "before_p90": 0.4763572692871094,
+              "improved_over_1cm": 0,
+              "samples": 9,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 2,
+            "samples": 28
+          }
+        }
+      },
+      "offset": {
+        "road": {
+          "all": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 2,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 1,
+            "new_gaps_50cm": 1,
+            "older_height_all": {
+              "after_mean": 0.3269510015718631,
+              "after_p90": 0.3936545703770856,
+              "before_mean": 0.3269510015718631,
+              "before_p90": 0.3936545703770856,
+              "improved_over_1cm": 0,
+              "samples": 919,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1390
+          },
+          "east": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 0,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 0,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.30473441811557367,
+              "after_p90": 0.38295931352784296,
+              "before_mean": 0.30473441811557367,
+              "before_p90": 0.38295931352784296,
+              "improved_over_1cm": 0,
+              "samples": 238,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 377
+          },
+          "west": {
+            "baseline_buried": 0,
+            "baseline_deep": 0,
+            "candidate_buried": 0,
+            "candidate_deep": 0,
+            "changed_heights": 2,
+            "distinct_recovered_ways": 0,
+            "new_buried": 0,
+            "new_gaps_30cm": 1,
+            "new_gaps_50cm": 1,
+            "older_height_all": {
+              "after_mean": 0.3347153875668659,
+              "after_p90": 0.39774641234913544,
+              "before_mean": 0.3347153875668659,
+              "before_p90": 0.39774641234913544,
+              "improved_over_1cm": 0,
+              "samples": 681,
+              "worse_over_1cm": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 0,
+            "samples": 1013
+          }
+        },
+        "steps": {
+          "all": {
+            "baseline_buried": 29,
+            "baseline_deep": 5,
+            "candidate_buried": 15,
+            "candidate_deep": 2,
+            "changed_heights": 54,
+            "distinct_recovered_ways": 2,
+            "new_buried": 0,
+            "new_gaps_30cm": 7,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3116437639508929,
+              "after_p90": 0.3841048240661621,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 2
+            },
+            "older_height_changed_only": {
+              "after_mean": 0.32965803146362305,
+              "after_p90": 0.4953337669372559,
+              "before_mean": 0.2160649299621582,
+              "before_p90": 0.34296770095825196,
+              "improved_over_1cm": 0,
+              "samples": 2,
+              "worse_over_1cm": 2
+            },
+            "resolved": 14,
+            "samples": 146
+          },
+          "east": {
+            "baseline_buried": 13,
+            "baseline_deep": 1,
+            "candidate_buried": 7,
+            "candidate_deep": 0,
+            "changed_heights": 18,
+            "distinct_recovered_ways": 1,
+            "new_buried": 0,
+            "new_gaps_30cm": 2,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "samples": 0
+            },
+            "older_height_changed_only": {
+              "samples": 0
+            },
+            "resolved": 6,
+            "samples": 32
+          },
+          "west": {
+            "baseline_buried": 16,
+            "baseline_deep": 4,
+            "candidate_buried": 8,
+            "candidate_deep": 2,
+            "changed_heights": 36,
+            "distinct_recovered_ways": 2,
+            "new_buried": 0,
+            "new_gaps_30cm": 5,
+            "new_gaps_50cm": 0,
+            "older_height_all": {
+              "after_mean": 0.3116437639508929,
+              "after_p90": 0.3841048240661621,
+              "before_mean": 0.30515272957938055,
+              "before_p90": 0.3819305896759033,
+              "improved_over_1cm": 0,
+              "samples": 35,
+              "worse_over_1cm": 2
+            },
+            "older_height_changed_only": {
+              "after_mean": 0.32965803146362305,
+              "after_p90": 0.4953337669372559,
+              "before_mean": 0.2160649299621582,
+              "before_p90": 0.34296770095825196,
+              "improved_over_1cm": 0,
+              "samples": 2,
+              "worse_over_1cm": 2
+            },
+            "resolved": 8,
+            "samples": 114
+          }
+        }
+      }
+    }
+  },
+  "reference_snapshot": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+  "run": {
+    "counts": {
+      "mapped_stairways": 3,
+      "matched_pieces": 356,
+      "observed_surface_changed_ways": 0,
+      "source_pieces": 365,
+      "supported_changed_ways": 3,
+      "supported_raised_treads": 37,
+      "unrestricted_changed_ways": 3,
+      "unrestricted_raised_treads": 135
+    },
+    "input_sha256": "6e9b70996791786891b0029ddae3c6e81132d8f4440d3f9282fbb22d4469cd18",
+    "observed_surface_protocol_sha256": "8e60838e33a3a3ac923cdcce16f2f8b52d51d900351b99ff7bd25f812f92f88a",
+    "outputs": {
+      "observed_surface": {
+        "changed_nodes": 0,
+        "moved_vertices": 0,
+        "sha256": "6e9b70996791786891b0029ddae3c6e81132d8f4440d3f9282fbb22d4469cd18"
+      },
+      "supported": {
+        "changed_nodes": 2,
+        "moved_vertices": 304,
+        "sha256": "073c9830dd048f0c490c85f6a7d743073fe5c3688649fbbc0c2a36d6d039a577"
+      },
+      "unrestricted": {
+        "changed_nodes": 2,
+        "moved_vertices": 1238,
+        "sha256": "abc5ffb6143d5aa57c1b1bcce260e42a8df8a3f7c6d14653af52419d76b95d13"
+      }
+    },
+    "protocol_sha256": "984c4c721476d251310518edb6c702632d1c350040749aa5ae238177481d9b8d",
+    "source_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3",
+    "wall_seconds": 0.37764908297685906
+  }
+}

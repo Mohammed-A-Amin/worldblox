@@ -1,0 +1,16 @@
+[
+  {
+    "package": "campus-surveyed-gate-shared",
+    "samples": 357,
+    "above_5cm": 178,
+    "max_gap_m": 0.28686699343742816,
+    "max_penetration_m": 0.04170775784476177
+  },
+  {
+    "package": "campus-surveyed-gate-seated",
+    "samples": 357,
+    "above_5cm": 0,
+    "max_gap_m": 0.04054929888442871,
+    "max_penetration_m": 0.02000075196475848
+  }
+]

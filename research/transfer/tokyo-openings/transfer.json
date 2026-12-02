@@ -1,0 +1,1838 @@
+{
+  "52350420": {
+    "excluded_duplicate_buildings": [],
+    "inventory": {
+      "buildings": 1635,
+      "door_instances": 8,
+      "window_instances": 36,
+      "with_lod3": 5
+    },
+    "masks": {
+      "east_strip": {
+        "buildings": [
+          {
+            "hidden": 3,
+            "id": "bldg_52d87e9f-8d8b-4b3c-ab35-66825e6a3a38",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [
+                  0.011628947043084804,
+                  0.07115972661354725,
+                  0.09441783243311361
+                ],
+                "matched": 3,
+                "predicted": 3,
+                "predictions_before_visibility_mask": 3
+              }
+            },
+            "visible": 27
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_63ee6fb2-f273-4052-bc5b-e991289b17f3",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 2
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_f62d4f31-8056-4189-bcc0-98e33062be45",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 3
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 4,
+          "row_translation": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "same_row": {
+            "buildings_with_matches": 1,
+            "matched": 3,
+            "precision": 1.0,
+            "predicted": 3,
+            "predictions_before_visibility_mask": 3,
+            "recall": 0.75
+          },
+          "visible": 32
+        }
+      },
+      "id_dropout": {
+        "buildings": [
+          {
+            "hidden": 5,
+            "id": "bldg_52d87e9f-8d8b-4b3c-ab35-66825e6a3a38",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [
+                  1.0609115488830195e-07,
+                  0.07298050183683764
+                ],
+                "matched": 2,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              }
+            },
+            "visible": 25
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_63ee6fb2-f273-4052-bc5b-e991289b17f3",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 2
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_f62d4f31-8056-4189-bcc0-98e33062be45",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 3
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 6,
+          "row_translation": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "same_row": {
+            "buildings_with_matches": 1,
+            "matched": 2,
+            "precision": 1.0,
+            "predicted": 2,
+            "predictions_before_visibility_mask": 2,
+            "recall": 0.3333333333333333
+          },
+          "visible": 30
+        }
+      }
+    },
+    "sha256": "b91555cd5b442e9b39fb29b85f314087557d0fe31c43aa93b553d62d6e7a318b",
+    "with_observed_openings_after_dedup": 3
+  },
+  "52350441": {
+    "excluded_duplicate_buildings": [],
+    "inventory": {
+      "buildings": 2176,
+      "door_instances": 14,
+      "window_instances": 37,
+      "with_lod3": 10
+    },
+    "masks": {
+      "east_strip": {
+        "buildings": [
+          {
+            "hidden": 1,
+            "id": "bldg_67cd680e-7f4b-42da-891e-23416aa69b4e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 3
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 21
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_69807078-8b67-44ed-a286-57c8b3eab28e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 2
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_7ff68ff9-4883-47ea-9c86-087beb9a2a96",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 0
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_8e34f93f-cad2-4678-b27d-98126e4aa349",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 3
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_9b6b32fd-0f08-445a-95f0-adf3ea9bf290",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 0
+          },
+          {
+            "hidden": 2,
+            "id": "bldg_e4fad7f8-27a7-4bc0-bb07-7b591bdfb5b7",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [
+                  0.0017410896871407427,
+                  0.011305673740131337
+                ],
+                "matched": 2,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              }
+            },
+            "visible": 6
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 5,
+          "row_translation": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 3,
+            "recall": 0.0
+          },
+          "same_row": {
+            "buildings_with_matches": 1,
+            "matched": 2,
+            "precision": 1.0,
+            "predicted": 2,
+            "predictions_before_visibility_mask": 2,
+            "recall": 0.4
+          },
+          "visible": 32
+        }
+      },
+      "id_dropout": {
+        "buildings": [
+          {
+            "hidden": 8,
+            "id": "bldg_67cd680e-7f4b-42da-891e-23416aa69b4e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0
+                ],
+                "matched": 1,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              },
+              "same_row": {
+                "distance_m": [
+                  0.000739829669225167
+                ],
+                "matched": 1,
+                "predicted": 1,
+                "predictions_before_visibility_mask": 1
+              }
+            },
+            "visible": 14
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_69807078-8b67-44ed-a286-57c8b3eab28e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 2
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_7ff68ff9-4883-47ea-9c86-087beb9a2a96",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 1
+          },
+          {
+            "hidden": 2,
+            "id": "bldg_8e34f93f-cad2-4678-b27d-98126e4aa349",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 1
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_9b6b32fd-0f08-445a-95f0-adf3ea9bf290",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 0
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_e4fad7f8-27a7-4bc0-bb07-7b591bdfb5b7",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 8
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 11,
+          "row_translation": {
+            "buildings_with_matches": 1,
+            "matched": 1,
+            "precision": 0.5,
+            "predicted": 2,
+            "predictions_before_visibility_mask": 2,
+            "recall": 0.09090909090909091
+          },
+          "same_row": {
+            "buildings_with_matches": 1,
+            "matched": 1,
+            "precision": 1.0,
+            "predicted": 1,
+            "predictions_before_visibility_mask": 1,
+            "recall": 0.09090909090909091
+          },
+          "visible": 26
+        }
+      }
+    },
+    "sha256": "cd228c6c2fa82e9203ecbdba46eb576481f50c482c3633e5bc45b8906852f33e",
+    "with_observed_openings_after_dedup": 6
+  },
+  "53394509": {
+    "excluded_duplicate_buildings": [],
+    "inventory": {
+      "buildings": 897,
+      "door_instances": 61,
+      "window_instances": 886,
+      "with_lod3": 15
+    },
+    "masks": {
+      "east_strip": {
+        "buildings": [
+          {
+            "hidden": 0,
+            "id": "bldg_1f070abe-a9aa-4d6f-b6b6-1e7d82e22050",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 12
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_2389849d-90eb-4633-9585-d497e2e9bf90",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 0
+          },
+          {
+            "hidden": 6,
+            "id": "bldg_2d8e3f73-090c-4ac8-9886-cb7d03641f85",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 10
+          },
+          {
+            "hidden": 5,
+            "id": "bldg_a87ca39c-c817-4ea5-aa9a-86c4a9a86c5b",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 6
+          },
+          {
+            "hidden": 7,
+            "id": "bldg_ae3a0cf9-a70d-4181-9205-15f761ef42ff",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 34
+          },
+          {
+            "hidden": 4,
+            "id": "bldg_cc11e633-a77d-486c-b690-42e85c569984",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 7
+          },
+          {
+            "hidden": 6,
+            "id": "bldg_d05e33f9-21d5-48ab-b6b9-1949cff6353e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 52
+          },
+          {
+            "hidden": 141,
+            "id": "bldg_d2805332-fe0e-48b6-a544-49f6aa860dc9",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 1
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 1
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 3
+              }
+            },
+            "visible": 225
+          },
+          {
+            "hidden": 8,
+            "id": "bldg_e11bfca9-1576-40ea-ad2b-67bade10de0f",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 31
+          },
+          {
+            "hidden": 22,
+            "id": "bldg_e816b120-bcc4-40b5-aa20-c9a158bb97e2",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 26
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_eaba33c4-4ac3-494f-8189-4b5a57342191",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 25
+          },
+          {
+            "hidden": 20,
+            "id": "bldg_fb6ec863-5418-4302-9f9a-6882e17e5094",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 14
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 14
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 28
+              }
+            },
+            "visible": 238
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 15,
+            "recall": 0.0
+          },
+          "hidden": 220,
+          "row_translation": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 15,
+            "recall": 0.0
+          },
+          "same_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 31,
+            "recall": 0.0
+          },
+          "visible": 666
+        }
+      },
+      "id_dropout": {
+        "buildings": [
+          {
+            "hidden": 3,
+            "id": "bldg_1f070abe-a9aa-4d6f-b6b6-1e7d82e22050",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 9
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_2389849d-90eb-4633-9585-d497e2e9bf90",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 1
+          },
+          {
+            "hidden": 5,
+            "id": "bldg_2d8e3f73-090c-4ac8-9886-cb7d03641f85",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 11
+          },
+          {
+            "hidden": 5,
+            "id": "bldg_a87ca39c-c817-4ea5-aa9a-86c4a9a86c5b",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 6
+          },
+          {
+            "hidden": 6,
+            "id": "bldg_ae3a0cf9-a70d-4181-9205-15f761ef42ff",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.000926971435546875,
+                  0.00273895263671875
+                ],
+                "matched": 2,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 35
+          },
+          {
+            "hidden": 6,
+            "id": "bldg_cc11e633-a77d-486c-b690-42e85c569984",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 5
+          },
+          {
+            "hidden": 17,
+            "id": "bldg_d05e33f9-21d5-48ab-b6b9-1949cff6353e",
+            "methods": {
+              "cross_row": {
+                "distance_m": [
+                  0.164270050936479
+                ],
+                "matched": 1,
+                "predicted": 1,
+                "predictions_before_visibility_mask": 1
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0
+                ],
+                "matched": 1,
+                "predicted": 1,
+                "predictions_before_visibility_mask": 1
+              },
+              "same_row": {
+                "distance_m": [
+                  0.164270050936479
+                ],
+                "matched": 1,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              }
+            },
+            "visible": 41
+          },
+          {
+            "hidden": 116,
+            "id": "bldg_d2805332-fe0e-48b6-a544-49f6aa860dc9",
+            "methods": {
+              "cross_row": {
+                "distance_m": [
+                  1.6137700016762556e-08,
+                  1.6137700016762556e-08,
+                  1.6137700016762556e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.8471923998553705e-08,
+                  1.8471923998553705e-08,
+                  3.1171296747456156e-06,
+                  5.062952089869165e-06,
+                  5.0636695802613746e-06,
+                  5.0636695802613746e-06,
+                  5.064588035001871e-06,
+                  5.107443664981308e-06,
+                  5.1076764632166915e-06,
+                  5.1080730355923445e-06,
+                  5.108142059696321e-06,
+                  6.0594521415405765e-06,
+                  6.1463380582616185e-06,
+                  7.594927482466861e-06,
+                  7.595990969461254e-06,
+                  7.617689051853373e-06,
+                  7.617689051853373e-06,
+                  7.63986657071116e-06,
+                  7.63986657071116e-06,
+                  1.0149120537019653e-05,
+                  1.0149124884885935e-05,
+                  1.0149124884885935e-05,
+                  1.0149581851804907e-05,
+                  1.0192576669978232e-05,
+                  1.0193398204365566e-05,
+                  1.0193610940456703e-05,
+                  1.0193624299383625e-05,
+                  1.0803640291718923e-05,
+                  1.2271245629721773e-05,
+                  1.521312297392544e-05,
+                  0.17293474922700075,
+                  0.1729348022290303,
+                  0.21616223241847965,
+                  0.21616223241847965,
+                  0.3458633336996076
+                ],
+                "matched": 53,
+                "predicted": 56,
+                "predictions_before_visibility_mask": 56
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "matched": 64,
+                "predicted": 75,
+                "predictions_before_visibility_mask": 75
+              },
+              "same_row": {
+                "distance_m": [
+                  1.6137700016762556e-08,
+                  1.6137700016762556e-08,
+                  1.6137700016762556e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.624191925521363e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6366189132248958e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.6510056895420192e-08,
+                  1.8471923998553705e-08,
+                  1.8471923998553705e-08,
+                  3.1171296747456156e-06,
+                  5.062952089869165e-06,
+                  5.0636695802613746e-06,
+                  5.0636695802613746e-06,
+                  5.064588035001871e-06,
+                  5.107443664981308e-06,
+                  5.1076764632166915e-06,
+                  5.1080730355923445e-06,
+                  5.108142059696321e-06,
+                  6.0594521415405765e-06,
+                  6.1463380582616185e-06,
+                  7.594927482466861e-06,
+                  7.595990969461254e-06,
+                  7.617689051853373e-06,
+                  7.617689051853373e-06,
+                  7.63986657071116e-06,
+                  7.63986657071116e-06,
+                  1.0149120537019653e-05,
+                  1.0149124884885935e-05,
+                  1.0149124884885935e-05,
+                  1.0149581851804907e-05,
+                  1.0192576669978232e-05,
+                  1.0193398204365566e-05,
+                  1.0193610940456703e-05,
+                  1.0193624299383625e-05,
+                  1.0803640291718923e-05,
+                  1.2271245629721773e-05,
+                  1.521312297392544e-05,
+                  0.17293474922700075,
+                  0.1729348022290303,
+                  0.21616223241847965,
+                  0.21616223241847965,
+                  0.3458633336996076
+                ],
+                "matched": 53,
+                "predicted": 66,
+                "predictions_before_visibility_mask": 66
+              }
+            },
+            "visible": 250
+          },
+          {
+            "hidden": 11,
+            "id": "bldg_e11bfca9-1576-40ea-ad2b-67bade10de0f",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 28
+          },
+          {
+            "hidden": 13,
+            "id": "bldg_e816b120-bcc4-40b5-aa20-c9a158bb97e2",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0
+                ],
+                "matched": 1,
+                "predicted": 1,
+                "predictions_before_visibility_mask": 1
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 35
+          },
+          {
+            "hidden": 7,
+            "id": "bldg_eaba33c4-4ac3-494f-8189-4b5a57342191",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 18
+          },
+          {
+            "hidden": 81,
+            "id": "bldg_fb6ec863-5418-4302-9f9a-6882e17e5094",
+            "methods": {
+              "cross_row": {
+                "distance_m": [
+                  0.1143666150441809
+                ],
+                "matched": 1,
+                "predicted": 4,
+                "predictions_before_visibility_mask": 4
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "matched": 19,
+                "predicted": 27,
+                "predictions_before_visibility_mask": 27
+              },
+              "same_row": {
+                "distance_m": [
+                  0.01156222011218555,
+                  0.1143666150441809
+                ],
+                "matched": 2,
+                "predicted": 25,
+                "predictions_before_visibility_mask": 25
+              }
+            },
+            "visible": 177
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 3,
+            "matched": 55,
+            "precision": 0.9016393442622951,
+            "predicted": 61,
+            "predictions_before_visibility_mask": 61,
+            "recall": 0.2037037037037037
+          },
+          "hidden": 270,
+          "row_translation": {
+            "buildings_with_matches": 5,
+            "matched": 87,
+            "precision": 0.8207547169811321,
+            "predicted": 106,
+            "predictions_before_visibility_mask": 106,
+            "recall": 0.32222222222222224
+          },
+          "same_row": {
+            "buildings_with_matches": 3,
+            "matched": 56,
+            "precision": 0.6021505376344086,
+            "predicted": 93,
+            "predictions_before_visibility_mask": 93,
+            "recall": 0.2074074074074074
+          },
+          "visible": 616
+        }
+      }
+    },
+    "sha256": "a5694b9ed97fa19fc61d6f55a92eaec16300ec1450304ca8bd65a1fdc4fc5d09",
+    "with_observed_openings_after_dedup": 12
+  },
+  "53394600": {
+    "excluded_duplicate_buildings": [],
+    "inventory": {
+      "buildings": 1214,
+      "door_instances": 52,
+      "window_instances": 110,
+      "with_lod3": 6
+    },
+    "masks": {
+      "east_strip": {
+        "buildings": [
+          {
+            "hidden": 1,
+            "id": "bldg_2a6488b2-ef95-4d36-a1d4-75783ee72983",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 0
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_5ebb6a04-02ac-47f2-8ad3-9d805481cbb4",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 3
+          },
+          {
+            "hidden": 30,
+            "id": "bldg_6995255a-3d72-4993-97b9-88b6a70bb6b5",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 25
+          },
+          {
+            "hidden": 3,
+            "id": "bldg_7e563966-0b92-4a8a-a7d1-f09191581088",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 25
+          },
+          {
+            "hidden": 0,
+            "id": "bldg_91c3e9e7-9b1e-47f1-8b14-c297240697ae",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 23
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 34,
+          "row_translation": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "same_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "visible": 76
+        }
+      },
+      "id_dropout": {
+        "buildings": [
+          {
+            "hidden": 0,
+            "id": "bldg_2a6488b2-ef95-4d36-a1d4-75783ee72983",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 1
+          },
+          {
+            "hidden": 1,
+            "id": "bldg_5ebb6a04-02ac-47f2-8ad3-9d805481cbb4",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 2
+          },
+          {
+            "hidden": 19,
+            "id": "bldg_6995255a-3d72-4993-97b9-88b6a70bb6b5",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [
+                  0.0,
+                  0.0,
+                  3.814697265625e-06,
+                  0.07500076293945312
+                ],
+                "matched": 4,
+                "predicted": 5,
+                "predictions_before_visibility_mask": 5
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 2,
+                "predictions_before_visibility_mask": 2
+              }
+            },
+            "visible": 36
+          },
+          {
+            "hidden": 4,
+            "id": "bldg_7e563966-0b92-4a8a-a7d1-f09191581088",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 24
+          },
+          {
+            "hidden": 8,
+            "id": "bldg_91c3e9e7-9b1e-47f1-8b14-c297240697ae",
+            "methods": {
+              "cross_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "row_translation": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              },
+              "same_row": {
+                "distance_m": [],
+                "matched": 0,
+                "predicted": 0,
+                "predictions_before_visibility_mask": 0
+              }
+            },
+            "visible": 15
+          }
+        ],
+        "totals": {
+          "cross_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": null,
+            "predicted": 0,
+            "predictions_before_visibility_mask": 0,
+            "recall": 0.0
+          },
+          "hidden": 32,
+          "row_translation": {
+            "buildings_with_matches": 1,
+            "matched": 4,
+            "precision": 0.8,
+            "predicted": 5,
+            "predictions_before_visibility_mask": 5,
+            "recall": 0.125
+          },
+          "same_row": {
+            "buildings_with_matches": 0,
+            "matched": 0,
+            "precision": 0.0,
+            "predicted": 2,
+            "predictions_before_visibility_mask": 2,
+            "recall": 0.0
+          },
+          "visible": 78
+        }
+      }
+    },
+    "sha256": "37a6b704405654c2301743826cc7ef4b622c0e0d4838f7a252566c757a1e85cd",
+    "with_observed_openings_after_dedup": 5
+  }
+}

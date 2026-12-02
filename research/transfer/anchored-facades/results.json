@@ -1,0 +1,206 @@
+{
+  "Osaka": {
+    "0.25": {
+      "hidden": 59,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_3": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "0.5": {
+      "hidden": 42,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 8,
+          "matched": 6,
+          "buildings_with_matches": 2
+        },
+        "reflected_3": {
+          "proposed": 4,
+          "matched": 4,
+          "buildings_with_matches": 1
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "0.75": {
+      "hidden": 23,
+      "methods": {
+        "translated": {
+          "proposed": 2,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 5,
+          "matched": 2,
+          "buildings_with_matches": 2
+        },
+        "reflected_3": {
+          "proposed": 5,
+          "matched": 2,
+          "buildings_with_matches": 2
+        },
+        "agreement": {
+          "proposed": 2,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    },
+    "stripe": {
+      "hidden": 9,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_3": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    }
+  },
+  "Tokyo": {
+    "0.25": {
+      "hidden": 734,
+      "methods": {
+        "translated": {
+          "proposed": 40,
+          "matched": 37,
+          "buildings_with_matches": 2
+        },
+        "reflected_2": {
+          "proposed": 80,
+          "matched": 73,
+          "buildings_with_matches": 3
+        },
+        "reflected_3": {
+          "proposed": 46,
+          "matched": 43,
+          "buildings_with_matches": 2
+        },
+        "agreement": {
+          "proposed": 13,
+          "matched": 13,
+          "buildings_with_matches": 1
+        }
+      }
+    },
+    "0.5": {
+      "hidden": 491,
+      "methods": {
+        "translated": {
+          "proposed": 105,
+          "matched": 99,
+          "buildings_with_matches": 4
+        },
+        "reflected_2": {
+          "proposed": 168,
+          "matched": 121,
+          "buildings_with_matches": 4
+        },
+        "reflected_3": {
+          "proposed": 157,
+          "matched": 116,
+          "buildings_with_matches": 3
+        },
+        "agreement": {
+          "proposed": 37,
+          "matched": 35,
+          "buildings_with_matches": 2
+        }
+      }
+    },
+    "0.75": {
+      "hidden": 246,
+      "methods": {
+        "translated": {
+          "proposed": 86,
+          "matched": 72,
+          "buildings_with_matches": 5
+        },
+        "reflected_2": {
+          "proposed": 182,
+          "matched": 101,
+          "buildings_with_matches": 6
+        },
+        "reflected_3": {
+          "proposed": 176,
+          "matched": 95,
+          "buildings_with_matches": 5
+        },
+        "agreement": {
+          "proposed": 53,
+          "matched": 46,
+          "buildings_with_matches": 3
+        }
+      }
+    },
+    "stripe": {
+      "hidden": 254,
+      "methods": {
+        "translated": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        },
+        "reflected_2": {
+          "proposed": 22,
+          "matched": 16,
+          "buildings_with_matches": 1
+        },
+        "reflected_3": {
+          "proposed": 22,
+          "matched": 16,
+          "buildings_with_matches": 1
+        },
+        "agreement": {
+          "proposed": 0,
+          "matched": 0,
+          "buildings_with_matches": 0
+        }
+      }
+    }
+  }
+}

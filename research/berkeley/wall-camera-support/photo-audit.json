@@ -1,0 +1,20 @@
+{
+ "role":"Mark photo-space portions of permanent visible architecture while viewing the original downsampled photos before producing feature-match overlays or reading COLMAP outcomes. Human interpretation, not source camera registration. Empty masks mean no unambiguous target wall surface; some distant or occluded facade pieces may still be present. Do not count correspondence to people, signs, vehicles, landscaping or exterior street fixtures as wall evidence.",
+ "street_display_size":[1000,563],
+ "street_masks":[
+ [[[269,310],[316,303],[317,341],[274,338]],[[341,328],[374,322],[391,345],[345,346]]],
+ [[[43,178],[80,154],[104,154],[97,186],[59,238],[40,253]],[[74,198],[157,186],[161,238],[67,242]],[[79,245],[147,241],[148,302],[75,308]],[[177,194],[215,223],[215,300],[180,287]]],
+ [],
+ [[[748,184],[787,129],[840,141],[845,212],[751,223]],[[854,148],[978,169],[978,226],[855,206]],[[702,297],[769,272],[836,283],[834,309],[704,322]],[[701,324],[831,312],[828,352],[704,375]],[[900,232],[956,244],[955,311],[910,328]]]
+ ],
+ "street_interpretation":["Building fragments through mature trees on the left; the exact floor/face at the chosen station is not identifiable.","Exposed side of a white building on the far left; partial roofline and several windows. Nearer tree/corner can hide the target patch.","International House sign and gate identifiable on the right, with the facade behind canopy; sign is excluded from the wall mask.","Building name, glass entrance structure and adjacent facade visible on the right, plus an adjoining oblique wall."],
+ "sproul_display_size":[1100,733],
+ "sproul_masks":[
+ [[[0,0],[307,157],[313,187],[188,158],[0,66]],[[32,135],[90,148],[86,417],[25,402]],[[141,190],[175,192],[178,515],[124,511]],[[249,241],[278,246],[258,521],[228,519]],[[291,272],[333,291],[325,525],[290,536]]],
+ [[[300,52],[586,0],[598,139],[310,194]],[[473,170],[591,141],[594,208],[476,230]],[[651,10],[677,5],[666,343],[625,341]],[[804,0],[851,0],[828,300],[802,302]],[[895,196],[983,178],[982,274],[894,285]]]
+ ],
+ "sproul_interpretation":["Lettering on the central portico and the wing extending to image right are visible. The left part of the portico is outside the image.","The opposite wing extends to image left. Part of the named central portico is visible but much ground-floor geometry is hidden behind people and objects."],
+ "pair_gate":"All image pairs are matched via mutually consistent SIFT, 0.72 Lowe ratio and a full-image MAGSAC fundamental model (1.5 px), and also separately using reciprocal descriptors restricted to the audited facade masks with a 2px homography. Report wall-local correspondence count, source image convex-hull coverage and matches to the independent architectural photo as diagnostics. A usable facade plane tie requires at least 12 wall-local homography inliers, hull width and height >=25px in both frames, no dominant incorrect repeating pattern by inspection, plus world registration. Numeric GPS/heading alone is explicitly insufficient.",
+ "independent_display_size":[1100,825],
+ "independent_masks":[[[267,204],[383,193],[374,299],[267,322]],[[407,159],[825,124],[829,236],[405,270]],[[337,295],[823,240],[822,329],[337,376]],[[243,410],[776,365],[795,423],[246,457]],[[256,459],[420,439],[425,557],[244,573]],[[601,493],[692,478],[694,565],[606,571]],[[26,213],[202,315],[202,419],[34,330]]]
+}

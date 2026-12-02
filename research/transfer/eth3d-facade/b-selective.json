@@ -1,0 +1,580 @@
+{
+  "attempts": [
+    {
+      "source_box": [
+        460.669,
+        31.572,
+        531.784,
+        157.59
+      ],
+      "source_index": 0,
+      "status": "kept_sparse"
+    },
+    {
+      "source_box": [
+        332.116,
+        33.687,
+        398.576,
+        157.539
+      ],
+      "source_index": 1,
+      "status": "kept_sparse"
+    },
+    {
+      "source_box": [
+        594.398,
+        29.39,
+        668.003,
+        157.381
+      ],
+      "source_index": 2,
+      "status": "kept_sparse"
+    },
+    {
+      "source_box": [
+        206.619,
+        34.543,
+        269.712,
+        157.616
+      ],
+      "source_index": 3,
+      "status": "kept_sparse"
+    },
+    {
+      "reference_textured_patches": 120,
+      "source_box": [
+        204.258,
+        229.178,
+        266.886,
+        332.938
+      ],
+      "source_index": 4,
+      "status": "no_visible_semantic_or_texture_consensus",
+      "valid_hypotheses": 0
+    },
+    {
+      "source_box": [
+        85.232,
+        35.889,
+        144.524,
+        157.109
+      ],
+      "source_index": 5,
+      "status": "kept_sparse"
+    },
+    {
+      "reference_textured_patches": 129,
+      "source_box": [
+        84.725,
+        228.289,
+        142.705,
+        330.491
+      ],
+      "source_index": 6,
+      "status": "no_visible_semantic_or_texture_consensus",
+      "valid_hypotheses": 0
+    },
+    {
+      "reference_textured_patches": 127,
+      "source_box": [
+        457.101,
+        229.925,
+        527.787,
+        339.038
+      ],
+      "source_index": 7,
+      "status": "no_visible_semantic_or_texture_consensus",
+      "valid_hypotheses": 0
+    },
+    {
+      "reference_textured_patches": 101,
+      "source_box": [
+        733.329,
+        25.077,
+        808.49,
+        155.878
+      ],
+      "source_index": 8,
+      "status": "no_visible_semantic_or_texture_consensus",
+      "valid_hypotheses": 0
+    },
+    {
+      "best_distant_competitor": 0.9007114730812824,
+      "peers": {
+        "DSC_0390.JPG": {
+          "visible_fraction": 0.25863973441579
+        },
+        "DSC_0392.JPG": {
+          "median_zncc": 0.9804897311400103,
+          "peer_index": 8,
+          "textured_patches": 48,
+          "visible_fraction": 0.7671615226493248,
+          "visible_iou": 0.9532631546184199
+        }
+      },
+      "reference_textured_patches": 103,
+      "score": 0.9804897311400103,
+      "selected_offset_m": -0.030000000000000027,
+      "source_box": [
+        728.544,
+        232.951,
+        800.707,
+        344.715
+      ],
+      "source_index": 9,
+      "status": "accepted",
+      "valid_hypotheses": 41
+    }
+  ],
+  "boxes_sha256": "7c59a93645432a102a8d5c311391f2e65b0715ea2f2f3ae2a06a3129ecd1c45b",
+  "calibration_sha256": {
+    "cameras.txt": "d9efd7eabb12dcd410d6187536845583bddf852e7e9f402c7d99d1fb156e5dd2",
+    "images.txt": "87a937f712de8173979fadff7b844d45f61b62927b85ebd5fbf81eb0d41718be"
+  },
+  "construction_views": [
+    "DSC_0393.JPG",
+    "DSC_0392.JPG",
+    "DSC_0390.JPG"
+  ],
+  "mesh_sha256": "3df06c428ad7597e3f8aded9bb32c737ba27eafbbc1692a5a6efa6ef061ead61",
+  "mesh_space": "glTF metres Y upward: source (x,y,z) becomes (x,z,-y).",
+  "method": "selective",
+  "openings": [
+    {
+      "corners_m": [
+        [
+          11.070048474149846,
+          19.862053524094826,
+          7.03409537021315
+        ],
+        [
+          11.416307302786183,
+          18.177724754676127,
+          7.011212696201109
+        ],
+        [
+          11.439115735480613,
+          18.116693775330628,
+          4.000847896161734
+        ],
+        [
+          11.091777195722244,
+          19.80668951356178,
+          3.9987954893743898
+        ]
+      ],
+      "height_m": 3.0358825203922604,
+      "peer_box_indices": {
+        "DSC_0390.JPG": 2,
+        "DSC_0392.JPG": 0
+      },
+      "plane_normal": [
+        0.9795196106720142,
+        0.20132107938860977,
+        0.0033399555013324763
+      ],
+      "source_index": 0,
+      "width_m": 1.7197041014866645
+    },
+    {
+      "corners_m": [
+        [
+          10.410917395319064,
+          22.965760206946698,
+          7.013850483344368
+        ],
+        [
+          10.754090468759419,
+          21.35023201405248,
+          6.997970984925717
+        ],
+        [
+          10.78204612265345,
+          21.304608973062685,
+          3.997662429900959
+        ],
+        [
+          10.437603810726507,
+          22.926719874680764,
+          3.992407123290039
+        ]
+      ],
+      "height_m": 3.0218134109053003,
+      "peer_box_indices": {
+        "DSC_0390.JPG": 4,
+        "DSC_0392.JPG": 2
+      },
+      "plane_normal": [
+        0.9781689910339352,
+        0.2077256778575458,
+        0.005955479684836104
+      ],
+      "source_index": 1,
+      "width_m": 1.6516510705474636
+    },
+    {
+      "corners_m": [
+        [
+          11.77885343282351,
+          16.725726576135813,
+          7.076429852922087
+        ],
+        [
+          12.140750508714573,
+          15.027682573643714,
+          7.059592277806743
+        ],
+        [
+          12.122299138128076,
+          14.955620709714161,
+          4.019618384815226
+        ],
+        [
+          11.760103201535664,
+          16.65387765426436,
+          4.013672155684233
+        ]
+      ],
+      "height_m": 3.063657707828529,
+      "peer_box_indices": {
+        "DSC_0390.JPG": 3,
+        "DSC_0392.JPG": 1
+      },
+      "plane_normal": [
+        0.9779543467792942,
+        0.2085352292386099,
+        -0.010879052435041265
+      ],
+      "source_index": 2,
+      "width_m": 1.7362622013606275
+    },
+    {
+      "corners_m": [
+        [
+          10.003880996121834,
+          26.322847137377167,
+          7.182125100529846
+        ],
+        [
+          10.061783086311555,
+          24.485256284472612,
+          6.994319844966647
+        ],
+        [
+          10.13145436527602,
+          24.48802724498286,
+          3.9930074387849115
+        ],
+        [
+          10.075271675623078,
+          26.341060397851955,
+          4.087471118808777
+        ]
+      ],
+      "height_m": 3.0955309106127236,
+      "peer_box_indices": {
+        "DSC_0390.JPG": 6,
+        "DSC_0392.JPG": 4
+      },
+      "plane_normal": [
+        0.9993062508093423,
+        0.029114348272636422,
+        0.02322437982025728
+      ],
+      "source_index": 3,
+      "width_m": 1.8480702391262043
+    },
+    {
+      "corners_m": [
+        [
+          9.212726608668508,
+          29.32783890872023,
+          7.099225128022221
+        ],
+        [
+          9.452697568550006,
+          27.692018245668095,
+          7.028826684313817
+        ],
+        [
+          9.415403772508263,
+          27.605582428327,
+          3.9794470783643194
+        ],
+        [
+          9.175180919937167,
+          29.238235824026706,
+          4.006040549181729
+        ]
+      ],
+      "height_m": 3.094709878212421,
+      "peer_box_indices": {
+        "DSC_0390.JPG": 8,
+        "DSC_0392.JPG": 5
+      },
+      "plane_normal": [
+        0.9891796443916043,
+        0.1458087708013052,
+        -0.01623063395902875
+      ],
+      "source_index": 5,
+      "width_m": 1.654826650779877
+    },
+    {
+      "corners_m": [
+        [
+          12.433977935930542,
+          13.531515656526814,
+          2.2438958387302845
+        ],
+        [
+          12.770992909544297,
+          11.909494393978116,
+          2.260928625978073
+        ],
+        [
+          12.798277285789206,
+          11.836000891641858,
+          -0.3665253159073217
+        ],
+        [
+          12.460331243137636,
+          13.462962955493698,
+          -0.4045023838495243
+        ]
+      ],
+      "height_m": 2.6494163725212347,
+      "peer_box_indices": {
+        "DSC_0392.JPG": 8
+      },
+      "plane_normal": [
+        -0.9790703207776581,
+        -0.2034730354796556,
+        -0.004475578736688176
+      ],
+      "source_index": 9,
+      "width_m": 1.6567504894948362
+    }
+  ],
+  "shared_prior": {
+    "center": [
+      11.247119360911174,
+      19.068370103298985,
+      3.4543369429738173
+    ],
+    "normal": [
+      -0.9790703207776581,
+      -0.2034730354796556,
+      -0.004475578736688176
+    ],
+    "plane_inliers": 1076,
+    "ring_points": 1238
+  },
+  "sparse_attempts": [
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.9007422131421208,
+        "DSC_0392.JPG": 0.9263151782441311
+      },
+      "plane": {
+        "inliers": 240,
+        "p90_inlier_distance_m": 0.028906672633291313,
+        "ties": 253
+      },
+      "source_box": [
+        460.669,
+        31.572,
+        531.784,
+        157.59
+      ],
+      "source_index": 0,
+      "status": "accepted"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.9015577824088197,
+        "DSC_0392.JPG": 0.9375261190808807
+      },
+      "plane": {
+        "inliers": 124,
+        "p90_inlier_distance_m": 0.03677965098281553,
+        "ties": 132
+      },
+      "source_box": [
+        332.116,
+        33.687,
+        398.576,
+        157.539
+      ],
+      "source_index": 1,
+      "status": "accepted"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.7653586217789564,
+        "DSC_0392.JPG": 0.9248390801134468
+      },
+      "plane": {
+        "inliers": 120,
+        "p90_inlier_distance_m": 0.05655639441510439,
+        "ties": 143
+      },
+      "source_box": [
+        594.398,
+        29.39,
+        668.003,
+        157.381
+      ],
+      "source_index": 2,
+      "status": "accepted"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.8995306261063778,
+        "DSC_0392.JPG": 0.9202777274113862
+      },
+      "plane": {
+        "inliers": 41,
+        "p90_inlier_distance_m": 0.1174691177606519,
+        "ties": 56
+      },
+      "source_box": [
+        206.619,
+        34.543,
+        269.712,
+        157.616
+      ],
+      "source_index": 3,
+      "status": "accepted"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.0,
+        "DSC_0392.JPG": 0.0
+      },
+      "plane": {
+        "inliers": 54,
+        "p90_inlier_distance_m": 0.12053709890630654,
+        "ties": 68
+      },
+      "source_box": [
+        204.258,
+        229.178,
+        266.886,
+        332.938
+      ],
+      "source_index": 4,
+      "status": "insufficient_three_view_consensus"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.9115686053082824,
+        "DSC_0392.JPG": 0.92745292902666
+      },
+      "plane": {
+        "inliers": 22,
+        "p90_inlier_distance_m": 0.09081365491204002,
+        "ties": 32
+      },
+      "source_box": [
+        85.232,
+        35.889,
+        144.524,
+        157.109
+      ],
+      "source_index": 5,
+      "status": "accepted"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.0,
+        "DSC_0392.JPG": 0.0
+      },
+      "plane": {
+        "inliers": 26,
+        "p90_inlier_distance_m": 0.10682166603605381,
+        "ties": 37
+      },
+      "source_box": [
+        84.725,
+        228.289,
+        142.705,
+        330.491
+      ],
+      "source_index": 6,
+      "status": "insufficient_three_view_consensus"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.0,
+        "DSC_0392.JPG": 0.9572270278634728
+      },
+      "plane": {
+        "inliers": 195,
+        "p90_inlier_distance_m": 0.03882855613814682,
+        "ties": 207
+      },
+      "source_box": [
+        457.101,
+        229.925,
+        527.787,
+        339.038
+      ],
+      "source_index": 7,
+      "status": "insufficient_three_view_consensus"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.0,
+        "DSC_0392.JPG": 0.0
+      },
+      "plane": {
+        "inliers": 57,
+        "p90_inlier_distance_m": 0.07049909903499268,
+        "ties": 57
+      },
+      "source_box": [
+        733.329,
+        25.077,
+        808.49,
+        155.878
+      ],
+      "source_index": 8,
+      "status": "insufficient_three_view_consensus"
+    },
+    {
+      "best_peer_iou": {
+        "DSC_0390.JPG": 0.0,
+        "DSC_0392.JPG": 0.7312874406649208
+      },
+      "plane": {
+        "inliers": 82,
+        "p90_inlier_distance_m": 0.038321705678105264,
+        "ties": 84
+      },
+      "source_box": [
+        728.544,
+        232.951,
+        800.707,
+        344.715
+      ],
+      "source_index": 9,
+      "status": "insufficient_three_view_consensus"
+    }
+  ],
+  "split_sha256": "52b700aaa43b086e9d6e4c2ac7d8779b93dfae1f9e5f930fe28318791243270e",
+  "triangulation": {
+    "DSC_0392.JPG+DSC_0390.JPG": {
+      "mutual_matches": 1756,
+      "triangulated": 1736
+    },
+    "DSC_0393.JPG+DSC_0390.JPG": {
+      "mutual_matches": 212,
+      "triangulated": 193
+    },
+    "DSC_0393.JPG+DSC_0392.JPG": {
+      "mutual_matches": 689,
+      "triangulated": 671
+    }
+  }
+}

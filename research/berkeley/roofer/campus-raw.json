@@ -1,0 +1,1081 @@
+{
+  "baseline_glb_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "construction_snapshot": {
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "evaluation_snapshot": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+  "excludes_placed_landmark": "w24024509",
+  "groups": {
+    "campus_selection": {
+      "features": 28,
+      "independent_sites": 3275,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 13,
+        "mean_building_median_m": 0.43051854793510036,
+        "mean_building_p90_m": 1.1282087074894978,
+        "over_2m": 1,
+        "total_triangles": 18726,
+        "worse_than_original_over_5cm": 4
+      },
+      "native_with_fallback_hits": 3211,
+      "original_hits": 3275,
+      "paired": 3211,
+      "scored": 22,
+      "selector": {
+        "better_than_original_over_5cm": 2,
+        "mean_building_median_m": 0.18440273046932923,
+        "mean_building_p90_m": 0.9338191404337224,
+        "over_2m": 0,
+        "total_triangles": 36316,
+        "worse_than_original_over_5cm": 1
+      },
+      "selector_hits": 3275,
+      "source_selection": {
+        "insufficient_primary_evidence": 4,
+        "no_usable_native": 5,
+        "retain": 16,
+        "use_native": 3
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.20774401905508844,
+        "mean_building_p90_m": 0.9680478194664285,
+        "over_2m": 0,
+        "total_triangles": 38084,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "development": {
+      "features": 17,
+      "independent_sites": 2620,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 5,
+        "mean_building_median_m": 0.7251237834029206,
+        "mean_building_p90_m": 1.72977075418423,
+        "over_2m": 1,
+        "total_triangles": 16844,
+        "worse_than_original_over_5cm": 2
+      },
+      "native_with_fallback_hits": 2558,
+      "original_hits": 2620,
+      "paired": 2558,
+      "scored": 12,
+      "selector": {
+        "better_than_original_over_5cm": 1,
+        "mean_building_median_m": 0.17168223936347538,
+        "mean_building_p90_m": 1.1247133317822111,
+        "over_2m": 0,
+        "total_triangles": 30208,
+        "worse_than_original_over_5cm": 0
+      },
+      "selector_hits": 2620,
+      "source_selection": {
+        "insufficient_primary_evidence": 3,
+        "no_usable_native": 5,
+        "retain": 8,
+        "use_native": 1
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.17577017265095188,
+        "mean_building_p90_m": 1.1715116208929974,
+        "over_2m": 0,
+        "total_triangles": 30476,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "east": {
+      "features": 12,
+      "independent_sites": 691,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 9,
+        "mean_building_median_m": 0.07499342368639167,
+        "mean_building_p90_m": 0.3863293337158527,
+        "over_2m": 0,
+        "total_triangles": 1990,
+        "worse_than_original_over_5cm": 2
+      },
+      "native_with_fallback_hits": 689,
+      "original_hits": 691,
+      "paired": 689,
+      "scored": 11,
+      "selector": {
+        "better_than_original_over_5cm": 2,
+        "mean_building_median_m": 0.1865162004342441,
+        "mean_building_p90_m": 0.6576128422246862,
+        "over_2m": 0,
+        "total_triangles": 6216,
+        "worse_than_original_over_5cm": 1
+      },
+      "selector_hits": 691,
+      "source_selection": {
+        "insufficient_primary_evidence": 1,
+        "retain": 8,
+        "use_native": 3
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.23319877760576252,
+        "mean_building_p90_m": 0.7260702002900984,
+        "over_2m": 0,
+        "total_triangles": 7984,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "locked": {
+      "features": 11,
+      "independent_sites": 655,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 8,
+        "mean_building_median_m": 0.07699226537371615,
+        "mean_building_p90_m": 0.40633425145581936,
+        "over_2m": 0,
+        "total_triangles": 1882,
+        "worse_than_original_over_5cm": 2
+      },
+      "native_with_fallback_hits": 653,
+      "original_hits": 655,
+      "paired": 653,
+      "scored": 10,
+      "selector": {
+        "better_than_original_over_5cm": 1,
+        "mean_building_median_m": 0.19966731979635383,
+        "mean_building_p90_m": 0.7047461108155362,
+        "over_2m": 0,
+        "total_triangles": 6108,
+        "worse_than_original_over_5cm": 1
+      },
+      "selector_hits": 655,
+      "source_selection": {
+        "insufficient_primary_evidence": 1,
+        "retain": 8,
+        "use_native": 2
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.24611263474005227,
+        "mean_building_p90_m": 0.7238912577545458,
+        "over_2m": 0,
+        "total_triangles": 7608,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "west": {
+      "features": 13,
+      "independent_sites": 2147,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 1,
+        "mean_building_median_m": 1.044686204077185,
+        "mean_building_p90_m": 2.4145428844950847,
+        "over_2m": 1,
+        "total_triangles": 15764,
+        "worse_than_original_over_5cm": 2
+      },
+      "native_with_fallback_hits": 2093,
+      "original_hits": 2147,
+      "paired": 2093,
+      "scored": 8,
+      "selector": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.18908034766217607,
+        "mean_building_p90_m": 1.2705322946768534,
+        "over_2m": 0,
+        "total_triangles": 24876,
+        "worse_than_original_over_5cm": 0
+      },
+      "selector_hits": 2147,
+      "source_selection": {
+        "insufficient_primary_evidence": 2,
+        "no_usable_native": 5,
+        "retain": 6
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.18908034766217607,
+        "mean_building_p90_m": 1.2705322946768534,
+        "over_2m": 0,
+        "total_triangles": 24876,
+        "worse_than_original_over_5cm": 0
+      }
+    }
+  },
+  "input": "raw",
+  "native_status": {
+    "exported": 23,
+    "unusable_solid": 5
+  },
+  "records": [
+    {
+      "baseline_primary_hits": 2048,
+      "common_primary": 2048,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.04508209941226937,
+          "p90": 0.7594350857465356
+        },
+        "selector": {
+          "median": 0.15042954616406234,
+          "p90": 1.9395829824862945
+        },
+        "worldblox": {
+          "median": 0.15042954616406234,
+          "p90": 1.9395829824862945
+        }
+      },
+      "id": "r11307388",
+      "independent_sites": 325,
+      "native_mode": "standard",
+      "native_primary_p90_m": 1.7217610545577413,
+      "native_status": "exported",
+      "native_with_fallback_hits": 325,
+      "original_hits": 325,
+      "original_primary_p90_m": 1.229583970812962,
+      "paired": 325,
+      "route": "retain",
+      "selector_hits": 325,
+      "triangles": {
+        "native_with_fallback": 716,
+        "selector": 3540,
+        "worldblox": 3540
+      },
+      "zone": "buffer"
+    },
+    {
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.33452344204303586,
+          "p90": 1.078595515446036
+        },
+        "selector": {
+          "median": 0.33452344204303586,
+          "p90": 1.078595515446036
+        },
+        "worldblox": {
+          "median": 0.33452344204303586,
+          "p90": 1.078595515446036
+        }
+      },
+      "id": "r21101411",
+      "independent_sites": 777,
+      "native_mode": "standard",
+      "native_status": "unusable_solid",
+      "native_with_fallback_hits": 777,
+      "original_hits": 777,
+      "paired": 777,
+      "route": "no_usable_native",
+      "selector_hits": 777,
+      "triangles": {
+        "native_with_fallback": 8220,
+        "selector": 8220,
+        "worldblox": 8220
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 264,
+      "common_primary": 264,
+      "id": "w1013163022",
+      "independent_sites": 1,
+      "native_mode": "standard",
+      "native_primary_p90_m": 2.449954344633723,
+      "native_status": "exported",
+      "native_with_fallback_hits": 1,
+      "original_hits": 1,
+      "original_primary_p90_m": 2.009582412584856,
+      "paired": 1,
+      "route": "retain",
+      "selector_hits": 1,
+      "triangles": {
+        "native_with_fallback": 68,
+        "selector": 356,
+        "worldblox": 356
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 174,
+      "common_primary": 173,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.02067808198472676,
+          "p90": 1.2781263225569433
+        },
+        "selector": {
+          "median": 0.4779924873186019,
+          "p90": 1.223495417382992
+        },
+        "worldblox": {
+          "median": 0.4779924873186019,
+          "p90": 1.223495417382992
+        }
+      },
+      "id": "w1013182110",
+      "independent_sites": 31,
+      "native_mode": "standard",
+      "native_primary_p90_m": 4.421374348537944,
+      "native_status": "exported",
+      "native_with_fallback_hits": 31,
+      "original_hits": 31,
+      "original_primary_p90_m": 1.5375653312861464,
+      "paired": 31,
+      "route": "retain",
+      "selector_hits": 31,
+      "triangles": {
+        "native_with_fallback": 72,
+        "selector": 484,
+        "worldblox": 484
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 682,
+      "common_primary": 676,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.16027971311537215,
+          "p90": 0.3854787848072718
+        },
+        "selector": {
+          "median": 0.16027971311537215,
+          "p90": 0.3854787848072718
+        },
+        "worldblox": {
+          "median": 0.41691172538561005,
+          "p90": 0.7091574813002652
+        }
+      },
+      "id": "w1371942534",
+      "independent_sites": 112,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.37598818895673247,
+      "native_status": "exported",
+      "native_with_fallback_hits": 112,
+      "original_hits": 112,
+      "original_primary_p90_m": 0.45253876181651975,
+      "paired": 112,
+      "route": "use_native",
+      "selector_hits": 112,
+      "triangles": {
+        "native_with_fallback": 254,
+        "selector": 254,
+        "worldblox": 1324
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 378,
+      "common_primary": 58,
+      "id": "w1460053152",
+      "independent_sites": 52,
+      "native_mode": "standard",
+      "native_status": "exported",
+      "native_with_fallback_hits": 5,
+      "original_hits": 52,
+      "paired": 5,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 52,
+      "triangles": {
+        "native_with_fallback": 198,
+        "selector": 1008,
+        "worldblox": 1008
+      },
+      "zone": "west"
+    },
+    {
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.273341432075199,
+          "p90": 1.9499733482120662
+        },
+        "selector": {
+          "median": 0.273341432075199,
+          "p90": 1.9499733482120662
+        },
+        "worldblox": {
+          "median": 0.273341432075199,
+          "p90": 1.9499733482120662
+        }
+      },
+      "id": "w24024680",
+      "independent_sites": 207,
+      "native_mode": "standard",
+      "native_status": "unusable_solid",
+      "native_with_fallback_hits": 207,
+      "original_hits": 207,
+      "paired": 207,
+      "route": "no_usable_native",
+      "selector_hits": 207,
+      "triangles": {
+        "native_with_fallback": 2376,
+        "selector": 2376,
+        "worldblox": 2376
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 2631,
+      "common_primary": 2588,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.03369376711711425,
+          "p90": 1.21110780249769
+        },
+        "selector": {
+          "median": 0.049485318095563,
+          "p90": 1.7158599482831502
+        },
+        "worldblox": {
+          "median": 0.049485318095563,
+          "p90": 1.7158599482831502
+        }
+      },
+      "id": "w24025027",
+      "independent_sites": 415,
+      "native_mode": "standard",
+      "native_primary_p90_m": 2.5427878460886393,
+      "native_status": "exported",
+      "native_with_fallback_hits": 409,
+      "original_hits": 415,
+      "original_primary_p90_m": 1.0239799665869713,
+      "paired": 409,
+      "route": "retain",
+      "selector_hits": 415,
+      "triangles": {
+        "native_with_fallback": 372,
+        "selector": 4884,
+        "worldblox": 4884
+      },
+      "zone": "west"
+    },
+    {
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.2662293986541897,
+          "p90": 0.8332950209675829
+        },
+        "selector": {
+          "median": 0.2662293986541897,
+          "p90": 0.8332950209675829
+        },
+        "worldblox": {
+          "median": 0.2662293986541897,
+          "p90": 0.8332950209675829
+        }
+      },
+      "id": "w24025042",
+      "independent_sites": 271,
+      "native_mode": "standard",
+      "native_status": "unusable_solid",
+      "native_with_fallback_hits": 271,
+      "original_hits": 271,
+      "paired": 271,
+      "route": "no_usable_native",
+      "selector_hits": 271,
+      "triangles": {
+        "native_with_fallback": 2172,
+        "selector": 2172,
+        "worldblox": 2172
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 0,
+      "common_primary": 0,
+      "id": "w267565292",
+      "independent_sites": 0,
+      "native_mode": "standard",
+      "native_status": "exported",
+      "native_with_fallback_hits": 0,
+      "original_hits": 0,
+      "paired": 0,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 0,
+      "triangles": {
+        "native_with_fallback": 8,
+        "selector": 28,
+        "worldblox": 28
+      },
+      "zone": "east"
+    },
+    {
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.17796010494619452,
+          "p90": 0.5615153494306213
+        },
+        "selector": {
+          "median": 0.17796010494619452,
+          "p90": 0.5615153494306213
+        },
+        "worldblox": {
+          "median": 0.17796010494619452,
+          "p90": 0.5615153494306213
+        }
+      },
+      "id": "w28997604",
+      "independent_sites": 69,
+      "native_mode": "standard",
+      "native_status": "unusable_solid",
+      "native_with_fallback_hits": 69,
+      "original_hits": 69,
+      "paired": 69,
+      "route": "no_usable_native",
+      "selector_hits": 69,
+      "triangles": {
+        "native_with_fallback": 920,
+        "selector": 920,
+        "worldblox": 920
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 351,
+      "common_primary": 350,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.08204752546859595,
+          "p90": 0.20592247847076806
+        },
+        "selector": {
+          "median": 0.12659953222251374,
+          "p90": 0.5165473133199328
+        },
+        "worldblox": {
+          "median": 0.12659953222251374,
+          "p90": 0.5165473133199328
+        }
+      },
+      "id": "w319200451",
+      "independent_sites": 61,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.8643474761998344,
+      "native_status": "exported",
+      "native_with_fallback_hits": 61,
+      "original_hits": 61,
+      "original_primary_p90_m": 0.6760174654400174,
+      "paired": 61,
+      "route": "retain",
+      "selector_hits": 61,
+      "triangles": {
+        "native_with_fallback": 76,
+        "selector": 848,
+        "worldblox": 848
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 313,
+      "common_primary": 313,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.13229037922205578,
+          "p90": 1.4334520689502819
+        },
+        "selector": {
+          "median": 0.1568547590791809,
+          "p90": 1.3777064760198805
+        },
+        "worldblox": {
+          "median": 0.1568547590791809,
+          "p90": 1.3777064760198805
+        }
+      },
+      "id": "w37061251",
+      "independent_sites": 54,
+      "native_mode": "standard",
+      "native_primary_p90_m": 6.347233664739043,
+      "native_status": "exported",
+      "native_with_fallback_hits": 54,
+      "original_hits": 54,
+      "original_primary_p90_m": 1.4040444192839519,
+      "paired": 54,
+      "route": "retain",
+      "selector_hits": 54,
+      "triangles": {
+        "native_with_fallback": 224,
+        "selector": 784,
+        "worldblox": 784
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 233,
+      "common_primary": 233,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.055005006813146906,
+          "p90": 0.18628015631618666
+        },
+        "selector": {
+          "median": 0.055005006813146906,
+          "p90": 0.18628015631618666
+        },
+        "worldblox": {
+          "median": 0.10406020626286505,
+          "p90": 0.7478596256456242
+        }
+      },
+      "id": "w410353241",
+      "independent_sites": 36,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.6934135840541815,
+      "native_status": "exported",
+      "native_with_fallback_hits": 36,
+      "original_hits": 36,
+      "original_primary_p90_m": 0.9286911449883264,
+      "paired": 36,
+      "route": "use_native",
+      "selector_hits": 36,
+      "triangles": {
+        "native_with_fallback": 108,
+        "selector": 108,
+        "worldblox": 376
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 1107,
+      "common_primary": 1097,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.0684622647422799,
+          "p90": 1.468104317547451
+        },
+        "selector": {
+          "median": 0.1800038900713048,
+          "p90": 1.4693811819383942
+        },
+        "worldblox": {
+          "median": 0.1800038900713048,
+          "p90": 1.4693811819383942
+        }
+      },
+      "id": "w417682513",
+      "independent_sites": 177,
+      "native_mode": "standard",
+      "native_primary_p90_m": 1.8701309743708578,
+      "native_status": "exported",
+      "native_with_fallback_hits": 177,
+      "original_hits": 177,
+      "original_primary_p90_m": 1.1654486898509757,
+      "paired": 177,
+      "route": "retain",
+      "selector_hits": 177,
+      "triangles": {
+        "native_with_fallback": 544,
+        "selector": 1964,
+        "worldblox": 1964
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 330,
+      "common_primary": 330,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 7.07098884381741,
+          "p90": 10.78029965290895
+        },
+        "selector": {
+          "median": 0.0742444363327408,
+          "p90": 1.1779315171170954
+        },
+        "worldblox": {
+          "median": 0.0742444363327408,
+          "p90": 1.1779315171170954
+        }
+      },
+      "id": "w431328517",
+      "independent_sites": 80,
+      "native_mode": "standard",
+      "native_primary_p90_m": 7.705491720863764,
+      "native_status": "exported",
+      "native_with_fallback_hits": 80,
+      "original_hits": 80,
+      "original_primary_p90_m": 5.6652987624691775,
+      "paired": 80,
+      "route": "retain",
+      "selector_hits": 80,
+      "triangles": {
+        "native_with_fallback": 92,
+        "selector": 1524,
+        "worldblox": 1524
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 1185,
+      "common_primary": 1185,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.03920779720723999,
+          "p90": 0.13287053950383101
+        },
+        "selector": {
+          "median": 0.14534688795015427,
+          "p90": 0.8528440913271679
+        },
+        "worldblox": {
+          "median": 0.14534688795015427,
+          "p90": 0.8528440913271679
+        }
+      },
+      "id": "w431329071",
+      "independent_sites": 190,
+      "native_mode": "standard",
+      "native_primary_p90_m": 1.2956579316935093,
+      "native_status": "exported",
+      "native_with_fallback_hits": 190,
+      "original_hits": 190,
+      "original_primary_p90_m": 0.8045349013770821,
+      "paired": 190,
+      "route": "retain",
+      "selector_hits": 190,
+      "triangles": {
+        "native_with_fallback": 160,
+        "selector": 1644,
+        "worldblox": 1644
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 394,
+      "common_primary": 394,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.06723406751208927,
+          "p90": 0.1473909964170332
+        },
+        "selector": {
+          "median": 0.1202371697730058,
+          "p90": 0.6556237462344768
+        },
+        "worldblox": {
+          "median": 0.1202371697730058,
+          "p90": 0.6556237462344768
+        }
+      },
+      "id": "w431330064",
+      "independent_sites": 63,
+      "native_mode": "standard",
+      "native_primary_p90_m": 1.4820249569524802,
+      "native_status": "exported",
+      "native_with_fallback_hits": 63,
+      "original_hits": 63,
+      "original_primary_p90_m": 0.6949035376655529,
+      "paired": 63,
+      "route": "retain",
+      "selector_hits": 63,
+      "triangles": {
+        "native_with_fallback": 144,
+        "selector": 1176,
+        "worldblox": 1176
+      },
+      "zone": "buffer"
+    },
+    {
+      "baseline_primary_hits": 282,
+      "common_primary": 268,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.17667459448006184,
+          "p90": 0.3477997357703231
+        },
+        "selector": {
+          "median": 0.22187236831408086,
+          "p90": 0.5508147389347471
+        },
+        "worldblox": {
+          "median": 0.22187236831408086,
+          "p90": 0.5508147389347471
+        }
+      },
+      "id": "w431330066",
+      "independent_sites": 49,
+      "native_mode": "standard",
+      "native_status": "exported",
+      "native_with_fallback_hits": 41,
+      "original_hits": 49,
+      "paired": 41,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 49,
+      "triangles": {
+        "native_with_fallback": 112,
+        "selector": 508,
+        "worldblox": 508
+      },
+      "zone": "buffer"
+    },
+    {
+      "baseline_primary_hits": 143,
+      "common_primary": 143,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.07251979378895612,
+          "p90": 0.14014226401590124
+        },
+        "selector": {
+          "median": 0.1707330697304883,
+          "p90": 0.5239659529013921
+        },
+        "worldblox": {
+          "median": 0.1707330697304883,
+          "p90": 0.5239659529013921
+        }
+      },
+      "id": "w473598418",
+      "independent_sites": 23,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.27927377275594834,
+      "native_status": "exported",
+      "native_with_fallback_hits": 23,
+      "original_hits": 23,
+      "original_primary_p90_m": 0.3261949367488625,
+      "paired": 23,
+      "route": "retain",
+      "selector_hits": 23,
+      "triangles": {
+        "native_with_fallback": 200,
+        "selector": 440,
+        "worldblox": 440
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 454,
+      "common_primary": 454,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.08051826831218989,
+          "p90": 0.8493323102990026
+        },
+        "selector": {
+          "median": 0.08051826831218989,
+          "p90": 0.8493323102990026
+        },
+        "worldblox": {
+          "median": 0.28833940547893633,
+          "p90": 0.7171050831961056
+        }
+      },
+      "id": "w473598462",
+      "independent_sites": 70,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.4737034607349466,
+      "native_status": "exported",
+      "native_with_fallback_hits": 70,
+      "original_hits": 70,
+      "original_primary_p90_m": 0.5243304612248664,
+      "paired": 70,
+      "route": "use_native",
+      "selector_hits": 70,
+      "triangles": {
+        "native_with_fallback": 326,
+        "selector": 326,
+        "worldblox": 756
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 122,
+      "common_primary": 122,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.07133679151907302,
+          "p90": 0.2585995290617662
+        },
+        "selector": {
+          "median": 0.19621124606794638,
+          "p90": 0.6126059387401912
+        },
+        "worldblox": {
+          "median": 0.19621124606794638,
+          "p90": 0.6126059387401912
+        }
+      },
+      "id": "w473598493",
+      "independent_sites": 20,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.8511179340389078,
+      "native_status": "exported",
+      "native_with_fallback_hits": 20,
+      "original_hits": 20,
+      "original_primary_p90_m": 0.8078691940627214,
+      "paired": 20,
+      "route": "retain",
+      "selector_hits": 20,
+      "triangles": {
+        "native_with_fallback": 156,
+        "selector": 252,
+        "worldblox": 252
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 529,
+      "common_primary": 524,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.09113977202837731,
+          "p90": 0.35100634606356224
+        },
+        "selector": {
+          "median": 0.2051202068557032,
+          "p90": 0.867753317320252
+        },
+        "worldblox": {
+          "median": 0.2051202068557032,
+          "p90": 0.867753317320252
+        }
+      },
+      "id": "w473598508",
+      "independent_sites": 83,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.8317462714812507,
+      "native_status": "exported",
+      "native_with_fallback_hits": 82,
+      "original_hits": 83,
+      "original_primary_p90_m": 0.6065237403973938,
+      "paired": 82,
+      "route": "retain",
+      "selector_hits": 83,
+      "triangles": {
+        "native_with_fallback": 316,
+        "selector": 888,
+        "worldblox": 888
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 123,
+      "common_primary": 123,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.038689726301527116,
+          "p90": 0.18504231939594434
+        },
+        "selector": {
+          "median": 0.11197576108250473,
+          "p90": 0.44027162440534656
+        },
+        "worldblox": {
+          "median": 0.11197576108250473,
+          "p90": 0.44027162440534656
+        }
+      },
+      "id": "w473598572",
+      "independent_sites": 25,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.511276845355445,
+      "native_status": "exported",
+      "native_with_fallback_hits": 25,
+      "original_hits": 25,
+      "original_primary_p90_m": 0.47151643850039293,
+      "paired": 25,
+      "route": "retain",
+      "selector_hits": 25,
+      "triangles": {
+        "native_with_fallback": 156,
+        "selector": 416,
+        "worldblox": 416
+      },
+      "zone": "east"
+    },
+    {
+      "baseline_primary_hits": 259,
+      "common_primary": 259,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.11350518401110321,
+          "p90": 0.2768216203832026
+        },
+        "selector": {
+          "median": 0.3218960253080638,
+          "p90": 0.7751663576518127
+        },
+        "worldblox": {
+          "median": 0.3218960253080638,
+          "p90": 0.7751663576518127
+        }
+      },
+      "id": "w473599692",
+      "independent_sites": 40,
+      "native_mode": "standard",
+      "native_primary_p90_m": 0.3471982536097588,
+      "native_status": "exported",
+      "native_with_fallback_hits": 39,
+      "original_hits": 40,
+      "original_primary_p90_m": 0.35148645373051884,
+      "paired": 39,
+      "route": "retain",
+      "selector_hits": 40,
+      "triangles": {
+        "native_with_fallback": 158,
+        "selector": 528,
+        "worldblox": 528
+      },
+      "zone": "east"
+    },
+    {
+      "id": "w826209321",
+      "independent_sites": 15,
+      "native_mode": "standard",
+      "native_status": "unusable_solid",
+      "native_with_fallback_hits": 15,
+      "original_hits": 15,
+      "paired": 15,
+      "route": "no_usable_native",
+      "selector_hits": 15,
+      "triangles": {
+        "native_with_fallback": 212,
+        "selector": 212,
+        "worldblox": 212
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 60,
+      "common_primary": 60,
+      "id": "w826209326",
+      "independent_sites": 9,
+      "native_mode": "standard",
+      "native_primary_p90_m": 1.395362746262498,
+      "native_status": "exported",
+      "native_with_fallback_hits": 9,
+      "original_hits": 9,
+      "original_primary_p90_m": 0.9154702483873154,
+      "paired": 9,
+      "route": "retain",
+      "selector_hits": 9,
+      "triangles": {
+        "native_with_fallback": 104,
+        "selector": 160,
+        "worldblox": 160
+      },
+      "zone": "west"
+    },
+    {
+      "baseline_primary_hits": 121,
+      "common_primary": 111,
+      "id": "w826209383",
+      "independent_sites": 20,
+      "native_mode": "standard",
+      "native_status": "exported",
+      "native_with_fallback_hits": 19,
+      "original_hits": 20,
+      "paired": 19,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 20,
+      "triangles": {
+        "native_with_fallback": 262,
+        "selector": 296,
+        "worldblox": 296
+      },
+      "zone": "west"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "control_3d_span_m": 10.539790929791145,
+  "corrected_meters_per_local_unit": 3.1695379612613177,
+  "exports": {
+    "map-flat": "c617f6e304d1685e4a7f8c48324e4dfaf6c893d9e7d7dd0a771727421bc4084e",
+    "native-relief": "8ec9b211cf6806c214fb826e55142908cf027e5ffb85bf0d517d366b2225426c",
+    "support-flat": "8afa168f8f9c9d3ea17f24a08997c0bd8d5ac1f6a49d17a6570e6547be4b2bbd"
+  },
+  "marks": [
+    {
+      "city": [
+        363,
+        296
+      ],
+      "ground_sites": 9,
+      "group": "paving",
+      "leave_one_out_m": 0.8084304708431301,
+      "local_3d_neighbours": 188,
+      "name": "left brick grid crossing",
+      "neighbour_height_iqr_m": 0.05426605338307411,
+      "original_world": [
+        436.2269890951826,
+        80.14390304993657,
+        241.44059524337038
+      ],
+      "residual_m": 0.518206286040933,
+      "source": [
+        457,
+        270
+      ],
+      "target": [
+        435.1509522453203,
+        80.96470642089844,
+        246.1968694888001
+      ]
+    },
+    {
+      "city": [
+        450,
+        296
+      ],
+      "ground_sites": 9,
+      "group": "paving",
+      "leave_one_out_m": 0.15000637133341854,
+      "local_3d_neighbours": 93,
+      "name": "center brick grid crossing",
+      "neighbour_height_iqr_m": 0.0321096822917184,
+      "original_world": [
+        437.70076221608116,
+        80.62477658115134,
+        237.63527097491217
+      ],
+      "residual_m": 0.11572759888493825,
+      "source": [
+        538,
+        260
+      ],
+      "target": [
+        437.20714670509074,
+        80.97360229492188,
+        242.36352051647717
+      ]
+    },
+    {
+      "city": [
+        533,
+        296
+      ],
+      "ground_sites": 9,
+      "group": "paving",
+      "leave_one_out_m": 0.2883626121156122,
+      "local_3d_neighbours": 148,
+      "name": "right brick grid crossing",
+      "neighbour_height_iqr_m": 0.040939122890293334,
+      "original_world": [
+        439.19496240034243,
+        81.07648303814676,
+        233.8976426079723
+      ],
+      "residual_m": 0.18017084433379138,
+      "source": [
+        618,
+        251
+      ],
+      "target": [
+        439.1688034885498,
+        80.97676849365234,
+        238.7064174739162
+      ]
+    },
+    {
+      "city": [
+        350,
+        207
+      ],
+      "ground_sites": 8,
+      "group": "step toe",
+      "leave_one_out_m": 1.0391064817223847,
+      "local_3d_neighbours": 179,
+      "name": "left transition from straight bottom tread into bevel",
+      "neighbour_height_iqr_m": 0.040769146831507896,
+      "original_world": [
+        431.1742723979584,
+        79.96432764179048,
+        241.34032571862923
+      ],
+      "residual_m": 0.47703758687663284,
+      "source": [
+        411,
+        180
+      ],
+      "target": [
+        430.92223286010466,
+        81.03044128417969,
+        244.6662054626005
+      ]
+    },
+    {
+      "city": [
+        555,
+        209
+      ],
+      "ground_sites": 7,
+      "group": "step toe",
+      "leave_one_out_m": 0.2427613886926688,
+      "local_3d_neighbours": 120,
+      "name": "right transition from straight bottom tread into bevel",
+      "neighbour_height_iqr_m": 0.08320704660307854,
+      "original_world": [
+        435.3808575623103,
+        81.24044709739417,
+        231.17090384444901
+      ],
+      "residual_m": 0.12171427582318693,
+      "source": [
+        630,
+        158
+      ],
+      "target": [
+        435.8554117359389,
+        81.03321075439453,
+        235.6808704004549
+      ]
+    }
+  ],
+  "previous": "f02c455c0609c74117f2dbda1941bbee270cdce460c5d8d86f7cb666d0240ef5",
+  "source_aerial_sha256": "e8f9d71f95c3db9e1a1474959d012154fa5c5b0f2c5c8507dab3674bfcabb4fa",
+  "source_to_initial_world_scale": 3.297512401823403,
+  "world_refit_rotation": [
+    [
+      0.9890508119641997,
+      -0.0498181721051234,
+      0.13891235035468144
+    ],
+    [
+      0.06346002415631659,
+      0.9933977539133174,
+      -0.09557053863014169
+    ],
+    [
+      -0.13323406729150464,
+      0.10333949994111609,
+      0.9856823175165935
+    ]
+  ],
+  "world_refit_scale": 0.9611906112949506,
+  "world_refit_translation": [
+    46.6780753288474,
+    1.3498122825113512,
+    -33.91135600658083
+  ]
+}

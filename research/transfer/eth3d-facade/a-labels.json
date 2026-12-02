@@ -1,0 +1,558 @@
+{
+  "image": "DSC_0348.JPG",
+  "source_sha256": "9e8f9154eb645a73e1263c5b73a8369fd8fa165ed441959b4cf1f9397fb8fe43",
+  "geometry_seal_sha256": "c4fe0ce328a08e814cb5fbc6494a522cc6b46e3f42d1b46742f9ac33aba63ba3",
+  "size": [
+    1000,
+    666
+  ],
+  "scope": "All identifiable windows with a visible bounding-box center in central 80% of both axes and at least 18 pixels in both dimensions. Group glazed panes by exterior structural frame. Visible slats in a framed shutter assembly count. Other opaque blind bays are explicit ambiguities. Bounding boxes enclose visible frame, with occluding banners/rails included only between visible frame segments. Photographic view-only score, no predicted overlays or laser consumed for labels.",
+  "audit_polygons": [
+    [
+      [
+        100.0,
+        66.60000000000001
+      ],
+      [
+        900.0,
+        66.60000000000001
+      ],
+      [
+        900.0,
+        599.4
+      ],
+      [
+        100.0,
+        599.4
+      ]
+    ]
+  ],
+  "boxes": [
+    {
+      "id": "wing_top_slatted_shutter",
+      "box": [
+        84,
+        199,
+        121,
+        247
+      ],
+      "center_probe": [
+        102.5,
+        223.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_top_1",
+      "box": [
+        137,
+        193,
+        169,
+        242
+      ],
+      "center_probe": [
+        153.0,
+        217.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_top_2",
+      "box": [
+        181,
+        187,
+        219,
+        236
+      ],
+      "center_probe": [
+        200.0,
+        211.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_top_3",
+      "box": [
+        242,
+        175,
+        277,
+        226
+      ],
+      "center_probe": [
+        259.5,
+        200.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_mid_1",
+      "box": [
+        113,
+        266,
+        146,
+        311
+      ],
+      "center_probe": [
+        129.5,
+        288.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_mid_2",
+      "box": [
+        168,
+        257,
+        203,
+        307
+      ],
+      "center_probe": [
+        185.5,
+        282.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_mid_3",
+      "box": [
+        229,
+        249,
+        264,
+        300
+      ],
+      "center_probe": [
+        246.5,
+        274.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_large_1",
+      "box": [
+        84,
+        345,
+        122,
+        413
+      ],
+      "center_probe": [
+        103.0,
+        379.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_large_2",
+      "box": [
+        141,
+        343,
+        181,
+        411
+      ],
+      "center_probe": [
+        161.0,
+        377.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_large_3",
+      "box": [
+        203,
+        339,
+        244,
+        409
+      ],
+      "center_probe": [
+        223.5,
+        374.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_base_behind_banner",
+      "box": [
+        108,
+        455,
+        142,
+        516
+      ],
+      "center_probe": [
+        125.0,
+        485.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "wing_base_2",
+      "box": [
+        177,
+        455,
+        219,
+        524
+      ],
+      "center_probe": [
+        198.0,
+        489.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_top_1",
+      "box": [
+        344,
+        97,
+        389,
+        155
+      ],
+      "center_probe": [
+        366.5,
+        126.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_top_2",
+      "box": [
+        417,
+        85,
+        462,
+        146
+      ],
+      "center_probe": [
+        439.5,
+        115.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_top_3",
+      "box": [
+        496,
+        70,
+        545,
+        134
+      ],
+      "center_probe": [
+        520.5,
+        102.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_top_4",
+      "box": [
+        581,
+        53,
+        634,
+        121
+      ],
+      "center_probe": [
+        607.5,
+        87.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_top_5",
+      "box": [
+        674,
+        36,
+        733,
+        108
+      ],
+      "center_probe": [
+        703.5,
+        72.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_mid_1",
+      "box": [
+        329,
+        188,
+        374,
+        249
+      ],
+      "center_probe": [
+        351.5,
+        218.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_mid_2",
+      "box": [
+        406,
+        180,
+        453,
+        240
+      ],
+      "center_probe": [
+        429.5,
+        210.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_mid_3",
+      "box": [
+        493,
+        165,
+        543,
+        228
+      ],
+      "center_probe": [
+        518.0,
+        196.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_mid_4",
+      "box": [
+        583,
+        153,
+        639,
+        221
+      ],
+      "center_probe": [
+        611.0,
+        187.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_mid_5",
+      "box": [
+        682,
+        141,
+        744,
+        211
+      ],
+      "center_probe": [
+        713.0,
+        176.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "right_wing_upper",
+      "box": [
+        792,
+        92,
+        848,
+        157
+      ],
+      "center_probe": [
+        820.0,
+        124.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "right_wing_middle",
+      "box": [
+        810,
+        193,
+        867,
+        253
+      ],
+      "center_probe": [
+        838.5,
+        223.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_large_east",
+      "box": [
+        692,
+        263,
+        766,
+        369
+      ],
+      "center_probe": [
+        729.0,
+        316.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "right_wing_large",
+      "box": [
+        826,
+        303,
+        895,
+        397
+      ],
+      "center_probe": [
+        860.5,
+        350.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "portico_west_upper",
+      "box": [
+        404,
+        340,
+        425,
+        377
+      ],
+      "center_probe": [
+        414.5,
+        358.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "portico_west_lower",
+      "box": [
+        396,
+        392,
+        420,
+        455
+      ],
+      "center_probe": [
+        408.0,
+        423.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "portico_east_upper",
+      "box": [
+        599,
+        326,
+        634,
+        370
+      ],
+      "center_probe": [
+        616.5,
+        348.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "portico_east_lower",
+      "box": [
+        598,
+        388,
+        638,
+        464
+      ],
+      "center_probe": [
+        618.0,
+        426.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_base_left",
+      "box": [
+        286,
+        441,
+        341,
+        518
+      ],
+      "center_probe": [
+        313.5,
+        479.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "center_base_right",
+      "box": [
+        708,
+        439,
+        790,
+        552
+      ],
+      "center_probe": [
+        749.0,
+        495.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "right_wing_base",
+      "box": [
+        854,
+        461,
+        931,
+        557
+      ],
+      "center_probe": [
+        892.5,
+        509.0
+      ],
+      "clipped": false
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "center_large_blank",
+      "box": [
+        308,
+        294,
+        360,
+        384
+      ],
+      "reason": "Uniform opaque infill or closed cover, with no visible louvers or glazing."
+    },
+    {
+      "id": "main_entry",
+      "box": [
+        467,
+        339,
+        552,
+        488
+      ],
+      "reason": "Arched wooden entrance and fanlight are one door assembly."
+    }
+  ],
+  "solid_probes": [
+    [
+      129,
+      326
+    ],
+    [
+      276,
+      285
+    ],
+    [
+      391,
+      157
+    ],
+    [
+      467,
+      152
+    ],
+    [
+      555,
+      203
+    ],
+    [
+      650,
+      234
+    ],
+    [
+      802,
+      325
+    ],
+    [
+      682,
+      399
+    ],
+    [
+      826,
+      485
+    ],
+    [
+      263,
+      498
+    ]
+  ]
+}

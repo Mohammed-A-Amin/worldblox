@@ -1,8 +1,8 @@
 from types import SimpleNamespace
 
 import numpy as np
-from PIL import Image
 import trimesh
+from PIL import Image
 from trimesh.visual.material import PBRMaterial
 from trimesh.visual.texture import TextureVisuals
 
@@ -44,3 +44,49 @@ def test_field_uses_north_up_aerial_image_and_preserves_mesh_geometry():
     np.testing.assert_array_equal(mapped.visual.uv[:, 0], vertices[:, 0] == 50)
     np.testing.assert_array_equal(mapped.visual.uv[:, 1], vertices[:, 2] == 90)
     assert mapped.visual.material is terrain.visual.material
+
+
+def test_groundcover_tracks_exported_facets_across_tile_border_with_hole():
+    import shapely
+    from shapely.geometry import box
+
+    from worldblox.experiment import mesh_heights
+    from worldblox.export import MAX_TRIANGLES
+    from worldblox.mapdata import Feature, Scenery, build_scenery
+    from worldblox.terrain import TerrainFaces
+
+    # Shared border follows a ridge with a changing pitch along its length.
+    region = box(0, 0, 24, 12)
+    lawn = region.difference(box(1, 1, 3, 3))
+    scenes = [
+        ("grass", {"landuse": "meadow"}, 0.04),
+        ("gravel", {"leisure": "pitch"}, 0.13),
+    ]
+    survey = SimpleNamespace(ground=lambda x, z: np.zeros_like(x))
+    for material, tags, clearance in scenes:
+        feature = Feature("field", "area", material, lawn, tags)
+        scene = Scenery([feature], shapely.STRtree([lawn]), region)
+        borders = []
+        for index in range(2):
+            west = index * 12
+            bounds = (west, 0, west + 12, 12)
+            x, z = np.meshgrid(np.arange(west, west + 13, 4), np.arange(0, 13, 4))
+            y = (12 - abs(x - 12)) * (1 + z / 10) + ((x + z) % 7)
+            mesh = dict(build_scenery(scene, box(*bounds), survey, y))[material]
+            assert mesh.is_volume and len(mesh.faces) < MAX_TRIANGLES
+            qx, qz = np.meshgrid(
+                np.arange(west + 0.1, west + 12, 0.8), np.arange(0.1, 12, 0.8)
+            )
+            xy = np.column_stack((qx.ravel(), qz.ravel()))
+            inside = shapely.contains_xy(lawn, *xy.T)
+            hits = mesh_heights(mesh, xy)
+            assert np.array_equal(np.isfinite(hits), inside)
+            np.testing.assert_allclose(
+                hits[inside],
+                TerrainFaces(bounds, y).height(xy[inside]) + clearance,
+                atol=1e-6,
+            )
+            borders.append(
+                mesh_heights(mesh, np.column_stack((np.full(11, 12), np.arange(1, 12))))
+            )
+        np.testing.assert_allclose(*borders, atol=1e-6)

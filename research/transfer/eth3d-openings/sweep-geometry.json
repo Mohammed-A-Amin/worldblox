@@ -1,0 +1,176 @@
+{
+  "attempts": [
+    {
+      "best_distant_competitor": 0.8334979157437781,
+      "peers": {
+        "DSC_0290.JPG": {
+          "median_zncc": 0.9427983170096357,
+          "peer_index": 2,
+          "textured_patches": 53,
+          "visible_fraction": 0.7292842669079183,
+          "visible_iou": 0.8935037904292192
+        },
+        "DSC_0294.JPG": {
+          "visible_fraction": 0.0
+        }
+      },
+      "reference_textured_patches": 104,
+      "score": 0.9427983170096357,
+      "selected_offset_m": 0.0,
+      "source_box": [
+        280.474,
+        57.237,
+        437.795,
+        292.456
+      ],
+      "source_index": 0,
+      "status": "accepted",
+      "valid_hypotheses": 39
+    },
+    {
+      "best_distant_competitor": null,
+      "peers": {
+        "DSC_0290.JPG": {
+          "median_zncc": 0.9510836449439586,
+          "peer_index": 0,
+          "textured_patches": 93,
+          "visible_fraction": 1.0000000000000002,
+          "visible_iou": 0.8969217893584591
+        },
+        "DSC_0294.JPG": {
+          "median_zncc": 0.783110613126796,
+          "peer_index": 1,
+          "textured_patches": 54,
+          "visible_fraction": 0.9530547915739004,
+          "visible_iou": 0.8236932091909319
+        }
+      },
+      "reference_textured_patches": 114,
+      "score": 0.783110613126796,
+      "selected_offset_m": 0.0,
+      "source_box": [
+        571.543,
+        53.772,
+        728.051,
+        287.224
+      ],
+      "source_index": 1,
+      "status": "accepted",
+      "valid_hypotheses": 1
+    }
+  ],
+  "calibration_sha256": {
+    "cameras.txt": "0cf9d1f1615b89eed8e48a92ef0ee44352f0fbadbb1be0c00b12f15d01c1f83c",
+    "images.txt": "1afcc917c0538cf7168ca9c045574a786402553712be0ad2ae5affdc52b87f02"
+  },
+  "construction_boxes_sha256": "f527b23b16f627d21578560e60bb2ae5e9ad39d4c8b6dd53ae160d8cdc388b70",
+  "construction_views": [
+    "DSC_0286.JPG",
+    "DSC_0290.JPG",
+    "DSC_0294.JPG"
+  ],
+  "mesh_sha256": "ee238bbdd7e69112bf804d124624e095c9957c8e90229e06d79557a280681c19",
+  "mesh_space": "glTF metres Y upward: source (x,y,z) becomes (x,z,-y).",
+  "method": "sweep",
+  "openings": [
+    {
+      "corners_m": [
+        [
+          -1.7768674931774129,
+          -8.80949525912521,
+          3.684095521709989
+        ],
+        [
+          -1.964522626509833,
+          -7.131703446071967,
+          3.663091622998576
+        ],
+        [
+          -1.958786375253104,
+          -7.1837941954054125,
+          1.1647943335367623
+        ],
+        [
+          -1.75864523400986,
+          -8.97322803861691,
+          1.1660229491812664
+        ]
+      ],
+      "height_m": 2.5234559545057778,
+      "peer_box_indices": {
+        "DSC_0290.JPG": 2
+      },
+      "plane_normal": [
+        -0.993803308614702,
+        -0.1111529689562274,
+        3.575874094755843e-05
+      ],
+      "source_index": 0,
+      "width_m": 1.6883841330620166
+    },
+    {
+      "corners_m": [
+        [
+          -2.1216849798143036,
+          -5.726531231796177,
+          3.679781469436456
+        ],
+        [
+          -2.3028662086218805,
+          -4.106621554984407,
+          3.6592374212979584
+        ],
+        [
+          -2.318969190079925,
+          -3.963431484557433,
+          1.2208182754546146
+        ],
+        [
+          -2.126204234113451,
+          -5.686915735605728,
+          1.2224841934842892
+        ]
+      ],
+      "height_m": 2.457620742425441,
+      "peer_box_indices": {
+        "DSC_0290.JPG": 0,
+        "DSC_0294.JPG": 1
+      },
+      "plane_normal": [
+        -0.993803308614702,
+        -0.1111529689562274,
+        3.575874094755843e-05
+      ],
+      "source_index": 1,
+      "width_m": 1.63013988866433
+    }
+  ],
+  "shared_prior": {
+    "center": [
+      -2.197373154332886,
+      -5.0501138816799145,
+      2.7468196323300726
+    ],
+    "normal": [
+      -0.993803308614702,
+      -0.1111529689562274,
+      3.575874094755843e-05
+    ],
+    "plane_inliers": 187,
+    "ring_points": 200
+  },
+  "triangulation": {
+    "DSC_0286.JPG+DSC_0290.JPG": {
+      "mutual_matches": 437,
+      "triangulated": 400
+    },
+    "DSC_0286.JPG+DSC_0294.JPG": {
+      "mutual_matches": 159,
+      "triangulated": 123
+    },
+    "DSC_0290.JPG+DSC_0294.JPG": {
+      "mutual_matches": 625,
+      "triangulated": 580
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "reference": {
+    "frame_sha256": "1ef258b5a46f8c89f561e398ff20b90ab4ff20e449b533fe12d4776aa9d59a3f",
+    "protocol_sha256": "e5ce7209fdfc044cb9d700f0eb1d2d10a44e5e3eb98e1c1dcc5f434a01a3b22e",
+    "station_file": "build/eth3d-facade/facade/dslr_scan_eval/scan3.ply",
+    "station_sha256": "8ff1af767082ca3a7f56c2c2859bd9df627a59fc2eb403937447194bad47ead0",
+    "alignment_sha256": "7e0470f51658e0355ef6dbe15e0ff288f121070771d7be3228724b43c12d6692",
+    "station_returns": 8477617,
+    "local_returns": 409968,
+    "depth_cells": {
+      "all": 60000,
+      "no_return": 34434,
+      "one_or_two": 759,
+      "rejected_depth_spread": 1357,
+      "accepted": 23450
+    },
+    "through_beams": {
+      "grid_cells": 60000,
+      "all_accepted_direction_assignments": 597521,
+      "raw_positive_ray_assignments": 288558,
+      "directions_rejected_for_grazing": 2,
+      "cells_without_directions": 13200,
+      "observed_cells_no_positive": 30141,
+      "cells_only_one_or_two_positive": 533,
+      "cells_with_mixed_evidence_rejected": 167,
+      "positive_cells": 15959,
+      "patch_rejected_scanner_side": 0
+    },
+    "scanner_origin_relative_to_lower_left_m": [
+      12.894031205033105,
+      -1.4129025022673387,
+      -9.137602082377152
+    ],
+    "reference_arrays_sha256": "79ce4ed3b2a3df2680bd1c98c996810c14f784a42c96c40e38895125d4e3fd45"
+  },
+  "construction_sha256": "dfda04f1801d36ef9b4eeaf5d1f892b2b2c389b91b5d570ca93a8235a89b1a3c",
+  "prediction_arrays_sha256": "0fc054b73f1a9fa6f26dbeedd7c9bec3b5f2ef1a5f039c38c4d6dbbf1e1edf7f",
+  "methods": {
+    "flat": {
+      "glb_sha256": "6a6e29d28018c9e4c349404cd449e3148cad916cb3e44f553ddb70ba7c78a673",
+      "triangles": 2,
+      "multiple_distinct_surfaces_over_2mm": 0,
+      "depth": {
+        "observed": 23450,
+        "hit": 23450,
+        "missing": 0,
+        "correct_within_5cm": 15504,
+        "correct_fraction_of_all_observed": 0.6611513859275053,
+        "mae_m": 0.1453141317691008,
+        "median_abs_m": 0.022476350974897565,
+        "p90_abs_m": 0.32962309485466323
+      },
+      "ray": {
+        "positive_beams": 15959,
+        "mesh_intersections": 15959,
+        "blocked_over_8cm": 15959,
+        "fraction_blocked": 1.0,
+        "independent_trimesh_checks": 8
+      },
+      "vs_sparse": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.02956817559624083,
+          0.12053066320124552
+        ],
+        "error_improved_over_5cm": 1009,
+        "error_harmed_over_5cm": 3284,
+        "corrected_within_5cm_including_new_hits": 3210,
+        "formerly_correct_now_incorrect_hit": 2046,
+        "formerly_correct_now_missing": 0,
+        "net_correct_within_5cm": 1164,
+        "lost_hits": 0,
+        "new_hits": 5802,
+        "new_hits_correct_within_5cm": 2061,
+        "new_hits_error_over_5cm": 3741,
+        "rays_newly_blocked": 15772,
+        "rays_cleared": 0
+      }
+    },
+    "sparse": {
+      "glb_sha256": "cfcb99a6c5aae058d5f0f96c99b943ec4a0e4c0f50e9e6a7e502f1055b198868",
+      "triangles": 2946,
+      "multiple_distinct_surfaces_over_2mm": 0,
+      "depth": {
+        "observed": 23450,
+        "hit": 17648,
+        "missing": 5802,
+        "correct_within_5cm": 14340,
+        "correct_fraction_of_all_observed": 0.6115138592750533,
+        "mae_m": 0.02956817559624083,
+        "median_abs_m": 0.011525015772293454,
+        "p90_abs_m": 0.08489632327969902
+      },
+      "ray": {
+        "positive_beams": 15959,
+        "mesh_intersections": 749,
+        "blocked_over_8cm": 187,
+        "fraction_blocked": 0.011717526160787016,
+        "independent_trimesh_checks": 8
+      },
+      "vs_flat": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.12053066320124552,
+          0.02956817559624083
+        ],
+        "error_improved_over_5cm": 3284,
+        "error_harmed_over_5cm": 1009,
+        "corrected_within_5cm_including_new_hits": 2046,
+        "formerly_correct_now_incorrect_hit": 1149,
+        "formerly_correct_now_missing": 2061,
+        "net_correct_within_5cm": -1164,
+        "lost_hits": 5802,
+        "new_hits": 0,
+        "new_hits_correct_within_5cm": 0,
+        "new_hits_error_over_5cm": 0,
+        "rays_newly_blocked": 0,
+        "rays_cleared": 15772
+      }
+    },
+    "guarded": {
+      "glb_sha256": "bd7c696bc1b126c171a5f597df0b4f86b34786ac4dc449108e1df7915a796746",
+      "triangles": 12161,
+      "multiple_distinct_surfaces_over_2mm": 0,
+      "depth": {
+        "observed": 23450,
+        "hit": 19747,
+        "missing": 3703,
+        "correct_within_5cm": 15739,
+        "correct_fraction_of_all_observed": 0.6711727078891258,
+        "mae_m": 0.03978982911028343,
+        "median_abs_m": 0.012654023214745028,
+        "p90_abs_m": 0.09375795506417128
+      },
+      "ray": {
+        "positive_beams": 15959,
+        "mesh_intersections": 1143,
+        "blocked_over_8cm": 496,
+        "fraction_blocked": 0.031079641581552728,
+        "independent_trimesh_checks": 8
+      },
+      "vs_flat": {
+        "common": 19747,
+        "common_mae_control_candidate_m": [
+          0.12837426482769737,
+          0.03978982911028343
+        ],
+        "error_improved_over_5cm": 4183,
+        "error_harmed_over_5cm": 1357,
+        "corrected_within_5cm_including_new_hits": 2785,
+        "formerly_correct_now_incorrect_hit": 1423,
+        "formerly_correct_now_missing": 1127,
+        "net_correct_within_5cm": 235,
+        "lost_hits": 3703,
+        "new_hits": 0,
+        "new_hits_correct_within_5cm": 0,
+        "new_hits_error_over_5cm": 0,
+        "rays_newly_blocked": 0,
+        "rays_cleared": 15463
+      },
+      "vs_sparse": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.02956817559624083,
+          0.02956817559624083
+        ],
+        "error_improved_over_5cm": 0,
+        "error_harmed_over_5cm": 0,
+        "corrected_within_5cm_including_new_hits": 1399,
+        "formerly_correct_now_incorrect_hit": 0,
+        "formerly_correct_now_missing": 0,
+        "net_correct_within_5cm": 1399,
+        "lost_hits": 0,
+        "new_hits": 2099,
+        "new_hits_correct_within_5cm": 1399,
+        "new_hits_error_over_5cm": 700,
+        "rays_newly_blocked": 309,
+        "rays_cleared": 0
+      }
+    },
+    "stereo": {
+      "glb_sha256": "4f75482943925dabf8a58c3870bf8a423d9c8d310e6d20daea1f5def07fd4c2e",
+      "triangles": 12341,
+      "multiple_distinct_surfaces_over_2mm": 0,
+      "depth": {
+        "observed": 23450,
+        "hit": 19803,
+        "missing": 3647,
+        "correct_within_5cm": 15739,
+        "correct_fraction_of_all_observed": 0.6711727078891258,
+        "mae_m": 0.04172611970276177,
+        "median_abs_m": 0.01270377248425109,
+        "p90_abs_m": 0.09511564994055248
+      },
+      "ray": {
+        "positive_beams": 15959,
+        "mesh_intersections": 1175,
+        "blocked_over_8cm": 528,
+        "fraction_blocked": 0.03308477974810452,
+        "independent_trimesh_checks": 8
+      },
+      "vs_flat": {
+        "common": 19803,
+        "common_mae_control_candidate_m": [
+          0.1281198056989699,
+          0.04172611970276177
+        ],
+        "error_improved_over_5cm": 4183,
+        "error_harmed_over_5cm": 1413,
+        "corrected_within_5cm_including_new_hits": 2785,
+        "formerly_correct_now_incorrect_hit": 1476,
+        "formerly_correct_now_missing": 1074,
+        "net_correct_within_5cm": 235,
+        "lost_hits": 3647,
+        "new_hits": 0,
+        "new_hits_correct_within_5cm": 0,
+        "new_hits_error_over_5cm": 0,
+        "rays_newly_blocked": 0,
+        "rays_cleared": 15431
+      },
+      "vs_sparse": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.02956817559624083,
+          0.02956817559624083
+        ],
+        "error_improved_over_5cm": 0,
+        "error_harmed_over_5cm": 0,
+        "corrected_within_5cm_including_new_hits": 1399,
+        "formerly_correct_now_incorrect_hit": 0,
+        "formerly_correct_now_missing": 0,
+        "net_correct_within_5cm": 1399,
+        "lost_hits": 0,
+        "new_hits": 2155,
+        "new_hits_correct_within_5cm": 1399,
+        "new_hits_error_over_5cm": 756,
+        "rays_newly_blocked": 341,
+        "rays_cleared": 0
+      }
+    },
+    "support-flat": {
+      "glb_sha256": "0eb0d89ac52872e4d33243f8773992adf45d10b375bc1936eb654d943a8fd174",
+      "triangles": 2946,
+      "multiple_distinct_surfaces_over_2mm": 0,
+      "depth": {
+        "observed": 23450,
+        "hit": 17648,
+        "missing": 5802,
+        "correct_within_5cm": 13423,
+        "correct_fraction_of_all_observed": 0.5724093816631131,
+        "mae_m": 0.1209285226212843,
+        "median_abs_m": 0.015880751896943275,
+        "p90_abs_m": 0.26651819231691276
+      },
+      "ray": {
+        "positive_beams": 15959,
+        "mesh_intersections": 860,
+        "blocked_over_8cm": 860,
+        "fraction_blocked": 0.05388808822607933,
+        "independent_trimesh_checks": 8
+      },
+      "vs_flat": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.12053066320124552,
+          0.1209285226212843
+        ],
+        "error_improved_over_5cm": 0,
+        "error_harmed_over_5cm": 0,
+        "corrected_within_5cm_including_new_hits": 0,
+        "formerly_correct_now_incorrect_hit": 20,
+        "formerly_correct_now_missing": 2061,
+        "net_correct_within_5cm": -2081,
+        "lost_hits": 5802,
+        "new_hits": 0,
+        "new_hits_correct_within_5cm": 0,
+        "new_hits_error_over_5cm": 0,
+        "rays_newly_blocked": 0,
+        "rays_cleared": 15099
+      },
+      "vs_sparse": {
+        "common": 17648,
+        "common_mae_control_candidate_m": [
+          0.02956817559624083,
+          0.1209285226212843
+        ],
+        "error_improved_over_5cm": 999,
+        "error_harmed_over_5cm": 3297,
+        "corrected_within_5cm_including_new_hits": 1135,
+        "formerly_correct_now_incorrect_hit": 2052,
+        "formerly_correct_now_missing": 0,
+        "net_correct_within_5cm": -917,
+        "lost_hits": 0,
+        "new_hits": 0,
+        "new_hits_correct_within_5cm": 0,
+        "new_hits_error_over_5cm": 0,
+        "rays_newly_blocked": 708,
+        "rays_cleared": 35
+      }
+    }
+  }
+}

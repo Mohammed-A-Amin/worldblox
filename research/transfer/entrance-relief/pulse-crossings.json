@@ -1,0 +1,12 @@
+{
+  "CA_AlamedaCo_3_2021": {
+    "upper_first_hits": 9787,
+    "estimated_lower_first_crossings": 1973,
+    "cells_with_lower_first_crossings": 312
+  },
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+    "upper_first_hits": 476,
+    "estimated_lower_first_crossings": 12,
+    "cells_with_lower_first_crossings": 12
+  }
+}

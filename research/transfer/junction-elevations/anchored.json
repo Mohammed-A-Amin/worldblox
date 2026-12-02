@@ -1,0 +1,487 @@
+{
+  "w1034706078": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      85.79894941891493,
+      87.0320510669701
+    ],
+    "coverage": 1.0,
+    "strips": [
+      604,
+      612
+    ],
+    "median_change_m": 0.32962717689636634,
+    "joins_m": [
+      0.17605058108495086,
+      0.10705106697025712
+    ],
+    "lateral_coverage": [
+      1.0,
+      0.6
+    ],
+    "older_samples": 36,
+    "older_returns": 16,
+    "older_mae_m": [
+      0.29930763759462586,
+      0.09305555555554987
+    ]
+  },
+  "w1090888159": {
+    "name": "",
+    "decision": "unresolved approach heights",
+    "anchors_m": [
+      101.09947440251074,
+      100.99607923920348
+    ]
+  },
+  "w109187411": {
+    "name": "",
+    "decision": "eligible",
+    "anchors_m": [
+      74.76942027216639,
+      75.07421262362975
+    ],
+    "coverage": 1.0,
+    "strips": [
+      603,
+      611
+    ],
+    "median_change_m": 0.33622542819411905,
+    "joins_m": [
+      0.15557972783356888,
+      0.04921262362979917
+    ],
+    "lateral_coverage": [
+      1.0,
+      1.0
+    ],
+    "older_samples": 36,
+    "older_returns": 39,
+    "older_mae_m": [
+      0.40648422677810614,
+      0.08472222222222017
+    ]
+  },
+  "w109187414": {
+    "name": "",
+    "decision": "eligible",
+    "anchors_m": [
+      84.70165362965894,
+      83.08105751769786
+    ],
+    "coverage": 1.0,
+    "strips": [
+      603,
+      611
+    ],
+    "median_change_m": 0.19346060743201576,
+    "joins_m": [
+      0.17665362965912834,
+      0.19394248230200617
+    ],
+    "lateral_coverage": [
+      0.8888888888888888,
+      0.8888888888888888
+    ],
+    "older_samples": 28,
+    "older_returns": 26,
+    "older_mae_m": [
+      0.2814226289846817,
+      0.05178571428559715
+    ]
+  },
+  "w109187418": {
+    "name": "Hilgard Way",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      66.4818510959756,
+      66.18949588046031
+    ],
+    "coverage": 0.8571428571428571,
+    "strips": [
+      603,
+      611
+    ],
+    "median_change_m": 1.1957330338414067,
+    "joins_m": [
+      0.15685109597572477,
+      0.16449588046042152
+    ],
+    "lateral_coverage": [
+      0.42857142857142855,
+      0.8571428571428571
+    ],
+    "older_samples": 5,
+    "older_returns": 1,
+    "older_mae_m": [
+      0.24194931492721708,
+      0.39999999999997726
+    ]
+  },
+  "w1224670945": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      96.47064406880467,
+      97.34177637818401
+    ],
+    "coverage": 0.3333333333333333,
+    "strips": [],
+    "median_change_m": 0.15723584957495262,
+    "joins_m": [
+      0.1956440688047536,
+      0.1667763781841387
+    ],
+    "lateral_coverage": [
+      0.3333333333333333,
+      0.0
+    ],
+    "older_samples": 5,
+    "older_returns": 1,
+    "older_mae_m": [
+      0.20397976877399343,
+      0.15000000000000568
+    ]
+  },
+  "w1224670947": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      96.37389374206899,
+      95.71701977733483
+    ],
+    "coverage": 0.875,
+    "strips": [],
+    "median_change_m": 0.3832477051603078,
+    "joins_m": [
+      0.26685187842031155,
+      0.15798022266505996
+    ],
+    "lateral_coverage": [
+      0.75,
+      0.25
+    ],
+    "older_samples": 5,
+    "older_returns": 3,
+    "older_mae_m": [
+      0.2467340789123426,
+      0.06999999999999318
+    ]
+  },
+  "w1224670952": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      69.18904655871908,
+      68.05477554037992
+    ],
+    "coverage": 0.8260869565217391,
+    "strips": [
+      603
+    ],
+    "median_change_m": 0.3012785128416695,
+    "joins_m": [
+      0.1859534412807733,
+      0.17022445962001598
+    ],
+    "lateral_coverage": [
+      0.782608695652174,
+      0.8260869565217391
+    ],
+    "older_samples": 69,
+    "older_returns": 58,
+    "older_mae_m": [
+      0.33632681112758217,
+      0.07681159420285176
+    ]
+  },
+  "w1224670953": {
+    "name": "",
+    "decision": "unresolved approach heights",
+    "anchors_m": [
+      78.49047694075672,
+      79.38263069991051
+    ]
+  },
+  "w1236396874": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      76.60398842767891,
+      76.22515334517473
+    ],
+    "coverage": 0.15384615384615385,
+    "strips": [],
+    "median_change_m": 0.1316345680264348,
+    "joins_m": [
+      0.02101157232105777,
+      0.19984665482525088
+    ],
+    "lateral_coverage": [
+      0.15384615384615385,
+      0.15384615384615385
+    ],
+    "older_samples": 49,
+    "older_returns": 31,
+    "older_mae_m": [
+      0.12523262197071208,
+      0.0867346938776647
+    ]
+  },
+  "w1309152866": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      104.12118414121507,
+      105.74154095507056
+    ],
+    "coverage": 0.8571428571428571,
+    "strips": [
+      604,
+      612
+    ],
+    "median_change_m": 0.7299207539994512,
+    "joins_m": [
+      0.003815858784932402,
+      0.16654095507065847
+    ],
+    "lateral_coverage": [
+      0.7857142857142857,
+      0.0
+    ],
+    "older_samples": 41,
+    "older_returns": 22,
+    "older_mae_m": [
+      0.7522361153703989,
+      0.05609756097561905
+    ]
+  },
+  "w1368012867": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      73.80291705327761,
+      73.82575119542336
+    ],
+    "coverage": 0.6,
+    "strips": [],
+    "median_change_m": 0.3091912750060004,
+    "joins_m": [
+      0.07208294672233251,
+      0.09924880457658958
+    ],
+    "lateral_coverage": [
+      0.1,
+      0.5
+    ],
+    "older_samples": 25,
+    "older_returns": 11,
+    "older_mae_m": [
+      0.3556502750405167,
+      0.05599999999999113
+    ]
+  },
+  "w184900413": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      93.4000015258789,
+      94.5250015258789
+    ],
+    "coverage": 1.0,
+    "strips": [
+      604,
+      612
+    ],
+    "median_change_m": 1.5258786447702732e-06,
+    "joins_m": [
+      0.17499847412088343,
+      0.05000152587916773
+    ],
+    "lateral_coverage": [
+      0.825,
+      1.0
+    ],
+    "older_samples": 98,
+    "older_returns": 85,
+    "older_mae_m": [
+      0.0703040826570255,
+      0.06938775510208385
+    ]
+  },
+  "w188434142": {
+    "name": "Sather Road",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      84.1204497134033,
+      82.61226691116178
+    ],
+    "coverage": 0.20689655172413793,
+    "strips": [],
+    "median_change_m": 0.33700110777031966,
+    "joins_m": [
+      0.045449713403428404,
+      0.06273308883817208
+    ],
+    "lateral_coverage": [
+      0.20689655172413793,
+      0.20689655172413793
+    ],
+    "older_samples": 114,
+    "older_returns": 115,
+    "older_mae_m": [
+      0.4488761382279893,
+      0.5513157894736578
+    ]
+  },
+  "w234529359": {
+    "name": "Grinnell Pathway",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      63.60720263569516,
+      63.840612219461605
+    ],
+    "coverage": 0.5333333333333333,
+    "strips": [],
+    "median_change_m": 0.17437816314176757,
+    "joins_m": [
+      0.1404942354123122,
+      0.18438778053823057
+    ],
+    "lateral_coverage": [
+      0.3333333333333333,
+      0.4666666666666667
+    ],
+    "older_samples": 49,
+    "older_returns": 27,
+    "older_mae_m": [
+      0.2598898621688268,
+      0.11734693877540783
+    ]
+  },
+  "w234529362": {
+    "name": "Class of 1910 Bridge",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      94.76834869384766,
+      96.49494934082031
+    ],
+    "coverage": 0.75,
+    "strips": [],
+    "median_change_m": 1.1933996637618662,
+    "joins_m": [
+      0.19334869384786657,
+      0.030050659179380546
+    ],
+    "lateral_coverage": [
+      0.6875,
+      0.5
+    ],
+    "older_samples": 9,
+    "older_returns": 2,
+    "older_mae_m": [
+      0.40606510656841505,
+      0.46111111111120334
+    ]
+  },
+  "w245284612": {
+    "name": "Octagon Bridge",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      73.86688698329856,
+      73.80153697210955
+    ],
+    "coverage": 0.2222222222222222,
+    "strips": [],
+    "median_change_m": 0.37284188224985826,
+    "joins_m": [
+      0.09188698329860756,
+      0.023463027890414878
+    ],
+    "lateral_coverage": [
+      0.2222222222222222,
+      0.2222222222222222
+    ],
+    "older_samples": 13,
+    "older_returns": 7,
+    "older_mae_m": [
+      0.4454281136131569,
+      0.08461538461537543
+    ]
+  },
+  "w262173801": {
+    "name": "",
+    "decision": "unresolved approach heights"
+  },
+  "w311059213": {
+    "name": "Class of 1923 Bridge",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      91.1768798828125,
+      90.09212571192919
+    ],
+    "coverage": 0.35294117647058826,
+    "strips": [],
+    "median_change_m": 0.15640410322291132,
+    "joins_m": [
+      0.15187988281255116,
+      0.1828742880707921
+    ],
+    "lateral_coverage": [
+      0.29411764705882354,
+      0.35294117647058826
+    ],
+    "older_samples": 48,
+    "older_returns": 44,
+    "older_mae_m": [
+      0.24026773095080975,
+      0.23541666666665803
+    ]
+  },
+  "w311059222": {
+    "name": "",
+    "decision": "unresolved approach heights",
+    "anchors_m": [
+      94.85096487726906,
+      91.04623079910073
+    ]
+  },
+  "w312023661": {
+    "name": "",
+    "decision": "unresolved approach heights"
+  },
+  "w312023662": {
+    "name": "",
+    "decision": "unresolved approach heights",
+    "anchors_m": [
+      77.31209481002828,
+      76.56537341462713
+    ]
+  },
+  "w760603473": {
+    "name": "",
+    "decision": "keep current mesh",
+    "anchors_m": [
+      85.32289752950233,
+      86.54868043123663
+    ],
+    "coverage": 0.8571428571428571,
+    "strips": [],
+    "median_change_m": 0.7467433293233441,
+    "joins_m": [
+      0.15210247049752468,
+      0.12076857640087724
+    ],
+    "lateral_coverage": [
+      0.2857142857142857,
+      0.42857142857142855
+    ],
+    "older_samples": 21,
+    "older_returns": 11,
+    "older_mae_m": [
+      0.34717728478483423,
+      0.3571428571428341
+    ]
+  }
+}

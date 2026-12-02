@@ -1,0 +1,64 @@
+{
+  "flagged_parent_indices": [
+    16,
+    17
+  ],
+  "origin_m": [
+    4.83443,
+    -12.4482,
+    0.155515
+  ],
+  "protocol_sha256": "c5639a978da20e2aa766a6079f0212ec05c6d9663abca165c87ba352e7ef0b01",
+  "rows": {
+    "correct-16": {
+      "nearest_median_m": 0.053405267981732944,
+      "nearest_p90_m": 0.4949513905367216,
+      "ray_classes": {
+        "foreground_blocker": 16,
+        "no_angular_return": 27,
+        "surface_consistent": 120
+      },
+      "samples": 163,
+      "within_10cm": 113
+    },
+    "correct-17": {
+      "nearest_median_m": 0.08244269522432268,
+      "nearest_p90_m": 0.9924224483278745,
+      "ray_classes": {
+        "foreground_blocker": 65,
+        "surface_consistent": 107
+      },
+      "samples": 172,
+      "within_10cm": 93
+    },
+    "keep-16": {
+      "nearest_median_m": 0.4235914466087846,
+      "nearest_p90_m": 0.7760977546611224,
+      "ray_classes": {
+        "farther_first_return": 106,
+        "foreground_blocker": 26,
+        "no_angular_return": 37,
+        "surface_consistent": 24
+      },
+      "samples": 193,
+      "within_10cm": 13
+    },
+    "keep-17": {
+      "nearest_median_m": 0.5673595374525574,
+      "nearest_p90_m": 1.1338531129814213,
+      "ray_classes": {
+        "farther_first_return": 59,
+        "foreground_blocker": 94,
+        "no_angular_return": 16,
+        "surface_consistent": 45
+      },
+      "samples": 214,
+      "within_10cm": 28
+    }
+  },
+  "station": {
+    "name": "scan3.ply",
+    "sha256": "8ff1af767082ca3a7f56c2c2859bd9df627a59fc2eb403937447194bad47ead0",
+    "vertices": 8477617
+  }
+}

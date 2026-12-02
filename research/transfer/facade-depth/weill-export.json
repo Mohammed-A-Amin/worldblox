@@ -1,0 +1,31 @@
+{
+  "node": "r03_c02_w24024679_0_0_0_building",
+  "identical_tile_geometry": true,
+  "valid": 2324,
+  "changed": 32,
+  "mae_changed_m": [
+    0.945735375706978,
+    0.12799365428459403
+  ],
+  "whole_mae_m": [
+    0.9345460767968828,
+    0.9232862017485824
+  ],
+  "verification": {
+    "meshes_with_topology_defects": [],
+    "paved_surface_seam_area_m2": 506.9975016073527,
+    "paved_surface_unmatched_seam_area_m2": 0.08327871470568553,
+    "physical_extents_m": [
+      1566.136605834961,
+      236.07434463500977,
+      810.2565887451173
+    ],
+    "reloaded_meshes": 1056,
+    "shared_edges_with_paved_surfaces": 109,
+    "shared_terrain_edges_checked": 115,
+    "studio_import": "requires local Roblox Studio inspection",
+    "tiles": 66,
+    "triangles": 2093724,
+    "unique_building_features": 400
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "appearance": "Unmeasured neutral display colour; half-round tapered engaged column envelope and approximate wall thickness. No original photo textures.",
+  "architectural_elevation": {
+    "name": "John Galen Howard, stage elevation, 1903. Historic Structure Report, Frederic Knapp Architect, April 2007, appendix; reproduced by UC Berkeley Capital Strategies.",
+    "pdf_sha256": "519922406ef9d5cb91d164ce4f13200a2ecf3f18485d6721629be4f5965b56bd",
+    "reuse": "Facts and measurements are carried in the mesh. No open licence for the PDF or an archival scan was established; images and original drawings are not distributed.",
+    "sheet": "PDF page 312, original elevation of stage. PDF page 308 shows the full stage elevation.",
+    "url": "https://capitalstrategies.berkeley.edu/sites/default/files/2021lrdpeir_addendum5-greek-theatre-final-with-appendices-locked.pdf#page=312"
+  },
+  "context_photo": {
+    "name": "Pillsbury Picture Co., May 17, 1906, Library of Congress Prints and Photographs Division",
+    "reuse": "No known restrictions on publication per Library of Congress; oblique context only.",
+    "sha256": "d209889081ba0926842ec125adfb6e1410556d2de02d8a55bfe29fb97e74d5c5",
+    "url": "https://www.loc.gov/item/2007663412/"
+  },
+  "extra_context_photo": {
+    "name": "MooreGreekTheaterUCBerkeley, DirectorG, uploaded June 2007",
+    "reuse": "Public domain per the Commons item; oblique event scene with temporary scaffolding; visual context only.",
+    "sha256": "ecbd4e5a493f34bca55806b286b9a50cec2ae09beedf02e2dd0b6146cae50117",
+    "url": "https://commons.wikimedia.org/wiki/File:MooreGreekTheaterUCBerkeley.JPG"
+  },
+  "footprints": {
+    "license": "Open Database License 1.0",
+    "source": "OpenStreetMap contributors, w431122954 and w431122967",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "published_period_plan": {
+    "name": "John Galen Howard, The Greek Theatre, University of California, The Architect and Engineer, January 1915, p. 57.",
+    "pdf_sha256": "57beb9b3761c517da77715e37b6d8a0d0c276ff1ee1d5dc53b0025fe3d6a79f4",
+    "reuse": "US 1915 publication; period proposal, some elements unexecuted.",
+    "url": "https://www.usmodernist.org/AECA/AECA-1915-01.pdf#page=59"
+  },
+  "site_dimensions": {
+    "name": "Cal Performances, Greek Theatre venue technical specifications",
+    "url": "https://calperformances.org/venue-rental/greek-theatre/",
+    "use": "Current stage deck width 127 feet, depth 28 feet, separate from the stage wall silhouette."
+  },
+  "survey": {
+    "earlier_metadata_url": "https://www.fisheries.noaa.gov/inport/item/58957",
+    "name": "USGS/NOAA 2021 Alameda County and 2018 Northern California airborne laser mapping, via Worldblox pinned survey manifests",
+    "url": "https://www.fisheries.noaa.gov/inport/item/71712"
+  },
+  "verification_photo": {
+    "license": "CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/",
+    "name": "Sanfranman59, Hearst Greek Theatre (Berkeley, CA), April 26 2009",
+    "sha256": "490cd9b68d42fa7ba58b432ec2e24535d0bd69976b7c15256999ac17087c0660",
+    "url": "https://commons.wikimedia.org/wiki/File:Hearst_Greek_Theatre_(Berkeley,_CA).JPG",
+    "use": "Independent wall-plane consistency and aperture test; photo not embedded."
+  }
+}

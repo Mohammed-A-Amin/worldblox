@@ -1,0 +1,9 @@
+{
+  "anchored_sha256": "0048303d77d97d518a85bcc2564c5167108f108fdc8a946abcb91dc71d5a48c1",
+  "anchored_sparse_sha256": "8ec9b211cf6806c214fb826e55142908cf027e5ffb85bf0d517d366b2225426c",
+  "geographic_fit_sha256": "13302f9b0ec0e977c5577e55bfd6fcad55724dfe11f43645af059f0ad8d56146",
+  "geographic_refit_scale": 0.9611906112949506,
+  "relative_sha256": "0d04fb2de3db65578463a62d674bafee715b9e4a98ef86d16d975d83389360f7",
+  "use": "local research only; no source pixel distribution; geographic attachment requires independent checks",
+  "vertices_equal_to_prior_anchored_sparse": true
+}

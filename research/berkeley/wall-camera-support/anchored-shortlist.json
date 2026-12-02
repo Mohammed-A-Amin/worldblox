@@ -1,0 +1,203 @@
+{
+ "chosen": [
+  {
+   "fov_as_reported": "0",
+   "gps_accuracy_m": 12.3,
+   "heading_deg": 161.0,
+   "id": "332134429",
+   "kind": "kartaview",
+   "range_m": 77.57114651601361,
+   "sequence": "1309465",
+   "source": "metadata_gps_heading",
+   "target_features": [],
+   "xy": [
+    1279.216865695512,
+    573.395268175847
+   ]
+  },
+  {
+   "fov_as_reported": "0",
+   "gps_accuracy_m": 12.3,
+   "heading_deg": 165.0,
+   "id": "332134443",
+   "kind": "kartaview",
+   "range_m": 46.964278402991106,
+   "sequence": "1309465",
+   "source": "metadata_gps_heading",
+   "target_features": [],
+   "xy": [
+    1286.9595635530945,
+    606.6934835174145
+   ]
+  },
+  {
+   "fov_as_reported": "0",
+   "gps_accuracy_m": 9.5,
+   "heading_deg": 346.0,
+   "id": "332129537",
+   "kind": "kartaview",
+   "range_m": 70.94499768315106,
+   "sequence": "1309457",
+   "source": "metadata_gps_heading",
+   "target_features": [],
+   "xy": [
+    1303.6767521139552,
+    706.9211116946891
+   ]
+  },
+  {
+   "fov_as_reported": "0",
+   "gps_accuracy_m": 9.5,
+   "heading_deg": 357.0,
+   "id": "332129551",
+   "kind": "kartaview",
+   "range_m": 39.9511324602507,
+   "sequence": "1309457",
+   "source": "metadata_gps_heading",
+   "target_features": [],
+   "xy": [
+    1303.2368261003146,
+    673.7338904047674
+   ]
+  }
+ ],
+ "heldout_role": "This post-selection availability table restricts an already frozen construction-only candidate list to W01 cross-flight-localized axes. The primary-only global winner Sproul is also retained. The mask neither selects any camera nor refits a model.",
+ "pairs": [
+  {
+   "baseline_m": 34.18655459456556,
+   "photo_ids": [
+    "332134429",
+    "332134443"
+   ],
+   "ray_parallax_deg": 14.49557730253534
+  },
+  {
+   "baseline_m": 33.19013696632946,
+   "photo_ids": [
+    "332129537",
+    "332129551"
+   ],
+   "ray_parallax_deg": 12.80435616164127
+  },
+  {
+   "baseline_m": 25.272265276475324,
+   "photo_ids": [
+    "332134431",
+    "332134443"
+   ],
+   "ray_parallax_deg": 12.443473348000916
+  },
+  {
+   "baseline_m": 31.190445279279636,
+   "photo_ids": [
+    "332129539",
+    "332129551"
+   ],
+   "ray_parallax_deg": 12.242174577144715
+  },
+  {
+   "baseline_m": 27.859645771360277,
+   "photo_ids": [
+    "332129541",
+    "332129551"
+   ],
+   "ray_parallax_deg": 11.331889539907163
+  },
+  {
+   "baseline_m": 23.533370619879143,
+   "photo_ids": [
+    "332129543",
+    "332129551"
+   ],
+   "ray_parallax_deg": 10.446487750295399
+  }
+ ],
+ "rank": [
+  0,
+  -4,
+  -6,
+  -186,
+  "r945393-e0003",
+  0.25
+ ],
+ "source_shortlist_sha256": "c6d738178e29cd71f5c26f66d2d086e84936fda7c8c54ac8067714c27a1d114b",
+ "summary": {
+  "all_primary": {
+   "direct_commons_ids": {
+    "parents": 12,
+    "stations": 54,
+    "walls": 19
+   },
+   "kartaview_ids": {
+    "parents": 51,
+    "stations": 188,
+    "walls": 71
+   },
+   "qualified_commons_pairs": {
+    "parents": 1,
+    "stations": 9,
+    "walls": 3
+   },
+   "qualified_karta_pairs": {
+    "parents": 39,
+    "stations": 123,
+    "walls": 52
+   }
+  },
+  "crossflight_set": {
+   "direct_commons_ids": {
+    "parents": 1,
+    "stations": 3,
+    "walls": 1
+   },
+   "kartaview_ids": {
+    "parents": 12,
+    "stations": 35,
+    "walls": 13
+   },
+   "qualified_commons_pairs": {
+    "parents": 0,
+    "stations": 0,
+    "walls": 0
+   },
+   "qualified_karta_pairs": {
+    "parents": 6,
+    "stations": 14,
+    "walls": 7
+   }
+  }
+ },
+ "target": {
+  "direct_commons_ids": [
+   "File:I-House Berkeley front.jpg"
+  ],
+  "eligible_all_commons_ids": [
+   "File:I-House Berkeley front.jpg"
+  ],
+  "fraction": 0.25,
+  "kartaview_ids": [
+   "332129537",
+   "332129539",
+   "332129541",
+   "332129543",
+   "332129545",
+   "332129547",
+   "332129549",
+   "332129551",
+   "332134429",
+   "332134431",
+   "332134435",
+   "332134439",
+   "332134443"
+  ],
+  "parent": "r945393",
+  "qualified_commons_pairs": 0,
+  "qualified_karta_pairs": 6,
+  "station_m": 5.464564371109009,
+  "target_xy": [
+   1321.6946852947542,
+   638.3022602021541
+  ],
+  "wall": "r945393-e0003"
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "bike-stands": {
+    "tiles": 66,
+    "triangles": 1569884,
+    "meshes_with_topology_defects": [],
+    "paved_surface_unmatched_seam_area_m2": 0.12686358605193626
+  },
+  "junction-r5": {
+    "tiles": 66,
+    "triangles": 1663152,
+    "meshes_with_topology_defects": [],
+    "paved_surface_unmatched_seam_area_m2": 0.13211722612740745
+  },
+  "junction-r5-joined": {
+    "tiles": 66,
+    "triangles": 1607760,
+    "meshes_with_topology_defects": [
+      "r00_c01_concrete_1",
+      "r00_c05_concrete_1",
+      "r00_c07_concrete_1",
+      "r01_c00_concrete_1",
+      "r01_c02_concrete_3",
+      "r01_c02_asphalt_0",
+      "r01_c04_asphalt_0",
+      "r01_c05_concrete_2",
+      "r01_c07_concrete_1",
+      "r01_c08_concrete_1",
+      "r02_c02_concrete_1",
+      "r02_c03_asphalt_0",
+      "r02_c04_asphalt_0",
+      "r02_c05_pavers_9",
+      "r02_c05_concrete_3",
+      "r02_c07_concrete_1",
+      "r02_c08_concrete_1",
+      "r03_c01_concrete_1",
+      "r03_c02_concrete_2",
+      "r03_c05_concrete_3",
+      "r03_c06_concrete_3",
+      "r03_c06_asphalt_0",
+      "r03_c07_concrete_3",
+      "r03_c08_concrete_1",
+      "r04_c03_concrete_1",
+      "r04_c07_asphalt_0",
+      "r04_c09_concrete_1",
+      "r05_c04_pavers_6"
+    ],
+    "paved_surface_unmatched_seam_area_m2": 0.13230650522261644
+  },
+  "junction-r5-joined-overlap": {
+    "tiles": 66,
+    "triangles": 1620948,
+    "meshes_with_topology_defects": [
+      "r01_c05_asphalt_0"
+    ],
+    "paved_surface_unmatched_seam_area_m2": 0.12786635650980901
+  },
+  "junction-r5-joined-overlap5": {
+    "tiles": 66,
+    "triangles": 1620584,
+    "meshes_with_topology_defects": [],
+    "paved_surface_unmatched_seam_area_m2": 0.12662762212454368
+  }
+}

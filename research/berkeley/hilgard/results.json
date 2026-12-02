@@ -1,0 +1,52 @@
+{
+  "campus_geometry_promoted": false,
+  "components": [
+    {
+      "component": 0,
+      "mean_reprojection_px": 0.45999577367516875,
+      "mean_track_length": 3.208955223880597,
+      "reconstruction_directory": "sparse/0",
+      "registered": [
+        "File:Hilgard Hall-20.jpg",
+        "File:Hilgard Hall-7.jpg",
+        "File:Hilgard Hall-8.jpg",
+        "File:Hilgard Hall-9.jpg"
+      ],
+      "sparse_points": 134
+    }
+  ],
+  "construction_images": 20,
+  "evaluated_photo_pairs": 190,
+  "feature_id": "w24025040",
+  "inputs_with_exif_camera_position": 0,
+  "mean_reprojection_unit": "pixels",
+  "method": "COLMAP CPU SIFT, exhaustive geometrically filtered matching, incremental mapping",
+  "metric_alignment": "unregistered",
+  "pairs_with_at_least_15_verified_matches": 50,
+  "pycolmap_version": "4.2.1",
+  "reserved_images_read": 0,
+  "source_credit": "Construction photographs by Almonroth, CC BY-SA 3.0. Individual file credits, revisions and links are in capture-split.json. No source pixels or geometry from this trial included in the campus.",
+  "sources": {
+    "08f25a50d66482f0e7e1f1cd7dfd93c85bd4937b.jpg": "File:Hilgard Hall-13.jpg",
+    "169b0d6fa518b373f1d5a6d6c718aaebf043e394.jpg": "File:Hilgard Hall-20.jpg",
+    "1c70d668f5b79e6d7c5b6c7d586d957bee830eb5.jpg": "File:Hilgard Hall-3.jpg",
+    "1d3db95e109c21eb6e955faa2ea5c82d1e2ad01e.jpg": "File:Hilgard Hall-15.jpg",
+    "211273b59c37f4e1eb3c820690f2e455fb9b4d8c.jpg": "File:Hilgard Hall-10.jpg",
+    "359bc8de48050fddef24d492307a2ecc9b8de9a9.jpg": "File:Hilgard Hall-9.jpg",
+    "54b0e1301e56469e10ae892e48cb3dd2b595f646.jpg": "File:Hilgard Hall-14.jpg",
+    "5b1d2de0049d85391f474bbea7dc56b1b4639898.jpg": "File:Hilgard Hall-12.jpg",
+    "6bc10a02d30f78816aac1478f5b089f0004f7b32.jpg": "File:Hilgard Hall-5.jpg",
+    "6f3745d3b17435da0601314497c258db256905a7.jpg": "File:Hilgard Hall-4.jpg",
+    "736f89e95d16282da3412bf6faed18919621bab2.jpg": "File:Hilgard Hall-2.jpg",
+    "8c696cb80cacc22ecfe1abebd442f956779017e5.jpg": "File:Hilgard Hall-18.jpg",
+    "8d5a7a6dbd3014d29b78d7447d80caf9f1b78d31.jpg": "File:Hilgard Hall.jpg",
+    "97fb7fdad3bee1379de55b2f3053c7bf8bb4c77a.jpg": "File:Hilgard Hall-8.jpg",
+    "aca08bf5c98f1c097d9eb166a62fc27727e62868.jpg": "File:Hilgard Hall-17.jpg",
+    "c80bb05fad4ef8a943535d5e3c213ef7eeabb01d.jpg": "File:Hilgard Hall-16.jpg",
+    "e3bf53e5bb190ba38b6b511329d65218fe66f957.jpg": "File:Hilgard Hall-7.jpg",
+    "e4b494ab9a2e9928a3ed9e6a923042cad261e0b2.jpg": "File:Hilgard Hall-6.jpg",
+    "f132d057fe2b7ec123fce27dff2d70dc758b8e2e.jpg": "File:Hilgard Hall-11.jpg",
+    "fb2091f9bcc9203a139e8e22045e960ecbd8e1a9.jpg": "File:Hilgard Hall-19.jpg"
+  },
+  "split_sha256": "8c28f4ae593bb7c573045add92519edf5533c9b41b4789b3a4099cc8f89b5418"
+}

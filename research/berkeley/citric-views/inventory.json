@@ -1,0 +1,47 @@
+{
+  "archive_bytes": 67598262,
+  "archive_url": "https://people.eecs.berkeley.edu/~yang/software/CITRIC/BMW.zip",
+  "camera_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "exif_tag_counts": {},
+  "image_sizes": {
+    "(640, 480)": 1600
+  },
+  "real_member_file_suffixes": {
+    ".jpg": 1600
+  },
+  "sha256": "9d920f545e7a5e9a0df73a082a5bfeef7e3b0006e239e784a32ebf6af039e38b",
+  "source_jpegs_by_scene": {
+    "bowles": 80,
+    "california": 80,
+    "campanile": 80,
+    "eastasianlibrary": 80,
+    "evans": 80,
+    "foothill": 80,
+    "garden": 80,
+    "haas": 80,
+    "hearstgym": 80,
+    "hertzmorrison": 80,
+    "hilgard": 80,
+    "hmc": 80,
+    "logcabin": 80,
+    "mainlibrary": 80,
+    "musiclibrary": 80,
+    "parkinglot": 80,
+    "sathergate": 80,
+    "sproul": 80,
+    "vlsb": 80,
+    "wurster": 80
+  },
+  "withheld_vantage_indices_0_based": [
+    3,
+    7,
+    11,
+    15
+  ]
+}

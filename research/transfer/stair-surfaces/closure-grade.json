@@ -1,0 +1,301 @@
+[
+  {
+    "stair": "w1013176531",
+    "path": "w1013176560",
+    "probes": 33,
+    "hits": [
+      10,
+      33
+    ],
+    "all_intersections": [
+      10,
+      33
+    ]
+  },
+  {
+    "stair": "w1013176568",
+    "path": "w311059230",
+    "probes": 33,
+    "hits": [
+      16,
+      32
+    ],
+    "all_intersections": [
+      16,
+      33
+    ]
+  },
+  {
+    "stair": "w1031891200",
+    "path": "w38939354",
+    "probes": 33,
+    "hits": [
+      19,
+      33
+    ],
+    "all_intersections": [
+      19,
+      33
+    ]
+  },
+  {
+    "stair": "w1035238653",
+    "path": "w1037015084",
+    "probes": 33,
+    "hits": [
+      14,
+      30
+    ],
+    "all_intersections": [
+      14,
+      33
+    ]
+  },
+  {
+    "stair": "w1168068607",
+    "path": "w22016948",
+    "probes": 33,
+    "hits": [
+      29,
+      33
+    ],
+    "all_intersections": [
+      29,
+      33
+    ]
+  },
+  {
+    "stair": "w1168068607",
+    "path": "w234529335",
+    "probes": 33,
+    "hits": [
+      20,
+      30
+    ],
+    "all_intersections": [
+      23,
+      33
+    ]
+  },
+  {
+    "stair": "w128463519",
+    "path": "w109190448",
+    "probes": 33,
+    "hits": [
+      24,
+      30
+    ],
+    "all_intersections": [
+      24,
+      33
+    ]
+  },
+  {
+    "stair": "w1309152864",
+    "path": "w1153344623",
+    "probes": 33,
+    "hits": [
+      12,
+      33
+    ],
+    "all_intersections": [
+      12,
+      33
+    ]
+  },
+  {
+    "stair": "w1341427590",
+    "path": "w1341427606",
+    "probes": 33,
+    "hits": [
+      25,
+      31
+    ],
+    "all_intersections": [
+      25,
+      33
+    ]
+  },
+  {
+    "stair": "w1363946359",
+    "path": "w1363946357",
+    "probes": 33,
+    "hits": [
+      21,
+      33
+    ],
+    "all_intersections": [
+      21,
+      33
+    ]
+  },
+  {
+    "stair": "w1364196434",
+    "path": "w1364196433",
+    "probes": 33,
+    "hits": [
+      22,
+      33
+    ],
+    "all_intersections": [
+      22,
+      33
+    ]
+  },
+  {
+    "stair": "w1365660739",
+    "path": "w1365660736",
+    "probes": 33,
+    "hits": [
+      22,
+      32
+    ],
+    "all_intersections": [
+      23,
+      33
+    ]
+  },
+  {
+    "stair": "w1365672983",
+    "path": "w1365672982",
+    "probes": 33,
+    "hits": [
+      23,
+      33
+    ],
+    "all_intersections": [
+      23,
+      33
+    ]
+  },
+  {
+    "stair": "w1365834913",
+    "path": "w1365834914",
+    "probes": 33,
+    "hits": [
+      27,
+      33
+    ],
+    "all_intersections": [
+      27,
+      33
+    ]
+  },
+  {
+    "stair": "w1375765742",
+    "path": "w1375765746",
+    "probes": 33,
+    "hits": [
+      17,
+      33
+    ],
+    "all_intersections": [
+      17,
+      33
+    ]
+  },
+  {
+    "stair": "w1377094021",
+    "path": "w1377094020",
+    "probes": 33,
+    "hits": [
+      19,
+      31
+    ],
+    "all_intersections": [
+      19,
+      33
+    ]
+  },
+  {
+    "stair": "w1377109126",
+    "path": "w1377109123",
+    "probes": 33,
+    "hits": [
+      16,
+      33
+    ],
+    "all_intersections": [
+      16,
+      33
+    ]
+  },
+  {
+    "stair": "w299781057",
+    "path": "w299781052",
+    "probes": 33,
+    "hits": [
+      18,
+      32
+    ],
+    "all_intersections": [
+      18,
+      33
+    ]
+  },
+  {
+    "stair": "w360161674",
+    "path": "w360161669",
+    "probes": 33,
+    "hits": [
+      28,
+      30
+    ],
+    "all_intersections": [
+      28,
+      33
+    ]
+  },
+  {
+    "stair": "w407995256",
+    "path": "w1168068604",
+    "probes": 33,
+    "hits": [
+      12,
+      33
+    ],
+    "all_intersections": [
+      12,
+      33
+    ]
+  },
+  {
+    "stair": "w430890040",
+    "path": "w430890034",
+    "probes": 33,
+    "hits": [
+      26,
+      33
+    ],
+    "all_intersections": [
+      26,
+      33
+    ]
+  },
+  {
+    "stair": "w431109566",
+    "path": "w38939476",
+    "probes": 33,
+    "hits": [
+      20,
+      30
+    ],
+    "all_intersections": [
+      20,
+      33
+    ]
+  },
+  {
+    "stair": "w669491515",
+    "path": "w669491513",
+    "probes": 33,
+    "hits": [
+      27,
+      30
+    ],
+    "all_intersections": [
+      27,
+      33
+    ]
+  }
+]

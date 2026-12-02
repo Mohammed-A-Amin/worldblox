@@ -1,0 +1,38 @@
+{
+  "airborne": {
+    "evaluation_only_lidar": {
+      "ambiguous_on_section": 0,
+      "covered": 10,
+      "mae_covered_m": 0.8829596050810782,
+      "missing": 6,
+      "p90_covered_m": 1.1952419243796326,
+      "total": 16,
+      "within_25cm": 0,
+      "within_5cm": 0
+    },
+    "primary_lidar": {
+      "ambiguous_on_section": 1,
+      "covered": 156,
+      "mae_covered_m": 0.38833658100765917,
+      "missing": 492,
+      "p90_covered_m": 0.7438707138279472,
+      "total": 648,
+      "within_25cm": 58,
+      "within_5cm": 14
+    }
+  },
+  "asset": "build/giannini-views/giannini-entrance-studio.glb",
+  "complete_wall": false,
+  "input_surface_sha256": "0d04fb2de3db65578463a62d674bafee715b9e4a98ef86d16d975d83389360f7",
+  "intrinsic_materials_observed": false,
+  "part_faces": {
+    "stereo-gap-1": 20000,
+    "stereo-gap-2": 5040,
+    "w06-sparse-1": 9974
+  },
+  "photographic_textures": false,
+  "sha256": "2bfd5e8fc04a8c879ffd2ce69b4301b02c9e6ccd82c6b5736f626c45b9396a8f",
+  "transform_sha256": "f1d55649fc969e3ea51783d137e02d15a126a90dfa2ac61bb22de89439d2cbaa",
+  "triangles": 35014,
+  "unchanged_triangle_corner_arrays_after_float32": true
+}

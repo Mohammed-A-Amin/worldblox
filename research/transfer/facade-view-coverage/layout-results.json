@@ -1,0 +1,1544 @@
+{
+  "anchor307": {
+    "arms": {
+      "geometry": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0308.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 11,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 1,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.6729278861281195,
+              0.6729278861281195
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 7,
+            "mode": "geometry",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                9,
+                5
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 7,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "anchor307",
+            "total_labeled_solid_px2": 110635.5,
+            "unmatched_inside_audit": 3
+          }
+        ],
+        "mesh_sha256": "68b794794fce8930f54882b3a179e44430ca27125842caf6c2a7cec5fe00a112",
+        "openings": 11,
+        "planes": [
+          {
+            "added": 9,
+            "center": [
+              9.12700808413313,
+              -3.8583778113180776,
+              1.7260606075607636
+            ],
+            "distance": 3.4000000000000012,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.9933754287650401,
+              0.11491413109741025,
+              -0.0
+            ],
+            "source_support": 9,
+            "summed_iou": 4.883870110959345
+          },
+          {
+            "added": 2,
+            "center": [
+              6.347085108038527,
+              -9.414638086627484,
+              1.7260606075607636
+            ],
+            "distance": 5.200000000000003,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.11491413109741025,
+              -0.9933754287650401,
+              0.0
+            ],
+            "source_support": 6,
+            "summed_iou": 4.172248096271453
+          }
+        ]
+      },
+      "texture": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0308.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 0,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 0,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 8,
+            "mode": "texture",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "anchor307",
+            "total_labeled_solid_px2": 110635.5,
+            "unmatched_inside_audit": 0
+          }
+        ],
+        "mesh_sha256": null,
+        "openings": 0,
+        "planes": [
+          {
+            "added": 0,
+            "center": [
+              9.12700808413313,
+              -3.8583778113180776,
+              1.7260606075607636
+            ],
+            "distance": 3.4000000000000012,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.9933754287650401,
+              0.11491413109741025,
+              -0.0
+            ],
+            "source_support": 9,
+            "summed_iou": 4.883870110959345
+          },
+          {
+            "added": 0,
+            "center": [
+              6.347085108038527,
+              -9.414638086627484,
+              1.7260606075607636
+            ],
+            "distance": 5.200000000000003,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.11491413109741025,
+              -0.9933754287650401,
+              0.0
+            ],
+            "source_support": 6,
+            "summed_iou": 4.172248096271453
+          }
+        ]
+      }
+    },
+    "baseline_openings": 0,
+    "construction_views": [
+      "DSC_0307.JPG",
+      "DSC_0309.JPG",
+      "DSC_0311.JPG"
+    ],
+    "wall_search_seconds": 1.8259142499882728
+  },
+  "anchor308": {
+    "arms": {
+      "geometry": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0307.JPG",
+            "covered_labeled_solid_px2": 1062.8153451795406,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 7,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 3,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.5511040403326072,
+              0.5565461836378679
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 5,
+            "mode": "geometry",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 1,
+            "pairs": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              1062.8153451795406,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 3,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "anchor308",
+            "total_labeled_solid_px2": 39796.0,
+            "unmatched_inside_audit": 1
+          }
+        ],
+        "mesh_sha256": "638694a9eab25c366e05b8355fa33d46e983d8ea3a66001dc185c9ce13994046",
+        "openings": 7,
+        "planes": [
+          {
+            "added": 7,
+            "center": [
+              5.841093439588071,
+              -9.796379435149165,
+              1.712168464254502
+            ],
+            "distance": 4.8000000000000025,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.11300784043408497,
+              -0.9935940961984548,
+              0.0
+            ],
+            "source_support": 7,
+            "summed_iou": 4.522848795669848
+          },
+          {
+            "added": 0,
+            "center": [
+              -8.810380360513605,
+              -6.6318391075605865,
+              1.712168464254502
+            ],
+            "distance": 14.20000000000001,
+            "independently_textured_tracks": 0,
+            "normal": [
+              -0.9935940961984548,
+              -0.11300784043408497,
+              0.0
+            ],
+            "source_support": 3,
+            "summed_iou": 2.810074576742012
+          }
+        ]
+      },
+      "texture": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0307.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 0,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 0,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 8,
+            "mode": "texture",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "anchor308",
+            "total_labeled_solid_px2": 39796.0,
+            "unmatched_inside_audit": 0
+          }
+        ],
+        "mesh_sha256": null,
+        "openings": 0,
+        "planes": [
+          {
+            "added": 0,
+            "center": [
+              5.841093439588071,
+              -9.796379435149165,
+              1.712168464254502
+            ],
+            "distance": 4.8000000000000025,
+            "independently_textured_tracks": 0,
+            "normal": [
+              0.11300784043408497,
+              -0.9935940961984548,
+              0.0
+            ],
+            "source_support": 7,
+            "summed_iou": 4.522848795669848
+          },
+          {
+            "added": 0,
+            "center": [
+              -8.810380360513605,
+              -6.6318391075605865,
+              1.712168464254502
+            ],
+            "distance": 14.20000000000001,
+            "independently_textured_tracks": 0,
+            "normal": [
+              -0.9935940961984548,
+              -0.11300784043408497,
+              0.0
+            ],
+            "source_support": 3,
+            "summed_iou": 2.810074576742012
+          }
+        ]
+      }
+    },
+    "baseline_openings": 0,
+    "construction_views": [
+      "DSC_0308.JPG",
+      "DSC_0309.JPG",
+      "DSC_0311.JPG"
+    ],
+    "wall_search_seconds": 1.618787333020009
+  },
+  "first": {
+    "arms": {
+      "geometry": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0293.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.8458563072609238,
+              0.8547720326361217
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 59247.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0291.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.891542344887178,
+              0.9131994486888408
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 64967.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              6
+            ],
+            "camera": "DSC_0289.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9257016224307824,
+              0.9273661227812106
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 0,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 0.0,
+            "unmatched_inside_audit": 0
+          }
+        ],
+        "mesh_sha256": "3632f0678238c1ca9d2c16eaf3d3954e0483db081e41f07ef5bec6273dfa0c15",
+        "openings": 2,
+        "planes": []
+      },
+      "texture": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0293.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.8458563072609238,
+              0.8547720326361217
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 59247.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0291.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.891542344887178,
+              0.9131994486888408
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 64967.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              6
+            ],
+            "camera": "DSC_0289.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 2,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 2,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9257016224307824,
+              0.9273661227812106
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 0,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "per_area_spill_px2": [],
+            "positive_boxes": 4,
+            "projected_outside_audit": 0,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "first",
+            "total_labeled_solid_px2": 0.0,
+            "unmatched_inside_audit": 0
+          }
+        ],
+        "mesh_sha256": "3632f0678238c1ca9d2c16eaf3d3954e0483db081e41f07ef5bec6273dfa0c15",
+        "openings": 2,
+        "planes": []
+      }
+    },
+    "baseline_openings": 2,
+    "construction_views": [
+      "DSC_0286.JPG",
+      "DSC_0290.JPG",
+      "DSC_0294.JPG"
+    ],
+    "wall_search_seconds": 1.567895292013418
+  },
+  "opposite": {
+    "arms": {
+      "geometry": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0321.JPG",
+            "covered_labeled_solid_px2": 290.20063255162677,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 6,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.5554790339473599,
+              0.6399646471726643
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 0,
+            "mode": "geometry",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 2,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                12,
+                4
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              15.61491131590816,
+              274.5857212357186,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 6,
+            "projected_outside_audit": 9,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 5378.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0307.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 0,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 8,
+            "mode": "geometry",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 15,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 39796.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0300.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 4,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9043710088780172,
+              0.9385437272649065
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 0,
+            "mode": "geometry",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 11,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 25604.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              9
+            ],
+            "camera": "DSC_0301.JPG",
+            "covered_labeled_solid_px2": 498.5405181448425,
+            "disputed_coverage": [],
+            "disputed_probe": [
+              738,
+              70
+            ],
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 8,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9361411155297199,
+              0.9650380231718312
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 1,
+            "pairs": [
+              [
+                0,
+                6
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.03666843795860468,
+              0.0,
+              0.0,
+              0.0,
+              498.50384970688395
+            ],
+            "positive_boxes": 10,
+            "projected_outside_audit": 7,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 14984.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              10
+            ],
+            "camera": "DSC_0303.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": [
+              715,
+              338
+            ],
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [
+              3.1693597046351094,
+              20.790808357386076
+            ],
+            "matched_boxes": 14,
+            "matched_image_corners": 54,
+            "matched_iou_median_p90": [
+              0.8683686875468639,
+              0.912358513586866
+            ],
+            "matched_scan_backed_corners": 50,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                12
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                13
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                13,
+                5
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 16,
+            "projected_outside_audit": 1,
+            "scan_backed_corner_error_med_p90_m": [
+              0.15512178496543094,
+              0.6933658189653399
+            ],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 9638.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              8
+            ],
+            "camera": "DSC_0306.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [
+              7.95479193535067,
+              22.19835889271555
+            ],
+            "matched_boxes": 9,
+            "matched_image_corners": 30,
+            "matched_iou_median_p90": [
+              0.7257011689328291,
+              0.7557159792924166
+            ],
+            "matched_scan_backed_corners": 27,
+            "missed_boxes": 2,
+            "mode": "geometry",
+            "negative_polygons": 0,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                13,
+                3
+              ]
+            ],
+            "per_area_spill_px2": [],
+            "positive_boxes": 11,
+            "projected_outside_audit": 5,
+            "scan_backed_corner_error_med_p90_m": [
+              0.34087023092027297,
+              0.6613296112281962
+            ],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 0.0,
+            "unmatched_inside_audit": 1
+          }
+        ],
+        "mesh_sha256": "b1bbf42aa026538ff48cb951aa10f0c6b45a2a04f6cced75f8467c53f82b1310",
+        "openings": 15,
+        "planes": [
+          {
+            "added": 1,
+            "center": [
+              19.731871009543884,
+              2.220824702596344,
+              1.7257943195552052
+            ],
+            "distance": 14.800000000000011,
+            "independently_textured_tracks": 14,
+            "normal": [
+              0.9922384509741161,
+              0.12434973425177347,
+              -0.0
+            ],
+            "source_support": 15,
+            "summed_iou": 24.07198951251124
+          },
+          {
+            "added": 0,
+            "center": [
+              6.190759490243272,
+              -8.748145113291779,
+              1.7257943195552052
+            ],
+            "distance": 9.200000000000006,
+            "independently_textured_tracks": 1,
+            "normal": [
+              0.12434973425177347,
+              -0.9922384509741161,
+              0.0
+            ],
+            "source_support": 7,
+            "summed_iou": 7.176675719832093
+          }
+        ]
+      },
+      "texture": {
+        "grades": [
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0321.JPG",
+            "covered_labeled_solid_px2": 290.20063255162677,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 6,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.5554790339473599,
+              0.6399646471726643
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 0,
+            "mode": "texture",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 2,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                12,
+                4
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              15.61491131590816,
+              274.5857212357186,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 6,
+            "projected_outside_audit": 9,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 5378.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0307.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 0,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 8,
+            "mode": "texture",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 8,
+            "projected_outside_audit": 15,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 39796.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              0
+            ],
+            "camera": "DSC_0300.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 4,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9043710088780172,
+              0.9385437272649065
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 0,
+            "mode": "texture",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 4,
+            "projected_outside_audit": 11,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 25604.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              9
+            ],
+            "camera": "DSC_0301.JPG",
+            "covered_labeled_solid_px2": 498.5405181448425,
+            "disputed_coverage": [],
+            "disputed_probe": [
+              738,
+              70
+            ],
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [],
+            "matched_boxes": 8,
+            "matched_image_corners": 0,
+            "matched_iou_median_p90": [
+              0.9361411155297199,
+              0.9650380231718312
+            ],
+            "matched_scan_backed_corners": 0,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 5,
+            "negative_polygons_hit_gt4px2": 1,
+            "pairs": [
+              [
+                0,
+                6
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.03666843795860468,
+              0.0,
+              0.0,
+              0.0,
+              498.50384970688395
+            ],
+            "positive_boxes": 10,
+            "projected_outside_audit": 7,
+            "scan_backed_corner_error_med_p90_m": [],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 14984.5,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              10
+            ],
+            "camera": "DSC_0303.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": [
+              715,
+              338
+            ],
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [
+              3.1693597046351094,
+              20.790808357386076
+            ],
+            "matched_boxes": 14,
+            "matched_image_corners": 54,
+            "matched_iou_median_p90": [
+              0.8683686875468639,
+              0.912358513586866
+            ],
+            "matched_scan_backed_corners": 50,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 6,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                0,
+                12
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                13
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                13,
+                5
+              ]
+            ],
+            "per_area_spill_px2": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_boxes": 16,
+            "projected_outside_audit": 1,
+            "scan_backed_corner_error_med_p90_m": [
+              0.15512178496543094,
+              0.6933658189653399
+            ],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 9638.0,
+            "unmatched_inside_audit": 0
+          },
+          {
+            "all_old_solid_probe_hits": [
+              0,
+              8
+            ],
+            "camera": "DSC_0306.JPG",
+            "covered_labeled_solid_px2": 0.0,
+            "disputed_coverage": [],
+            "disputed_probe": null,
+            "emitted_quads": 15,
+            "image_corner_error_med_p90_px": [
+              7.95479193535067,
+              22.19835889271555
+            ],
+            "matched_boxes": 9,
+            "matched_image_corners": 30,
+            "matched_iou_median_p90": [
+              0.7257011689328291,
+              0.7557159792924166
+            ],
+            "matched_scan_backed_corners": 27,
+            "missed_boxes": 2,
+            "mode": "texture",
+            "negative_polygons": 0,
+            "negative_polygons_hit_gt4px2": 0,
+            "pairs": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                13,
+                3
+              ]
+            ],
+            "per_area_spill_px2": [],
+            "positive_boxes": 11,
+            "projected_outside_audit": 5,
+            "scan_backed_corner_error_med_p90_m": [
+              0.34087023092027297,
+              0.6613296112281962
+            ],
+            "surface": "opposite",
+            "total_labeled_solid_px2": 0.0,
+            "unmatched_inside_audit": 1
+          }
+        ],
+        "mesh_sha256": "b1bbf42aa026538ff48cb951aa10f0c6b45a2a04f6cced75f8467c53f82b1310",
+        "openings": 15,
+        "planes": [
+          {
+            "added": 1,
+            "center": [
+              19.731871009543884,
+              2.220824702596344,
+              1.7257943195552052
+            ],
+            "distance": 14.800000000000011,
+            "independently_textured_tracks": 14,
+            "normal": [
+              0.9922384509741161,
+              0.12434973425177347,
+              -0.0
+            ],
+            "source_support": 15,
+            "summed_iou": 24.07198951251124
+          },
+          {
+            "added": 0,
+            "center": [
+              6.190759490243272,
+              -8.748145113291779,
+              1.7257943195552052
+            ],
+            "distance": 9.200000000000006,
+            "independently_textured_tracks": 1,
+            "normal": [
+              0.12434973425177347,
+              -0.9922384509741161,
+              0.0
+            ],
+            "source_support": 7,
+            "summed_iou": 7.176675719832093
+          }
+        ]
+      }
+    },
+    "baseline_openings": 14,
+    "construction_views": [
+      "DSC_0302.JPG",
+      "DSC_0304.JPG",
+      "DSC_0305.JPG"
+    ],
+    "wall_search_seconds": 2.051044958003331
+  }
+}

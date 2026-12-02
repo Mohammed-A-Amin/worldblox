@@ -1,0 +1,11 @@
+{
+ "parent": "split.json",
+ "construction": ["DSC_0286.JPG", "DSC_0290.JPG", "DSC_0294.JPG"],
+ "reference_camera": "DSC_0286.JPG",
+ "evaluation_photos": ["DSC_0292.JPG", "DSC_0288.JPG"],
+ "fresh_evaluation_photo": "DSC_0288.JPG is the unused intermediate image between construction views 0286 and 0290, selected by filename before sliced inference or inspecting its pixels.",
+ "budgets": {"whole": 3, "whole_plus_four_crops": 15},
+ "algorithm": "One pass per 1000px construction photograph; four additional overlapping 62.5% crops at frame corners. Apply unchanged Berkeley prompt, cutoffs, edge rejection and score-ranked NMS. Include the whole-image proposals during NMS. No site-specific ROI.",
+ "geometry": "Reuse unchanged fit.py, first reference, two unique peer box matches above IoU 0.42, >=12 triangulated plane ties, same seed and 0.15m residual. Fit independently per arm. No poses newly estimated, image clicks, scanner or withheld pixels at construction.",
+ "evaluation": "Keep any changes to every projected candidate, one-to-one IoU >=0.5 against visible manually marked bays, heldout reference counts include clipped bays; image width 1000px. Evaluate nearest registered laser distance along exported mesh perimeter separately. Record forwards and local wall time; same machine, shared whole passes."
+}

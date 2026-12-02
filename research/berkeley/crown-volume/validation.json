@@ -1,0 +1,49 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "berkeley": {
+      "directional": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "27bb57160c3d6685b8238cbf138a00bd9fff8635addf7a2ed51c33e393285d91"
+      },
+      "existing": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "03a82e2c481b298584db49a21893863ce9e3b87d1463d04abf1477e668f4a364"
+      },
+      "fixed_width": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "d7027daac01f07b46f7647fd44ad6cd9ccbae11b71aa3451ee343981ae22da7e"
+      },
+      "isotropic": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "ca625c70bd584ae69f9b5338796cf9d5efc8ca0ccf6c5f8dd115593a5cc2ea87"
+      }
+    },
+    "oakland": {
+      "directional": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "9be82dee2e08f473342018dad916d545f97d55e90912ce474a0742072e3569ef"
+      },
+      "existing": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "2077896ac6a195ed9cca7e1f0b8d2b6b07df1a9018de041696b9d2d702bc47cb"
+      },
+      "fixed_width": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "08e49c9c899601dd340df7fea785a67ef819803c746d563d90dad77935f0d69a"
+      },
+      "isotropic": {
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "c1be33662058ec1030fe6fa654bae37da47b19e76a8274afd4266519434c2694"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "w1345304264": {
+    "area_m2": 195.6200000124628,
+    "primary_returns": 16580,
+    "reference_in_height_band": 817,
+    "reference_in_footprint": 582,
+    "additional_reference_beyond_ribbons": 512,
+    "reference_mae_m": 0.08159793224541564,
+    "reference_p90_m": 0.09999998092689566,
+    "baseline_same_points_mae_m": 2.3582090254550936,
+    "faces": 7380
+  }
+}

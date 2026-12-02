@@ -1,0 +1,17 @@
+{
+  "w1371002799": {
+    "estimated_strip_m": 1.1,
+    "reference_span_m": 17.44463973548693,
+    "search_cap_m": 40
+  },
+  "w1379450167": {
+    "estimated_strip_m": 1.1,
+    "reference_span_m": 20.54725912153907,
+    "search_cap_m": 40
+  },
+  "w1411037930": {
+    "estimated_strip_m": 1.1,
+    "reference_span_m": 2.6031310540313997,
+    "search_cap_m": 40
+  }
+}

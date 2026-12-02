@@ -1,0 +1,822 @@
+{
+ "paired-multi": {
+  "counts": {
+   "hits": 5,
+   "labels": 11,
+   "scored_proposals": 5
+  },
+  "per_view": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.2174483003442504,
+      "iou": 0.8493425194604212,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 3.0945399548040533,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 1.7436996210988027,
+      "iou": 0.8656428024865929,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 5.479875780951851,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8493425194604212,
+      "box": [
+       440.77751782354466,
+       283.308436826481,
+       481.23803938186154,
+       344.12641007412776
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.8656428024865929,
+      "box": [
+       303.01840299930717,
+       282.9220238576906,
+       342.32813559722354,
+       338.8610230368797
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 7.477687819032649,
+      "iou": 0.598303578086002,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 13.632802023218442,
+      "source": "window-1"
+     },
+     {
+      "center_error_px": 21.732357793120773,
+      "iou": 0.6212253785525227,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 35.828762740965665,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.598303578086002,
+      "box": [
+       404.42883265876486,
+       207.93841760341815,
+       458.26073497499505,
+       350.71707022984725
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.6212253785525227,
+      "box": [
+       539.1831325691113,
+       194.09267247852074,
+       704.7795230676893,
+       453.98749948913513
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.593820972397179,
+      "iou": 0.8117140021010218,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.389253823286874,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8117140021010218,
+      "box": [
+       717.578713930068,
+       302.23833895518004,
+       777.5853351326821,
+       383.37455034137383
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "precision": 1.0,
+  "recall": 0.45454545454545453
+ },
+ "paired-single": {
+  "counts": {
+   "hits": 4,
+   "labels": 11,
+   "scored_proposals": 5
+  },
+  "per_view": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.3396103205920116,
+      "iou": 0.7670851781414088,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.307152600298166,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 4.21182370727502,
+      "iou": 0.7034707812878804,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 7.159728256918441,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7670851781414088,
+      "box": [
+       439.02044092908363,
+       282.4797997113231,
+       482.49234877084683,
+       345.15474946598454
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.7034707812878804,
+      "box": [
+       301.4511510708705,
+       277.69683688108717,
+       346.55518390759545,
+       339.89322952913113
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 16.115467507526095,
+      "iou": 0.5501707797060873,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 38.38973084709827,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.470453863426445,
+      "box": [
+       403.05716408658003,
+       194.10767849072107,
+       466.03579534681495,
+       353.3797836276509
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.5501707797060873,
+      "box": [
+       537.6827037065445,
+       190.43961993580962,
+       718.291460021394,
+       460.2913969330179
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.2677693118245588,
+      "iou": 0.7376930824227711,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 5.517629714935206,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7376930824227711,
+      "box": [
+       715.3288566209046,
+       301.0293927439481,
+       779.2056354791715,
+       384.89776560128837
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "precision": 0.8,
+  "recall": 0.36363636363636365
+ },
+ "union-multi": {
+  "counts": {
+   "hits": 5,
+   "labels": 11,
+   "scored_proposals": 5
+  },
+  "per_view": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.1978701568223782,
+      "iou": 0.8478763916486788,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 3.1176607279762694,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 1.6018650561177923,
+      "iou": 0.8749387362268851,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 5.527204629938822,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8478763916486788,
+      "box": [
+       440.73457774499326,
+       283.2548031884365,
+       481.21997633488843,
+       344.14050604395237
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.8749387362268851,
+      "box": [
+       303.14872059461555,
+       283.2824696878523,
+       342.27645355775286,
+       338.84825073924685
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 6.495886044934807,
+      "iou": 0.6259030707041889,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 12.627490717966294,
+      "source": "window-1"
+     },
+     {
+      "center_error_px": 16.78968701203529,
+      "iou": 0.6503614037602081,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 25.85859853894793,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.6259030707041889,
+      "box": [
+       406.35371296532145,
+       208.989288395643,
+       458.12715884314525,
+       350.53831022216195
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.6503614037602081,
+      "box": [
+       560.90733009856,
+       243.7986776622347,
+       727.4596328896024,
+       431.7528613790287
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.4245938994363645,
+      "iou": 0.8101773469749673,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.353773247268603,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8101773469749673,
+      "box": [
+       717.3869582858486,
+       302.2233093170896,
+       777.4430293603573,
+       383.4464770617989
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "precision": 1.0,
+  "recall": 0.45454545454545453
+ },
+ "union-single": {
+  "counts": {
+   "hits": 4,
+   "labels": 11,
+   "scored_proposals": 5
+  },
+  "per_view": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.32211634680927,
+      "iou": 0.7645009880221525,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.356333749621325,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 4.180608235744135,
+      "iou": 0.6902797880409113,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 7.198301816612487,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7645009880221525,
+      "box": [
+       438.9529398712317,
+       282.4106737934711,
+       482.50763110469535,
+       345.17795187780484
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.6902797880409113,
+      "box": [
+       300.8062823221323,
+       277.4775888514866,
+       346.61059262599287,
+       339.8912312612377
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 15.921100164717064,
+      "iou": 0.627254463253604,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 25.889160467403315,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.481569438529234,
+      "box": [
+       404.2969173641981,
+       194.1604112726244,
+       465.86033016740475,
+       353.33303400302975
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.627254463253604,
+      "box": [
+       557.6243506394399,
+       238.69277034756846,
+       731.9580686698795,
+       435.0445394365117
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.103719263174675,
+      "iou": 0.7351603083537913,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 5.5216985053468,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7351603083537913,
+      "box": [
+       715.1034617346652,
+       300.9894551976982,
+       779.1038204133956,
+       384.98426997664234
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "precision": 0.8,
+  "recall": 0.36363636363636365
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "berkeley-bike-stands": {
+    "ends": 776,
+    "finite": 776,
+    "median_m": 0.03779693052200628,
+    "p90_m": 0.10858868755597939,
+    "over_20cm": 16,
+    "over_30cm": 8
+  },
+  "berkeley-terrain-fit-stairs": {
+    "ends": 776,
+    "finite": 776,
+    "median_m": 0.033425055542934956,
+    "p90_m": 0.09370990468242013,
+    "over_20cm": 8,
+    "over_30cm": 4
+  }
+}

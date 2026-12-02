@@ -1,0 +1,29 @@
+{
+  "w1466038060": {
+    "capacity": 20,
+    "before": {
+      "crown": {
+        "sites": 10,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 9,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    },
+    "after": {
+      "crown": {
+        "sites": 10,
+        "near_expected_height": 10,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 9,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    }
+  }
+}

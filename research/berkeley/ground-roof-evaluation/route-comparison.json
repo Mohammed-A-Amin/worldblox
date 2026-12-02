@@ -1,0 +1,68 @@
+{
+  "baseline": {
+    "assembly_sha256": "580341b7d34dcf198a18b980eb806e788609d2675d658b4e7884148be913b64a",
+    "findings_by_kind_and_status": {
+      "bridge/below_terrain": 4,
+      "road/below_terrain": 404,
+      "steps/below_terrain": 112
+    },
+    "max_mesh_triangles": 14236,
+    "mesh_topology_defects": [],
+    "physical_extents_m": [
+      1566.136605834961,
+      236.06870651245117,
+      810.2565734863282
+    ],
+    "seam_area_m2": 0.10499699272576428,
+    "terrain_seams": 115,
+    "tiles_with_findings": 56,
+    "totals": {
+      "by_status": {
+        "below_terrain": 520,
+        "material_present_at_or_above_terrain": 18743
+      },
+      "samples": 19263,
+      "tiles": 66,
+      "ways": 2577,
+      "ways_with_findings": 283
+    }
+  },
+  "burial_tolerance_m": 0.02,
+  "candidate": {
+    "assembly_sha256": "c3bb23c2c414ba7d5bd659ca8a8cb43609e566605be62f1f4633088bfd9fd7b5",
+    "findings_by_kind_and_status": {
+      "bridge/below_terrain": 4,
+      "steps/below_terrain": 108
+    },
+    "max_mesh_triangles": 18936,
+    "mesh_topology_defects": [],
+    "physical_extents_m": [
+      1566.136605834961,
+      236.06870651245117,
+      810.2565734863282
+    ],
+    "seam_area_m2": 0.1040561391696844,
+    "terrain_seams": 115,
+    "tiles_with_findings": 36,
+    "totals": {
+      "by_status": {
+        "below_terrain": 112,
+        "material_present_at_or_above_terrain": 19151
+      },
+      "samples": 19263,
+      "tiles": 66,
+      "ways": 2577,
+      "ways_with_findings": 87
+    }
+  },
+  "location_findings": {
+    "added": 0,
+    "persistent": 112,
+    "resolved": 408
+  },
+  "map_responses_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "sample_spacing_m": 5.0
+}

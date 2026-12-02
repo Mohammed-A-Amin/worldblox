@@ -1,0 +1,12 @@
+{
+ "coordinate_system": "920 by 520 aligned review chips. East/south origin is the W06 midpoint, columns advance 0.05 m along photographic right from pixel 460, rows advance 0.05 m outward from row 60.",
+ "city_image": "https://gis.cityofberkeley.info/arcgis3/rest/services/Imagery/ORTHOPHOTO_2020_3in/ImageServer",
+ "observations": [
+  {"name":"left brick grid crossing","group":"paving","source":[457,270],"city":[363,296]},
+  {"name":"center brick grid crossing","group":"paving","source":[538,260],"city":[450,296]},
+  {"name":"right brick grid crossing","group":"paving","source":[618,251],"city":[533,296]},
+  {"name":"left transition from straight bottom tread into bevel","group":"step toe","source":[411,180],"city":[350,207]},
+  {"name":"right transition from straight bottom tread into bevel","group":"step toe","source":[630,158],"city":[555,209]}
+ ],
+ "fit": "One uniform-scale 3D similarity on all five points. Record all leave-one-out predictions. Preserve W06 grades and geometry as a separate control. Photo mark positions are from a diagnostic ortho of true captured frames, initial W06 alignment and sparse local surface heights. Aerial points were manually identified independently of 2018 returns."
+}

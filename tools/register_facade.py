@@ -3,8 +3,8 @@
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import urllib.request
+from pathlib import Path
 
 import cv2
 import numpy as np
@@ -15,6 +15,60 @@ from shapely.geometry import Polygon
 
 def _apply(h, points):
     return cv2.perspectiveTransform(np.array([points], dtype=np.float64), h)[0]
+
+
+def triangulate_portico(controls, wall_xy, quad, peer_quad, intrinsics):
+    """Recover station, height and outward depth in the registered facade frame."""
+    plane = np.column_stack((wall_xy, np.zeros(len(wall_xy))))
+    cameras, camera_centers, corner_errors = [], [], []
+    for corners in (quad, peer_quad):
+        ok, rotation, translation = cv2.solvePnP(plane, corners, intrinsics, None)
+        if not ok:
+            raise ValueError("Could not estimate facade camera pose")
+        rotation = cv2.Rodrigues(rotation)[0]
+        camera_centers.append((-rotation.T @ translation).ravel())
+        projection = intrinsics @ np.column_stack((rotation, translation))
+        cameras.append(projection)
+        projected = np.column_stack((plane, np.ones(len(plane)))) @ projection.T
+        corner_errors.extend(
+            np.linalg.norm(projected[:, :2] / projected[:, 2:] - corners, axis=1)
+        )
+    if max(corner_errors) > 6 or min(center[2] for center in camera_centers) <= 0:
+        raise ValueError("Wall control projection or camera side is inconsistent")
+
+    def recover(pairs):
+        first, second = np.asarray(list(pairs.values()), dtype=float).transpose(1, 0, 2)
+        raw = cv2.triangulatePoints(*cameras, first.T.copy(), second.T.copy())
+        if np.any(np.abs(raw[3]) < 1e-10):
+            raise ValueError("Point at infinity in portico observations")
+        points = (raw[:3] / raw[3]).T
+        errors = []
+        for camera, observed in zip(cameras, (first, second)):
+            projected = np.column_stack((points, np.ones(len(points)))) @ camera.T
+            if np.any(projected[:, 2] <= 0):
+                raise ValueError("Architectural control behind camera")
+            errors.extend(
+                np.linalg.norm(projected[:, :2] / projected[:, 2:] - observed, axis=1)
+            )
+        directions = [points - center for center in camera_centers]
+        directions = [v / np.linalg.norm(v, axis=1, keepdims=True) for v in directions]
+        angles = np.degrees(
+            np.arccos(np.clip((directions[0] * directions[1]).sum(axis=1), -1, 1))
+        )
+        if min(angles) < 5 or max(errors) > 5 or not np.all(np.isfinite(points)):
+            raise ValueError("Portico observations lack sufficient two-view agreement")
+        return dict(zip(pairs, points.round(3).tolist())), round(float(max(errors)), 3)
+
+    points, error = recover(controls["points_px"])
+    checks, check_error = recover(controls["check_px"])
+    return {
+        "points_m": points,
+        "check_points_m": checks,
+        "reprojection_max_px": error,
+        "check_reprojection_max_px": check_error,
+        "camera_control_max_px": round(float(max(corner_errors)), 3),
+        "basis": "Two same-session CC0 views, assisted pixel correspondences and approximate metric wall control. Check points excluded from geometry fit.",
+    }
 
 
 def _iou(a, b):
@@ -193,7 +247,7 @@ def register(controls, segments, cache, preview=None, texture=None):
         image = cv2.warpPerspective(source, warp, size, borderValue=fill.tolist())
         texture.parent.mkdir(parents=True, exist_ok=True)
         Image.fromarray(image).save(texture, quality=92, subsampling=0)
-    return {
+    observation = {
         "wall_texture": {"file":controls["feature_id"]+"-wall.jpg",
                          "metric_bounds":np.round(bounds,5).tolist(),
                          "support_profile_m":np.round(metric(support),4).tolist(),
@@ -225,6 +279,11 @@ def register(controls, segments, cache, preview=None, texture=None):
         + [controls["images"][k]["source"] for k in (p, q)],
         "openings": accepted,
     }
+    if "portico" in controls:
+        observation["portico"] = triangulate_portico(
+            controls["portico"], metric(quad), quad.astype(float), _apply(H, quad), k
+        )
+    return observation
 
 
 if __name__ == "__main__":

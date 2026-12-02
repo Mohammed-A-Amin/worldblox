@@ -1,0 +1,169 @@
+{
+  "bounds": [
+    -122.251,
+    37.80565,
+    -122.24815,
+    37.80715
+  ],
+  "context_glb_sha256": "597d3cd7cf4893ad87c583bb9aada405377a32ccf52be7ad7a9b4dbb414f1c3f",
+  "inventory": null,
+  "methods": {
+    "observed": {
+      "clearance": {
+        "changed_crowns": 0,
+        "minimum_emitted_crown_to_other_blockers_m": null,
+        "minimum_emitted_trunk_to_paths_m": null,
+        "minimum_over_rendered_surface_m": null,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 0,
+        "sites_with_paved_or_ground_surface": 0,
+        "under_2_5m": 0
+      },
+      "crowns": 12,
+      "decisions": {},
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 2.204849835118249,
+            "n": 220,
+            "p90_abs_m": 4.154813086816075
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [],
+      "sha256": "a8e96caabc9e108b55adf0172568166e603c4aa43a11702d85c907ae69bb7eca",
+      "triangles": 1344
+    },
+    "setback": {
+      "clearance": {
+        "changed_crowns": 0,
+        "minimum_emitted_crown_to_other_blockers_m": null,
+        "minimum_emitted_trunk_to_paths_m": null,
+        "minimum_over_rendered_surface_m": null,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 0,
+        "sites_with_paved_or_ground_surface": 0,
+        "under_2_5m": 0
+      },
+      "crowns": 12,
+      "decisions": {},
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 2.204849835118249,
+            "n": 220,
+            "p90_abs_m": 4.154813086816075
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [],
+      "sha256": "a8e96caabc9e108b55adf0172568166e603c4aa43a11702d85c907ae69bb7eca",
+      "triangles": 1344
+    },
+    "trunk_only": {
+      "clearance": {
+        "changed_crowns": 0,
+        "minimum_emitted_crown_to_other_blockers_m": null,
+        "minimum_emitted_trunk_to_paths_m": null,
+        "minimum_over_rendered_surface_m": null,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 0,
+        "sites_with_paved_or_ground_surface": 0,
+        "under_2_5m": 0
+      },
+      "crowns": 12,
+      "decisions": {},
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 2.204849835118249,
+            "n": 220,
+            "p90_abs_m": 4.154813086816075
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [],
+      "sha256": "a8e96caabc9e108b55adf0172568166e603c4aa43a11702d85c907ae69bb7eca",
+      "triangles": 1344
+    }
+  },
+  "region": "oakland",
+  "source_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+    "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+  },
+  "survey": {
+    "evaluation_only_lidar": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+    "naip": "9cb82901805fbd116f87df1c83fb9fd52cdd8605c23ff116d771493f09c0450f",
+    "primary_lidar": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3"
+  }
+}

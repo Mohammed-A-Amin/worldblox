@@ -1,0 +1,126 @@
+{
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask": {
+    "w1460053152": {
+      "pairs": 36,
+      "name": "Undergraduate Academic Building",
+      "beyond_2m_count": 21,
+      "beyond_2m_older_mae_m": 1.4905591423056253,
+      "survey_median_shift_m": -0.002719462762080127,
+      "survey_mae_m": 0.4851995795060817,
+      "mesh_vs_primary_mae_m": 5.543060947134884,
+      "mesh_vs_older_mae_m": 5.146915501713493
+    },
+    "w431328517": {
+      "pairs": 357,
+      "name": null,
+      "beyond_2m_count": 30,
+      "beyond_2m_older_mae_m": 0.8025094715306423,
+      "survey_median_shift_m": 0.07324392363649679,
+      "survey_mae_m": 0.0730433381955329,
+      "mesh_vs_primary_mae_m": 0.5457083790202086,
+      "mesh_vs_older_mae_m": 0.6187517172157416
+    },
+    "w24025438": {
+      "pairs": 639,
+      "name": "Hesse Hall",
+      "beyond_2m_count": 43,
+      "beyond_2m_older_mae_m": 0.7762906430223336,
+      "survey_median_shift_m": 0.06554526113808379,
+      "survey_mae_m": 0.06454590270443994,
+      "mesh_vs_primary_mae_m": 0.5403738828790242,
+      "mesh_vs_older_mae_m": 0.6030024224862535
+    },
+    "r1734979.0": {
+      "pairs": 12348,
+      "name": null,
+      "beyond_2m_count": 219,
+      "beyond_2m_older_mae_m": 0.9210238316112942,
+      "survey_median_shift_m": 0.05634261363237414,
+      "survey_mae_m": 0.06370320749468059,
+      "mesh_vs_primary_mae_m": 0.8789518685537955,
+      "mesh_vs_older_mae_m": 0.9314307759044886
+    },
+    "w1013163023": {
+      "pairs": 19,
+      "name": "Residence Inn by Marriott Berkeley",
+      "beyond_2m_count": 6,
+      "beyond_2m_older_mae_m": 5.688525944814292,
+      "survey_median_shift_m": 6.982388425212214,
+      "survey_mae_m": 7.1336276310994675,
+      "mesh_vs_primary_mae_m": 0.37198865964839906,
+      "mesh_vs_older_mae_m": 7.5056162907478665
+    },
+    "w38896119": {
+      "pairs": 1204,
+      "name": null,
+      "beyond_2m_count": 22,
+      "beyond_2m_older_mae_m": 1.3623463055858096,
+      "survey_median_shift_m": 0.08422385736888316,
+      "survey_mae_m": 0.08815054694993159,
+      "mesh_vs_primary_mae_m": 0.5864224482791064,
+      "mesh_vs_older_mae_m": 0.6693278232974986
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask-returnplanes-campus-preserve": {
+    "w1460053152": {
+      "pairs": 36,
+      "name": "Undergraduate Academic Building",
+      "beyond_2m_count": 21,
+      "beyond_2m_older_mae_m": 2.7025819623131744,
+      "survey_median_shift_m": -0.002719462762080127,
+      "survey_mae_m": 0.4851995795060817,
+      "mesh_vs_primary_mae_m": 7.4288635723759615,
+      "mesh_vs_older_mae_m": 7.0422013266685175
+    },
+    "w431328517": {
+      "pairs": 357,
+      "name": null,
+      "beyond_2m_count": 30,
+      "beyond_2m_older_mae_m": 19.320201702970095,
+      "survey_median_shift_m": 0.07324392363649679,
+      "survey_mae_m": 0.0730433381955329,
+      "mesh_vs_primary_mae_m": 0.42258296571990833,
+      "mesh_vs_older_mae_m": 0.49365901520356537
+    },
+    "w24025438": {
+      "pairs": 639,
+      "name": "Hesse Hall",
+      "beyond_2m_count": 43,
+      "beyond_2m_older_mae_m": 10.918023833497006,
+      "survey_median_shift_m": 0.06554526113808379,
+      "survey_mae_m": 0.06454590270443994,
+      "mesh_vs_primary_mae_m": 0.07383605898519334,
+      "mesh_vs_older_mae_m": 0.12237779957283489
+    },
+    "r1734979.0": {
+      "pairs": 12348,
+      "name": null,
+      "beyond_2m_count": 219,
+      "beyond_2m_older_mae_m": 0.18013585203716437,
+      "survey_median_shift_m": 0.05634261363237414,
+      "survey_mae_m": 0.06370320749468059,
+      "mesh_vs_primary_mae_m": 1.1579337664932545,
+      "mesh_vs_older_mae_m": 1.1913646507763045
+    },
+    "w1013163023": {
+      "pairs": 19,
+      "name": "Residence Inn by Marriott Berkeley",
+      "beyond_2m_count": 6,
+      "beyond_2m_older_mae_m": 7.868495486380978,
+      "survey_median_shift_m": 6.982388425212214,
+      "survey_mae_m": 7.1336276310994675,
+      "mesh_vs_primary_mae_m": 0.0428338319494148,
+      "mesh_vs_older_mae_m": 7.1691416219629485
+    },
+    "w38896119": {
+      "pairs": 1204,
+      "name": null,
+      "beyond_2m_count": 22,
+      "beyond_2m_older_mae_m": 1.719908195991062,
+      "survey_median_shift_m": 0.08422385736888316,
+      "survey_mae_m": 0.08815054694993159,
+      "mesh_vs_primary_mae_m": 0.6295691301533595,
+      "mesh_vs_older_mae_m": 0.6916259046564723
+    }
+  }
+}

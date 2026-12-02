@@ -1,0 +1,11 @@
+{
+  "collections_checked": 56,
+  "overlapping_collection_extents": [
+    {
+      "region": "berkeley",
+      "collection": "american-cities-3d",
+      "catalog_url": "https://storage.googleapis.com/city3d-stac/american-cities-3d/collection.json",
+      "item_links": 5229
+    }
+  ]
+}

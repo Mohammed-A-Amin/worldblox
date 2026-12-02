@@ -1,0 +1,54 @@
+{
+  "service-junctions": {
+    "0.08": {
+      "full": 25,
+      "partial": 2,
+      "missing": 9,
+      "full_within_5cm": 22,
+      "median_max_gap_m": 0.002853214614049193,
+      "worst_gap_m": 0.23133734773372794
+    },
+    "0.35": {
+      "full": 26,
+      "partial": 1,
+      "missing": 9,
+      "full_within_5cm": 20,
+      "median_max_gap_m": 0.005932523357977004,
+      "worst_gap_m": 0.24065472478046956
+    },
+    "0.75": {
+      "full": 28,
+      "partial": 1,
+      "missing": 7,
+      "full_within_5cm": 18,
+      "median_max_gap_m": 0.029462473999330996,
+      "worst_gap_m": 0.2544582463311542
+    }
+  },
+  "low-paving-cli": {
+    "0.08": {
+      "full": 25,
+      "partial": 2,
+      "missing": 9,
+      "full_within_5cm": 22,
+      "median_max_gap_m": 0.00285286086410963,
+      "worst_gap_m": 0.1048543827805446
+    },
+    "0.35": {
+      "full": 26,
+      "partial": 1,
+      "missing": 9,
+      "full_within_5cm": 20,
+      "median_max_gap_m": 0.005931352728758554,
+      "worst_gap_m": 0.15890469769746574
+    },
+    "0.75": {
+      "full": 28,
+      "partial": 1,
+      "missing": 7,
+      "full_within_5cm": 20,
+      "median_max_gap_m": 0.025049590838420954,
+      "worst_gap_m": 0.18371680437111593
+    }
+  }
+}

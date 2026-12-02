@@ -1,0 +1,248 @@
+{
+  "assembly": "9d41cbcf16b2d945acf51141759ad4ac85309da72da7c1def5ee3c104e54c44e",
+  "rows": [
+    {
+      "eye_height_samples": 90,
+      "eye_height_wall_hits": 90,
+      "feature": "r1734951",
+      "name": "Hearst Memorial Gymnasium",
+      "ring": 0,
+      "samples": 411,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 49,
+      "eye_height_wall_hits": 49,
+      "feature": "r1734951",
+      "name": "Hearst Memorial Gymnasium",
+      "ring": 1,
+      "samples": 89,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 49,
+      "eye_height_wall_hits": 49,
+      "feature": "r1734951",
+      "name": "Hearst Memorial Gymnasium",
+      "ring": 2,
+      "samples": 95,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 146,
+      "eye_height_wall_hits": 137,
+      "feature": "r1734952.0",
+      "name": "Spieker Aquatics Complex",
+      "ring": 0,
+      "samples": 1084,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 44,
+      "eye_height_wall_hits": 37,
+      "feature": "r1734952.0",
+      "name": "Spieker Aquatics Complex",
+      "ring": 1,
+      "samples": 98,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 98,
+      "blockers": {
+        "r05_c03_w417682505_0_0_0_building": 98
+      }
+    },
+    {
+      "eye_height_samples": 370,
+      "eye_height_wall_hits": 262,
+      "feature": "r1734979.0",
+      "name": null,
+      "ring": 0,
+      "samples": 9580,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 121,
+      "eye_height_wall_hits": 121,
+      "feature": "r18934",
+      "name": "Dwinelle Hall",
+      "ring": 0,
+      "samples": 853,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 69,
+      "eye_height_wall_hits": 69,
+      "feature": "r18935",
+      "name": "Cory Hall",
+      "ring": 0,
+      "samples": 261,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 42,
+      "eye_height_wall_hits": 42,
+      "feature": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "ring": 0,
+      "samples": 91,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 57,
+      "eye_height_wall_hits": 57,
+      "feature": "r6411209",
+      "name": "Evans Hall",
+      "ring": 0,
+      "samples": 176,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 20,
+      "eye_height_wall_hits": 20,
+      "feature": "r6963702",
+      "name": "The Wright Institute",
+      "ring": 0,
+      "samples": 13,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 117,
+      "eye_height_wall_hits": 117,
+      "feature": "r7981332",
+      "name": "Wheeler Hall",
+      "ring": 0,
+      "samples": 775,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 775,
+      "blockers": {
+        "r03_c04_w558624075_0_0_0_building": 775
+      }
+    },
+    {
+      "eye_height_samples": 130,
+      "eye_height_wall_hits": 130,
+      "feature": "r94099",
+      "name": "Valley Life Sciences Building",
+      "ring": 0,
+      "samples": 626,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 70,
+      "eye_height_wall_hits": 70,
+      "feature": "r945393.0",
+      "name": "International House",
+      "ring": 0,
+      "samples": 265,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 0,
+      "blockers": {}
+    },
+    {
+      "eye_height_samples": 25,
+      "eye_height_wall_hits": 25,
+      "feature": "r945393.0",
+      "name": "International House",
+      "ring": 1,
+      "samples": 38,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 38,
+      "blockers": {
+        "r04_c09_w1013176579_0_0_0_building": 38
+      }
+    },
+    {
+      "eye_height_samples": 14,
+      "eye_height_wall_hits": 14,
+      "feature": "w24024499.0",
+      "name": "Campbell Hall",
+      "ring": 0,
+      "samples": 8,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 8,
+      "blockers": {
+        "r01_c06_w903602692_0_0_0_building": 8
+      }
+    },
+    {
+      "eye_height_samples": 25,
+      "eye_height_wall_hits": 25,
+      "feature": "w24024507.0",
+      "name": "The Campanile (Sather Tower)",
+      "ring": 0,
+      "samples": 33,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 33,
+      "blockers": {
+        "r02_c05_w1013163515_0_0_0_building": 33
+      }
+    },
+    {
+      "eye_height_samples": 45,
+      "eye_height_wall_hits": 45,
+      "feature": "w27293995.0",
+      "name": "The Law Building",
+      "ring": 0,
+      "samples": 62,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 62,
+      "blockers": {
+        "r04_c08_w1314520880_0_0_0_building": 62,
+        "r04_c08_w1314520871_0_0_0_building": 14
+      }
+    },
+    {
+      "eye_height_samples": 85,
+      "eye_height_wall_hits": 85,
+      "feature": "w27293997.0",
+      "name": "Simon Hall",
+      "ring": 0,
+      "samples": 270,
+      "owner_exported": true,
+      "owner_hits": 0,
+      "other_hits": 270,
+      "blockers": {
+        "r04_c08_w431329067_0_0_0_building": 270
+      }
+    }
+  ]
+}

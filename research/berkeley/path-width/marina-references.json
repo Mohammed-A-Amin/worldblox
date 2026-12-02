@@ -1,0 +1,213 @@
+{
+ "source_role": "2020 city orthophoto independently interpreted at midpoint cross-section by one assistant. Original chips plus fixed metric ruler only. No candidate overlays or predicted widths shown. Null means either the route could not be distinguished from adjacent surfaces or the individual boundary was occluded. Numerical marks reflect image edges, approximate to 0.2\u20130.5 m depending on contrast; no field accuracy calibration.",
+ "rows": [
+  {
+   "id": "10320614",
+   "region": "marina",
+   "blind_sheet_number": 0,
+   "left": 0.25,
+   "right": 2.75,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320970",
+   "region": "marina",
+   "blind_sheet_number": 1,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  },
+  {
+   "id": "10320479",
+   "region": "marina",
+   "blind_sheet_number": 2,
+   "left": -0.95,
+   "right": 0.7,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10321152",
+   "region": "marina",
+   "blind_sheet_number": 3,
+   "left": null,
+   "right": null,
+   "context": "indistinct_grass"
+  },
+  {
+   "id": "476005550",
+   "region": "marina",
+   "blind_sheet_number": 4,
+   "left": null,
+   "right": 2.35,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "10320612",
+   "region": "marina",
+   "blind_sheet_number": 5,
+   "left": 1.0,
+   "right": 2.4,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320972",
+   "region": "marina",
+   "blind_sheet_number": 6,
+   "left": null,
+   "right": null,
+   "context": "obscured_or_multiple"
+  },
+  {
+   "id": "1445237535",
+   "region": "marina",
+   "blind_sheet_number": 7,
+   "left": null,
+   "right": null,
+   "context": "indistinct_grass"
+  },
+  {
+   "id": "1445237533",
+   "region": "marina",
+   "blind_sheet_number": 8,
+   "left": null,
+   "right": null,
+   "context": "ambiguous_rut_extent"
+  },
+  {
+   "id": "1445237534",
+   "region": "marina",
+   "blind_sheet_number": 9,
+   "left": null,
+   "right": null,
+   "context": "indistinct_shore"
+  },
+  {
+   "id": "10320470",
+   "region": "marina",
+   "blind_sheet_number": 10,
+   "left": null,
+   "right": -0.7,
+   "context": "indistinct_left_edge"
+  },
+  {
+   "id": "10320872",
+   "region": "marina",
+   "blind_sheet_number": 11,
+   "left": 0.1,
+   "right": 1.2,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "1072769533",
+   "region": "marina",
+   "blind_sheet_number": 12,
+   "left": -0.85,
+   "right": null,
+   "context": "plaza"
+  },
+  {
+   "id": "10320858",
+   "region": "marina",
+   "blind_sheet_number": 13,
+   "left": -4.3,
+   "right": 0.95,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320610",
+   "region": "marina",
+   "blind_sheet_number": 14,
+   "left": -0.35,
+   "right": 2.75,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320860",
+   "region": "marina",
+   "blind_sheet_number": 15,
+   "left": -3.8,
+   "right": 1.55,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320472",
+   "region": "marina",
+   "blind_sheet_number": 16,
+   "left": -1.05,
+   "right": 0.45,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320616",
+   "region": "marina",
+   "blind_sheet_number": 17,
+   "left": -2.7,
+   "right": 0.3,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320611",
+   "region": "marina",
+   "blind_sheet_number": 18,
+   "left": null,
+   "right": null,
+   "context": "plaza"
+  },
+  {
+   "id": "10320480",
+   "region": "marina",
+   "blind_sheet_number": 19,
+   "left": null,
+   "right": 0.45,
+   "context": "partly_canopied"
+  },
+  {
+   "id": "117767450",
+   "region": "marina",
+   "blind_sheet_number": 20,
+   "left": null,
+   "right": null,
+   "context": "indistinct_scrub"
+  },
+  {
+   "id": "10321009",
+   "region": "marina",
+   "blind_sheet_number": 21,
+   "left": null,
+   "right": -0.4,
+   "context": "indistinct_left_edge"
+  },
+  {
+   "id": "10320613",
+   "region": "marina",
+   "blind_sheet_number": 22,
+   "left": -0.85,
+   "right": 2.9,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "1157813822",
+   "region": "marina",
+   "blind_sheet_number": 23,
+   "left": null,
+   "right": null,
+   "context": "plaza"
+  },
+  {
+   "id": "476005552",
+   "region": "marina",
+   "blind_sheet_number": 24,
+   "left": -0.55,
+   "right": 2.15,
+   "context": "open_bare_trail"
+  },
+  {
+   "id": "10320974",
+   "region": "marina",
+   "blind_sheet_number": 25,
+   "left": null,
+   "right": null,
+   "context": "canopy"
+  }
+ ]
+}

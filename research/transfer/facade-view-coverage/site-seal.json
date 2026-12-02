@@ -1,0 +1,30 @@
+{
+  "a-geometry": {
+    "count": 29,
+    "mesh_sha256": "4a5d04f2cb7fa600256ce0967fb701af586bc87831e741a4dcc6210c79e78f9a",
+    "record_sha256": "8db40d6e4cd2c691ccaa0abc47ad1cfd0d4249e2bb25ad24590ca1c727d9c5b5",
+    "source": "eth3d-facade",
+    "source_split_sha256": "86a8fda9ce5aa379f1dbf4943ec70c2c45716fde06d9b8e5a3ef1631b267644a"
+  },
+  "a-texture": {
+    "count": 29,
+    "mesh_sha256": "4a5d04f2cb7fa600256ce0967fb701af586bc87831e741a4dcc6210c79e78f9a",
+    "record_sha256": "8db40d6e4cd2c691ccaa0abc47ad1cfd0d4249e2bb25ad24590ca1c727d9c5b5",
+    "source": "eth3d-facade",
+    "source_split_sha256": "86a8fda9ce5aa379f1dbf4943ec70c2c45716fde06d9b8e5a3ef1631b267644a"
+  },
+  "b-geometry": {
+    "count": 8,
+    "mesh_sha256": "f0da1aaaa2444b6777f8a4785ca26d895cf72b6bbc41393155baff1d3c9e2430",
+    "record_sha256": "9189acb29acb66c9dab5cb80bf3290c0fce87cac171f6f8ebad6eb8b73cbd643",
+    "source": "eth3d-facade",
+    "source_split_sha256": "52b700aaa43b086e9d6e4c2ac7d8779b93dfae1f9e5f930fe28318791243270e"
+  },
+  "b-texture": {
+    "count": 6,
+    "mesh_sha256": "3df06c428ad7597e3f8aded9bb32c737ba27eafbbc1692a5a6efa6ef061ead61",
+    "record_sha256": "0bf719c6d3d12dbaa5af3077cb8c4bc96357a4bc9dd7aff3e73f9a496d01b496",
+    "source": "eth3d-facade",
+    "source_split_sha256": "52b700aaa43b086e9d6e4c2ac7d8779b93dfae1f9e5f930fe28318791243270e"
+  }
+}

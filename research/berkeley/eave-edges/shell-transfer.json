@@ -1,0 +1,443 @@
+{
+  "clock": "process_time and perf_counter, sequential, warm cache, Python process excludes shell startup",
+  "machine": "arm64",
+  "original_rule_function_sha256": {
+    "apply": "5c1f23ecc5aaca4631cb6b2538378863461f4a23c56984a1be34ef2025a77fee",
+    "correction": "04f4391ae232d5b7d85df1d024e003751b6182fee804d685d92fe15351516f05",
+    "shell_geometry": "64f691c4120cb4467ee2e980e3905712acb90cd56d98a867cbb96fe7cf0ab5d4"
+  },
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "per_repeat_checksums_identical": {
+    "berkeley": {
+      "candidate.glb": "972fe2e0d68da41fefd997baac05018de522efc408ea75df1f48090f47db94e3",
+      "construction.json": "64f314ee7f681001409cbf6c77c6898b5aba57cae0a6a4a5f64fff8c9f460e1f",
+      "paired.json": "3451cfa160b09cdab680dd9c357b7396642356c6306ba3db4ec49174643d9ee3",
+      "patches/run.json": "ea955f10f63e86f2f649f9a0a801debbd94a83dd3f2ea8a06da74ea5890d8804"
+    },
+    "oakland": {
+      "candidate.glb": "176cc3eb3b1bb63b12b53f20b90a98e9bc94ec0b99ee342e8ff0f83fb6a2214f",
+      "construction.json": "e257560c5bc03414eec19d48e2657bfd6bed997317ef323b98ad8b5dd8a8c4f1",
+      "paired.json": "d5f5af31d9345284c156dc923b72c01a939bd4104bbd82a2658debad6a07ec76",
+      "patches/run.json": "80fc8bdcba4da4f279738e0e8b5a5b6c39bbc08de6c46d90aecbefedb4a12469"
+    }
+  },
+  "protocol_sha256": "3864ec682b43d27335fd32ec0f81993b53fcc07be784bc0f64a5b92d2a08ea6b",
+  "regions": {
+    "berkeley": {
+      "affected_parents": 114,
+      "all": {
+        "closed_shells": 164,
+        "features": 164,
+        "physical_outline": {
+          "edges": 220,
+          "equal_edge_mae_m_each": 0.7907212700049285,
+          "max_xy_difference_m": 0,
+          "sites": 1228
+        },
+        "registered_raw": {
+          "best_changed_parent": {
+            "id": "w278589021",
+            "mean_absolute_error_change_m": -0.28769320876946286
+          },
+          "changed_parents_harmed_over_005m": 1,
+          "changed_parents_improved_over_005m": 63,
+          "common": {
+            "adverse_increase_p95_m_including_zeros": 0.040947170504681205,
+            "harmed_over_005m": 873,
+            "harmed_over_010m": 376,
+            "harmed_over_025m": 56,
+            "improved_over_005m": 4430,
+            "mae_original_candidate_m": [
+              0.400078126647917,
+              0.3686348532257339
+            ],
+            "max_adverse_increase_m": 0.40000152587890625,
+            "n": 19942,
+            "p90_original_candidate_m": [
+              0.9058530814934572,
+              0.8534920320553406
+            ],
+            "p95_original_candidate_m": [
+              1.458726185824537,
+              1.4143613582101937
+            ]
+          },
+          "equal_changed_parent_mae_m": [
+            0.42795592677094285,
+            0.3579174608224329
+          ],
+          "equal_parent_mean_difference_ci95_m": [
+            -0.08235374628841052,
+            -0.05720594578706271
+          ],
+          "observed": 22647,
+          "parents_with_a_changed_observation": 103,
+          "physically_changed": {
+            "adverse_increase_p95_m_including_zeros": 0.09296640665439919,
+            "harmed_over_005m": 873,
+            "harmed_over_010m": 376,
+            "harmed_over_025m": 56,
+            "improved_over_005m": 4430,
+            "mae_original_candidate_m": [
+              0.34464214868501997,
+              0.27120085687613565
+            ],
+            "max_adverse_increase_m": 0.40000152587890625,
+            "n": 8538,
+            "p90_original_candidate_m": [
+              0.742242563571962,
+              0.6214192122481933
+            ],
+            "p95_original_candidate_m": [
+              1.1439388996458573,
+              0.9846986826971007
+            ]
+          },
+          "worst_changed_parent": {
+            "id": "w24025422",
+            "mean_absolute_error_change_m": 0.137402595039124
+          }
+        },
+        "routes": {
+          "retain_no_supported_delta": 50,
+          "update_interior": 114
+        },
+        "screened_whole_roof": {
+          "best_changed_parent": {
+            "id": "w109190447",
+            "mean_absolute_error_change_m": -0.21329238212533136
+          },
+          "changed_parents_harmed_over_005m": 4,
+          "changed_parents_improved_over_005m": 43,
+          "common": {
+            "adverse_increase_p95_m_including_zeros": 0.0,
+            "harmed_over_005m": 105,
+            "harmed_over_010m": 50,
+            "harmed_over_025m": 13,
+            "improved_over_005m": 315,
+            "mae_original_candidate_m": [
+              0.8242311068797687,
+              0.8229555023894629
+            ],
+            "max_adverse_increase_m": 0.40000152587890625,
+            "n": 29186,
+            "p90_original_candidate_m": [
+              1.509682440615542,
+              1.5062815571390615
+            ],
+            "p95_original_candidate_m": [
+              3.2184107099753305,
+              3.2184107099753305
+            ]
+          },
+          "equal_changed_parent_mae_m": [
+            0.556532121926055,
+            0.5094844620689378
+          ],
+          "equal_parent_mean_difference_ci95_m": [
+            -0.059022389817594334,
+            -0.03583105171803614
+          ],
+          "observed": 29186,
+          "parents_with_a_changed_observation": 107,
+          "physically_changed": {
+            "adverse_increase_p95_m_including_zeros": 0.1286933014588726,
+            "harmed_over_005m": 105,
+            "harmed_over_010m": 50,
+            "harmed_over_025m": 13,
+            "improved_over_005m": 315,
+            "mae_original_candidate_m": [
+              0.49602872499791395,
+              0.4460558692110678
+            ],
+            "max_adverse_increase_m": 0.40000152587890625,
+            "n": 745,
+            "p90_original_candidate_m": [
+              0.8412467502709208,
+              0.7603716375193503
+            ],
+            "p95_original_candidate_m": [
+              1.3573563745046553,
+              1.3204462899227734
+            ]
+          },
+          "worst_changed_parent": {
+            "id": "w270523632",
+            "mean_absolute_error_change_m": 0.08594525123758245
+          }
+        }
+      },
+      "both_corners_primary_supported_in_frozen_strips": 0,
+      "changed_distinct_roof_vertices": 1183,
+      "input_sha256": "e0bfae03b8174dd365825ef256c2f9ec1586fbb3f637ed4bdce7127afa3c0266",
+      "local_overrides": 0,
+      "older": {
+        "cropped_sha256": "8dca729186a6da8cdcbf599e671cd729b46c69f9c68d07483d186a2c01d007ca",
+        "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+        "edge_point_assignments": 200204,
+        "raw_nodes_read": 158,
+        "seconds": 2.606831166020129,
+        "snapshot_manifest_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481"
+      },
+      "ordinary_edges": 284,
+      "output_sha256": "972fe2e0d68da41fefd997baac05018de522efc408ea75df1f48090f47db94e3",
+      "paid_calls": 0,
+      "patch_sha256": "3e65a3dcb725652d33c5c7253be55fbe3d73d5ab46aa5afaf3211b312f91fb12",
+      "preserved_images": 166,
+      "preserved_materials": 169,
+      "primary": {
+        "cropped_sha256": "e7b01e0ca935d7555d64abcf8d97937e3513332ffa50eb2538c138087fddbcaa",
+        "dataset": "CA_AlamedaCo_3_2021",
+        "edge_point_assignments": 5211769,
+        "raw_nodes_read": 1438,
+        "seconds": 23.848169167002197,
+        "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+      },
+      "unaffected_primitive_assets": 952,
+      "wall_or_bottom_vertices_preserved": 118094
+    },
+    "oakland": {
+      "affected_parents": 5,
+      "all": {
+        "closed_shells": 14,
+        "features": 14,
+        "physical_outline": {
+          "edges": 15,
+          "equal_edge_mae_m_each": 0.8298012347945066,
+          "max_xy_difference_m": 0,
+          "sites": 56
+        },
+        "registered_raw": {
+          "best_changed_parent": {
+            "id": "w475509346",
+            "mean_absolute_error_change_m": -0.08027375673930578
+          },
+          "changed_parents_harmed_over_005m": 0,
+          "changed_parents_improved_over_005m": 3,
+          "common": {
+            "adverse_increase_p95_m_including_zeros": 0.0,
+            "harmed_over_005m": 3,
+            "harmed_over_010m": 2,
+            "harmed_over_025m": 0,
+            "improved_over_005m": 104,
+            "mae_original_candidate_m": [
+              0.40187293793395507,
+              0.38418873626412176
+            ],
+            "max_adverse_increase_m": 0.16071115433508254,
+            "n": 633,
+            "p90_original_candidate_m": [
+              0.6195123473224722,
+              0.6195123473224722
+            ],
+            "p95_original_candidate_m": [
+              1.718544276843422,
+              1.718544276843422
+            ]
+          },
+          "equal_changed_parent_mae_m": [
+            0.1830512859631883,
+            0.1363657034734524
+          ],
+          "equal_parent_mean_difference_ci95_m": [
+            -0.07238400585949778,
+            -0.020617737542836335
+          ],
+          "observed": 728,
+          "parents_with_a_changed_observation": 5,
+          "physically_changed": {
+            "adverse_increase_p95_m_including_zeros": 0.017966024252376502,
+            "harmed_over_005m": 3,
+            "harmed_over_010m": 2,
+            "harmed_over_025m": 0,
+            "improved_over_005m": 104,
+            "mae_original_candidate_m": [
+              0.1981559788575361,
+              0.13698603537663787
+            ],
+            "max_adverse_increase_m": 0.16071115433508254,
+            "n": 183,
+            "p90_original_candidate_m": [
+              0.3279593171635625,
+              0.28995872183923127
+            ],
+            "p95_original_candidate_m": [
+              0.39466991877498786,
+              0.3426326003747605
+            ]
+          },
+          "worst_changed_parent": {
+            "id": "w336955020",
+            "mean_absolute_error_change_m": -5.5352630623922705e-06
+          }
+        },
+        "routes": {
+          "retain_no_supported_delta": 9,
+          "update_interior": 5
+        },
+        "screened_whole_roof": {
+          "best_changed_parent": {
+            "id": "w431587487",
+            "mean_absolute_error_change_m": -0.08264378951488283
+          },
+          "changed_parents_harmed_over_005m": 0,
+          "changed_parents_improved_over_005m": 2,
+          "common": {
+            "adverse_increase_p95_m_including_zeros": 0.0,
+            "harmed_over_005m": 0,
+            "harmed_over_010m": 0,
+            "harmed_over_025m": 0,
+            "improved_over_005m": 5,
+            "mae_original_candidate_m": [
+              0.45749102750056064,
+              0.4566103064412297
+            ],
+            "max_adverse_increase_m": 0.007108689292500969,
+            "n": 725,
+            "p90_original_candidate_m": [
+              1.1378382824029591,
+              1.1378382824029591
+            ],
+            "p95_original_candidate_m": [
+              2.0033321030043165,
+              2.0033321030043165
+            ]
+          },
+          "equal_changed_parent_mae_m": [
+            0.09425640691139137,
+            0.06009751702016999
+          ],
+          "equal_parent_mean_difference_ci95_m": [
+            -0.06307246062879521,
+            -0.0076897508185222565
+          ],
+          "observed": 725,
+          "parents_with_a_changed_observation": 5,
+          "physically_changed": {
+            "adverse_increase_p95_m_including_zeros": 0.0028434757170003777,
+            "harmed_over_005m": 0,
+            "harmed_over_010m": 0,
+            "harmed_over_025m": 0,
+            "improved_over_005m": 5,
+            "mae_original_candidate_m": [
+              0.1382546527792902,
+              0.08913751677813422
+            ],
+            "max_adverse_increase_m": 0.007108689292500969,
+            "n": 13,
+            "p90_original_candidate_m": [
+              0.27206641417627964,
+              0.20561270497096878
+            ],
+            "p95_original_candidate_m": [
+              0.2942322012511297,
+              0.2626146810611401
+            ]
+          },
+          "worst_changed_parent": {
+            "id": "w475509346",
+            "mean_absolute_error_change_m": 0.007108689292500969
+          }
+        }
+      },
+      "both_corners_primary_supported_in_frozen_strips": 0,
+      "changed_distinct_roof_vertices": 30,
+      "input_sha256": "139b43af971b4eb69455e7a33c2a17260e6313e17bc9d6d4026fc3632300ccf6",
+      "local_overrides": 0,
+      "older": {
+        "cropped_sha256": "501473aec6bfa67b78848f5ab920cf099f554a3fad9462ee6ea655d8443c6e7d",
+        "dataset": "ARRA-CA_SanFranCoast_2010",
+        "edge_point_assignments": 5504,
+        "raw_nodes_read": 15,
+        "seconds": 0.30268079199595377,
+        "snapshot_manifest_sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5"
+      },
+      "ordinary_edges": 19,
+      "output_sha256": "176cc3eb3b1bb63b12b53f20b90a98e9bc94ec0b99ee342e8ff0f83fb6a2214f",
+      "paid_calls": 0,
+      "patch_sha256": "c818eeb21945ab49d0530e9cdf7d20dbe8e464a6d0ba62dea79cf26365e975d4",
+      "preserved_images": 8,
+      "preserved_materials": 8,
+      "primary": {
+        "cropped_sha256": "0a104cccb2e425e318e3b47c5ca2441825f8de8d765ca579d004ff5194cd232e",
+        "dataset": "CA_AlamedaCo_2_2021",
+        "edge_point_assignments": 75423,
+        "raw_nodes_read": 33,
+        "seconds": 0.5622135839657858,
+        "snapshot_manifest_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3"
+      },
+      "unaffected_primitive_assets": 53,
+      "wall_or_bottom_vertices_preserved": 4222
+    }
+  },
+  "timings": [
+    {
+      "berkeley": {
+        "complete_shell_construction": {
+          "process_cpu_s": 1.0906999999999996,
+          "wall_s": 1.1010817079804838
+        },
+        "physical_audit_and_held_out_grading": {
+          "process_cpu_s": 4.762542,
+          "wall_s": 4.891603416996077
+        },
+        "raw_profiles_to_roof_patches": {
+          "process_cpu_s": 2.410327,
+          "wall_s": 2.424103500030469
+        }
+      },
+      "oakland": {
+        "complete_shell_construction": {
+          "process_cpu_s": 0.036268999999999885,
+          "wall_s": 0.036492375016678125
+        },
+        "physical_audit_and_held_out_grading": {
+          "process_cpu_s": 0.1411049999999996,
+          "wall_s": 0.14209429203765467
+        },
+        "raw_profiles_to_roof_patches": {
+          "process_cpu_s": 0.09084599999999998,
+          "wall_s": 0.09149320801952854
+        },
+        "reconstruct_original_review": {
+          "process_cpu_s": 0.09579699999999924,
+          "wall_s": 0.10250333300791681
+        }
+      }
+    },
+    {
+      "berkeley": {
+        "complete_shell_construction": {
+          "process_cpu_s": 1.0799189999999985,
+          "wall_s": 1.1242398339672945
+        },
+        "physical_audit_and_held_out_grading": {
+          "process_cpu_s": 4.6072109999999995,
+          "wall_s": 4.589747750025708
+        },
+        "raw_profiles_to_roof_patches": {
+          "process_cpu_s": 2.489051,
+          "wall_s": 2.5035023750388063
+        }
+      },
+      "oakland": {
+        "complete_shell_construction": {
+          "process_cpu_s": 0.0643090000000015,
+          "wall_s": 0.06588974996702746
+        },
+        "physical_audit_and_held_out_grading": {
+          "process_cpu_s": 0.1369100000000003,
+          "wall_s": 0.13754449994303286
+        },
+        "raw_profiles_to_roof_patches": {
+          "process_cpu_s": 0.0918960000000002,
+          "wall_s": 0.09262900002067909
+        },
+        "reconstruct_original_review": {
+          "process_cpu_s": 0.08711900000000128,
+          "wall_s": 0.08900024998001754
+        }
+      }
+    }
+  ]
+}

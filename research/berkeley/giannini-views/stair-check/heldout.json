@@ -1,0 +1,37 @@
+{
+  "frame": 225,
+  "pixels_full": {
+    "low_left_front": [
+      820.6,
+      1244.0
+    ],
+    "low_left_outer": [
+      804.0,
+      1200.6
+    ],
+    "low_right_front": [
+      2482.6,
+      1496.0
+    ],
+    "low_right_outer": [
+      2725.4,
+      1418.0
+    ],
+    "jamb_left": [
+      1588.6,
+      1148.0
+    ],
+    "jamb_right": [
+      1823.4,
+      1160.0
+    ],
+    "leaf_left": [
+      1618.0,
+      1148.0
+    ],
+    "leaf_right": [
+      1792.0,
+      1157.4
+    ]
+  }
+}

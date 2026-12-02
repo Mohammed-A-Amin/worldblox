@@ -1,0 +1,38 @@
+{
+  "asset_sha256": "dde9651ed693a7df837ea9f8e165b9bdc3fceb8cea98fad1673130023f88b022",
+  "by_kind": {
+    "building": 400,
+    "environment": 66
+  },
+  "composite_placement_sha256": "d6f312e99e1f2fa85a523c179434576b250d3dcc06704a29714ab2839fdd3efb",
+  "facade_status": {
+    "no_registered_reference": 399,
+    "registered_view_measured": 1
+  },
+  "independent_ground": {
+    "compared_samples": 50105,
+    "median_absolute_m": 0.06639698405501804,
+    "median_signed_m": 0.04463877082446288,
+    "p90_absolute_m": 0.2623226920343086
+  },
+  "packets": 466,
+  "review_sha256": {
+    "buildings.json": "73d47b8bfb743bd96ed4acfd45f1020f4d9097eafa12f22173f2bfa85a8b0c2f",
+    "environment.json": "94c34f63a7c8ae564d24a8f3f97f5e56edc207867cea5f037f68c3dac5c49443",
+    "facades.json": "989a7e508f44b76bf4a080e3a7b83f7298c7008a3a1b0df033bc57757be2dfe1",
+    "selected-street-views.json": "aaa006131595d12cc2b3685f569ae956523cb454e4946ca087c35c388bbfeeaa",
+    "summary.json": "53f6b08654642b9cfd0cf03a4d17143d303dbc9759dbdaab3b773753b09ad315",
+    "work-queue.jsonl": "2d10ab4e6fcaed5d98ee26e009654fa93687b6102c265776889efa35a70d63f7"
+  },
+  "roof_status": {
+    "measured": 303,
+    "sparse": 90,
+    "ungraded_insufficient_paired_ground": 4,
+    "ungraded_no_interior_sites": 3
+  },
+  "routes": {
+    "below_terrain": 82,
+    "material_present_at_or_above_terrain": 19181
+  },
+  "scale_max_tile_error_m": 2.9907226689829258e-05
+}

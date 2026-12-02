@@ -1,0 +1,300 @@
+[
+  {
+    "feature": "w1023479352",
+    "name": null,
+    "length_m": 1.1080375613772568,
+    "default_width_m": 1.6999999999999642,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1034706078",
+    "name": null,
+    "length_m": 9.857952705667302,
+    "default_width_m": 1.7000000000000561,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1037015082",
+    "name": null,
+    "length_m": 22.999750335833244,
+    "default_width_m": 1.6999846057242114,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1090888159",
+    "name": null,
+    "length_m": 10.217436792115352,
+    "default_width_m": 1.7000000000000568,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w109187411",
+    "name": null,
+    "length_m": 8.54498532262782,
+    "default_width_m": 1.6994749217042013,
+    "status": "curved span"
+  },
+  {
+    "feature": "w109187412",
+    "name": "Star of David Bridge",
+    "length_m": 10.305094777387927,
+    "default_width_m": 3.499999999999962,
+    "status": "Deck width is not stable"
+  },
+  {
+    "feature": "w109187414",
+    "name": null,
+    "length_m": 8.103737207927384,
+    "default_width_m": 1.6999999999999862,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w109187418",
+    "name": "Hilgard Way",
+    "length_m": 6.045986225353889,
+    "default_width_m": 1.9999999999999518,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w109187427",
+    "name": "Wickson Road",
+    "length_m": 11.25352454742044,
+    "default_width_m": 5.00000000000001,
+    "classified_returns": 5517,
+    "fit_cells": 409,
+    "cross_sections": 11,
+    "lateral_limits_m": [
+      -3.2250519158946203,
+      5.444810896485215
+    ],
+    "width_m": 8.669862812379836,
+    "plane": [
+      0.010809068771469345,
+      0.01579562246208286,
+      66.95912888402556
+    ],
+    "status": "candidate"
+  },
+  {
+    "feature": "w1224670945",
+    "name": null,
+    "length_m": 5.733695561541486,
+    "default_width_m": 1.6999999999999824,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1224670947",
+    "name": null,
+    "length_m": 7.166240250716226,
+    "default_width_m": 1.6999999999999165,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1224670952",
+    "name": null,
+    "length_m": 16.884839167256555,
+    "default_width_m": 1.692781284671484,
+    "status": "curved span"
+  },
+  {
+    "feature": "w1224670953",
+    "name": null,
+    "length_m": 9.090135032330126,
+    "default_width_m": 1.6999999999999684,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1236396874",
+    "name": null,
+    "length_m": 12.12239426049764,
+    "default_width_m": 1.7000000000000002,
+    "classified_returns": 5638,
+    "fit_cells": 423,
+    "cross_sections": 12,
+    "lateral_limits_m": [
+      -6.818210250833895,
+      1.9687597168988082
+    ],
+    "width_m": 8.786969967732702,
+    "plane": [
+      0.011266129108222658,
+      0.01511766595850653,
+      66.95366927598465
+    ],
+    "status": "candidate"
+  },
+  {
+    "feature": "w1309152866",
+    "name": null,
+    "length_m": 13.481939789556435,
+    "default_width_m": 1.7000000000000526,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1368012867",
+    "name": null,
+    "length_m": 9.197073361659596,
+    "default_width_m": 1.6999999999999578,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1377094019",
+    "name": null,
+    "length_m": 1.911870939658473,
+    "default_width_m": 1.6999999816933828,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w1377094039",
+    "name": null,
+    "length_m": 1.9395211900746199,
+    "default_width_m": 1.699999999999984,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w184900413",
+    "name": null,
+    "length_m": 27.800411190470626,
+    "default_width_m": 1.682583781338248,
+    "status": "curved span"
+  },
+  {
+    "feature": "w184900414",
+    "name": null,
+    "length_m": 6.698011249580453,
+    "default_width_m": 1.700000000000074,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w188434142",
+    "name": "Sather Road",
+    "length_m": 28.104123952023787,
+    "default_width_m": 4.000000000000033,
+    "classified_returns": 32195,
+    "fit_cells": 1679,
+    "cross_sections": 24,
+    "lateral_limits_m": [
+      -10.40982403298532,
+      6.939825144300604
+    ],
+    "width_m": 17.349649177285926,
+    "plane": [
+      -0.008528840771889267,
+      -0.05164612314111058,
+      117.7856805061011
+    ],
+    "status": "candidate"
+  },
+  {
+    "feature": "w234529354",
+    "name": null,
+    "length_m": 9.413341609884814,
+    "default_width_m": 3.500000000000015,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w234529359",
+    "name": "Grinnell Pathway",
+    "length_m": 14.029431457783959,
+    "default_width_m": 1.6999999999999662,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w234529362",
+    "name": "Class of 1910 Bridge",
+    "length_m": 15.444740409939293,
+    "default_width_m": 1.7000000000000204,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w245284612",
+    "name": "Octagon Bridge",
+    "length_m": 8.816128897138983,
+    "default_width_m": 1.699999999999998,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w262173801",
+    "name": null,
+    "length_m": 15.27153026288834,
+    "default_width_m": 1.7000000000000353,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w311059213",
+    "name": "Class of 1923 Bridge",
+    "length_m": 16.458972352851095,
+    "default_width_m": 1.6999999999644217,
+    "status": "Too few supported cross-sections"
+  },
+  {
+    "feature": "w311059222",
+    "name": null,
+    "length_m": 14.376772060704303,
+    "default_width_m": 1.700000000000027,
+    "status": "Too few supported cross-sections"
+  },
+  {
+    "feature": "w312023661",
+    "name": null,
+    "length_m": 12.391492164842942,
+    "default_width_m": 1.6999999999999016,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w312023662",
+    "name": null,
+    "length_m": 11.607542754991625,
+    "default_width_m": 1.7000000000001119,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w314578480",
+    "name": null,
+    "length_m": 25.35106693865882,
+    "default_width_m": 3.499965840184534,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w417682503",
+    "name": null,
+    "length_m": 19.846449849425458,
+    "default_width_m": 1.699999999999884,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w430889496",
+    "name": null,
+    "length_m": 9.182511720215295,
+    "default_width_m": 1.6999995489619393,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w430889497",
+    "name": null,
+    "length_m": 8.64644398177426,
+    "default_width_m": 1.6999999999999824,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w430889520",
+    "name": null,
+    "length_m": 12.682401513691287,
+    "default_width_m": 1.699999927824722,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w44075226",
+    "name": "A. Richard Newton Bridge",
+    "length_m": 17.13004326811141,
+    "default_width_m": 1.6999999999999784,
+    "status": "Insufficient classified deck coverage"
+  },
+  {
+    "feature": "w760603473",
+    "name": null,
+    "length_m": 6.249719313383825,
+    "default_width_m": 1.6999999999999689,
+    "status": "Insufficient classified deck coverage"
+  }
+]

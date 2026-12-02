@@ -1,0 +1,35 @@
+{
+  "geographic_fit_sha256": "13302f9b0ec0e977c5577e55bfd6fcad55724dfe11f43645af059f0ad8d56146",
+  "marks": [
+    {
+      "five_control_error_m": 0.28244405774371995,
+      "map_width_error_m": 4.641187886737605,
+      "name": "left brick grid crossing"
+    },
+    {
+      "five_control_error_m": 0.09587976573751418,
+      "map_width_error_m": 4.655373239601726,
+      "name": "center brick grid crossing"
+    },
+    {
+      "five_control_error_m": 0.2680165589968058,
+      "map_width_error_m": 4.747433517175334,
+      "name": "right brick grid crossing"
+    },
+    {
+      "five_control_error_m": 0.4847490010225299,
+      "map_width_error_m": 3.644945129902493,
+      "name": "left transition from straight bottom tread into bevel"
+    },
+    {
+      "five_control_error_m": 0.21717447655641356,
+      "map_width_error_m": 4.5301765969992855,
+      "name": "right transition from straight bottom tread into bevel"
+    }
+  ],
+  "plan_widths_m": {
+    "outer_bend_pair": 15.850078864157112,
+    "straight_front_edge": 10.625117646407498
+  },
+  "source_sha256": "db4ca04b41e30351a792db6ebbb8df838712b7ce82a5a6ddb7a1685290a5968f"
+}

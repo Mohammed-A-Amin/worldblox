@@ -1,0 +1,48 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": []
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  },
+  "4": {
+    "projections": []
+  },
+  "5": {
+    "projections": [
+      {
+        "depth_m": 3.945,
+        "area_m2": 340.75,
+        "measured_cells": 961,
+        "bounds": [
+          0.75,
+          104.75,
+          35.25,
+          130.25
+        ],
+        "strips": [
+          604,
+          612
+        ],
+        "rectangle": {
+          "supported_fraction": 0.6445012787723785,
+          "conflicting_fraction": 0.11452117078715544,
+          "accepted": false
+        },
+        "modeled_area_m2": 340.75
+      }
+    ]
+  },
+  "6": {
+    "projections": []
+  },
+  "7": {
+    "projections": []
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "North Gate Hall",
+    "id": "w24025048",
+    "returns": 204327,
+    "selected": null
+  },
+  {
+    "name": "Haviland Hall",
+    "id": "w24025038",
+    "returns": 91366,
+    "selected": null
+  },
+  {
+    "name": "Doe Library",
+    "id": "r21101411",
+    "returns": 708046,
+    "selected": null
+  },
+  {
+    "name": "California Hall",
+    "id": "w24024512",
+    "returns": 110154,
+    "selected": null
+  },
+  {
+    "name": "Wheeler Hall",
+    "id": "r7981332",
+    "returns": 375146,
+    "selected": null
+  },
+  {
+    "name": "South Hall",
+    "id": "w24024509",
+    "returns": 117599,
+    "selected": null
+  }
+]

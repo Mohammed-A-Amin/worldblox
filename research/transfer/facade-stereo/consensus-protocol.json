@@ -1,0 +1,4 @@
+{
+ "purpose":"After seeing excessive false positives in the two-view source-detector arm, compare requiring three calibrated views, and additionally require the same normalized bar station in at least two other measured apertures on that physical facade. This is a post-hoc policy analysis on these two previously scored within-scene photographs; report all arms and the observation budget.",
+ "conditions":"Use only the retained per-camera construction measurements. Width and height must agree within 25 percent between apertures, horizontal penumbra based on plane normal agree to 10 degrees, centers within 0.7 m normal distance, strip station within 0.04 aperture span, identical axis. Corroborating instances must themselves have at least two direct distinct camera observations. A new stripe can never be added absent direct observation in its own location. A third-arm failure in low coverage must be visible."
+}

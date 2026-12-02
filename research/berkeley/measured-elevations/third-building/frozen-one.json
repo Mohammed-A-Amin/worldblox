@@ -1,0 +1,6157 @@
+{
+  "added": [
+    {
+      "box": [
+        1433.0,
+        368.0,
+        1465.0,
+        463.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.9221215844154358
+    },
+    {
+      "box": [
+        488.0,
+        935.0,
+        510.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9162998795509338
+    },
+    {
+      "box": [
+        455.0,
+        779.0,
+        477.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9161189198493958
+    },
+    {
+      "box": [
+        1407.0,
+        390.0,
+        1429.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9159104228019714
+    },
+    {
+      "box": [
+        490.0,
+        779.0,
+        512.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.91108638048172
+    },
+    {
+      "box": [
+        457.0,
+        935.0,
+        479.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9109761714935303
+    },
+    {
+      "box": [
+        1372.0,
+        390.0,
+        1394.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9092531800270081
+    },
+    {
+      "box": [
+        548.0,
+        779.0,
+        570.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.908576250076294
+    },
+    {
+      "box": [
+        1246.0,
+        390.0,
+        1268.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9083757400512695
+    },
+    {
+      "box": [
+        522.0,
+        779.0,
+        544.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9074750542640686
+    },
+    {
+      "box": [
+        1281.0,
+        390.0,
+        1303.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9059445858001709
+    },
+    {
+      "box": [
+        548.0,
+        926.0,
+        570.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9050066471099854
+    },
+    {
+      "box": [
+        355.0,
+        432.0,
+        382.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.9037894010543823
+    },
+    {
+      "box": [
+        522.0,
+        926.0,
+        544.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9032650589942932
+    },
+    {
+      "box": [
+        387.0,
+        779.0,
+        409.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.901029646396637
+    },
+    {
+      "box": [
+        733.0,
+        440.0,
+        755.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9005990624427795
+    },
+    {
+      "box": [
+        704.0,
+        408.0,
+        726.0,
+        471.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8985636830329895
+    },
+    {
+      "box": [
+        387.0,
+        926.0,
+        409.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8977910280227661
+    },
+    {
+      "box": [
+        864.0,
+        810.0,
+        886.0,
+        873.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8906792998313904
+    },
+    {
+      "box": [
+        361.0,
+        936.0,
+        383.0,
+        999.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8860543370246887
+    },
+    {
+      "box": [
+        571.0,
+        819.0,
+        593.0,
+        882.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8829179406166077
+    },
+    {
+      "box": [
+        1281.0,
+        243.0,
+        1303.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8817365765571594
+    },
+    {
+      "box": [
+        1215.0,
+        383.0,
+        1242.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8796288371086121
+    },
+    {
+      "box": [
+        1188.0,
+        356.0,
+        1210.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8787268400192261
+    },
+    {
+      "box": [
+        1246.0,
+        243.0,
+        1268.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8776413798332214
+    },
+    {
+      "box": [
+        422.0,
+        779.0,
+        444.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8731979727745056
+    },
+    {
+      "box": [
+        674.0,
+        313.0,
+        701.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8715083003044128
+    },
+    {
+      "box": [
+        1038.0,
+        357.0,
+        1060.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.870111346244812
+    },
+    {
+      "box": [
+        1304.0,
+        243.0,
+        1326.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8633133172988892
+    },
+    {
+      "box": [
+        360.0,
+        831.0,
+        382.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8612197637557983
+    },
+    {
+      "box": [
+        633.0,
+        409.0,
+        655.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8559077978134155
+    },
+    {
+      "box": [
+        680.0,
+        409.0,
+        702.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8553739190101624
+    },
+    {
+      "box": [
+        1344.0,
+        227.0,
+        1371.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8537736535072327
+    },
+    {
+      "box": [
+        597.0,
+        636.0,
+        619.0,
+        699.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8529181480407715
+    },
+    {
+      "box": [
+        1372.0,
+        242.0,
+        1394.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8518896698951721
+    },
+    {
+      "box": [
+        625.0,
+        225.0,
+        647.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8504290580749512
+    },
+    {
+      "box": [
+        604.0,
+        225.0,
+        626.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8442261815071106
+    },
+    {
+      "box": [
+        886.0,
+        941.0,
+        908.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8360502123832703
+    },
+    {
+      "box": [
+        423.0,
+        926.0,
+        445.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8219825625419617
+    },
+    {
+      "box": [
+        748.0,
+        440.0,
+        770.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8063675761222839
+    },
+    {
+      "box": [
+        642.0,
+        309.0,
+        664.0,
+        372.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8051318526268005
+    },
+    {
+      "box": [
+        594.0,
+        297.0,
+        626.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7999164462089539
+    },
+    {
+      "box": [
+        886.0,
+        812.0,
+        908.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7867118120193481
+    },
+    {
+      "box": [
+        625.0,
+        310.0,
+        647.0,
+        373.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.786185622215271
+    },
+    {
+      "box": [
+        852.0,
+        424.0,
+        879.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7824055552482605
+    },
+    {
+      "box": [
+        674.0,
+        225.0,
+        696.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7784485220909119
+    },
+    {
+      "box": [
+        642.0,
+        225.0,
+        664.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7751659750938416
+    },
+    {
+      "box": [
+        1014.0,
+        356.0,
+        1036.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7702534198760986
+    },
+    {
+      "box": [
+        436.0,
+        935.0,
+        458.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7632817029953003
+    },
+    {
+      "box": [
+        629.0,
+        440.0,
+        651.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.759178102016449
+    },
+    {
+      "box": [
+        875.0,
+        357.0,
+        897.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7583087086677551
+    },
+    {
+      "box": [
+        456.0,
+        812.0,
+        478.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7464893460273743
+    },
+    {
+      "box": [
+        1246.0,
+        278.0,
+        1268.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7437630891799927
+    },
+    {
+      "box": [
+        877.0,
+        220.0,
+        909.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7414771318435669
+    },
+    {
+      "box": [
+        974.0,
+        220.0,
+        1006.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7399518489837646
+    },
+    {
+      "box": [
+        1407.0,
+        204.0,
+        1429.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7394117116928101
+    },
+    {
+      "box": [
+        769.0,
+        440.0,
+        791.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7377957105636597
+    },
+    {
+      "box": [
+        1304.0,
+        278.0,
+        1326.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7329041957855225
+    },
+    {
+      "box": [
+        1281.0,
+        278.0,
+        1303.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7302231192588806
+    },
+    {
+      "box": [
+        489.0,
+        637.0,
+        511.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7270294427871704
+    },
+    {
+      "box": [
+        361.0,
+        894.0,
+        383.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.725840151309967
+    },
+    {
+      "box": [
+        1372.0,
+        342.0,
+        1394.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7240248918533325
+    },
+    {
+      "box": [
+        548.0,
+        741.0,
+        570.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7238156795501709
+    },
+    {
+      "box": [
+        455.0,
+        741.0,
+        477.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7217150330543518
+    },
+    {
+      "box": [
+        1281.0,
+        342.0,
+        1303.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7211012840270996
+    },
+    {
+      "box": [
+        387.0,
+        741.0,
+        409.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7208726406097412
+    },
+    {
+      "box": [
+        499.0,
+        741.0,
+        521.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7206335067749023
+    },
+    {
+      "box": [
+        1246.0,
+        342.0,
+        1268.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7200102210044861
+    },
+    {
+      "box": [
+        499.0,
+        812.0,
+        521.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7192077040672302
+    },
+    {
+      "box": [
+        483.0,
+        879.0,
+        510.0,
+        958.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.7182654142379761
+    },
+    {
+      "box": [
+        1372.0,
+        204.0,
+        1394.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7182334065437317
+    },
+    {
+      "box": [
+        457.0,
+        879.0,
+        489.0,
+        974.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.7178037762641907
+    },
+    {
+      "box": [
+        522.0,
+        741.0,
+        544.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7167518734931946
+    },
+    {
+      "box": [
+        356.0,
+        739.0,
+        383.0,
+        818.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.715080201625824
+    },
+    {
+      "box": [
+        805.0,
+        887.0,
+        827.0,
+        950.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7149736285209656
+    },
+    {
+      "box": [
+        1452.0,
+        230.0,
+        1474.0,
+        293.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7145894169807434
+    },
+    {
+      "box": [
+        509.0,
+        935.0,
+        531.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7123104333877563
+    },
+    {
+      "box": [
+        547.0,
+        877.0,
+        569.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7116644382476807
+    },
+    {
+      "box": [
+        1349.0,
+        278.0,
+        1371.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7109033465385437
+    },
+    {
+      "box": [
+        1015.0,
+        220.0,
+        1047.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7082837224006653
+    },
+    {
+      "box": [
+        1246.0,
+        204.0,
+        1268.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.708209216594696
+    },
+    {
+      "box": [
+        769.0,
+        399.0,
+        791.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7074652910232544
+    },
+    {
+      "box": [
+        1304.0,
+        204.0,
+        1326.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7070630192756653
+    },
+    {
+      "box": [
+        360.0,
+        403.0,
+        382.0,
+        466.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7036510705947876
+    },
+    {
+      "box": [
+        686.0,
+        213.0,
+        708.0,
+        276.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.703399121761322
+    },
+    {
+      "box": [
+        1372.0,
+        278.0,
+        1394.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7031835913658142
+    },
+    {
+      "box": [
+        1281.0,
+        204.0,
+        1303.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.702911913394928
+    },
+    {
+      "box": [
+        456.0,
+        637.0,
+        478.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7027814984321594
+    },
+    {
+      "box": [
+        1215.0,
+        288.0,
+        1242.0,
+        367.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7024103403091431
+    },
+    {
+      "box": [
+        657.0,
+        409.0,
+        679.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7014241218566895
+    },
+    {
+      "box": [
+        1214.0,
+        345.0,
+        1236.0,
+        408.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6987560391426086
+    },
+    {
+      "box": [
+        522.0,
+        877.0,
+        544.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6985436081886292
+    },
+    {
+      "box": [
+        361.0,
+        789.0,
+        383.0,
+        852.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6980079412460327
+    },
+    {
+      "box": [
+        1433.0,
+        350.0,
+        1455.0,
+        413.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6966564655303955
+    },
+    {
+      "box": [
+        1312.0,
+        399.0,
+        1334.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6957765817642212
+    },
+    {
+      "box": [
+        1343.0,
+        384.0,
+        1365.0,
+        447.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6952133774757385
+    },
+    {
+      "box": [
+        422.0,
+        741.0,
+        444.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6949194073677063
+    },
+    {
+      "box": [
+        571.0,
+        748.0,
+        593.0,
+        811.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6942301392555237
+    },
+    {
+      "box": [
+        830.0,
+        215.0,
+        852.0,
+        278.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6894786953926086
+    },
+    {
+      "box": [
+        1419.0,
+        100.0,
+        1441.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6770417094230652
+    },
+    {
+      "box": [
+        1407.0,
+        278.0,
+        1429.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.674505889415741
+    },
+    {
+      "box": [
+        830.0,
+        251.0,
+        862.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6733298897743225
+    },
+    {
+      "box": [
+        716.0,
+        329.0,
+        738.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6730309128761292
+    },
+    {
+      "box": [
+        794.0,
+        779.0,
+        826.0,
+        874.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.667609453201294
+    },
+    {
+      "box": [
+        1451.0,
+        100.0,
+        1473.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.667309045791626
+    },
+    {
+      "box": [
+        863.0,
+        889.0,
+        885.0,
+        952.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.666530191898346
+    },
+    {
+      "box": [
+        653.0,
+        329.0,
+        675.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.666388988494873
+    },
+    {
+      "box": [
+        603.0,
+        424.0,
+        630.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6636911034584045
+    },
+    {
+      "box": [
+        885.0,
+        881.0,
+        907.0,
+        944.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6627521514892578
+    },
+    {
+      "box": [
+        584.0,
+        329.0,
+        606.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6553592681884766
+    },
+    {
+      "box": [
+        712.0,
+        440.0,
+        734.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6547423601150513
+    },
+    {
+      "box": [
+        423.0,
+        812.0,
+        445.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6470593810081482
+    },
+    {
+      "box": [
+        927.0,
+        355.0,
+        949.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6457477807998657
+    },
+    {
+      "box": [
+        804.0,
+        751.0,
+        826.0,
+        814.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6453198194503784
+    },
+    {
+      "box": [
+        604.0,
+        271.0,
+        626.0,
+        334.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6430105566978455
+    },
+    {
+      "box": [
+        382.0,
+        831.0,
+        404.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6419248580932617
+    },
+    {
+      "box": [
+        423.0,
+        877.0,
+        445.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6392483711242676
+    },
+    {
+      "box": [
+        1407.0,
+        244.0,
+        1429.0,
+        307.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6363018751144409
+    },
+    {
+      "box": [
+        1125.0,
+        100.0,
+        1147.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.636250376701355
+    },
+    {
+      "box": [
+        381.0,
+        432.0,
+        408.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6358826756477356
+    },
+    {
+      "box": [
+        1053.0,
+        100.0,
+        1075.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6352202296257019
+    },
+    {
+      "box": [
+        393.0,
+        329.0,
+        415.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.634712278842926
+    },
+    {
+      "box": [
+        1031.0,
+        283.0,
+        1053.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6346731185913086
+    },
+    {
+      "box": [
+        504.0,
+        637.0,
+        526.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6304934024810791
+    },
+    {
+      "box": [
+        1433.0,
+        308.0,
+        1455.0,
+        371.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.630449116230011
+    },
+    {
+      "box": [
+        538.0,
+        443.0,
+        560.0,
+        506.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6289965510368347
+    },
+    {
+      "box": [
+        961.0,
+        355.0,
+        983.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6283984780311584
+    },
+    {
+      "box": [
+        1289.0,
+        100.0,
+        1311.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6270082592964172
+    },
+    {
+      "box": [
+        1375.0,
+        100.0,
+        1397.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6258092522621155
+    },
+    {
+      "box": [
+        601.0,
+        151.0,
+        623.0,
+        214.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6222295761108398
+    },
+    {
+      "box": [
+        775.0,
+        939.0,
+        797.0,
+        1002.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6211205124855042
+    },
+    {
+      "box": [
+        504.0,
+        329.0,
+        526.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6191383004188538
+    },
+    {
+      "box": [
+        536.0,
+        637.0,
+        558.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6169878840446472
+    },
+    {
+      "box": [
+        886.0,
+        700.0,
+        913.0,
+        779.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.6110212206840515
+    },
+    {
+      "box": [
+        382.0,
+        894.0,
+        404.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6090835332870483
+    },
+    {
+      "box": [
+        565.0,
+        637.0,
+        587.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6087897419929504
+    },
+    {
+      "box": [
+        361.0,
+        329.0,
+        383.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6087151169776917
+    },
+    {
+      "box": [
+        470.0,
+        935.0,
+        492.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6078678965568542
+    },
+    {
+      "box": [
+        898.0,
+        941.0,
+        920.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6051560640335083
+    },
+    {
+      "box": [
+        1392.0,
+        390.0,
+        1414.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6051006317138672
+    },
+    {
+      "box": [
+        343.0,
+        448.0,
+        365.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6049448251724243
+    },
+    {
+      "box": [
+        553.0,
+        329.0,
+        575.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6044666767120361
+    },
+    {
+      "box": [
+        836.0,
+        100.0,
+        858.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6038863658905029
+    },
+    {
+      "box": [
+        749.0,
+        818.0,
+        771.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6027754545211792
+    },
+    {
+      "box": [
+        996.0,
+        252.0,
+        1018.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.602394700050354
+    },
+    {
+      "box": [
+        633.0,
+        818.0,
+        655.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6021716594696045
+    },
+    {
+      "box": [
+        1392.0,
+        242.0,
+        1414.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6021029949188232
+    },
+    {
+      "box": [
+        1345.0,
+        100.0,
+        1367.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6017969250679016
+    },
+    {
+      "box": [
+        1329.0,
+        100.0,
+        1351.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6013945937156677
+    },
+    {
+      "box": [
+        1313.0,
+        100.0,
+        1335.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6012949347496033
+    },
+    {
+      "box": [
+        1301.0,
+        100.0,
+        1323.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6010622382164001
+    },
+    {
+      "box": [
+        522.0,
+        297.0,
+        554.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6007943153381348
+    }
+  ],
+  "label_sha256": "3c45c0760ead13a53b529e1a636e1a9d589f4b027357e4e37dd7479444a4cda5",
+  "one": [
+    {
+      "box": [
+        706.9338684082031,
+        208.9754409790039,
+        831.12841796875,
+        289.18690490722656
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.630189836025238
+    },
+    {
+      "box": [
+        1045.4242248535156,
+        208.3568572998047,
+        1226.2166748046875,
+        289.1748352050781
+      ],
+      "class": "window",
+      "crop": 2,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.5479556918144226
+    },
+    {
+      "box": [
+        383.33748626708984,
+        737.3431243896484,
+        573.0364379882812,
+        997.2305603027344
+      ],
+      "class": "door",
+      "crop": 1,
+      "label": "a door",
+      "panel": "east",
+      "score": 0.5251797437667847
+    },
+    {
+      "box": [
+        907.103515625,
+        208.22726440429688,
+        975.4065551757812,
+        270.269775390625
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.4485585391521454
+    },
+    {
+      "box": [
+        1242.3943481445312,
+        201.49259185791016,
+        1435.7341918945312,
+        458.7160949707031
+      ],
+      "class": "door",
+      "crop": 2,
+      "label": "a door",
+      "panel": "south",
+      "score": 0.397883802652359
+    },
+    {
+      "box": [
+        736.2019348144531,
+        343.97967529296875,
+        860.9506225585938,
+        405.1944885253906
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.3635537326335907
+    },
+    {
+      "box": [
+        523.9679260253906,
+        640.4089622497559,
+        598.3748168945312,
+        699.5635299682617
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "east",
+      "score": 0.3580865263938904
+    },
+    {
+      "box": [
+        337.7175302505493,
+        695.3107757568359,
+        714.8530883789062,
+        999.9073791503906
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "east",
+      "score": 0.3500608801841736
+    },
+    {
+      "box": [
+        1045.526611328125,
+        208.00447845458984,
+        1078.9544067382812,
+        288.6487579345703
+      ],
+      "class": "window",
+      "crop": 1,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.3236023783683777
+    },
+    {
+      "box": [
+        570.5249633789062,
+        698.5270919799805,
+        892.7273864746094,
+        881.502197265625
+      ],
+      "class": "window",
+      "crop": 2,
+      "label": "a window",
+      "panel": "east",
+      "score": 0.2975544035434723
+    },
+    {
+      "box": [
+        570.0626258850098,
+        881.4819488525391,
+        801.6733093261719,
+        999.264404296875
+      ],
+      "class": "door",
+      "crop": 2,
+      "label": "a door",
+      "panel": "east",
+      "score": 0.28834959864616394
+    },
+    {
+      "box": [
+        824.1390686035156,
+        748.9173583984375,
+        889.7032775878906,
+        805.2487030029297
+      ],
+      "class": "window",
+      "crop": 2,
+      "label": "a window",
+      "panel": "east",
+      "score": 0.28734371066093445
+    },
+    {
+      "box": [
+        894.74951171875,
+        349.4951171875,
+        1015.21142578125,
+        419.4359436035156
+      ],
+      "class": "window",
+      "crop": 0,
+      "label": "a window",
+      "panel": "south",
+      "score": 0.2871917188167572
+    },
+    {
+      "box": [
+        612.24951171875,
+        159.08344268798828,
+        1463.4581298828125,
+        483.14544677734375
+      ],
+      "class": "door",
+      "crop": 0,
+      "label": "a door",
+      "panel": "south",
+      "score": 0.251547247171402
+    },
+    {
+      "box": [
+        576.5,
+        424.5,
+        603.0,
+        503.0
+      ],
+      "class": "door",
+      "panel": "south",
+      "score": 1,
+      "source": "one local crop"
+    },
+    {
+      "box": [
+        1433.0,
+        368.0,
+        1465.0,
+        463.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.9221215844154358
+    },
+    {
+      "box": [
+        488.0,
+        935.0,
+        510.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9162998795509338
+    },
+    {
+      "box": [
+        455.0,
+        779.0,
+        477.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9161189198493958
+    },
+    {
+      "box": [
+        1407.0,
+        390.0,
+        1429.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9159104228019714
+    },
+    {
+      "box": [
+        490.0,
+        779.0,
+        512.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.91108638048172
+    },
+    {
+      "box": [
+        457.0,
+        935.0,
+        479.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9109761714935303
+    },
+    {
+      "box": [
+        1372.0,
+        390.0,
+        1394.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9092531800270081
+    },
+    {
+      "box": [
+        548.0,
+        779.0,
+        570.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.908576250076294
+    },
+    {
+      "box": [
+        1246.0,
+        390.0,
+        1268.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9083757400512695
+    },
+    {
+      "box": [
+        522.0,
+        779.0,
+        544.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9074750542640686
+    },
+    {
+      "box": [
+        1281.0,
+        390.0,
+        1303.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9059445858001709
+    },
+    {
+      "box": [
+        548.0,
+        926.0,
+        570.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9050066471099854
+    },
+    {
+      "box": [
+        355.0,
+        432.0,
+        382.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.9037894010543823
+    },
+    {
+      "box": [
+        522.0,
+        926.0,
+        544.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9032650589942932
+    },
+    {
+      "box": [
+        387.0,
+        779.0,
+        409.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.901029646396637
+    },
+    {
+      "box": [
+        733.0,
+        440.0,
+        755.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9005990624427795
+    },
+    {
+      "box": [
+        704.0,
+        408.0,
+        726.0,
+        471.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8985636830329895
+    },
+    {
+      "box": [
+        387.0,
+        926.0,
+        409.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8977910280227661
+    },
+    {
+      "box": [
+        864.0,
+        810.0,
+        886.0,
+        873.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8906792998313904
+    },
+    {
+      "box": [
+        361.0,
+        936.0,
+        383.0,
+        999.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8860543370246887
+    },
+    {
+      "box": [
+        571.0,
+        819.0,
+        593.0,
+        882.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8829179406166077
+    },
+    {
+      "box": [
+        1281.0,
+        243.0,
+        1303.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8817365765571594
+    },
+    {
+      "box": [
+        1215.0,
+        383.0,
+        1242.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8796288371086121
+    },
+    {
+      "box": [
+        1188.0,
+        356.0,
+        1210.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8787268400192261
+    },
+    {
+      "box": [
+        1246.0,
+        243.0,
+        1268.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8776413798332214
+    },
+    {
+      "box": [
+        422.0,
+        779.0,
+        444.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8731979727745056
+    },
+    {
+      "box": [
+        674.0,
+        313.0,
+        701.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8715083003044128
+    },
+    {
+      "box": [
+        1038.0,
+        357.0,
+        1060.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.870111346244812
+    },
+    {
+      "box": [
+        1304.0,
+        243.0,
+        1326.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8633133172988892
+    },
+    {
+      "box": [
+        360.0,
+        831.0,
+        382.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8612197637557983
+    },
+    {
+      "box": [
+        633.0,
+        409.0,
+        655.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8559077978134155
+    },
+    {
+      "box": [
+        680.0,
+        409.0,
+        702.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8553739190101624
+    },
+    {
+      "box": [
+        1344.0,
+        227.0,
+        1371.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8537736535072327
+    },
+    {
+      "box": [
+        597.0,
+        636.0,
+        619.0,
+        699.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8529181480407715
+    },
+    {
+      "box": [
+        1372.0,
+        242.0,
+        1394.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8518896698951721
+    },
+    {
+      "box": [
+        625.0,
+        225.0,
+        647.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8504290580749512
+    },
+    {
+      "box": [
+        604.0,
+        225.0,
+        626.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8442261815071106
+    },
+    {
+      "box": [
+        886.0,
+        941.0,
+        908.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8360502123832703
+    },
+    {
+      "box": [
+        423.0,
+        926.0,
+        445.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8219825625419617
+    },
+    {
+      "box": [
+        748.0,
+        440.0,
+        770.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8063675761222839
+    },
+    {
+      "box": [
+        642.0,
+        309.0,
+        664.0,
+        372.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8051318526268005
+    },
+    {
+      "box": [
+        594.0,
+        297.0,
+        626.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7999164462089539
+    },
+    {
+      "box": [
+        886.0,
+        812.0,
+        908.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7867118120193481
+    },
+    {
+      "box": [
+        625.0,
+        310.0,
+        647.0,
+        373.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.786185622215271
+    },
+    {
+      "box": [
+        852.0,
+        424.0,
+        879.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7824055552482605
+    },
+    {
+      "box": [
+        674.0,
+        225.0,
+        696.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7784485220909119
+    },
+    {
+      "box": [
+        642.0,
+        225.0,
+        664.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7751659750938416
+    },
+    {
+      "box": [
+        1014.0,
+        356.0,
+        1036.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7702534198760986
+    },
+    {
+      "box": [
+        436.0,
+        935.0,
+        458.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7632817029953003
+    },
+    {
+      "box": [
+        629.0,
+        440.0,
+        651.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.759178102016449
+    },
+    {
+      "box": [
+        875.0,
+        357.0,
+        897.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7583087086677551
+    },
+    {
+      "box": [
+        456.0,
+        812.0,
+        478.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7464893460273743
+    },
+    {
+      "box": [
+        1246.0,
+        278.0,
+        1268.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7437630891799927
+    },
+    {
+      "box": [
+        877.0,
+        220.0,
+        909.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7414771318435669
+    },
+    {
+      "box": [
+        974.0,
+        220.0,
+        1006.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7399518489837646
+    },
+    {
+      "box": [
+        1407.0,
+        204.0,
+        1429.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7394117116928101
+    },
+    {
+      "box": [
+        769.0,
+        440.0,
+        791.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7377957105636597
+    },
+    {
+      "box": [
+        1304.0,
+        278.0,
+        1326.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7329041957855225
+    },
+    {
+      "box": [
+        1281.0,
+        278.0,
+        1303.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7302231192588806
+    },
+    {
+      "box": [
+        489.0,
+        637.0,
+        511.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7270294427871704
+    },
+    {
+      "box": [
+        361.0,
+        894.0,
+        383.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.725840151309967
+    },
+    {
+      "box": [
+        1372.0,
+        342.0,
+        1394.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7240248918533325
+    },
+    {
+      "box": [
+        548.0,
+        741.0,
+        570.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7238156795501709
+    },
+    {
+      "box": [
+        455.0,
+        741.0,
+        477.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7217150330543518
+    },
+    {
+      "box": [
+        1281.0,
+        342.0,
+        1303.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7211012840270996
+    },
+    {
+      "box": [
+        387.0,
+        741.0,
+        409.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7208726406097412
+    },
+    {
+      "box": [
+        499.0,
+        741.0,
+        521.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7206335067749023
+    },
+    {
+      "box": [
+        1246.0,
+        342.0,
+        1268.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7200102210044861
+    },
+    {
+      "box": [
+        499.0,
+        812.0,
+        521.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7192077040672302
+    },
+    {
+      "box": [
+        483.0,
+        879.0,
+        510.0,
+        958.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.7182654142379761
+    },
+    {
+      "box": [
+        1372.0,
+        204.0,
+        1394.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7182334065437317
+    },
+    {
+      "box": [
+        457.0,
+        879.0,
+        489.0,
+        974.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.7178037762641907
+    },
+    {
+      "box": [
+        522.0,
+        741.0,
+        544.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7167518734931946
+    },
+    {
+      "box": [
+        356.0,
+        739.0,
+        383.0,
+        818.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.715080201625824
+    },
+    {
+      "box": [
+        805.0,
+        887.0,
+        827.0,
+        950.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7149736285209656
+    },
+    {
+      "box": [
+        1452.0,
+        230.0,
+        1474.0,
+        293.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7145894169807434
+    },
+    {
+      "box": [
+        509.0,
+        935.0,
+        531.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7123104333877563
+    },
+    {
+      "box": [
+        547.0,
+        877.0,
+        569.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7116644382476807
+    },
+    {
+      "box": [
+        1349.0,
+        278.0,
+        1371.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7109033465385437
+    },
+    {
+      "box": [
+        1015.0,
+        220.0,
+        1047.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7082837224006653
+    },
+    {
+      "box": [
+        1246.0,
+        204.0,
+        1268.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.708209216594696
+    },
+    {
+      "box": [
+        769.0,
+        399.0,
+        791.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7074652910232544
+    },
+    {
+      "box": [
+        1304.0,
+        204.0,
+        1326.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7070630192756653
+    },
+    {
+      "box": [
+        360.0,
+        403.0,
+        382.0,
+        466.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7036510705947876
+    },
+    {
+      "box": [
+        686.0,
+        213.0,
+        708.0,
+        276.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.703399121761322
+    },
+    {
+      "box": [
+        1372.0,
+        278.0,
+        1394.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7031835913658142
+    },
+    {
+      "box": [
+        1281.0,
+        204.0,
+        1303.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.702911913394928
+    },
+    {
+      "box": [
+        456.0,
+        637.0,
+        478.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7027814984321594
+    },
+    {
+      "box": [
+        1215.0,
+        288.0,
+        1242.0,
+        367.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7024103403091431
+    },
+    {
+      "box": [
+        657.0,
+        409.0,
+        679.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7014241218566895
+    },
+    {
+      "box": [
+        1214.0,
+        345.0,
+        1236.0,
+        408.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6987560391426086
+    },
+    {
+      "box": [
+        522.0,
+        877.0,
+        544.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6985436081886292
+    },
+    {
+      "box": [
+        361.0,
+        789.0,
+        383.0,
+        852.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6980079412460327
+    },
+    {
+      "box": [
+        1433.0,
+        350.0,
+        1455.0,
+        413.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6966564655303955
+    },
+    {
+      "box": [
+        1312.0,
+        399.0,
+        1334.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6957765817642212
+    },
+    {
+      "box": [
+        1343.0,
+        384.0,
+        1365.0,
+        447.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6952133774757385
+    },
+    {
+      "box": [
+        422.0,
+        741.0,
+        444.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6949194073677063
+    },
+    {
+      "box": [
+        571.0,
+        748.0,
+        593.0,
+        811.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6942301392555237
+    },
+    {
+      "box": [
+        830.0,
+        215.0,
+        852.0,
+        278.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6894786953926086
+    },
+    {
+      "box": [
+        1419.0,
+        100.0,
+        1441.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6770417094230652
+    },
+    {
+      "box": [
+        1407.0,
+        278.0,
+        1429.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.674505889415741
+    },
+    {
+      "box": [
+        830.0,
+        251.0,
+        862.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6733298897743225
+    },
+    {
+      "box": [
+        716.0,
+        329.0,
+        738.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6730309128761292
+    },
+    {
+      "box": [
+        794.0,
+        779.0,
+        826.0,
+        874.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.667609453201294
+    },
+    {
+      "box": [
+        1451.0,
+        100.0,
+        1473.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.667309045791626
+    },
+    {
+      "box": [
+        863.0,
+        889.0,
+        885.0,
+        952.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.666530191898346
+    },
+    {
+      "box": [
+        653.0,
+        329.0,
+        675.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.666388988494873
+    },
+    {
+      "box": [
+        603.0,
+        424.0,
+        630.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6636911034584045
+    },
+    {
+      "box": [
+        885.0,
+        881.0,
+        907.0,
+        944.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6627521514892578
+    },
+    {
+      "box": [
+        584.0,
+        329.0,
+        606.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6553592681884766
+    },
+    {
+      "box": [
+        712.0,
+        440.0,
+        734.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6547423601150513
+    },
+    {
+      "box": [
+        423.0,
+        812.0,
+        445.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6470593810081482
+    },
+    {
+      "box": [
+        927.0,
+        355.0,
+        949.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6457477807998657
+    },
+    {
+      "box": [
+        804.0,
+        751.0,
+        826.0,
+        814.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6453198194503784
+    },
+    {
+      "box": [
+        604.0,
+        271.0,
+        626.0,
+        334.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6430105566978455
+    },
+    {
+      "box": [
+        382.0,
+        831.0,
+        404.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6419248580932617
+    },
+    {
+      "box": [
+        423.0,
+        877.0,
+        445.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6392483711242676
+    },
+    {
+      "box": [
+        1407.0,
+        244.0,
+        1429.0,
+        307.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6363018751144409
+    },
+    {
+      "box": [
+        1125.0,
+        100.0,
+        1147.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.636250376701355
+    },
+    {
+      "box": [
+        381.0,
+        432.0,
+        408.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6358826756477356
+    },
+    {
+      "box": [
+        1053.0,
+        100.0,
+        1075.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6352202296257019
+    },
+    {
+      "box": [
+        393.0,
+        329.0,
+        415.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.634712278842926
+    },
+    {
+      "box": [
+        1031.0,
+        283.0,
+        1053.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6346731185913086
+    },
+    {
+      "box": [
+        504.0,
+        637.0,
+        526.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6304934024810791
+    },
+    {
+      "box": [
+        1433.0,
+        308.0,
+        1455.0,
+        371.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.630449116230011
+    },
+    {
+      "box": [
+        538.0,
+        443.0,
+        560.0,
+        506.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6289965510368347
+    },
+    {
+      "box": [
+        961.0,
+        355.0,
+        983.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6283984780311584
+    },
+    {
+      "box": [
+        1289.0,
+        100.0,
+        1311.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6270082592964172
+    },
+    {
+      "box": [
+        1375.0,
+        100.0,
+        1397.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6258092522621155
+    },
+    {
+      "box": [
+        601.0,
+        151.0,
+        623.0,
+        214.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6222295761108398
+    },
+    {
+      "box": [
+        775.0,
+        939.0,
+        797.0,
+        1002.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6211205124855042
+    },
+    {
+      "box": [
+        504.0,
+        329.0,
+        526.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6191383004188538
+    },
+    {
+      "box": [
+        536.0,
+        637.0,
+        558.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6169878840446472
+    },
+    {
+      "box": [
+        886.0,
+        700.0,
+        913.0,
+        779.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.6110212206840515
+    },
+    {
+      "box": [
+        382.0,
+        894.0,
+        404.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6090835332870483
+    },
+    {
+      "box": [
+        565.0,
+        637.0,
+        587.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6087897419929504
+    },
+    {
+      "box": [
+        361.0,
+        329.0,
+        383.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6087151169776917
+    },
+    {
+      "box": [
+        470.0,
+        935.0,
+        492.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6078678965568542
+    },
+    {
+      "box": [
+        898.0,
+        941.0,
+        920.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6051560640335083
+    },
+    {
+      "box": [
+        1392.0,
+        390.0,
+        1414.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6051006317138672
+    },
+    {
+      "box": [
+        343.0,
+        448.0,
+        365.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6049448251724243
+    },
+    {
+      "box": [
+        553.0,
+        329.0,
+        575.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6044666767120361
+    },
+    {
+      "box": [
+        836.0,
+        100.0,
+        858.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6038863658905029
+    },
+    {
+      "box": [
+        749.0,
+        818.0,
+        771.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6027754545211792
+    },
+    {
+      "box": [
+        996.0,
+        252.0,
+        1018.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.602394700050354
+    },
+    {
+      "box": [
+        633.0,
+        818.0,
+        655.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6021716594696045
+    },
+    {
+      "box": [
+        1392.0,
+        242.0,
+        1414.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6021029949188232
+    },
+    {
+      "box": [
+        1345.0,
+        100.0,
+        1367.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6017969250679016
+    },
+    {
+      "box": [
+        1329.0,
+        100.0,
+        1351.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6013945937156677
+    },
+    {
+      "box": [
+        1313.0,
+        100.0,
+        1335.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6012949347496033
+    },
+    {
+      "box": [
+        1301.0,
+        100.0,
+        1323.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6010622382164001
+    },
+    {
+      "box": [
+        522.0,
+        297.0,
+        554.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6007943153381348
+    }
+  ],
+  "raw_template_matches": [
+    {
+      "box": [
+        576.0,
+        424.0,
+        603.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.9999985694885254
+    },
+    {
+      "box": [
+        1433.0,
+        368.0,
+        1465.0,
+        463.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.9221215844154358
+    },
+    {
+      "box": [
+        488.0,
+        935.0,
+        510.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9162998795509338
+    },
+    {
+      "box": [
+        455.0,
+        779.0,
+        477.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9161189198493958
+    },
+    {
+      "box": [
+        1407.0,
+        390.0,
+        1429.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9159104228019714
+    },
+    {
+      "box": [
+        490.0,
+        779.0,
+        512.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.91108638048172
+    },
+    {
+      "box": [
+        457.0,
+        935.0,
+        479.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9109761714935303
+    },
+    {
+      "box": [
+        1372.0,
+        390.0,
+        1394.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9092531800270081
+    },
+    {
+      "box": [
+        548.0,
+        779.0,
+        570.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.908576250076294
+    },
+    {
+      "box": [
+        1246.0,
+        390.0,
+        1268.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9083757400512695
+    },
+    {
+      "box": [
+        522.0,
+        779.0,
+        544.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9074750542640686
+    },
+    {
+      "box": [
+        1281.0,
+        390.0,
+        1303.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9059445858001709
+    },
+    {
+      "box": [
+        548.0,
+        926.0,
+        570.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9050066471099854
+    },
+    {
+      "box": [
+        355.0,
+        432.0,
+        382.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.9037894010543823
+    },
+    {
+      "box": [
+        522.0,
+        926.0,
+        544.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.9032650589942932
+    },
+    {
+      "box": [
+        387.0,
+        779.0,
+        409.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.901029646396637
+    },
+    {
+      "box": [
+        733.0,
+        440.0,
+        755.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.9005990624427795
+    },
+    {
+      "box": [
+        704.0,
+        408.0,
+        726.0,
+        471.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8985636830329895
+    },
+    {
+      "box": [
+        387.0,
+        926.0,
+        409.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8977910280227661
+    },
+    {
+      "box": [
+        864.0,
+        810.0,
+        886.0,
+        873.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8906792998313904
+    },
+    {
+      "box": [
+        361.0,
+        936.0,
+        383.0,
+        999.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8860543370246887
+    },
+    {
+      "box": [
+        571.0,
+        819.0,
+        593.0,
+        882.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8829179406166077
+    },
+    {
+      "box": [
+        1281.0,
+        243.0,
+        1303.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8817365765571594
+    },
+    {
+      "box": [
+        1215.0,
+        383.0,
+        1242.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8796288371086121
+    },
+    {
+      "box": [
+        1188.0,
+        356.0,
+        1210.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8787268400192261
+    },
+    {
+      "box": [
+        1246.0,
+        243.0,
+        1268.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8776413798332214
+    },
+    {
+      "box": [
+        422.0,
+        779.0,
+        444.0,
+        842.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8731979727745056
+    },
+    {
+      "box": [
+        674.0,
+        313.0,
+        701.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8715083003044128
+    },
+    {
+      "box": [
+        1038.0,
+        357.0,
+        1060.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.870111346244812
+    },
+    {
+      "box": [
+        1304.0,
+        243.0,
+        1326.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8633133172988892
+    },
+    {
+      "box": [
+        360.0,
+        831.0,
+        382.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8612197637557983
+    },
+    {
+      "box": [
+        633.0,
+        409.0,
+        655.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8559077978134155
+    },
+    {
+      "box": [
+        680.0,
+        409.0,
+        702.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8553739190101624
+    },
+    {
+      "box": [
+        1344.0,
+        227.0,
+        1371.0,
+        306.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.8537736535072327
+    },
+    {
+      "box": [
+        597.0,
+        636.0,
+        619.0,
+        699.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8529181480407715
+    },
+    {
+      "box": [
+        1372.0,
+        242.0,
+        1394.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8518896698951721
+    },
+    {
+      "box": [
+        625.0,
+        225.0,
+        647.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8504290580749512
+    },
+    {
+      "box": [
+        604.0,
+        225.0,
+        626.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8442261815071106
+    },
+    {
+      "box": [
+        886.0,
+        941.0,
+        908.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8360502123832703
+    },
+    {
+      "box": [
+        423.0,
+        926.0,
+        445.0,
+        989.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.8219825625419617
+    },
+    {
+      "box": [
+        748.0,
+        440.0,
+        770.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8063675761222839
+    },
+    {
+      "box": [
+        642.0,
+        309.0,
+        664.0,
+        372.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.8051318526268005
+    },
+    {
+      "box": [
+        594.0,
+        297.0,
+        626.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7999164462089539
+    },
+    {
+      "box": [
+        886.0,
+        812.0,
+        908.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7867118120193481
+    },
+    {
+      "box": [
+        625.0,
+        310.0,
+        647.0,
+        373.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.786185622215271
+    },
+    {
+      "box": [
+        852.0,
+        424.0,
+        879.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7824055552482605
+    },
+    {
+      "box": [
+        674.0,
+        225.0,
+        696.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7784485220909119
+    },
+    {
+      "box": [
+        642.0,
+        225.0,
+        664.0,
+        288.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7751659750938416
+    },
+    {
+      "box": [
+        1014.0,
+        356.0,
+        1036.0,
+        419.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7702534198760986
+    },
+    {
+      "box": [
+        436.0,
+        935.0,
+        458.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7632817029953003
+    },
+    {
+      "box": [
+        629.0,
+        440.0,
+        651.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.759178102016449
+    },
+    {
+      "box": [
+        875.0,
+        357.0,
+        897.0,
+        420.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7583087086677551
+    },
+    {
+      "box": [
+        456.0,
+        812.0,
+        478.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7464893460273743
+    },
+    {
+      "box": [
+        1246.0,
+        278.0,
+        1268.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7437630891799927
+    },
+    {
+      "box": [
+        877.0,
+        220.0,
+        909.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7414771318435669
+    },
+    {
+      "box": [
+        974.0,
+        220.0,
+        1006.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7399518489837646
+    },
+    {
+      "box": [
+        1407.0,
+        204.0,
+        1429.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7394117116928101
+    },
+    {
+      "box": [
+        769.0,
+        440.0,
+        791.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7377957105636597
+    },
+    {
+      "box": [
+        1304.0,
+        278.0,
+        1326.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7329041957855225
+    },
+    {
+      "box": [
+        1281.0,
+        278.0,
+        1303.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7302231192588806
+    },
+    {
+      "box": [
+        489.0,
+        637.0,
+        511.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7270294427871704
+    },
+    {
+      "box": [
+        361.0,
+        894.0,
+        383.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.725840151309967
+    },
+    {
+      "box": [
+        1372.0,
+        342.0,
+        1394.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7240248918533325
+    },
+    {
+      "box": [
+        548.0,
+        741.0,
+        570.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7238156795501709
+    },
+    {
+      "box": [
+        455.0,
+        741.0,
+        477.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7217150330543518
+    },
+    {
+      "box": [
+        1281.0,
+        342.0,
+        1303.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7211012840270996
+    },
+    {
+      "box": [
+        387.0,
+        741.0,
+        409.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7208726406097412
+    },
+    {
+      "box": [
+        499.0,
+        741.0,
+        521.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7206335067749023
+    },
+    {
+      "box": [
+        1246.0,
+        342.0,
+        1268.0,
+        405.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7200102210044861
+    },
+    {
+      "box": [
+        499.0,
+        812.0,
+        521.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7192077040672302
+    },
+    {
+      "box": [
+        483.0,
+        879.0,
+        510.0,
+        958.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.7182654142379761
+    },
+    {
+      "box": [
+        1372.0,
+        204.0,
+        1394.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7182334065437317
+    },
+    {
+      "box": [
+        457.0,
+        879.0,
+        489.0,
+        974.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.7178037762641907
+    },
+    {
+      "box": [
+        522.0,
+        741.0,
+        544.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7167518734931946
+    },
+    {
+      "box": [
+        356.0,
+        739.0,
+        383.0,
+        818.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.715080201625824
+    },
+    {
+      "box": [
+        805.0,
+        887.0,
+        827.0,
+        950.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7149736285209656
+    },
+    {
+      "box": [
+        1452.0,
+        230.0,
+        1474.0,
+        293.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7145894169807434
+    },
+    {
+      "box": [
+        509.0,
+        935.0,
+        531.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7123104333877563
+    },
+    {
+      "box": [
+        547.0,
+        877.0,
+        569.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7116644382476807
+    },
+    {
+      "box": [
+        1349.0,
+        278.0,
+        1371.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7109033465385437
+    },
+    {
+      "box": [
+        1015.0,
+        220.0,
+        1047.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.7082837224006653
+    },
+    {
+      "box": [
+        1246.0,
+        204.0,
+        1268.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.708209216594696
+    },
+    {
+      "box": [
+        769.0,
+        399.0,
+        791.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7074652910232544
+    },
+    {
+      "box": [
+        1304.0,
+        204.0,
+        1326.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7070630192756653
+    },
+    {
+      "box": [
+        360.0,
+        403.0,
+        382.0,
+        466.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7036510705947876
+    },
+    {
+      "box": [
+        686.0,
+        213.0,
+        708.0,
+        276.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.703399121761322
+    },
+    {
+      "box": [
+        1372.0,
+        278.0,
+        1394.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7031835913658142
+    },
+    {
+      "box": [
+        1281.0,
+        204.0,
+        1303.0,
+        267.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.702911913394928
+    },
+    {
+      "box": [
+        456.0,
+        637.0,
+        478.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.7027814984321594
+    },
+    {
+      "box": [
+        1215.0,
+        288.0,
+        1242.0,
+        367.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.7024103403091431
+    },
+    {
+      "box": [
+        657.0,
+        409.0,
+        679.0,
+        472.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.7014241218566895
+    },
+    {
+      "box": [
+        1214.0,
+        345.0,
+        1236.0,
+        408.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6987560391426086
+    },
+    {
+      "box": [
+        522.0,
+        877.0,
+        544.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6985436081886292
+    },
+    {
+      "box": [
+        361.0,
+        789.0,
+        383.0,
+        852.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6980079412460327
+    },
+    {
+      "box": [
+        1433.0,
+        350.0,
+        1455.0,
+        413.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6966564655303955
+    },
+    {
+      "box": [
+        1312.0,
+        399.0,
+        1334.0,
+        462.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6957765817642212
+    },
+    {
+      "box": [
+        1343.0,
+        384.0,
+        1365.0,
+        447.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6952133774757385
+    },
+    {
+      "box": [
+        422.0,
+        741.0,
+        444.0,
+        804.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6949194073677063
+    },
+    {
+      "box": [
+        571.0,
+        748.0,
+        593.0,
+        811.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6942301392555237
+    },
+    {
+      "box": [
+        830.0,
+        215.0,
+        852.0,
+        278.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6894786953926086
+    },
+    {
+      "box": [
+        1419.0,
+        100.0,
+        1441.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6770417094230652
+    },
+    {
+      "box": [
+        1407.0,
+        278.0,
+        1429.0,
+        341.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.674505889415741
+    },
+    {
+      "box": [
+        830.0,
+        251.0,
+        862.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6733298897743225
+    },
+    {
+      "box": [
+        716.0,
+        329.0,
+        738.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6730309128761292
+    },
+    {
+      "box": [
+        794.0,
+        779.0,
+        826.0,
+        874.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 1.2,
+      "score": 0.667609453201294
+    },
+    {
+      "box": [
+        1451.0,
+        100.0,
+        1473.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.667309045791626
+    },
+    {
+      "box": [
+        863.0,
+        889.0,
+        885.0,
+        952.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.666530191898346
+    },
+    {
+      "box": [
+        653.0,
+        329.0,
+        675.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.666388988494873
+    },
+    {
+      "box": [
+        603.0,
+        424.0,
+        630.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6636911034584045
+    },
+    {
+      "box": [
+        885.0,
+        881.0,
+        907.0,
+        944.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6627521514892578
+    },
+    {
+      "box": [
+        584.0,
+        329.0,
+        606.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6553592681884766
+    },
+    {
+      "box": [
+        712.0,
+        440.0,
+        734.0,
+        503.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6547423601150513
+    },
+    {
+      "box": [
+        423.0,
+        812.0,
+        445.0,
+        875.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6470593810081482
+    },
+    {
+      "box": [
+        927.0,
+        355.0,
+        949.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6457477807998657
+    },
+    {
+      "box": [
+        804.0,
+        751.0,
+        826.0,
+        814.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6453198194503784
+    },
+    {
+      "box": [
+        604.0,
+        271.0,
+        626.0,
+        334.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6430105566978455
+    },
+    {
+      "box": [
+        382.0,
+        831.0,
+        404.0,
+        894.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6419248580932617
+    },
+    {
+      "box": [
+        423.0,
+        877.0,
+        445.0,
+        940.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6392483711242676
+    },
+    {
+      "box": [
+        1407.0,
+        244.0,
+        1429.0,
+        307.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6363018751144409
+    },
+    {
+      "box": [
+        1125.0,
+        100.0,
+        1147.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.636250376701355
+    },
+    {
+      "box": [
+        381.0,
+        432.0,
+        408.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.0,
+      "score": 0.6358826756477356
+    },
+    {
+      "box": [
+        1053.0,
+        100.0,
+        1075.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6352202296257019
+    },
+    {
+      "box": [
+        393.0,
+        329.0,
+        415.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.634712278842926
+    },
+    {
+      "box": [
+        1031.0,
+        283.0,
+        1053.0,
+        346.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6346731185913086
+    },
+    {
+      "box": [
+        504.0,
+        637.0,
+        526.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6304934024810791
+    },
+    {
+      "box": [
+        1433.0,
+        308.0,
+        1455.0,
+        371.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.630449116230011
+    },
+    {
+      "box": [
+        538.0,
+        443.0,
+        560.0,
+        506.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6289965510368347
+    },
+    {
+      "box": [
+        961.0,
+        355.0,
+        983.0,
+        418.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6283984780311584
+    },
+    {
+      "box": [
+        1289.0,
+        100.0,
+        1311.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6270082592964172
+    },
+    {
+      "box": [
+        1375.0,
+        100.0,
+        1397.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6258092522621155
+    },
+    {
+      "box": [
+        601.0,
+        151.0,
+        623.0,
+        214.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6222295761108398
+    },
+    {
+      "box": [
+        775.0,
+        939.0,
+        797.0,
+        1002.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6211205124855042
+    },
+    {
+      "box": [
+        504.0,
+        329.0,
+        526.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6191383004188538
+    },
+    {
+      "box": [
+        536.0,
+        637.0,
+        558.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6169878840446472
+    },
+    {
+      "box": [
+        886.0,
+        700.0,
+        913.0,
+        779.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 1.0,
+      "score": 0.6110212206840515
+    },
+    {
+      "box": [
+        382.0,
+        894.0,
+        404.0,
+        957.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6090835332870483
+    },
+    {
+      "box": [
+        565.0,
+        637.0,
+        587.0,
+        700.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6087897419929504
+    },
+    {
+      "box": [
+        361.0,
+        329.0,
+        383.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6087151169776917
+    },
+    {
+      "box": [
+        470.0,
+        935.0,
+        492.0,
+        998.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6078678965568542
+    },
+    {
+      "box": [
+        898.0,
+        941.0,
+        920.0,
+        1004.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6051560640335083
+    },
+    {
+      "box": [
+        1392.0,
+        390.0,
+        1414.0,
+        453.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6051006317138672
+    },
+    {
+      "box": [
+        343.0,
+        448.0,
+        365.0,
+        511.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6049448251724243
+    },
+    {
+      "box": [
+        553.0,
+        329.0,
+        575.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6044666767120361
+    },
+    {
+      "box": [
+        836.0,
+        100.0,
+        858.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6038863658905029
+    },
+    {
+      "box": [
+        749.0,
+        818.0,
+        771.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6027754545211792
+    },
+    {
+      "box": [
+        996.0,
+        252.0,
+        1018.0,
+        315.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.602394700050354
+    },
+    {
+      "box": [
+        633.0,
+        818.0,
+        655.0,
+        881.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "east",
+      "scale": 0.8,
+      "score": 0.6021716594696045
+    },
+    {
+      "box": [
+        1392.0,
+        242.0,
+        1414.0,
+        305.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6021029949188232
+    },
+    {
+      "box": [
+        1345.0,
+        100.0,
+        1367.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6017969250679016
+    },
+    {
+      "box": [
+        1329.0,
+        100.0,
+        1351.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6013945937156677
+    },
+    {
+      "box": [
+        1313.0,
+        100.0,
+        1335.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6012949347496033
+    },
+    {
+      "box": [
+        1301.0,
+        100.0,
+        1323.0,
+        163.0
+      ],
+      "class": "door",
+      "flipped": true,
+      "panel": "south",
+      "scale": 0.8,
+      "score": 0.6010622382164001
+    },
+    {
+      "box": [
+        522.0,
+        297.0,
+        554.0,
+        392.0
+      ],
+      "class": "door",
+      "flipped": false,
+      "panel": "south",
+      "scale": 1.2,
+      "score": 0.6007943153381348
+    }
+  ],
+  "request_sha256": "95550fc490be6d7c839297feeda78403ae021861f1eb4b077038f92bb4c4efa1",
+  "seed": {
+    "box": [
+      576.5,
+      424.5,
+      603.0,
+      503.0
+    ],
+    "class": "door",
+    "panel": "south",
+    "score": 1,
+    "source": "one local crop"
+  }
+}

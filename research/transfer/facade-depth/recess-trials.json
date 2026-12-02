@@ -1,0 +1,114 @@
+{
+  "evans-recess-paired": {
+    "faces": 10386,
+    "older_common": 795,
+    "older_affected": 4,
+    "whole_mae_m": [
+      0.2406286169052409,
+      0.24005102216749852
+    ],
+    "affected_mae_m": [
+      0.3436947068548006,
+      0.2288951114458533
+    ],
+    "instances": 28
+  },
+  "evans-recess-reveal": {
+    "faces": 12050,
+    "older_common": 795,
+    "older_affected": 22,
+    "whole_mae_m": [
+      0.2406286169052409,
+      0.23669143813329585
+    ],
+    "affected_mae_m": [
+      0.2831270726496267,
+      0.14085129950524825
+    ],
+    "instances": 98
+  },
+  "recess-stage-28": {
+    "faces": 10012,
+    "older_common": 5708,
+    "older_affected": 253,
+    "whole_mae_m": [
+      0.21872532721318788,
+      0.21567249349938986
+    ],
+    "affected_mae_m": [
+      0.11114386419464915,
+      0.042267398900292824
+    ],
+    "instances": 13
+  },
+  "recess-stage-29": {
+    "faces": 10024,
+    "older_common": 5706,
+    "older_affected": 256,
+    "whole_mae_m": [
+      0.21073391038367986,
+      0.20733189349298972
+    ],
+    "affected_mae_m": [
+      0.13307042858269424,
+      0.05724213316733483
+    ],
+    "instances": 13
+  },
+  "recess-stage-30": {
+    "faces": 10078,
+    "older_common": 5664,
+    "older_affected": 257,
+    "whole_mae_m": [
+      0.20274182528548865,
+      0.19959198990528348
+    ],
+    "affected_mae_m": [
+      0.11810358556884418,
+      0.048684360520643066
+    ],
+    "instances": 14
+  },
+  "recess-stage-31": {
+    "faces": 10064,
+    "older_common": 5811,
+    "older_affected": 204,
+    "whole_mae_m": [
+      0.21043127324424118,
+      0.20923428261607652
+    ],
+    "affected_mae_m": [
+      0.12176854030147398,
+      0.08767209718951197
+    ],
+    "instances": 14
+  },
+  "recess-stage-32": {
+    "faces": 10068,
+    "older_common": 6036,
+    "older_affected": 477,
+    "whole_mae_m": [
+      0.2119476223470004,
+      0.20755674094826845
+    ],
+    "affected_mae_m": [
+      0.12762148715902194,
+      0.07205887177262246
+    ],
+    "instances": 14
+  },
+  "recess-stage-33": {
+    "faces": 10002,
+    "older_common": 6021,
+    "older_affected": 619,
+    "whole_mae_m": [
+      0.19785075598128848,
+      0.19398193682269768
+    ],
+    "affected_mae_m": [
+      0.09240117064347483,
+      0.05476894306366175
+    ],
+    "instances": 12
+  }
+}

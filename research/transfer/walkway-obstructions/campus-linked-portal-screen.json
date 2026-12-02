@@ -1,0 +1,114 @@
+[
+  {
+    "way": "w1010268842",
+    "name": "Allston Place",
+    "building": "w37060599",
+    "exterior_ways": [
+      "w1010268844",
+      "w1010268845"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "way": "w1010268843",
+    "name": "Allston Place",
+    "building": "w37060599",
+    "exterior_ways": [
+      "w1554386347",
+      "w1010268844"
+    ],
+    "floor_model": {
+      "floor_m": 59.89999999999998,
+      "station_support": [
+        3,
+        8,
+        9
+      ],
+      "station_totals": [
+        8,
+        21,
+        16
+      ]
+    },
+    "support": {
+      "CA_AlamedaCo_3_2021": [
+        3,
+        8,
+        9
+      ],
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+        2,
+        2,
+        11
+      ]
+    }
+  },
+  {
+    "way": "w1090888150",
+    "name": "Minor Hall Addition",
+    "building": "w1090888147",
+    "exterior_ways": [
+      "w1090888163",
+      "w1090888149"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "way": "w1345304265",
+    "name": "Recreational Sports Facility",
+    "building": "w24025442",
+    "exterior_ways": [
+      "w1345304261",
+      "w1345304263"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "way": "w1460053150",
+    "name": "Undergraduate Academic Building",
+    "building": "w1460053153",
+    "exterior_ways": [
+      "w128463533",
+      "w279331059"
+    ],
+    "floor_model": {
+      "floor_m": 72.94999999999999,
+      "station_support": [
+        6,
+        19,
+        5
+      ],
+      "station_totals": [
+        16,
+        33,
+        16
+      ]
+    },
+    "support": {
+      "CA_AlamedaCo_3_2021": [
+        6,
+        33,
+        10
+      ],
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+        2,
+        33,
+        5
+      ]
+    }
+  },
+  {
+    "way": "w669491504",
+    "name": null,
+    "building": "w1428117489",
+    "exterior_ways": [
+      "w1428117490",
+      "w428833982"
+    ],
+    "floor_model": null,
+    "support": {}
+  }
+]

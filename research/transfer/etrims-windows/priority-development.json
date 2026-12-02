@@ -1,0 +1,4398 @@
+{
+  "images": [
+    {
+      "crop_benefit_estimate": [
+        0.5442239404991303,
+        0.6639939702645221,
+        0.42774746771320743,
+        0.021874234423964634
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 3
+      },
+      "id": "basel_000003_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28930,
+          "seconds": 3.770964749972336,
+          "tp": 5,
+          "union": 47731
+        },
+        {
+          "calls": 5,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28880,
+          "seconds": 12.568210958037525,
+          "tp": 5,
+          "union": 47731
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28902,
+          "seconds": 10.296035333012696,
+          "tp": 5,
+          "union": 47731
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28716,
+          "seconds": 10.317365542054176,
+          "tp": 5,
+          "union": 47731
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 28949,
+          "seconds": 10.437106458004564,
+          "tp": 5,
+          "union": 47731
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 29010,
+          "seconds": 10.425090291013476,
+          "tp": 5,
+          "union": 47731
+        }
+      ],
+      "refs": 11
+    },
+    {
+      "crop_benefit_estimate": [
+        0.20010651495864584,
+        0.34232988501891565,
+        -0.6959411285141928,
+        -0.25276627826934916
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "basel_000004_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 32642,
+          "seconds": 2.3441922920173965,
+          "tp": 8,
+          "union": 53660
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34326,
+          "seconds": 11.927671457990073,
+          "tp": 9,
+          "union": 54100
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34443,
+          "seconds": 9.421244541008491,
+          "tp": 9,
+          "union": 54100
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 31442,
+          "seconds": 9.57660124998074,
+          "tp": 8,
+          "union": 53660
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34561,
+          "seconds": 9.408189166977536,
+          "tp": 9,
+          "union": 54100
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 34686,
+          "seconds": 9.721171708020847,
+          "tp": 9,
+          "union": 54100
+        }
+      ],
+      "refs": 16
+    },
+    {
+      "crop_benefit_estimate": [
+        0.10594111403087969,
+        0.31430011937591695,
+        -0.6173438212769506,
+        0.3817088263770843
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 2,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "basel_000005_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43704,
+          "seconds": 2.511210167023819,
+          "tp": 11,
+          "union": 59572
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43326,
+          "seconds": 12.19362550106598,
+          "tp": 11,
+          "union": 60897
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43325,
+          "seconds": 9.91818666702602,
+          "tp": 11,
+          "union": 60896
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43375,
+          "seconds": 9.958532626042143,
+          "tp": 11,
+          "union": 60897
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 43470,
+          "seconds": 9.458464668074157,
+          "tp": 11,
+          "union": 59572
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 43245,
+          "seconds": 9.75690270907944,
+          "tp": 11,
+          "union": 60897
+        }
+      ],
+      "refs": 14
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.12701824368853298,
+        0.24521837507363353,
+        0.5959685805242371,
+        -0.39494419420064575
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "basel_000009_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 61844,
+          "seconds": 2.227638542011846,
+          "tp": 8,
+          "union": 77144
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62750,
+          "seconds": 12.19933050009422,
+          "tp": 8,
+          "union": 82892
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62672,
+          "seconds": 9.863503167056479,
+          "tp": 8,
+          "union": 82808
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62750,
+          "seconds": 9.64488458406413,
+          "tp": 8,
+          "union": 83003
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 58823,
+          "seconds": 9.483654708077665,
+          "tp": 8,
+          "union": 76487
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 65873,
+          "seconds": 9.833587583096232,
+          "tp": 8,
+          "union": 83989
+        }
+      ],
+      "refs": 9
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.19844166233193672,
+        0.5795287348942181,
+        -0.31830173915863713,
+        -0.4967528274875619
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 3
+      },
+      "id": "basel_000010_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40945,
+          "seconds": 2.6461802090052515,
+          "tp": 7,
+          "union": 60132
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41209,
+          "seconds": 12.075211791903712,
+          "tp": 7,
+          "union": 60123
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41274,
+          "seconds": 9.744517625949811,
+          "tp": 7,
+          "union": 60132
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 40781,
+          "seconds": 9.61800149991177,
+          "tp": 7,
+          "union": 60123
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41209,
+          "seconds": 9.862816791923251,
+          "tp": 7,
+          "union": 60123
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 41308,
+          "seconds": 9.646479666931555,
+          "tp": 7,
+          "union": 60123
+        }
+      ],
+      "refs": 9
+    },
+    {
+      "crop_benefit_estimate": [
+        0.032400625670584104,
+        0.3407965427813888,
+        -0.754278291640258,
+        -0.40305982681839536
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "basel_000049_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 53060,
+          "seconds": 2.259904916980304,
+          "tp": 12,
+          "union": 86030
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 57713,
+          "seconds": 11.62333024997497,
+          "tp": 15,
+          "union": 85760
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 55721,
+          "seconds": 9.246114542009309,
+          "tp": 14,
+          "union": 85735
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 56056,
+          "seconds": 9.350572916970123,
+          "tp": 14,
+          "union": 85902
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 57870,
+          "seconds": 9.253879457945004,
+          "tp": 15,
+          "union": 85835
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 58130,
+          "seconds": 9.279328749980778,
+          "tp": 15,
+          "union": 85813
+        }
+      ],
+      "refs": 17
+    },
+    {
+      "crop_benefit_estimate": [
+        0.3090779099206964,
+        1.5064975259167226,
+        0.6510820611121674,
+        0.782723604791585
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 0
+      },
+      "id": "basel_000051_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 13302,
+          "seconds": 2.1879135000053793,
+          "tp": 3,
+          "union": 18835
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14319,
+          "seconds": 11.581842457992025,
+          "tp": 4,
+          "union": 18942
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14350,
+          "seconds": 9.289971375023015,
+          "tp": 4,
+          "union": 18971
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14240,
+          "seconds": 9.313004123978317,
+          "tp": 4,
+          "union": 18873
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14348,
+          "seconds": 9.345043707988225,
+          "tp": 4,
+          "union": 19013
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 14373,
+          "seconds": 8.985421666991897,
+          "tp": 4,
+          "union": 19028
+        }
+      ],
+      "refs": 5
+    },
+    {
+      "crop_benefit_estimate": [
+        0.23488707389989782,
+        0.8233348822824385,
+        -0.16681147692511744,
+        0.46563027489247943
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "basel_000052_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12360,
+          "seconds": 2.600044541002717,
+          "tp": 2,
+          "union": 24336
+        },
+        {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 12.119860749982763,
+          "tp": 2,
+          "union": 24380
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12042,
+          "seconds": 9.79633845796343,
+          "tp": 2,
+          "union": 24168
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 9.823482375009917,
+          "tp": 2,
+          "union": 24380
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12150,
+          "seconds": 9.578328499977943,
+          "tp": 2,
+          "union": 24380
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 12089,
+          "seconds": 9.761477457999717,
+          "tp": 2,
+          "union": 24441
+        }
+      ],
+      "refs": 6
+    },
+    {
+      "crop_benefit_estimate": [
+        0.09209524148804693,
+        0.21118591219433358,
+        -0.057141123703957075,
+        -0.004721782364660587
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "basel_000053_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 15850,
+          "seconds": 2.2405605830135755,
+          "tp": 2,
+          "union": 23594
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 12.393926667107735,
+          "tp": 3,
+          "union": 27890
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21474,
+          "seconds": 9.739606750081293,
+          "tp": 3,
+          "union": 27725
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 16013,
+          "seconds": 9.813739917066414,
+          "tp": 2,
+          "union": 23644
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 9.762211792112794,
+          "tp": 3,
+          "union": 27890
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 21637,
+          "seconds": 10.106782125076279,
+          "tp": 3,
+          "union": 28005
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.8748655016526865,
+        -0.4061652217561875,
+        -1.4143520837223253,
+        -0.9442926686490136
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "basel_000055_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22569,
+          "seconds": 2.6015130419982597,
+          "tp": 2,
+          "union": 26912
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 23865,
+          "seconds": 11.536740250012372,
+          "tp": 3,
+          "union": 27035
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24118,
+          "seconds": 9.262788708030712,
+          "tp": 3,
+          "union": 27247
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22007,
+          "seconds": 9.287931291968562,
+          "tp": 2,
+          "union": 26331
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24174,
+          "seconds": 9.331614374998026,
+          "tp": 3,
+          "union": 27404
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 23865,
+          "seconds": 9.329399417038076,
+          "tp": 3,
+          "union": 27035
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        -1.2211404996243054,
+        3.9413977817253736,
+        -1.8675945143458954,
+        3.363268115891313
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "basel_000057_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22918,
+          "seconds": 2.1889820829965174,
+          "tp": 2,
+          "union": 27749
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24433,
+          "seconds": 11.055975914932787,
+          "tp": 3,
+          "union": 27415
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24685,
+          "seconds": 8.825644706957974,
+          "tp": 3,
+          "union": 27668
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22647,
+          "seconds": 8.82337637396995,
+          "tp": 2,
+          "union": 27203
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24452,
+          "seconds": 8.827252456918359,
+          "tp": 3,
+          "union": 27708
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24433,
+          "seconds": 8.880636289948598,
+          "tp": 3,
+          "union": 27415
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.4418321026252885,
+        0.09534272348555417,
+        0.22037160609020234,
+        0.8866484597400315
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 0
+      },
+      "id": "basel_000058_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23362,
+          "seconds": 2.158437457983382,
+          "tp": 2,
+          "union": 30160
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 25419,
+          "seconds": 11.638383750978392,
+          "tp": 3,
+          "union": 30936
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 25450,
+          "seconds": 9.405755750951357,
+          "tp": 3,
+          "union": 31142
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 23830,
+          "seconds": 9.44846912601497,
+          "tp": 2,
+          "union": 30621
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24920,
+          "seconds": 8.950583666970488,
+          "tp": 3,
+          "union": 30269
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 25419,
+          "seconds": 9.268780166981742,
+          "tp": 3,
+          "union": 30936
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.10549786723706556,
+        -0.24015254717653334,
+        0.042202310810776744,
+        3.3517372906547633
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 1
+      },
+      "id": "basel_000059_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 19335,
+          "seconds": 2.7481529589858837,
+          "tp": 2,
+          "union": 27695
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20734,
+          "seconds": 12.598603293008637,
+          "tp": 3,
+          "union": 31177
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20864,
+          "seconds": 9.997239876014646,
+          "tp": 3,
+          "union": 31366
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19084,
+          "seconds": 9.973295376985334,
+          "tp": 2,
+          "union": 31177
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20855,
+          "seconds": 10.217910334002227,
+          "tp": 3,
+          "union": 31155
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 20734,
+          "seconds": 10.355517251009587,
+          "tp": 3,
+          "union": 31136
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.740584766272447,
+        -0.22989701487767356,
+        -1.0008344356519652,
+        -0.39950282459097375
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "basel_000060_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24893,
+          "seconds": 2.264909000019543,
+          "tp": 2,
+          "union": 31025
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26415,
+          "seconds": 11.584039333101828,
+          "tp": 3,
+          "union": 34517
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26488,
+          "seconds": 9.255795125092845,
+          "tp": 3,
+          "union": 34680
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 24681,
+          "seconds": 9.269475208071526,
+          "tp": 2,
+          "union": 30529
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26554,
+          "seconds": 9.174107791099232,
+          "tp": 3,
+          "union": 34850
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 26415,
+          "seconds": 9.317648875061423,
+          "tp": 3,
+          "union": 34517
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.43420720358313636,
+        -0.29913539789763566,
+        -0.502946909109091,
+        -0.6348205668264943
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 1,
+        "learned": 3
+      },
+      "id": "basel_000061_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 2.418932833999861,
+          "tp": 2,
+          "union": 26421
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 11.962405500991736,
+          "tp": 3,
+          "union": 26452
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 18539,
+          "seconds": 9.254945000982843,
+          "tp": 2,
+          "union": 26202
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 9.643277333991136,
+          "tp": 3,
+          "union": 26671
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 9.66524462599773,
+          "tp": 3,
+          "union": 26452
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 20269,
+          "seconds": 9.742682376003359,
+          "tp": 3,
+          "union": 26452
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        3.508286654742842,
+        -0.8899533703060367,
+        3.23476405895277,
+        -0.07829288225029984
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 1
+      },
+      "id": "basel_000062_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22706,
+          "seconds": 2.350505750044249,
+          "tp": 2,
+          "union": 39431
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24690,
+          "seconds": 11.267064375046175,
+          "tp": 3,
+          "union": 39495
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 2,
+          "intersection": 22631,
+          "seconds": 9.051354167051613,
+          "tp": 2,
+          "union": 38650
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24690,
+          "seconds": 9.100556750083342,
+          "tp": 3,
+          "union": 39707
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 24690,
+          "seconds": 9.063701375038363,
+          "tp": 3,
+          "union": 39495
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24690,
+          "seconds": 8.936086583009455,
+          "tp": 3,
+          "union": 39495
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.22375579348275743,
+        -0.09267001697579058,
+        3.270410007811549,
+        3.4945658510382884
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 3,
+        "learned": 0
+      },
+      "id": "basel_000063_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 11666,
+          "seconds": 2.2621109999599867,
+          "tp": 1,
+          "union": 26647
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24614,
+          "seconds": 11.276457415951882,
+          "tp": 3,
+          "union": 30368
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 22887,
+          "seconds": 9.048945707967505,
+          "tp": 2,
+          "union": 29794
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24562,
+          "seconds": 9.099460165947676,
+          "tp": 3,
+          "union": 30283
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 24614,
+          "seconds": 8.936922540946398,
+          "tp": 3,
+          "union": 30368
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 2,
+          "intersection": 16398,
+          "seconds": 9.006154832954053,
+          "tp": 2,
+          "union": 28301
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9476793443393378,
+        -0.3941152530854781,
+        3.1450542969324546,
+        0.6584734465456652
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 1
+      },
+      "id": "basel_000064_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 25827,
+          "seconds": 2.2340997499995865,
+          "tp": 3,
+          "union": 32006
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 11.049994625034742,
+          "tp": 3,
+          "union": 50156
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 8.829498125007376,
+          "tp": 3,
+          "union": 50108
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 25821,
+          "seconds": 8.850880792015232,
+          "tp": 3,
+          "union": 37060
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 3,
+          "intersection": 25928,
+          "seconds": 8.822944458050188,
+          "tp": 3,
+          "union": 50156
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 2,
+          "intersection": 25934,
+          "seconds": 8.880760250031017,
+          "tp": 3,
+          "union": 50766
+        }
+      ],
+      "refs": 3
+    },
+    {
+      "crop_benefit_estimate": [
+        3.8210962707463025,
+        -1.0713261791383004,
+        2.92112367713845,
+        -0.057819694548265965
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 1
+      },
+      "id": "basel_000065_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 19778,
+          "seconds": 2.766593708016444,
+          "tp": 2,
+          "union": 39588
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 11.76914879004471,
+          "tp": 2,
+          "union": 42785
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 9.487552457023412,
+          "tp": 2,
+          "union": 42785
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 9.47339749900857,
+          "tp": 2,
+          "union": 43412
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 9.57184212404536,
+          "tp": 2,
+          "union": 42740
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 19964,
+          "seconds": 9.541247998073231,
+          "tp": 2,
+          "union": 43016
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.4496868405045562,
+        0.06998276732659092,
+        -1.0723612356877619,
+        -0.5657677215011103
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "basel_000066_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 23510,
+          "seconds": 2.184477417031303,
+          "tp": 2,
+          "union": 31079
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 11.195603502041195,
+          "tp": 4,
+          "union": 35308
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 26288,
+          "seconds": 9.013861418061424,
+          "tp": 3,
+          "union": 30078
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 9.050823085010052,
+          "tp": 4,
+          "union": 35986
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 27576,
+          "seconds": 8.99327679304406,
+          "tp": 4,
+          "union": 35308
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 24798,
+          "seconds": 8.71332662703935,
+          "tp": 3,
+          "union": 34989
+        }
+      ],
+      "refs": 5
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5070481494312027,
+        0.5396586660974414,
+        0.6262065309537752,
+        1.254595018785355
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 0
+      },
+      "id": "basel_000069_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 29486,
+          "seconds": 2.4409917920129374,
+          "tp": 7,
+          "union": 53181
+        },
+        {
+          "calls": 5,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29478,
+          "seconds": 11.6498313320335,
+          "tp": 7,
+          "union": 54880
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29478,
+          "seconds": 9.3682661660132,
+          "tp": 7,
+          "union": 55152
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29478,
+          "seconds": 9.455792290042154,
+          "tp": 7,
+          "union": 54880
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29542,
+          "seconds": 9.214035290991887,
+          "tp": 7,
+          "union": 55062
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 29490,
+          "seconds": 9.352392041066196,
+          "tp": 7,
+          "union": 54785
+        }
+      ],
+      "refs": 13
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5988181959746839,
+        0.5196196181963019,
+        0.7351459626783456,
+        1.0524467212593613
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 1
+      },
+      "id": "basel_000070_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 31739,
+          "seconds": 2.1556801249971613,
+          "tp": 8,
+          "union": 50425
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 11.170458706910722,
+          "tp": 9,
+          "union": 53668
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 36540,
+          "seconds": 8.96637108194409,
+          "tp": 9,
+          "union": 52436
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 8.977610873931553,
+          "tp": 9,
+          "union": 53846
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36569,
+          "seconds": 8.844694165920373,
+          "tp": 9,
+          "union": 52680
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 4,
+          "intersection": 36231,
+          "seconds": 8.878380123933312,
+          "tp": 9,
+          "union": 53324
+        }
+      ],
+      "refs": 12
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7905677030506797,
+        1.5006831337831372,
+        0.625315725776599,
+        0.9123055035616454
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 3,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "basel_000073_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 7894,
+          "seconds": 2.373745582997799,
+          "tp": 4,
+          "union": 9468
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9251,
+          "seconds": 11.331796916027088,
+          "tp": 4,
+          "union": 13019
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 8811,
+          "seconds": 9.104838957020547,
+          "tp": 4,
+          "union": 13019
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9161,
+          "seconds": 9.123098290991038,
+          "tp": 4,
+          "union": 13015
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 1,
+          "intersection": 9251,
+          "seconds": 9.032280208019074,
+          "tp": 4,
+          "union": 13019
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 8893,
+          "seconds": 9.108918875048403,
+          "tp": 4,
+          "union": 9472
+        }
+      ],
+      "refs": 4
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7172611329534593,
+        0.7282392329726408,
+        0.7075908326031588,
+        1.0398416209671342
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "basel_000074_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 30280,
+          "seconds": 2.151153541984968,
+          "tp": 18,
+          "union": 39925
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29108,
+          "seconds": 11.195680084056221,
+          "tp": 18,
+          "union": 39666
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29365,
+          "seconds": 8.99287529202411,
+          "tp": 18,
+          "union": 39667
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29648,
+          "seconds": 8.794753542053513,
+          "tp": 18,
+          "union": 39811
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29218,
+          "seconds": 8.999941168061923,
+          "tp": 18,
+          "union": 39718
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29279,
+          "seconds": 8.950623792014085,
+          "tp": 18,
+          "union": 39698
+        }
+      ],
+      "refs": 23
+    },
+    {
+      "crop_benefit_estimate": [
+        1.057075207124346,
+        1.0734772690311776,
+        1.074185413380315,
+        1.3141549328540343
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 0
+      },
+      "id": "basel_000075_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 21019,
+          "seconds": 2.307921708037611,
+          "tp": 16,
+          "union": 31442
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20888,
+          "seconds": 11.573146958020516,
+          "tp": 17,
+          "union": 32385
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 3,
+          "intersection": 20885,
+          "seconds": 9.365108707977924,
+          "tp": 16,
+          "union": 31352
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20881,
+          "seconds": 9.377552458026912,
+          "tp": 17,
+          "union": 32696
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20936,
+          "seconds": 9.412111166049726,
+          "tp": 17,
+          "union": 33614
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 20888,
+          "seconds": 8.872590250044595,
+          "tp": 17,
+          "union": 32586
+        }
+      ],
+      "refs": 24
+    },
+    {
+      "crop_benefit_estimate": [
+        1.688906903871326,
+        2.1777171472439374,
+        -0.09108200125936938,
+        0.4735047270150201
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "basel_000077_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 24212,
+          "seconds": 2.3091425410239026,
+          "tp": 5,
+          "union": 30355
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22150,
+          "seconds": 11.158005082979798,
+          "tp": 5,
+          "union": 30229
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22259,
+          "seconds": 8.879109082976356,
+          "tp": 5,
+          "union": 30202
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22212,
+          "seconds": 8.994496040977538,
+          "tp": 5,
+          "union": 30238
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 23751,
+          "seconds": 8.99331395799527,
+          "tp": 5,
+          "union": 30301
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 22440,
+          "seconds": 8.916238708014134,
+          "tp": 5,
+          "union": 30301
+        }
+      ],
+      "refs": 6
+    },
+    {
+      "crop_benefit_estimate": [
+        1.9038594941021476,
+        1.7989698559338159,
+        1.1074309431769072,
+        1.0307445789137835
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "basel_000078_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11368,
+          "seconds": 2.165491290972568,
+          "tp": 4,
+          "union": 28416
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 27.896372373972554,
+          "tp": 4,
+          "union": 28287
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 25.252069415990263,
+          "tp": 4,
+          "union": 28287
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11323,
+          "seconds": 20.763513207959477,
+          "tp": 4,
+          "union": 28311
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 2,
+          "intersection": 11105,
+          "seconds": 20.16212103998987,
+          "tp": 4,
+          "union": 25086
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 11261,
+          "seconds": 19.67690474895062,
+          "tp": 4,
+          "union": 28287
+        }
+      ],
+      "refs": 9
+    },
+    {
+      "crop_benefit_estimate": [
+        0.16332716306573924,
+        1.1606320968591572,
+        -0.9080525521584522,
+        0.04919228353577365
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "basel_000080_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 51249,
+          "seconds": 3.66907204099698,
+          "tp": 15,
+          "union": 59736
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 49883,
+          "seconds": 17.2046503329766,
+          "tp": 15,
+          "union": 59098
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 50116,
+          "seconds": 14.150972458010074,
+          "tp": 15,
+          "union": 59127
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 50032,
+          "seconds": 13.23935366596561,
+          "tp": 15,
+          "union": 59090
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 49930,
+          "seconds": 13.306606207974255,
+          "tp": 15,
+          "union": 59101
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 49096,
+          "seconds": 14.586090707976837,
+          "tp": 15,
+          "union": 59091
+        }
+      ],
+      "refs": 20
+    },
+    {
+      "crop_benefit_estimate": [
+        1.0064648593277012,
+        1.2279244170219648,
+        0.6068229685871167,
+        0.6791580022424102
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "basel_000083",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 2.6225847500027157,
+          "tp": 4,
+          "union": 28420
+        },
+        {
+          "calls": 5,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 15.682752583990805,
+          "tp": 4,
+          "union": 28420
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 12.578925251029432,
+          "tp": 4,
+          "union": 28420
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 12.33120420895284,
+          "tp": 4,
+          "union": 28420
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 11.88720891700359,
+          "tp": 4,
+          "union": 28420
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 13788,
+          "seconds": 12.873504124989267,
+          "tp": 4,
+          "union": 28420
+        }
+      ],
+      "refs": 8
+    },
+    {
+      "crop_benefit_estimate": [
+        0.759806217936346,
+        1.005190700975476,
+        -0.06776637002289865,
+        0.026769081729084432
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "berlin_000003",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 1,
+          "intersection": 62317,
+          "seconds": 3.0402983329840936,
+          "tp": 23,
+          "union": 83253
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 13.036768291902263,
+          "tp": 22,
+          "union": 82449
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62316,
+          "seconds": 10.515607666922733,
+          "tp": 22,
+          "union": 82840
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62286,
+          "seconds": 10.571228457905818,
+          "tp": 22,
+          "union": 83159
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 10.618564333941322,
+          "tp": 22,
+          "union": 82449
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 2,
+          "intersection": 62287,
+          "seconds": 10.445202749921009,
+          "tp": 22,
+          "union": 82309
+        }
+      ],
+      "refs": 24
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8182544730998713,
+        1.1745475773729734,
+        0.2671508728694211,
+        0.5393685931014925
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "berlin_000011",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 24,
+          "fp": 1,
+          "intersection": 27740,
+          "seconds": 2.5851267499965616,
+          "tp": 22,
+          "union": 57322
+        },
+        {
+          "calls": 5,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 12.700188001035713,
+          "tp": 27,
+          "union": 58806
+        },
+        {
+          "calls": 4,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 10.246690626023337,
+          "tp": 27,
+          "union": 59193
+        },
+        {
+          "calls": 4,
+          "fn": 22,
+          "fp": 1,
+          "intersection": 30142,
+          "seconds": 10.32637045904994,
+          "tp": 24,
+          "union": 58032
+        },
+        {
+          "calls": 4,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 9.88126925099641,
+          "tp": 27,
+          "union": 58997
+        },
+        {
+          "calls": 4,
+          "fn": 19,
+          "fp": 1,
+          "intersection": 32614,
+          "seconds": 10.231360417034011,
+          "tp": 27,
+          "union": 58755
+        }
+      ],
+      "refs": 46
+    },
+    {
+      "crop_benefit_estimate": [
+        1.269703608895992,
+        1.4273738589052887,
+        0.1908328388235181,
+        0.27587972755207224
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "berlin_000027",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31779,
+          "seconds": 2.3877262090099975,
+          "tp": 24,
+          "union": 44943
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34102,
+          "seconds": 13.024346500111278,
+          "tp": 26,
+          "union": 44213
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34105,
+          "seconds": 9.971179625077639,
+          "tp": 26,
+          "union": 44546
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 31660,
+          "seconds": 10.403660833078902,
+          "tp": 24,
+          "union": 43929
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34218,
+          "seconds": 10.491507209080737,
+          "tp": 26,
+          "union": 44414
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 34102,
+          "seconds": 10.594418042106554,
+          "tp": 26,
+          "union": 44158
+        }
+      ],
+      "refs": 31
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7655167630040539,
+        0.7690861866936933,
+        0.18498831464603638,
+        -0.011927817704347143
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "berlin_000028",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 57318,
+          "seconds": 2.5304567919811234,
+          "tp": 26,
+          "union": 75086
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61628,
+          "seconds": 13.477744166972116,
+          "tp": 30,
+          "union": 73665
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 60586,
+          "seconds": 10.9475011669565,
+          "tp": 29,
+          "union": 74865
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61629,
+          "seconds": 10.71114004199626,
+          "tp": 30,
+          "union": 73680
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 59785,
+          "seconds": 10.67764129198622,
+          "tp": 28,
+          "union": 73812
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 61656,
+          "seconds": 10.627406791958492,
+          "tp": 30,
+          "union": 73713
+        }
+      ],
+      "refs": 30
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9857501025812643,
+        1.0940412077214965,
+        0.851408976976733,
+        0.9613525469813938
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 2,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "berlin_000044",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 34,
+          "fp": 2,
+          "intersection": 54244,
+          "seconds": 2.4706426250049844,
+          "tp": 23,
+          "union": 107593
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 3,
+          "intersection": 90764,
+          "seconds": 13.093638540944085,
+          "tp": 52,
+          "union": 119480
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 3,
+          "intersection": 89059,
+          "seconds": 10.689747165946756,
+          "tp": 47,
+          "union": 118962
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 2,
+          "intersection": 85016,
+          "seconds": 9.772835457988549,
+          "tp": 44,
+          "union": 115229
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 3,
+          "intersection": 87823,
+          "seconds": 10.670464207942132,
+          "tp": 51,
+          "union": 118817
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 80912,
+          "seconds": 10.618511415959802,
+          "tp": 48,
+          "union": 118285
+        }
+      ],
+      "refs": 57
+    },
+    {
+      "crop_benefit_estimate": [
+        0.777741285496302,
+        0.9950912712192328,
+        0.001541111268831441,
+        0.567123550037643
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 2,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "berlin_000056",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 18,
+          "fp": 0,
+          "intersection": 33265,
+          "seconds": 2.4492019590106793,
+          "tp": 16,
+          "union": 63493
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 46724,
+          "seconds": 12.42689895996591,
+          "tp": 27,
+          "union": 66642
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 0,
+          "intersection": 44282,
+          "seconds": 9.866916085011326,
+          "tp": 24,
+          "union": 65606
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 0,
+          "intersection": 45184,
+          "seconds": 9.85478020994924,
+          "tp": 25,
+          "union": 65456
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 46766,
+          "seconds": 10.021335167984944,
+          "tp": 27,
+          "union": 66996
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 0,
+          "intersection": 39111,
+          "seconds": 9.986867375962902,
+          "tp": 23,
+          "union": 65170
+        }
+      ],
+      "refs": 34
+    },
+    {
+      "crop_benefit_estimate": [
+        0.030569087827254315,
+        1.119707744671227,
+        -0.02637514316580214,
+        0.4593362454496345
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "bonn_000009",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 86006,
+          "seconds": 2.268012207990978,
+          "tp": 14,
+          "union": 126389
+        },
+        {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 109335,
+          "seconds": 11.016397041035816,
+          "tp": 24,
+          "union": 129778
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 109152,
+          "seconds": 8.783600916038267,
+          "tp": 24,
+          "union": 129759
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 102678,
+          "seconds": 8.859141541004647,
+          "tp": 18,
+          "union": 127530
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 108763,
+          "seconds": 8.854895458032843,
+          "tp": 24,
+          "union": 130074
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 0,
+          "intersection": 96199,
+          "seconds": 8.81956541602267,
+          "tp": 21,
+          "union": 128498
+        }
+      ],
+      "refs": 30
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8746709532296637,
+        0.9496037358065929,
+        0.6785911554285591,
+        0.8678839896667643
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "bonn_000011",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36558,
+          "seconds": 2.215509834000841,
+          "tp": 19,
+          "union": 50250
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 10.835964625002816,
+          "tp": 20,
+          "union": 51706
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 0,
+          "intersection": 36561,
+          "seconds": 8.680050416965969,
+          "tp": 19,
+          "union": 50557
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 8.694252584013157,
+          "tp": 20,
+          "union": 51469
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37289,
+          "seconds": 8.644365250016563,
+          "tp": 20,
+          "union": 51486
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 37286,
+          "seconds": 8.704735458013602,
+          "tp": 20,
+          "union": 51541
+        }
+      ],
+      "refs": 23
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6912096057924594,
+        0.9100844109899449,
+        0.6715135562170377,
+        0.9351828267535921
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "bonn_000013",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 7,
+          "fp": 5,
+          "intersection": 20319,
+          "seconds": 2.963397958956193,
+          "tp": 11,
+          "union": 36865
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22262,
+          "seconds": 12.74743949988624,
+          "tp": 13,
+          "union": 37332
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22319,
+          "seconds": 10.279231207910925,
+          "tp": 13,
+          "union": 37431
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 5,
+          "intersection": 22213,
+          "seconds": 10.33311912487261,
+          "tp": 13,
+          "union": 37408
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 5,
+          "intersection": 21356,
+          "seconds": 10.299945333914366,
+          "tp": 12,
+          "union": 36707
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 5,
+          "intersection": 20898,
+          "seconds": 10.293420791917015,
+          "tp": 12,
+          "union": 37082
+        }
+      ],
+      "refs": 18
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8338107281310781,
+        1.262837383304093,
+        -0.21925564387640173,
+        0.5564231857373907
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "bonn_000015",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 23,
+          "fp": 1,
+          "intersection": 33753,
+          "seconds": 2.435003291000612,
+          "tp": 9,
+          "union": 71559
+        },
+        {
+          "calls": 5,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45498,
+          "seconds": 12.063991500006523,
+          "tp": 21,
+          "union": 76833
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45465,
+          "seconds": 9.605800374993123,
+          "tp": 21,
+          "union": 76329
+        },
+        {
+          "calls": 4,
+          "fn": 18,
+          "fp": 1,
+          "intersection": 39357,
+          "seconds": 9.693632833019365,
+          "tp": 14,
+          "union": 73683
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 45620,
+          "seconds": 9.693836082995404,
+          "tp": 21,
+          "union": 77095
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 43590,
+          "seconds": 9.63370850001229,
+          "tp": 19,
+          "union": 76599
+        }
+      ],
+      "refs": 32
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9674777560075508,
+        1.0810226451092269,
+        0.43493110579361266,
+        0.1475947215871733
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 3,
+        "learned": 3
+      },
+      "id": "bonn_000018",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 42099,
+          "seconds": 2.495217750023585,
+          "tp": 11,
+          "union": 75888
+        },
+        {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 50426,
+          "seconds": 12.656514416041318,
+          "tp": 17,
+          "union": 79936
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 0,
+          "intersection": 47294,
+          "seconds": 9.861413500038907,
+          "tp": 14,
+          "union": 79659
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 48662,
+          "seconds": 10.18579054105794,
+          "tp": 16,
+          "union": 79604
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 50395,
+          "seconds": 10.232822291029152,
+          "tp": 17,
+          "union": 78139
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 50426,
+          "seconds": 10.18473466602154,
+          "tp": 17,
+          "union": 79236
+        }
+      ],
+      "refs": 23
+    },
+    {
+      "crop_benefit_estimate": [
+        0.37892914835248315,
+        0.6752190085987931,
+        0.5007929099287258,
+        0.8275064831454899
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 3,
+        "learned": 0
+      },
+      "id": "bonn_000033",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 10773,
+          "seconds": 2.4681430839700624,
+          "tp": 3,
+          "union": 25387
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16773,
+          "seconds": 13.629709292028565,
+          "tp": 6,
+          "union": 25975
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 14666,
+          "seconds": 11.17090308398474,
+          "tp": 5,
+          "union": 25898
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 14835,
+          "seconds": 11.240679584036116,
+          "tp": 5,
+          "union": 25863
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16530,
+          "seconds": 11.100238000042737,
+          "tp": 6,
+          "union": 25903
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 16729,
+          "seconds": 9.845450291992165,
+          "tp": 6,
+          "union": 25969
+        }
+      ],
+      "refs": 8
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7356688286284842,
+        1.0739445316951317,
+        -0.4091755974541531,
+        0.34266063610385744
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 3,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "bonn_000039",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 48051,
+          "seconds": 4.808250124973711,
+          "tp": 8,
+          "union": 81665
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53821,
+          "seconds": 22.043851291935425,
+          "tp": 9,
+          "union": 83060
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 47991,
+          "seconds": 17.43651491694618,
+          "tp": 8,
+          "union": 81708
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53887,
+          "seconds": 17.386385124991648,
+          "tp": 9,
+          "union": 83272
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 1,
+          "intersection": 53815,
+          "seconds": 18.729788291908335,
+          "tp": 9,
+          "union": 82805
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 53821,
+          "seconds": 17.387115666933823,
+          "tp": 9,
+          "union": 83060
+        }
+      ],
+      "refs": 11
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6924673503615408,
+        0.9536181490735905,
+        0.7779442469495462,
+        1.071998701937281
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 0
+      },
+      "id": "bonn_000042",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 19,
+          "fp": 3,
+          "intersection": 9763,
+          "seconds": 4.470780417032074,
+          "tp": 6,
+          "union": 29919
+        },
+        {
+          "calls": 5,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 16.89070241706213,
+          "tp": 10,
+          "union": 30207
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13718,
+          "seconds": 12.968270042038057,
+          "tp": 10,
+          "union": 30271
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 13.717199167062063,
+          "tp": 10,
+          "union": 30235
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 3,
+          "intersection": 13707,
+          "seconds": 13.981982792087365,
+          "tp": 10,
+          "union": 30207
+        },
+        {
+          "calls": 4,
+          "fn": 17,
+          "fp": 3,
+          "intersection": 12022,
+          "seconds": 14.475435667030979,
+          "tp": 8,
+          "union": 29907
+        }
+      ],
+      "refs": 25
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8309108619416491,
+        1.3883370716792474,
+        0.3316451173598761,
+        1.1377468270898734
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "bonn_000045",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 17,
+          "fp": 1,
+          "intersection": 15889,
+          "seconds": 2.3456749170436524,
+          "tp": 12,
+          "union": 31626
+        },
+        {
+          "calls": 5,
+          "fn": 9,
+          "fp": 1,
+          "intersection": 20840,
+          "seconds": 11.760713960044086,
+          "tp": 20,
+          "union": 32408
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 1,
+          "intersection": 18758,
+          "seconds": 9.396237293083686,
+          "tp": 16,
+          "union": 31971
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 1,
+          "intersection": 20852,
+          "seconds": 9.419299126020633,
+          "tp": 20,
+          "union": 32689
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 1,
+          "intersection": 20800,
+          "seconds": 9.408849501051009,
+          "tp": 20,
+          "union": 32430
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 1,
+          "intersection": 19796,
+          "seconds": 9.403430877020583,
+          "tp": 19,
+          "union": 32117
+        }
+      ],
+      "refs": 29
+    },
+    {
+      "crop_benefit_estimate": [
+        0.7083305035618873,
+        1.2915729831679594,
+        -0.12791319441957838,
+        0.6301563570880238
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 3,
+        "learned": 2
+      },
+      "id": "bonn_000047",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18090,
+          "seconds": 2.330004415998701,
+          "tp": 6,
+          "union": 27439
+        },
+        {
+          "calls": 5,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 11.596560499980114,
+          "tp": 7,
+          "union": 27454
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 9.305035792000126,
+          "tp": 7,
+          "union": 27454
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 1,
+          "intersection": 18089,
+          "seconds": 9.273200915951747,
+          "tp": 6,
+          "union": 27486
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19473,
+          "seconds": 9.255540624959394,
+          "tp": 7,
+          "union": 27584
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 1,
+          "intersection": 19470,
+          "seconds": 9.285908583027776,
+          "tp": 7,
+          "union": 27454
+        }
+      ],
+      "refs": 14
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5981756075525919,
+        0.8895507060079899,
+        0.2300444231493181,
+        0.4286851404651223
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 1,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "bonn_000053",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 11,
+          "fp": 3,
+          "intersection": 30298,
+          "seconds": 2.316489459015429,
+          "tp": 5,
+          "union": 57171
+        },
+        {
+          "calls": 5,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 33806,
+          "seconds": 12.261443542083725,
+          "tp": 7,
+          "union": 57153
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 3,
+          "intersection": 31174,
+          "seconds": 9.93655166705139,
+          "tp": 6,
+          "union": 56841
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 34368,
+          "seconds": 9.867969334067311,
+          "tp": 7,
+          "union": 57289
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 3,
+          "intersection": 33806,
+          "seconds": 9.92449679208221,
+          "tp": 7,
+          "union": 57654
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 3,
+          "intersection": 32812,
+          "seconds": 9.371802292065695,
+          "tp": 6,
+          "union": 56973
+        }
+      ],
+      "refs": 16
+    },
+    {
+      "crop_benefit_estimate": [
+        -0.018613025026915975,
+        0.1666110736833719,
+        -0.08434935298680935,
+        -0.08871701849416236
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 3
+      },
+      "id": "hamburg_000087",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 1.9814640419790521,
+          "tp": 4,
+          "union": 39065
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 31297,
+          "seconds": 9.53292362607317,
+          "tp": 5,
+          "union": 39320
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 31297,
+          "seconds": 7.631820334063377,
+          "tp": 5,
+          "union": 39223
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 30354,
+          "seconds": 7.635602334048599,
+          "tp": 4,
+          "union": 38887
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 31297,
+          "seconds": 7.673005376069341,
+          "tp": 5,
+          "union": 39582
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 31297,
+          "seconds": 7.639806876017246,
+          "tp": 5,
+          "union": 39320
+        }
+      ],
+      "refs": 5
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6383546566208149,
+        1.2699890542778969,
+        0.6066147610350139,
+        1.0454237697271864
+      ],
+      "drop_by_rule": {
+        "anchors": 1,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "heidelberg_000001_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 35844,
+          "seconds": 2.4238669580081478,
+          "tp": 28,
+          "union": 50320
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 37769,
+          "seconds": 11.730562332028057,
+          "tp": 36,
+          "union": 47935
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 38121,
+          "seconds": 9.360639707010705,
+          "tp": 36,
+          "union": 48695
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 37997,
+          "seconds": 9.389803166035563,
+          "tp": 35,
+          "union": 48815
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 38608,
+          "seconds": 9.438361957028974,
+          "tp": 36,
+          "union": 47867
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 35517,
+          "seconds": 9.426749124017078,
+          "tp": 34,
+          "union": 47857
+        }
+      ],
+      "refs": 36
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5144079762800846,
+        0.649827000534738,
+        -0.34646991710708086,
+        -0.07549987962431826
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000022_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 53889,
+          "seconds": 2.3291512089781463,
+          "tp": 14,
+          "union": 92467
+        },
+        {
+          "calls": 5,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 56913,
+          "seconds": 11.635937292012386,
+          "tp": 14,
+          "union": 94230
+        },
+        {
+          "calls": 4,
+          "fn": 14,
+          "fp": 4,
+          "intersection": 55201,
+          "seconds": 9.338792791997548,
+          "tp": 12,
+          "union": 94685
+        },
+        {
+          "calls": 4,
+          "fn": 11,
+          "fp": 1,
+          "intersection": 57560,
+          "seconds": 9.298461458995007,
+          "tp": 15,
+          "union": 94234
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 57277,
+          "seconds": 9.283083292015363,
+          "tp": 14,
+          "union": 94242
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 2,
+          "intersection": 55819,
+          "seconds": 9.316625542007387,
+          "tp": 14,
+          "union": 92217
+        }
+      ],
+      "refs": 26
+    },
+    {
+      "crop_benefit_estimate": [
+        1.1439949293950353,
+        1.161626641537333,
+        -0.013850329118550775,
+        0.014913338349076821
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000025_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33930,
+          "seconds": 2.3347467080457136,
+          "tp": 18,
+          "union": 49306
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35043,
+          "seconds": 12.112715665018186,
+          "tp": 20,
+          "union": 49883
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 33923,
+          "seconds": 9.800472373026423,
+          "tp": 18,
+          "union": 48875
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35034,
+          "seconds": 9.795013957016636,
+          "tp": 20,
+          "union": 49760
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35013,
+          "seconds": 9.795729624049272,
+          "tp": 20,
+          "union": 49913
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 35088,
+          "seconds": 9.28167774900794,
+          "tp": 20,
+          "union": 49890
+        }
+      ],
+      "refs": 23
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6614234247368387,
+        1.087576125766145,
+        -0.048902782136572065,
+        -0.1246761395460424
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 3
+      },
+      "id": "heidelberg_000029_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46300,
+          "seconds": 2.3514996669837274,
+          "tp": 14,
+          "union": 75674
+        },
+        {
+          "calls": 5,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47695,
+          "seconds": 11.725615125964396,
+          "tp": 15,
+          "union": 75538
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47776,
+          "seconds": 9.383201500982977,
+          "tp": 15,
+          "union": 75644
+        },
+        {
+          "calls": 4,
+          "fn": 16,
+          "fp": 0,
+          "intersection": 46431,
+          "seconds": 9.383732708985917,
+          "tp": 14,
+          "union": 75324
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47448,
+          "seconds": 9.384602917940356,
+          "tp": 15,
+          "union": 75686
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 47723,
+          "seconds": 9.376807916967664,
+          "tp": 15,
+          "union": 75643
+        }
+      ],
+      "refs": 30
+    },
+    {
+      "crop_benefit_estimate": [
+        0.927090988178552,
+        1.301816342989813,
+        0.06280917857847129,
+        0.5122671716605325
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000035_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 29193,
+          "seconds": 2.3324899169965647,
+          "tp": 7,
+          "union": 73530
+        },
+        {
+          "calls": 5,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 54014,
+          "seconds": 12.123104207974393,
+          "tp": 9,
+          "union": 74565
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 0,
+          "intersection": 53809,
+          "seconds": 9.78252320800675,
+          "tp": 9,
+          "union": 74754
+        },
+        {
+          "calls": 4,
+          "fn": 3,
+          "fp": 1,
+          "intersection": 54059,
+          "seconds": 9.511631582980044,
+          "tp": 9,
+          "union": 74442
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 37795,
+          "seconds": 9.671481792000122,
+          "tp": 8,
+          "union": 75104
+        },
+        {
+          "calls": 4,
+          "fn": 4,
+          "fp": 1,
+          "intersection": 48629,
+          "seconds": 9.736165957932826,
+          "tp": 8,
+          "union": 78552
+        }
+      ],
+      "refs": 12
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5669241940232495,
+        0.9935112780605839,
+        0.40889742259804535,
+        0.5525904629355334
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000037_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 35084,
+          "seconds": 2.3735458749579266,
+          "tp": 6,
+          "union": 78987
+        },
+        {
+          "calls": 5,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43548,
+          "seconds": 12.157494373968802,
+          "tp": 7,
+          "union": 81249
+        },
+        {
+          "calls": 4,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43557,
+          "seconds": 9.500667290994897,
+          "tp": 7,
+          "union": 81240
+        },
+        {
+          "calls": 4,
+          "fn": 15,
+          "fp": 0,
+          "intersection": 36344,
+          "seconds": 9.707142957951874,
+          "tp": 6,
+          "union": 80173
+        },
+        {
+          "calls": 4,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 42430,
+          "seconds": 9.817871623963583,
+          "tp": 7,
+          "union": 80743
+        },
+        {
+          "calls": 4,
+          "fn": 14,
+          "fp": 1,
+          "intersection": 43276,
+          "seconds": 9.82034712395398,
+          "tp": 7,
+          "union": 80319
+        }
+      ],
+      "refs": 21
+    },
+    {
+      "crop_benefit_estimate": [
+        0.4917237974439479,
+        0.9310711694366863,
+        -0.07097733910078918,
+        0.1973672087266335
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000038_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 12,
+          "fp": 1,
+          "intersection": 27483,
+          "seconds": 2.324959374964237,
+          "tp": 4,
+          "union": 91717
+        },
+        {
+          "calls": 5,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 40682,
+          "seconds": 11.63547508395277,
+          "tp": 7,
+          "union": 95332
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 40682,
+          "seconds": 9.330850416969042,
+          "tp": 7,
+          "union": 95332
+        },
+        {
+          "calls": 4,
+          "fn": 10,
+          "fp": 2,
+          "intersection": 36219,
+          "seconds": 9.311139333934989,
+          "tp": 6,
+          "union": 93680
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 38598,
+          "seconds": 9.264656791929156,
+          "tp": 7,
+          "union": 94561
+        },
+        {
+          "calls": 4,
+          "fn": 9,
+          "fp": 4,
+          "intersection": 40680,
+          "seconds": 9.32473808398936,
+          "tp": 7,
+          "union": 95479
+        }
+      ],
+      "refs": 16
+    },
+    {
+      "crop_benefit_estimate": [
+        0.2652376916451339,
+        0.1753659034931856,
+        -0.5581135338468795,
+        -0.6878857372279912
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 1,
+        "hash": 2,
+        "learned": 3
+      },
+      "id": "heidelberg_000047_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 7,
+          "fp": 4,
+          "intersection": 21590,
+          "seconds": 2.3359484169632196,
+          "tp": 6,
+          "union": 47442
+        },
+        {
+          "calls": 5,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 11.73697633302072,
+          "tp": 8,
+          "union": 47355
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 4,
+          "intersection": 22878,
+          "seconds": 9.418495416000951,
+          "tp": 7,
+          "union": 47258
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 9.38938195805531,
+          "tp": 8,
+          "union": 47531
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 9.357726124988403,
+          "tp": 8,
+          "union": 47428
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 24111,
+          "seconds": 9.381273916980717,
+          "tp": 8,
+          "union": 47355
+        }
+      ],
+      "refs": 13
+    },
+    {
+      "crop_benefit_estimate": [
+        0.4131898997064203,
+        1.057341627059028,
+        -0.5363331501456834,
+        0.08609161736566684
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "heidelberg_000048_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 6,
+          "fp": 1,
+          "intersection": 21370,
+          "seconds": 2.3375492089544423,
+          "tp": 8,
+          "union": 34005
+        },
+        {
+          "calls": 5,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26932,
+          "seconds": 11.696994333993644,
+          "tp": 12,
+          "union": 46344
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 4,
+          "intersection": 26907,
+          "seconds": 9.32842025096761,
+          "tp": 12,
+          "union": 42886
+        },
+        {
+          "calls": 4,
+          "fn": 5,
+          "fp": 4,
+          "intersection": 22669,
+          "seconds": 9.377700958983041,
+          "tp": 9,
+          "union": 41555
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26932,
+          "seconds": 9.358864125970285,
+          "tp": 12,
+          "union": 46344
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 6,
+          "intersection": 26945,
+          "seconds": 9.363546875014435,
+          "tp": 12,
+          "union": 46351
+        }
+      ],
+      "refs": 14
+    },
+    {
+      "crop_benefit_estimate": [
+        0.9284118557437964,
+        0.849320446005714,
+        -0.37234183749348304,
+        -0.1678990142828869
+      ],
+      "drop_by_rule": {
+        "anchors": 3,
+        "answer_key": 1,
+        "hash": 1,
+        "learned": 2
+      },
+      "id": "karlsruhe_000012_mv0",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 5,
+          "fp": 0,
+          "intersection": 61670,
+          "seconds": 2.356611041002907,
+          "tp": 22,
+          "union": 75492
+        },
+        {
+          "calls": 5,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 69050,
+          "seconds": 11.696457957965322,
+          "tp": 26,
+          "union": 78070
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 68479,
+          "seconds": 9.356358040997293,
+          "tp": 25,
+          "union": 76728
+        },
+        {
+          "calls": 4,
+          "fn": 1,
+          "fp": 0,
+          "intersection": 68829,
+          "seconds": 9.352082624973264,
+          "tp": 26,
+          "union": 77976
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 67963,
+          "seconds": 9.359705457929522,
+          "tp": 25,
+          "union": 77709
+        },
+        {
+          "calls": 4,
+          "fn": 2,
+          "fp": 0,
+          "intersection": 65408,
+          "seconds": 9.377838790998794,
+          "tp": 25,
+          "union": 77652
+        }
+      ],
+      "refs": 27
+    },
+    {
+      "crop_benefit_estimate": [
+        0.6582609229087828,
+        0.9620092880578863,
+        -0.4356842708236281,
+        -0.13947132250297828
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 0,
+        "learned": 2
+      },
+      "id": "munich_000005",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47216,
+          "seconds": 2.326078916026745,
+          "tp": 24,
+          "union": 74751
+        },
+        {
+          "calls": 5,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 11.68117591511691,
+          "tp": 24,
+          "union": 74693
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47208,
+          "seconds": 9.368191707122605,
+          "tp": 24,
+          "union": 74447
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47254,
+          "seconds": 9.32242154009873,
+          "tp": 24,
+          "union": 75129
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 9.343648457084782,
+          "tp": 24,
+          "union": 74785
+        },
+        {
+          "calls": 4,
+          "fn": 8,
+          "fp": 0,
+          "intersection": 47237,
+          "seconds": 9.335344957071356,
+          "tp": 24,
+          "union": 74686
+        }
+      ],
+      "refs": 32
+    },
+    {
+      "crop_benefit_estimate": [
+        0.5416357989778668,
+        0.7959078461033176,
+        0.6818613116444727,
+        1.0679921042956488
+      ],
+      "drop_by_rule": {
+        "anchors": 0,
+        "answer_key": 2,
+        "hash": 2,
+        "learned": 0
+      },
+      "id": "prague_000002",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 27,
+          "fp": 0,
+          "intersection": 36659,
+          "seconds": 2.13491016702028,
+          "tp": 21,
+          "union": 68980
+        },
+        {
+          "calls": 5,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 55950,
+          "seconds": 10.67484387505101,
+          "tp": 42,
+          "union": 72992
+        },
+        {
+          "calls": 4,
+          "fn": 12,
+          "fp": 0,
+          "intersection": 52018,
+          "seconds": 8.504953625029884,
+          "tp": 36,
+          "union": 72166
+        },
+        {
+          "calls": 4,
+          "fn": 13,
+          "fp": 0,
+          "intersection": 49649,
+          "seconds": 8.568048750050366,
+          "tp": 35,
+          "union": 71120
+        },
+        {
+          "calls": 4,
+          "fn": 6,
+          "fp": 0,
+          "intersection": 55953,
+          "seconds": 8.53968791704392,
+          "tp": 42,
+          "union": 73180
+        },
+        {
+          "calls": 4,
+          "fn": 7,
+          "fp": 0,
+          "intersection": 53889,
+          "seconds": 8.54675150004914,
+          "tp": 41,
+          "union": 72853
+        }
+      ],
+      "refs": 48
+    },
+    {
+      "crop_benefit_estimate": [
+        0.8428658006412968,
+        1.5668529391833426,
+        0.0530774607942171,
+        0.47358335034981525
+      ],
+      "drop_by_rule": {
+        "anchors": 2,
+        "answer_key": 0,
+        "hash": 2,
+        "learned": 2
+      },
+      "id": "uk_000129",
+      "per_selection_scores": [
+        {
+          "calls": 1,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 3.1771971250418574,
+          "tp": 11,
+          "union": 69030
+        },
+        {
+          "calls": 5,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 13.942539624054916,
+          "tp": 11,
+          "union": 69583
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 11.387650999065954,
+          "tp": 11,
+          "union": 69303
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 11.44564520806307,
+          "tp": 11,
+          "union": 69484
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 11.453117791039404,
+          "tp": 11,
+          "union": 69200
+        },
+        {
+          "calls": 4,
+          "fn": 0,
+          "fp": 0,
+          "intersection": 52879,
+          "seconds": 10.718401999038178,
+          "tp": 11,
+          "union": 69520
+        }
+      ],
+      "refs": 11
+    }
+  ],
+  "methods": {
+    "all": {
+      "calls": 300,
+      "fn": 260,
+      "fp": 71,
+      "intersection": 2177059,
+      "pixel_iou": 0.679864168256981,
+      "precision": 0.9139393939393939,
+      "recall": 0.7435897435897436,
+      "seconds": 753.8258097484941,
+      "tp": 754,
+      "union": 3202197
+    },
+    "anchors": {
+      "calls": 240,
+      "fn": 298,
+      "fp": 69,
+      "intersection": 2101177,
+      "pixel_iou": 0.6594555320865098,
+      "precision": 0.9121019108280255,
+      "recall": 0.7061143984220908,
+      "seconds": 606.8747041653842,
+      "tp": 716,
+      "union": 3186230
+    },
+    "answer_key": {
+      "calls": 240,
+      "fn": 260,
+      "fp": 57,
+      "intersection": 2171915,
+      "pixel_iou": 0.6848373226983899,
+      "precision": 0.9297163995067818,
+      "recall": 0.7435897435897436,
+      "seconds": 601.2403900005738,
+      "tp": 754,
+      "union": 3171432
+    },
+    "full": {
+      "calls": 60,
+      "fn": 428,
+      "fp": 35,
+      "intersection": 1910498,
+      "pixel_iou": 0.618738885439752,
+      "precision": 0.9436392914653784,
+      "recall": 0.5779092702169625,
+      "seconds": 150.86306262901053,
+      "tp": 586,
+      "union": 3087729
+    },
+    "hash": {
+      "calls": 240,
+      "fn": 286,
+      "fp": 62,
+      "intersection": 2123041,
+      "pixel_iou": 0.6686016795025422,
+      "precision": 0.9215189873417722,
+      "recall": 0.717948717948718,
+      "seconds": 608.1560259563848,
+      "tp": 728,
+      "union": 3175345
+    },
+    "learned": {
+      "calls": 240,
+      "fn": 274,
+      "fp": 67,
+      "intersection": 2150258,
+      "pixel_iou": 0.6746163540639504,
+      "precision": 0.9169764560099133,
+      "recall": 0.7297830374753451,
+      "seconds": 601.320744463068,
+      "tp": 740,
+      "union": 3187379
+    }
+  }
+}

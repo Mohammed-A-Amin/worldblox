@@ -1,0 +1,1799 @@
+{
+  "berkeley": {
+    "bounds_wsen": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "tag_inventory": {
+      "node amenity=archive": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=arts_centre": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=atm": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=bank": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=bench": {
+        "bench": 160
+      },
+      "node amenity=bicycle_parking": {
+        "no stand-alone parser role": 81
+      },
+      "node amenity=bicycle_rental": {
+        "no stand-alone parser role": 4
+      },
+      "node amenity=bicycle_repair_station": {
+        "no stand-alone parser role": 4
+      },
+      "node amenity=blackboard": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=cafe": {
+        "no stand-alone parser role": 26
+      },
+      "node amenity=car_sharing": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=charging_station": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=cinema": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=clinic": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=clock": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=community_centre": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=coworking_space": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=dentist": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=drinking_water": {
+        "no stand-alone parser role": 5
+      },
+      "node amenity=fast_food": {
+        "no stand-alone parser role": 29
+      },
+      "node amenity=fountain": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=ice_cream": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=library": {
+        "no stand-alone parser role": 17
+      },
+      "node amenity=library_dropoff": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=loading_dock": {
+        "no stand-alone parser role": 5
+      },
+      "node amenity=locker": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=motorcycle_parking": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=parcel_locker": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=parking": {
+        "no stand-alone parser role": 7
+      },
+      "node amenity=parking_entrance": {
+        "no stand-alone parser role": 10
+      },
+      "node amenity=parking_space": {
+        "no stand-alone parser role": 4
+      },
+      "node amenity=pharmacy": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=place_of_worship": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=police": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=polling_station": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=post_box": {
+        "no stand-alone parser role": 11
+      },
+      "node amenity=post_depot": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=pub": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=recycling": {
+        "no stand-alone parser role": 15
+      },
+      "node amenity=restaurant": {
+        "no stand-alone parser role": 22
+      },
+      "node amenity=social_facility": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=telephone": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=theatre": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=toilets": {
+        "no stand-alone parser role": 20
+      },
+      "node amenity=vending_machine": {
+        "no stand-alone parser role": 12
+      },
+      "node amenity=waste_basket": {
+        "no stand-alone parser role": 24
+      },
+      "node amenity=whiteboard": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=block": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=bollard": {
+        "bollard": 40
+      },
+      "node barrier=entrance": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=fence": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=gate": {
+        "no stand-alone parser role": 47
+      },
+      "node barrier=guard_rail": {
+        "no stand-alone parser role": 2
+      },
+      "node barrier=kerb": {
+        "no stand-alone parser role": 227
+      },
+      "node barrier=lift_gate": {
+        "no stand-alone parser role": 1
+      },
+      "node boundary=marker": {
+        "no stand-alone parser role": 3
+      },
+      "node building=university": {
+        "no stand-alone parser role": 1
+      },
+      "node building=yes": {
+        "no stand-alone parser role": 2
+      },
+      "node craft=electronics_repair": {
+        "no stand-alone parser role": 1
+      },
+      "node emergency=defibrillator": {
+        "no stand-alone parser role": 1
+      },
+      "node emergency=fire_hydrant": {
+        "pillar_hydrant": 24,
+        "no stand-alone parser role": 6
+      },
+      "node emergency=phone": {
+        "no stand-alone parser role": 26
+      },
+      "node highway=bus_stop": {
+        "no stand-alone parser role": 36
+      },
+      "node highway=crossing": {
+        "no stand-alone parser role": 191
+      },
+      "node highway=give_way": {
+        "no stand-alone parser role": 6
+      },
+      "node highway=stop": {
+        "no stand-alone parser role": 39
+      },
+      "node highway=street_lamp": {
+        "lamp": 45
+      },
+      "node highway=traffic_signals": {
+        "no stand-alone parser role": 21
+      },
+      "node highway=turning_circle": {
+        "no stand-alone parser role": 2
+      },
+      "node historic=boundary_stone": {
+        "no stand-alone parser role": 1
+      },
+      "node historic=memorial": {
+        "no stand-alone parser role": 40,
+        "bench": 2
+      },
+      "node historic=monument": {
+        "no stand-alone parser role": 3
+      },
+      "node historic=yes": {
+        "no stand-alone parser role": 1
+      },
+      "node information=board": {
+        "no stand-alone parser role": 7
+      },
+      "node information=map": {
+        "no stand-alone parser role": 15
+      },
+      "node information=office": {
+        "no stand-alone parser role": 1
+      },
+      "node information=stele": {
+        "no stand-alone parser role": 1
+      },
+      "node information=terminal": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=amusement_arcade": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=common": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=fitness_centre": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=fitness_station": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=garden": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=hackerspace": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=picnic_table": {
+        "no stand-alone parser role": 10
+      },
+      "node leisure=pitch": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=playground": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=adit": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=advertising": {
+        "no stand-alone parser role": 4
+      },
+      "node man_made=chimney": {
+        "no stand-alone parser role": 4
+      },
+      "node man_made=compass_rose": {
+        "no stand-alone parser role": 2
+      },
+      "node man_made=flagpole": {
+        "no stand-alone parser role": 5
+      },
+      "node man_made=gate": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=geoglyph": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=manhole": {
+        "no stand-alone parser role": 9
+      },
+      "node man_made=mast": {
+        "no stand-alone parser role": 12
+      },
+      "node man_made=monitoring_station": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=storm_drain": {
+        "no stand-alone parser role": 3
+      },
+      "node man_made=street_cabinet": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=surveillance": {
+        "no stand-alone parser role": 19
+      },
+      "node man_made=survey_point": {
+        "no stand-alone parser role": 2
+      },
+      "node man_made=utility_pole": {
+        "no stand-alone parser role": 7
+      },
+      "node natural=peak": {
+        "no stand-alone parser role": 2
+      },
+      "node natural=tree": {
+        "tree": 187
+      },
+      "node office=association": {
+        "no stand-alone parser role": 4
+      },
+      "node office=company": {
+        "no stand-alone parser role": 1
+      },
+      "node office=educational_institution": {
+        "no stand-alone parser role": 2
+      },
+      "node office=financial_advisor": {
+        "no stand-alone parser role": 1
+      },
+      "node office=newspaper": {
+        "no stand-alone parser role": 1
+      },
+      "node office=ngo": {
+        "no stand-alone parser role": 1
+      },
+      "node office=property_management": {
+        "no stand-alone parser role": 2
+      },
+      "node office=university": {
+        "no stand-alone parser role": 2
+      },
+      "node power=outlet": {
+        "no stand-alone parser role": 6
+      },
+      "node power=pole": {
+        "no stand-alone parser role": 8
+      },
+      "node public_transport=platform": {
+        "no stand-alone parser role": 36
+      },
+      "node public_transport=stop_position": {
+        "no stand-alone parser role": 34
+      },
+      "node shop=art": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=bakery": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=beverages": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=books": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=cannabis": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=clothes": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=convenience": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=copyshop": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=gift": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=hairdresser": {
+        "no stand-alone parser role": 3
+      },
+      "node shop=pastry": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=ticket": {
+        "no stand-alone parser role": 2
+      },
+      "node sport=downhill_rolling": {
+        "no stand-alone parser role": 1
+      },
+      "node sport=fitness": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=artwork": {
+        "no stand-alone parser role": 53
+      },
+      "node tourism=attraction": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=gallery": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=information": {
+        "no stand-alone parser role": 25
+      },
+      "node tourism=museum": {
+        "no stand-alone parser role": 2
+      },
+      "node tourism=picnic_site": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=viewpoint": {
+        "no stand-alone parser role": 2
+      },
+      "node traffic_calming=hump": {
+        "no stand-alone parser role": 2
+      },
+      "node traffic_calming=island": {
+        "no stand-alone parser role": 2
+      },
+      "node traffic_calming=no": {
+        "no stand-alone parser role": 1
+      },
+      "node traffic_calming=table": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=bench": {
+        "bench_way": 20,
+        "no stand-alone parser role": 14
+      },
+      "way amenity=bicycle_parking": {
+        "no stand-alone parser role": 12,
+        "bike_stands": 3
+      },
+      "way amenity=cafe": {
+        "building": 1
+      },
+      "way amenity=clock": {
+        "building": 1,
+        "no stand-alone parser role": 1
+      },
+      "way amenity=college": {
+        "no stand-alone parser role": 2
+      },
+      "way amenity=community_centre": {
+        "building": 1
+      },
+      "way amenity=food_court": {
+        "building": 1
+      },
+      "way amenity=fountain": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=library": {
+        "building": 5
+      },
+      "way amenity=motorcycle_parking": {
+        "no stand-alone parser role": 2
+      },
+      "way amenity=parking": {
+        "building": 3,
+        "area": 48,
+        "no stand-alone parser role": 20
+      },
+      "way amenity=parking_space": {
+        "no stand-alone parser role": 21
+      },
+      "way amenity=place_of_worship": {
+        "building": 2
+      },
+      "way amenity=post_office": {
+        "building": 1
+      },
+      "way amenity=pub": {
+        "building": 1
+      },
+      "way amenity=research_institute": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=school": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=shelter": {
+        "building": 2
+      },
+      "way amenity=theatre": {
+        "building": 3
+      },
+      "way amenity=university": {
+        "no stand-alone parser role": 1
+      },
+      "way barrier=bollard": {
+        "no stand-alone parser role": 4
+      },
+      "way barrier=chain": {
+        "no stand-alone parser role": 2
+      },
+      "way barrier=fence": {
+        "no stand-alone parser role": 35,
+        "fence": 4
+      },
+      "way barrier=gate": {
+        "no stand-alone parser role": 1
+      },
+      "way barrier=guard_rail": {
+        "no stand-alone parser role": 1
+      },
+      "way barrier=hedge": {
+        "no stand-alone parser role": 28
+      },
+      "way barrier=kerb": {
+        "no stand-alone parser role": 7
+      },
+      "way barrier=planter": {
+        "no stand-alone parser role": 1
+      },
+      "way barrier=retaining_wall": {
+        "no stand-alone parser role": 44
+      },
+      "way barrier=wall": {
+        "wall": 79
+      },
+      "way barrier=yes": {
+        "no stand-alone parser role": 2
+      },
+      "way boundary=administrative": {
+        "no stand-alone parser role": 1
+      },
+      "way building:part=apartments": {
+        "building": 1
+      },
+      "way building:part=dome": {
+        "building": 2
+      },
+      "way building:part=retail": {
+        "building": 1
+      },
+      "way building:part=roof": {
+        "building": 3
+      },
+      "way building:part=yes": {
+        "building": 34
+      },
+      "way building=Athletic_field_house": {
+        "building": 1
+      },
+      "way building=apartments": {
+        "building": 31
+      },
+      "way building=bell_tower": {
+        "building": 1
+      },
+      "way building=church": {
+        "building": 4
+      },
+      "way building=college": {
+        "building": 1
+      },
+      "way building=commercial": {
+        "building": 7
+      },
+      "way building=detached": {
+        "building": 3
+      },
+      "way building=dormitory": {
+        "building": 27
+      },
+      "way building=garage": {
+        "building": 1
+      },
+      "way building=grandstand": {
+        "building": 1
+      },
+      "way building=greenhouse": {
+        "building": 2
+      },
+      "way building=hotel": {
+        "building": 2
+      },
+      "way building=house": {
+        "building": 2
+      },
+      "way building=industrial": {
+        "building": 1
+      },
+      "way building=kiosk": {
+        "building": 2
+      },
+      "way building=mixed_use": {
+        "building": 5
+      },
+      "way building=museum": {
+        "building": 2
+      },
+      "way building=office": {
+        "building": 1
+      },
+      "way building=parking": {
+        "building": 2
+      },
+      "way building=religious": {
+        "building": 1
+      },
+      "way building=residential": {
+        "building": 14
+      },
+      "way building=retail": {
+        "building": 7
+      },
+      "way building=roof": {
+        "building": 10
+      },
+      "way building=shed": {
+        "building": 1
+      },
+      "way building=stadium": {
+        "building": 2
+      },
+      "way building=theatre": {
+        "building": 2
+      },
+      "way building=university": {
+        "building": 69,
+        "no stand-alone parser role": 2
+      },
+      "way building=yes": {
+        "building": 135,
+        "no stand-alone parser role": 1
+      },
+      "way highway=construction": {
+        "no stand-alone parser role": 7
+      },
+      "way highway=cycleway": {
+        "road": 10,
+        "bridge": 1
+      },
+      "way highway=footway": {
+        "road": 1663,
+        "bridge": 29
+      },
+      "way highway=path": {
+        "road": 43
+      },
+      "way highway=pedestrian": {
+        "road": 20,
+        "area": 32,
+        "bridge": 1
+      },
+      "way highway=platform": {
+        "area": 2
+      },
+      "way highway=residential": {
+        "road": 30
+      },
+      "way highway=secondary": {
+        "road": 8
+      },
+      "way highway=service": {
+        "road": 212,
+        "bridge": 3
+      },
+      "way highway=steps": {
+        "steps": 401,
+        "bridge": 2
+      },
+      "way highway=tertiary": {
+        "road": 108
+      },
+      "way highway=tertiary_link": {
+        "road": 3
+      },
+      "way highway=track": {
+        "road": 1
+      },
+      "way highway=unclassified": {
+        "road": 42,
+        "bridge": 1
+      },
+      "way historic=building": {
+        "building": 3
+      },
+      "way historic=memorial": {
+        "area": 1,
+        "building": 1,
+        "no stand-alone parser role": 2
+      },
+      "way historic=yes": {
+        "no stand-alone parser role": 1,
+        "building": 1
+      },
+      "way information=office": {
+        "building": 1
+      },
+      "way landuse=commercial": {
+        "no stand-alone parser role": 2
+      },
+      "way landuse=construction": {
+        "no stand-alone parser role": 5
+      },
+      "way landuse=grass": {
+        "area": 111
+      },
+      "way landuse=industrial": {
+        "building": 1,
+        "no stand-alone parser role": 1
+      },
+      "way landuse=institutional": {
+        "no stand-alone parser role": 2
+      },
+      "way landuse=recreation_ground": {
+        "area": 1
+      },
+      "way landuse=religious": {
+        "no stand-alone parser role": 3
+      },
+      "way landuse=residential": {
+        "no stand-alone parser role": 24
+      },
+      "way landuse=retail": {
+        "no stand-alone parser role": 9
+      },
+      "way leisure=bleachers": {
+        "building": 3,
+        "no stand-alone parser role": 1
+      },
+      "way leisure=garden": {
+        "area": 10
+      },
+      "way leisure=nature_reserve": {
+        "no stand-alone parser role": 1
+      },
+      "way leisure=outdoor_seating": {
+        "area": 1,
+        "no stand-alone parser role": 10,
+        "road": 1
+      },
+      "way leisure=parklet": {
+        "no stand-alone parser role": 1
+      },
+      "way leisure=pitch": {
+        "area": 11
+      },
+      "way leisure=sports_centre": {
+        "building": 2,
+        "no stand-alone parser role": 2
+      },
+      "way leisure=stadium": {
+        "no stand-alone parser role": 2
+      },
+      "way leisure=swimming_pool": {
+        "area": 4
+      },
+      "way man_made=bioswale": {
+        "area": 2
+      },
+      "way man_made=column": {
+        "no stand-alone parser role": 2
+      },
+      "way man_made=cooling": {
+        "building": 1
+      },
+      "way man_made=courtyard": {
+        "no stand-alone parser role": 5
+      },
+      "way man_made=environmental_hazard": {
+        "no stand-alone parser role": 1
+      },
+      "way man_made=planter": {
+        "no stand-alone parser role": 10
+      },
+      "way man_made=telescope": {
+        "building": 1
+      },
+      "way man_made=tower": {
+        "building": 1
+      },
+      "way man_made=ventilation_shaft": {
+        "no stand-alone parser role": 8
+      },
+      "way man_made=video_wall": {
+        "no stand-alone parser role": 1
+      },
+      "way natural=grassland": {
+        "area": 4
+      },
+      "way natural=scrub": {
+        "area": 8
+      },
+      "way natural=shrubbery": {
+        "area": 12
+      },
+      "way natural=water": {
+        "area": 3
+      },
+      "way natural=wetland": {
+        "area": 2
+      },
+      "way natural=wood": {
+        "grove": 25
+      },
+      "way office=entrepreneurship_center": {
+        "building": 1
+      },
+      "way place=city_block": {
+        "no stand-alone parser role": 1
+      },
+      "way power=generator": {
+        "no stand-alone parser role": 3
+      },
+      "way power=plant": {
+        "building": 1
+      },
+      "way power=substation": {
+        "no stand-alone parser role": 1
+      },
+      "way public_transport=platform": {
+        "area": 2
+      },
+      "way shop=coffee": {
+        "building": 1
+      },
+      "way shop=ticket": {
+        "building": 1
+      },
+      "way sport=american_football": {
+        "no stand-alone parser role": 1,
+        "area": 1
+      },
+      "way sport=baseball": {
+        "area": 1
+      },
+      "way sport=basketball;gymastics;fencing;boxing;wrestling": {
+        "building": 1
+      },
+      "way sport=climbing": {
+        "wall": 1
+      },
+      "way sport=rugby": {
+        "area": 1
+      },
+      "way sport=soccer": {
+        "area": 1
+      },
+      "way sport=soccer;athletics;running": {
+        "no stand-alone parser role": 1
+      },
+      "way sport=soccer;field_hockey;lacrosse": {
+        "area": 1
+      },
+      "way sport=swimming": {
+        "no stand-alone parser role": 1
+      },
+      "way sport=tennis": {
+        "no stand-alone parser role": 1,
+        "area": 6
+      },
+      "way tourism=attraction": {
+        "building": 1
+      },
+      "way tourism=hotel": {
+        "building": 1
+      },
+      "way tourism=information": {
+        "building": 1
+      },
+      "way tourism=museum": {
+        "building": 2
+      },
+      "way traffic_calming=island": {
+        "no stand-alone parser role": 1
+      },
+      "way waterway=stream": {
+        "waterway": 3
+      }
+    }
+  },
+  "cambridge": {
+    "bounds_wsen": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=0.1132,52.2024,0.1212,52.2084": "bdc91d22965fcaf0b3074d4d0f1a8f6de6d8a706da9ae2c2f2e7c09a63dec9ea",
+      "https://api.openstreetmap.org/api/0.6/relation/1840656/full.json": "ce224883fc7c39a5310eb5b3bad83700ef8e1de83a15091218931d2bc1485dfa",
+      "https://api.openstreetmap.org/api/0.6/relation/1999159/full.json": "7ba8ab251e25d15a725fa4dc0f02684effdebe1b78fe2d1dab6ec3cff9e95e51",
+      "https://api.openstreetmap.org/api/0.6/relation/2127476/full.json": "eff3a06bab5deed308f63e3ce5099b77956c6e835d9c80d5048fd786d4f83b8f",
+      "https://api.openstreetmap.org/api/0.6/relation/28817/full.json": "23a21470a5c369b82c9e55a30b861b48867ece89707d0b75ecf5298b3ed75982",
+      "https://api.openstreetmap.org/api/0.6/relation/919869/full.json": "a955e280bba92da5b35a38c4a888ba2a764d28e23f1281c7876e5bb946e47d8a"
+    },
+    "tag_inventory": {
+      "node amenity=atm": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=bar": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=bench": {
+        "bench": 10
+      },
+      "node amenity=bicycle_parking": {
+        "no stand-alone parser role": 39
+      },
+      "node amenity=bicycle_repair_station": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=boot_scraper": {
+        "no stand-alone parser role": 7
+      },
+      "node amenity=cafe": {
+        "no stand-alone parser role": 12
+      },
+      "node amenity=clinic": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=clock": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=doctors": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=fast_food": {
+        "no stand-alone parser role": 7
+      },
+      "node amenity=fountain": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=hand_pump": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=ice_cream": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=library": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=motorcycle_parking": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=parking": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=post_box": {
+        "no stand-alone parser role": 5
+      },
+      "node amenity=pub": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=recycling": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=restaurant": {
+        "no stand-alone parser role": 22
+      },
+      "node amenity=telephone": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=waste_basket": {
+        "no stand-alone parser role": 3
+      },
+      "node amenity=wheelchair_lift": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=bollard": {
+        "bollard": 1
+      },
+      "node barrier=door": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=entrance": {
+        "no stand-alone parser role": 3
+      },
+      "node barrier=gate": {
+        "no stand-alone parser role": 51
+      },
+      "node barrier=kerb": {
+        "no stand-alone parser role": 2
+      },
+      "node building=apartments": {
+        "no stand-alone parser role": 1
+      },
+      "node building=house": {
+        "no stand-alone parser role": 2
+      },
+      "node building=retail": {
+        "no stand-alone parser role": 2
+      },
+      "node building=university": {
+        "no stand-alone parser role": 4
+      },
+      "node highway=bus_stop": {
+        "no stand-alone parser role": 1
+      },
+      "node historic=memorial": {
+        "no stand-alone parser role": 5
+      },
+      "node information=board": {
+        "no stand-alone parser role": 3
+      },
+      "node information=office": {
+        "no stand-alone parser role": 1
+      },
+      "node information=tactile_map": {
+        "no stand-alone parser role": 2
+      },
+      "node landuse=college_court": {
+        "no stand-alone parser role": 17
+      },
+      "node leisure=outdoor_seating": {
+        "no stand-alone parser role": 2
+      },
+      "node man_made=guard_stone": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=mast": {
+        "no stand-alone parser role": 3
+      },
+      "node man_made=surveillance": {
+        "no stand-alone parser role": 8
+      },
+      "node man_made=survey_point": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=telephone_box": {
+        "no stand-alone parser role": 2
+      },
+      "node man_made=urine_deflector": {
+        "no stand-alone parser role": 1
+      },
+      "node natural=tree": {
+        "tree": 36
+      },
+      "node office=it": {
+        "no stand-alone parser role": 1
+      },
+      "node office=ngo": {
+        "no stand-alone parser role": 1
+      },
+      "node place=city": {
+        "no stand-alone parser role": 1
+      },
+      "node power=generator": {
+        "no stand-alone parser role": 1
+      },
+      "node power=substation": {
+        "no stand-alone parser role": 1
+      },
+      "node public_transport=platform": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=alcohol": {
+        "no stand-alone parser role": 3
+      },
+      "node shop=art": {
+        "no stand-alone parser role": 5
+      },
+      "node shop=bag": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=bakery": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=beauty": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=bicycle": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=books": {
+        "no stand-alone parser role": 3
+      },
+      "node shop=camera": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=chemist": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=clothes": {
+        "no stand-alone parser role": 21
+      },
+      "node shop=confectionery": {
+        "no stand-alone parser role": 3
+      },
+      "node shop=convenience": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=cosmetics": {
+        "no stand-alone parser role": 4
+      },
+      "node shop=fashion_accessories": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=gift": {
+        "no stand-alone parser role": 9
+      },
+      "node shop=greengrocer": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=hairdresser": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=houseware": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=jewelry": {
+        "no stand-alone parser role": 6
+      },
+      "node shop=meditation": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=mobile_phone": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=music": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=optician": {
+        "no stand-alone parser role": 4
+      },
+      "node shop=outdoor": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=shoes": {
+        "no stand-alone parser role": 4
+      },
+      "node shop=sports": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=supermarket": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=tea": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=ticket": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=toys": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=travel_agency": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=vacant": {
+        "no stand-alone parser role": 2
+      },
+      "node sport=running": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=artwork": {
+        "no stand-alone parser role": 9
+      },
+      "node tourism=attraction": {
+        "tree": 1,
+        "no stand-alone parser role": 1
+      },
+      "node tourism=gallery": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=information": {
+        "no stand-alone parser role": 6
+      },
+      "way amenity=bicycle_parking": {
+        "building": 2,
+        "no stand-alone parser role": 5,
+        "bike_stands": 1
+      },
+      "way amenity=events_venue": {
+        "building": 1
+      },
+      "way amenity=fast_food": {
+        "building": 2
+      },
+      "way amenity=fountain": {
+        "wall": 1,
+        "area": 1
+      },
+      "way amenity=grave_yard": {
+        "no stand-alone parser role": 3
+      },
+      "way amenity=library": {
+        "building": 2
+      },
+      "way amenity=parking": {
+        "area": 3,
+        "no stand-alone parser role": 2
+      },
+      "way amenity=place_of_worship": {
+        "building": 9
+      },
+      "way amenity=pub": {
+        "building": 2
+      },
+      "way amenity=theatre": {
+        "building": 3
+      },
+      "way amenity=university": {
+        "no stand-alone parser role": 14
+      },
+      "way barrier=fence": {
+        "no stand-alone parser role": 27,
+        "fence": 3,
+        "area": 1
+      },
+      "way barrier=gate": {
+        "no stand-alone parser role": 2
+      },
+      "way barrier=hedge": {
+        "no stand-alone parser role": 6
+      },
+      "way barrier=kerb": {
+        "no stand-alone parser role": 3,
+        "area": 1
+      },
+      "way barrier=retaining_wall": {
+        "no stand-alone parser role": 2
+      },
+      "way barrier=wall": {
+        "wall": 55
+      },
+      "way building:part=roof": {
+        "building": 1
+      },
+      "way building:part=yes": {
+        "building": 4
+      },
+      "way building=chapel": {
+        "building": 4
+      },
+      "way building=church": {
+        "building": 5
+      },
+      "way building=house": {
+        "building": 8
+      },
+      "way building=office": {
+        "building": 1
+      },
+      "way building=public": {
+        "building": 1
+      },
+      "way building=retail": {
+        "building": 69
+      },
+      "way building=retali": {
+        "building": 2
+      },
+      "way building=roof": {
+        "building": 8
+      },
+      "way building=university": {
+        "building": 113
+      },
+      "way building=yes": {
+        "building": 38
+      },
+      "way highway=cycleway": {
+        "road": 1
+      },
+      "way highway=footway": {
+        "road": 169,
+        "area": 3,
+        "bridge": 3
+      },
+      "way highway=living_street": {
+        "road": 11
+      },
+      "way highway=path": {
+        "road": 14
+      },
+      "way highway=pedestrian": {
+        "road": 25,
+        "area": 25
+      },
+      "way highway=residential": {
+        "road": 2
+      },
+      "way highway=service": {
+        "road": 14,
+        "area": 4
+      },
+      "way highway=steps": {
+        "steps": 110
+      },
+      "way highway=unclassified": {
+        "road": 2
+      },
+      "way historic=yes": {
+        "building": 1
+      },
+      "way landuse=flowerbed": {
+        "no stand-alone parser role": 4
+      },
+      "way landuse=grass": {
+        "area": 55
+      },
+      "way landuse=meadow": {
+        "area": 1
+      },
+      "way landuse=residential": {
+        "building": 1
+      },
+      "way landuse=retail": {
+        "no stand-alone parser role": 1
+      },
+      "way leisure=garden": {
+        "area": 22
+      },
+      "way natural=water": {
+        "area": 4
+      },
+      "way power=generator": {
+        "building": 1
+      },
+      "way shop=books": {
+        "building": 1
+      },
+      "way shop=department_store": {
+        "no stand-alone parser role": 1,
+        "building": 1
+      },
+      "way shop=mall": {
+        "building": 1
+      },
+      "way tourism=attraction": {
+        "building": 2,
+        "no stand-alone parser role": 1
+      },
+      "way water=river": {
+        "area": 1
+      },
+      "way waterway=river": {
+        "waterway": 1
+      }
+    }
+  },
+  "oakland": {
+    "bounds_wsen": [
+      -122.264,
+      37.82,
+      -122.255,
+      37.827
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2650,37.8191,-122.2540,37.8279": "89e9b96b4045099bc2003985495bb0eba5ae715d741d1922b5e889fd987a94a6"
+    },
+    "tag_inventory": {
+      "node amenity=bench": {
+        "bench": 9
+      },
+      "node amenity=bicycle_parking": {
+        "no stand-alone parser role": 8
+      },
+      "node amenity=bicycle_rental": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=cafe": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=doctors": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=drinking_water": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=fast_food": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=fuel": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=marketplace": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=parking_entrance": {
+        "no stand-alone parser role": 7
+      },
+      "node amenity=pharmacy": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=post_box": {
+        "no stand-alone parser role": 6
+      },
+      "node amenity=public_bookcase": {
+        "no stand-alone parser role": 5
+      },
+      "node amenity=restaurant": {
+        "no stand-alone parser role": 7
+      },
+      "node barrier=bollard": {
+        "bollard": 1
+      },
+      "node barrier=bollard;kerb": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=gate": {
+        "no stand-alone parser role": 7
+      },
+      "node barrier=kerb": {
+        "no stand-alone parser role": 148
+      },
+      "node barrier=lift_gate": {
+        "no stand-alone parser role": 1
+      },
+      "node emergency=emergency_ward_entrance": {
+        "no stand-alone parser role": 1
+      },
+      "node emergency=fire_hydrant": {
+        "pillar_hydrant": 3,
+        "no stand-alone parser role": 3
+      },
+      "node highway=bus_stop": {
+        "no stand-alone parser role": 16
+      },
+      "node highway=crossing": {
+        "no stand-alone parser role": 151
+      },
+      "node highway=motorway_junction": {
+        "no stand-alone parser role": 4
+      },
+      "node highway=stop": {
+        "no stand-alone parser role": 25
+      },
+      "node highway=traffic_signals": {
+        "no stand-alone parser role": 28
+      },
+      "node highway=turning_circle": {
+        "no stand-alone parser role": 2
+      },
+      "node leisure=fitness_centre": {
+        "no stand-alone parser role": 1
+      },
+      "node leisure=garden": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=column": {
+        "no stand-alone parser role": 2
+      },
+      "node man_made=gateway": {
+        "no stand-alone parser role": 1
+      },
+      "node man_made=surveillance": {
+        "no stand-alone parser role": 16
+      },
+      "node office=association": {
+        "no stand-alone parser role": 1
+      },
+      "node place=neighbourhood": {
+        "no stand-alone parser role": 3
+      },
+      "node public_transport=platform": {
+        "no stand-alone parser role": 16
+      },
+      "node public_transport=stop_position": {
+        "no stand-alone parser role": 16
+      },
+      "node shop=beauty": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=car": {
+        "no stand-alone parser role": 1
+      },
+      "node shop=car_repair": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=convenience": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=hairdresser": {
+        "no stand-alone parser role": 1
+      },
+      "node sport=yoga": {
+        "no stand-alone parser role": 1
+      },
+      "node tourism=artwork": {
+        "no stand-alone parser role": 1
+      },
+      "node traffic_calming=hump": {
+        "no stand-alone parser role": 16
+      },
+      "node traffic_calming=island": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=bar": {
+        "building": 1
+      },
+      "way amenity=childcare": {
+        "building": 1
+      },
+      "way amenity=clinic": {
+        "building": 2
+      },
+      "way amenity=community_centre": {
+        "building": 1
+      },
+      "way amenity=hospital": {
+        "no stand-alone parser role": 2
+      },
+      "way amenity=library": {
+        "building": 1
+      },
+      "way amenity=parking": {
+        "area": 22,
+        "building": 5,
+        "no stand-alone parser role": 1
+      },
+      "way amenity=place_of_worship": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=restaurant": {
+        "building": 1
+      },
+      "way amenity=shelter": {
+        "building": 1
+      },
+      "way amenity=theatre": {
+        "no stand-alone parser role": 1
+      },
+      "way barrier=fence": {
+        "area": 1,
+        "no stand-alone parser role": 6
+      },
+      "way barrier=retaining_wall": {
+        "no stand-alone parser role": 6
+      },
+      "way barrier=wall": {
+        "wall": 1
+      },
+      "way building:part=roof": {
+        "building": 1
+      },
+      "way building:part=yes": {
+        "building": 11
+      },
+      "way building=apartments": {
+        "building": 7
+      },
+      "way building=commercial": {
+        "building": 2
+      },
+      "way building=detached": {
+        "building": 6
+      },
+      "way building=hospital": {
+        "building": 2
+      },
+      "way building=house": {
+        "building": 5
+      },
+      "way building=residential": {
+        "building": 1
+      },
+      "way building=retail": {
+        "building": 3
+      },
+      "way building=roof": {
+        "building": 6
+      },
+      "way building=skybridge": {
+        "building": 1
+      },
+      "way building=yes": {
+        "building": 595,
+        "no stand-alone parser role": 1
+      },
+      "way emergency=no": {
+        "no stand-alone parser role": 1
+      },
+      "way emergency=yes": {
+        "no stand-alone parser role": 2
+      },
+      "way highway=footway": {
+        "road": 264,
+        "bridge": 1
+      },
+      "way highway=motorway": {
+        "road": 9,
+        "bridge": 6
+      },
+      "way highway=motorway_link": {
+        "bridge": 7,
+        "road": 15
+      },
+      "way highway=path": {
+        "road": 1
+      },
+      "way highway=pedestrian": {
+        "road": 1
+      },
+      "way highway=primary": {
+        "road": 44
+      },
+      "way highway=residential": {
+        "road": 59
+      },
+      "way highway=secondary": {
+        "road": 28
+      },
+      "way highway=service": {
+        "road": 120,
+        "bridge": 1
+      },
+      "way highway=steps": {
+        "steps": 14
+      },
+      "way highway=tertiary": {
+        "road": 15
+      },
+      "way historic=house": {
+        "building": 1
+      },
+      "way historic=yes": {
+        "building": 1,
+        "no stand-alone parser role": 1
+      },
+      "way landuse=brownfield": {
+        "no stand-alone parser role": 1
+      },
+      "way landuse=commercial": {
+        "no stand-alone parser role": 1
+      },
+      "way landuse=grass": {
+        "area": 7
+      },
+      "way landuse=recreation_ground": {
+        "area": 1
+      },
+      "way landuse=residential": {
+        "no stand-alone parser role": 6
+      },
+      "way landuse=retail": {
+        "no stand-alone parser role": 3
+      },
+      "way leisure=garden": {
+        "area": 1
+      },
+      "way leisure=outdoor_seating": {
+        "no stand-alone parser role": 1
+      },
+      "way leisure=park": {
+        "no stand-alone parser role": 3
+      },
+      "way leisure=pitch": {
+        "area": 6
+      },
+      "way leisure=playground": {
+        "no stand-alone parser role": 2
+      },
+      "way leisure=swimming_pool": {
+        "area": 2
+      },
+      "way man_made=bridge": {
+        "no stand-alone parser role": 4
+      },
+      "way natural=shrubbery": {
+        "area": 1
+      },
+      "way natural=wood": {
+        "grove": 1
+      },
+      "way shop=car": {
+        "building": 3
+      },
+      "way shop=car_repair": {
+        "building": 2
+      },
+      "way shop=paint": {
+        "building": 1
+      },
+      "way sport=baseball": {
+        "area": 1
+      },
+      "way sport=basketball": {
+        "area": 2
+      },
+      "way sport=tennis": {
+        "area": 3
+      },
+      "way tourism=motel": {
+        "building": 1,
+        "no stand-alone parser role": 4
+      },
+      "way waterway=stream": {
+        "waterway": 4
+      }
+    }
+  },
+  "nairobi": {
+    "bounds_wsen": [
+      36.821,
+      -1.2878,
+      36.823,
+      -1.2862
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=36.8202,-1.2887,36.8238,-1.2853": "c204272bdb4bbc59bf57bfdf2d9c2a16e1a2c5bde8d3ed9834ee36708ad4dd43",
+      "https://api.openstreetmap.org/api/0.6/relation/21407527/full.json": "f400f5ae18ac7de40239263648d3e7d861daad13da96f2e97316cb3ff8ee9253"
+    },
+    "tag_inventory": {
+      "node amenity=bank": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=cafe": {
+        "no stand-alone parser role": 1
+      },
+      "node amenity=restaurant": {
+        "no stand-alone parser role": 2
+      },
+      "node amenity=university": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=gate": {
+        "no stand-alone parser role": 4
+      },
+      "node barrier=kerb": {
+        "no stand-alone parser role": 1
+      },
+      "node barrier=lift_gate": {
+        "no stand-alone parser role": 2
+      },
+      "node highway=crossing": {
+        "no stand-alone parser role": 1
+      },
+      "node office=government": {
+        "no stand-alone parser role": 2
+      },
+      "node shop=outdoor": {
+        "no stand-alone parser role": 1
+      },
+      "way amenity=parking": {
+        "no stand-alone parser role": 2
+      },
+      "way amenity=place_of_worship": {
+        "building": 1
+      },
+      "way barrier=fence": {
+        "no stand-alone parser role": 2
+      },
+      "way barrier=wall": {
+        "wall": 1
+      },
+      "way building:part=yes": {
+        "building": 1
+      },
+      "way building=church": {
+        "building": 1
+      },
+      "way building=commercial": {
+        "building": 1
+      },
+      "way building=yes": {
+        "building": 9
+      },
+      "way highway=footway": {
+        "road": 4
+      },
+      "way highway=residential": {
+        "road": 6
+      },
+      "way highway=service": {
+        "road": 11
+      },
+      "way highway=unclassified": {
+        "road": 5
+      },
+      "way landuse=grass": {
+        "area": 5
+      },
+      "way leisure=garden": {
+        "area": 4
+      },
+      "way natural=tree_row": {
+        "no stand-alone parser role": 4
+      },
+      "way natural=water": {
+        "area": 1
+      },
+      "way natural=wood": {
+        "grove": 3
+      },
+      "way water=pond": {
+        "area": 1
+      }
+    }
+  }
+}

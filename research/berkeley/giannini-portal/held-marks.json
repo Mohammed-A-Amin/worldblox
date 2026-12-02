@@ -1,0 +1,27 @@
+{
+  "trial": "W12 held-image independent manual labels",
+  "source": "build/giannini-views/images_2/frame_00225.jpeg",
+  "source_sha256": "8961918f9632d5a8651895288b650aafc766471ab5cd89a695e3edee532134ce",
+  "dimensions_px": [1504, 1000],
+  "coordinates": "Source JPEG pixels at half-resolution as supplied, origin top left, x right, y down. Labels are observed picture-left/picture-right.",
+  "independence": "Only frame_00225.jpeg and magnifications of its pixels were inspected. No geometry, fitting landmarks, other imagery, parameters, predicted projections or scan measurements were consulted.",
+  "marks": {
+    "left_window": {"TL": [635, 344], "TR": [718, 335], "BR": [701, 493], "BL": [615, 493]},
+    "door": {"TL": [770, 328], "TR": [923, 318], "BR": [912, 581], "BL": [749, 573]},
+    "right_window": {"TL": [985, 318], "TR": [1097, 318], "BR": [1105, 503], "BL": [991, 503]},
+    "wall": {"TL": [607, 277], "TR": [1138, 224], "BR": [1176, 610], "BL": [562, 568]}
+  },
+  "estimated_reading_halfwidth_px": {
+    "left_window": {"TL": 3, "TR": 2, "BR": 2, "BL": 3},
+    "door": {"TL": 2, "TR": 2, "BR": 3, "BL": 2},
+    "right_window": {"TL": 2, "TR": 2, "BR": 3, "BL": 2},
+    "wall": {"TL": 4, "TR": 4, "BR": 2, "BL": 3}
+  },
+  "landmark_notes": {
+    "left_window": "Stone reveal mouth above the sill. A narrow line of shadow merges with the left jamb; the recessed dark sash corners would move the two left points significantly inward.",
+    "door": "Outer mouth of the entire portal under its decorated soffit and above its top step. The dark door and transom are at the back and occupy a narrower rectangle. The right interior reveal is nearly edge-on from this angle.",
+    "right_window": "Outer face-to-reveal transition above the sill. The right reveal is shallow in projection and the outer bright trim blends into the front stone within several pixels.",
+    "wall": "Observed extremities of the two outer vertical piers from their small projecting top caps to the landing. Top marks are on the end pier caps; the central wall has a stepped ornamental profile and has no continuous rectangular upper edge. The cap lips are bright and soften at both ends. The bottom-left base is close to the railing and landing, and the bottom-right plinth steps outward slightly. All four marks are in frame."
+  },
+  "scope": "Sixteen nominal corners. Reading halfwidths are subjective image-picking tolerances, not statistical confidence intervals. This image can check projected layout; it cannot determine individual recess depths."
+}

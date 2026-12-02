@@ -1,0 +1,17 @@
+{
+ "campus_geometry_promoted": false,
+ "components": [],
+ "construction_images": 4,
+ "feature_id": "r945393",
+ "method": "COLMAP CPU SIFT, exhaustive geometrically filtered matching, incremental mapping",
+ "metric_alignment": "unregistered",
+ "pycolmap_version": "4.2.1",
+ "reserved_images_read": 0,
+ "sources": {
+  "79fe28180b0b10de0468c5fd9e498dc000b37db2.jpg": "332134429.jpg",
+  "b9812b8398372ba981f4d06fa38f0705a1d3c61a.jpg": "332129551.jpg",
+  "baef1c64a0d53e56ef6a9b22d710f6005e3c859e.jpg": "332129537.jpg",
+  "c067013bf1987b32e43c3430bdf5248d1604c3ec.jpg": "332134443.jpg"
+ },
+ "split_sha256": "6d1218b990f3c4c8b114a1cd8f75cfaec15c58f946dd6663a1d01db0a0fed095"
+}

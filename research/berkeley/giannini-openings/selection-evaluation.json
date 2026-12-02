@@ -1,0 +1,795 @@
+{
+ "evaluation": {
+  "expanded": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.1991544385804576,
+      "iou": 0.8478524595472502,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 3.117526656201914,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 1.6070493155027958,
+      "iou": 0.8745095197231088,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 5.5347464301673615,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8478524595472502,
+      "box": [
+       440.7338857983128,
+       283.256647526425,
+       481.2211654631391,
+       344.1412401025459
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.8745095197231088,
+      "box": [
+       303.14582161746415,
+       283.2804286668693,
+       342.28815687678343,
+       338.8430915943064
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "240": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 8.601497792769502,
+      "iou": 0.7745247243549702,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 11.225692671276331,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 7.044442714898994,
+      "iou": 0.676377599131341,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 11.620141913487073,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7745247243549702,
+      "box": [
+       580.4345386313247,
+       71.11200711699708,
+       730.4947879871028,
+       267.59233974765334
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.676377599131341,
+      "box": [
+       333.7563020927924,
+       179.65214418258702,
+       375.87782495671,
+       286.8032046169047
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 6.540298248853825,
+      "iou": 0.625458965434053,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 12.660393356492715,
+      "source": "window-1"
+     },
+     {
+      "center_error_px": 16.7857180711675,
+      "iou": 0.6503901636655932,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 25.854110461708373,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.625458965434053,
+      "box": [
+       406.29312153967334,
+       208.98150627826612,
+       458.0994259346834,
+       350.5322141073755
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.6503901636655932,
+      "box": [
+       560.9094193359864,
+       243.78912722743775,
+       727.4594806469235,
+       431.7543883530089
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.4234780095770803,
+      "iou": 0.8101624205238188,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.3521856320673145,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8101624205238188,
+      "box": [
+       717.3861011934529,
+       302.2243207717215,
+       777.4420650294667,
+       383.4491300121801
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "narrow": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.2246414168240614,
+      "iou": 0.8495650830112369,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 3.089436032270661,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 1.7439486823629335,
+      "iou": 0.8656212264626152,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 5.480923431670691,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8495650830112369,
+      "box": [
+       440.7862003067471,
+       283.323564241598,
+       481.2467940280475,
+       344.125496348317
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.8656212264626152,
+      "box": [
+       303.0183668831021,
+       282.92267970275094,
+       342.32896839370056,
+       338.86016073037257
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "240": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 8.973304003416683,
+      "iou": 0.7706252954290991,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 11.53531177267788,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 7.537566414311902,
+      "iou": 0.6645984182744971,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 12.108908557263575,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7706252954290991,
+      "box": [
+       579.8761368895024,
+       70.71919494973838,
+       730.4905684224966,
+       267.46713180075596
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.6645984182744971,
+      "box": [
+       332.4134402856706,
+       178.85075237730206,
+       375.98277478473346,
+       286.88944755462114
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 7.484096968251742,
+      "iou": 0.5984661908869532,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 13.632570823486885,
+      "source": "window-1"
+     },
+     {
+      "center_error_px": 21.7323895037539,
+      "iou": 0.6212252737809055,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 35.828760104658706,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.5984661908869532,
+      "box": [
+       404.42929643141827,
+       207.94045635708133,
+       458.2467814681556,
+       350.71534229149614
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.6212252737809055,
+      "box": [
+       539.1831784672439,
+       194.09274984770107,
+       704.7794256804243,
+       453.98751103660123
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.6278796429581939,
+      "iou": 0.812198978671398,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.388262364213268,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.812198978671398,
+      "box": [
+       717.6260537579511,
+       302.24346298144883,
+       777.6063036721873,
+       383.36687822978996
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  },
+  "selection": {
+   "31": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 5,
+    "matches": [
+     {
+      "center_error_px": 1.2246414168240614,
+      "iou": 0.8495650830112369,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 3.089436032270661,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 1.7439486823629335,
+      "iou": 0.8656212264626152,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 5.480923431670691,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.8495650830112369,
+      "box": [
+       440.7862003067471,
+       283.323564241598,
+       481.2467940280475,
+       344.125496348317
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.8656212264626152,
+      "box": [
+       303.0183668831021,
+       282.92267970275094,
+       342.32896839370056,
+       338.86016073037257
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "204": {
+    "exclusions": [
+     [
+      "window-0",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-1",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "door-4",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [],
+    "labels": 0,
+    "matches": [],
+    "scored": [],
+    "scored_proposals": 0
+   },
+   "240": {
+    "exclusions": [
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 8.973304003416683,
+      "iou": 0.7706252954290991,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 11.53531177267788,
+      "source": "window-0"
+     },
+     {
+      "center_error_px": 7.537566414311902,
+      "iou": 0.6645984182744971,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 12.108908557263575,
+      "source": "window-1"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.7706252954290991,
+      "box": [
+       579.8761368895024,
+       70.71919494973838,
+       730.4905684224966,
+       267.46713180075596
+      ],
+      "id": "window-0"
+     },
+     {
+      "best_iou": 0.6645984182744971,
+      "box": [
+       332.4134402856706,
+       178.85075237730206,
+       375.98277478473346,
+       286.88944755462114
+      ],
+      "id": "window-1"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "251": {
+    "exclusions": [
+     [
+      "window-0",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "behind_camera_or_unprojectable"
+     ],
+     [
+      "window-3",
+      "behind_camera_or_unprojectable"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "door"
+    ],
+    "labels": 2,
+    "matches": [
+     {
+      "center_error_px": 7.484096968251742,
+      "iou": 0.5984661908869532,
+      "kind": "window",
+      "label": "left",
+      "mean_corner_error_px": 13.632570823486885,
+      "source": "window-1"
+     },
+     {
+      "center_error_px": 21.7323895037539,
+      "iou": 0.6212252737809055,
+      "kind": "door",
+      "label": "entrance",
+      "mean_corner_error_px": 35.828760104658706,
+      "source": "door-4"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.5984661908869532,
+      "box": [
+       404.42929643141827,
+       207.94045635708133,
+       458.2467814681556,
+       350.71534229149614
+      ],
+      "id": "window-1"
+     },
+     {
+      "best_iou": 0.6212252737809055,
+      "box": [
+       539.1831784672439,
+       194.09274984770107,
+       704.7794256804243,
+       453.98751103660123
+      ],
+      "id": "door-4"
+     }
+    ],
+    "scored_proposals": 2
+   },
+   "458": {
+    "exclusions": [
+     [
+      "window-1",
+      "partly_visible_reference"
+     ],
+     [
+      "window-2",
+      "outside_labeled_face"
+     ],
+     [
+      "window-3",
+      "outside_labeled_face"
+     ],
+     [
+      "door-4",
+      "partly_visible_reference"
+     ]
+    ],
+    "label_classes": [
+     "window",
+     "window",
+     "window",
+     "window"
+    ],
+    "labels": 4,
+    "matches": [
+     {
+      "center_error_px": 1.6278796429581939,
+      "iou": 0.812198978671398,
+      "kind": "window",
+      "label": "right",
+      "mean_corner_error_px": 4.388262364213268,
+      "source": "window-0"
+     }
+    ],
+    "scored": [
+     {
+      "best_iou": 0.812198978671398,
+      "box": [
+       717.6260537579511,
+       302.24346298144883,
+       777.6063036721873,
+       383.36687822978996
+      ],
+      "id": "window-0"
+     }
+    ],
+    "scored_proposals": 1
+   }
+  }
+ },
+ "new_pose": 240
+}

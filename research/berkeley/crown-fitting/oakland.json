@@ -1,0 +1,307 @@
+{
+  "region": "oakland",
+  "bounds_wsen": [
+    -122.251,
+    37.80565,
+    -122.24815,
+    37.80715
+  ],
+  "sources": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+    "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+  },
+  "survey": {
+    "primary_lidar": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3",
+    "evaluation_only_lidar": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+    "naip": "9cb82901805fbd116f87df1c83fb9fd52cdd8605c23ff116d771493f09c0450f"
+  },
+  "eligible_peaks": 20,
+  "gltf_sha256": {
+    "center": "88d5a613a52d73e77921ef7dd39e09a7957959ec8cde5df22ba76f1e7fd22e70",
+    "disk_p90": "c866ee1088063d8a52b9859d3519089e310028d6b9f3bee6819613c5f0e5754e",
+    "local_surface": "36d3782fc1fd653874311f4cf5aef93c8eede419d9e858288845eb67c2121d89"
+  },
+  "summary": {
+    "transfer": {
+      "accepted": 12,
+      "fitted": 10,
+      "older": {
+        "crowns": 11,
+        "cells": 219,
+        "mean_per_crown_absolute_m": {
+          "center": 2.1611616261624427,
+          "disk_p90": 2.336415794738462,
+          "local_surface": 2.2230148663284703
+        }
+      },
+      "older_green": {
+        "crowns": 5,
+        "cells": 41,
+        "mean_per_crown_absolute_m": {
+          "center": 2.9993695209700357,
+          "disk_p90": 3.1537677771375714,
+          "local_surface": 2.566729930957645
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "survey-crown:151.5:25.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 53,
+      "older": {
+        "cells": 48,
+        "mean_absolute_m": {
+          "center": 2.1751324225498587,
+          "disk_p90": 2.4436924095914168,
+          "local_surface": 1.7889911926872575
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 3.0173749146818527,
+          "disk_p90": 3.5446021561920857,
+          "local_surface": 1.5010671279111771
+        }
+      }
+    },
+    {
+      "id": "survey-crown:106.5:144.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 37,
+        "mean_absolute_m": {
+          "center": 2.535056009693757,
+          "disk_p90": 2.7938427494444737,
+          "local_surface": 2.7481085758385544
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 3.6057904260869726,
+          "disk_p90": 3.996968004415469,
+          "local_surface": 3.909598428596265
+        }
+      }
+    },
+    {
+      "id": "survey-crown:163.5:42.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 1.4282121965685854,
+          "disk_p90": 1.8656505341143605,
+          "local_surface": 1.4981762082262873
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.7009167898215334,
+          "disk_p90": 2.196458127248013,
+          "local_surface": 1.7233296290918325
+        }
+      }
+    },
+    {
+      "id": "survey-crown:225.5:133.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 24,
+        "mean_absolute_m": {
+          "center": 1.8885815005059339,
+          "disk_p90": 1.9806769912956599,
+          "local_surface": 2.0952949933979417
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:170.5:10.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.7451693975700513,
+          "disk_p90": 2.8279047634443897,
+          "local_surface": 2.207481577949233
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 2.0844884050843575,
+          "disk_p90": 3.562258288263102,
+          "local_surface": 2.7919406561161324
+        }
+      }
+    },
+    {
+      "id": "survey-crown:154.5:59.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 3.087004908483949,
+          "disk_p90": 2.8938540000112964,
+          "local_surface": 2.960518734351704
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 2.816627262768717,
+          "disk_p90": 2.627039891627831,
+          "local_surface": 2.5798113341614983
+        }
+      }
+    },
+    {
+      "id": "survey-crown:48.5:135.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 14,
+        "mean_absolute_m": {
+          "center": 3.130111968363493,
+          "disk_p90": 2.989896492609678,
+          "local_surface": 3.011135731742599
+        }
+      },
+      "older_green": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 3.1201178358729567,
+          "disk_p90": 2.975020031728695,
+          "local_surface": 3.016586059691203
+        }
+      }
+    },
+    {
+      "id": "survey-crown:136.5:77.5",
+      "zone": "transfer",
+      "status": "retained",
+      "primary_sites": 7,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 2.429889219461297,
+          "disk_p90": 2.429889219461297,
+          "local_surface": 2.429889219461297
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:160.5:12.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 20,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 2.097992880663701,
+          "disk_p90": 2.1964282019554853,
+          "local_surface": 2.1665063984048256
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 4.341810801705116,
+          "disk_p90": 4.425718678891232,
+          "local_surface": 4.0128555039325144
+        }
+      }
+    },
+    {
+      "id": "survey-crown:206.5:164.5",
+      "zone": "transfer",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.426544691990138,
+          "disk_p90": 2.426544691990138,
+          "local_surface": 2.426544691990138
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.5413602040964385,
+          "disk_p90": 1.5413602040964385,
+          "local_surface": 1.5413602040964385
+        }
+      }
+    },
+    {
+      "id": "survey-crown:229.5:112.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.8290826919361081,
+          "disk_p90": 0.8521936882048856,
+          "local_surface": 1.1205162055633384
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.244031975443562,
+          "disk_p90": 1.285489435369712,
+          "local_surface": 1.7995984466249055
+        }
+      }
+    },
+    {
+      "id": "survey-crown:125.5:122.5",
+      "zone": "transfer",
+      "status": "fitted",
+      "primary_sites": 8,
+      "older": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 2.913529108334396,
+          "disk_p90": 3.3653152512781173,
+          "local_surface": 2.972705421688797
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    }
+  ],
+  "triangles_per_variant": {
+    "center": 1344,
+    "disk_p90": 1344,
+    "local_surface": 1344
+  }
+}

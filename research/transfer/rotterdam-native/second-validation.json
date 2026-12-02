@@ -1,0 +1,82 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "NL.IMBAG.Pand.0599100000631850": {
+      "sha256": "d0066f1584a37d6efaf27a258f5e73a9f671af6e7d67e1a4a0e827d6880f7d05",
+      "solid_triangles": 44,
+      "min_area_m2": 0.2123500620102974,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000631859": {
+      "sha256": "a3ec08ed9b4bb3240a770173eebc5d19318aa8d077c9b8c65ce080d926da61c2",
+      "solid_triangles": 86,
+      "min_area_m2": 0.0013351555202128287,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000631929": {
+      "sha256": "847a99a1f37733d5e8ba36c3980798b01eee9ccc1061b83923b2c6d088c16bfe",
+      "solid_triangles": 48,
+      "min_area_m2": 0.06303083373523592,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000631930": {
+      "sha256": "fec0bd1d69545fadf7f6d17e8386c8f14d5e42c213d2739757923891a0ac73e6",
+      "solid_triangles": 158,
+      "min_area_m2": 0.00007025362616079213,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000650075": {
+      "sha256": "46c563b1e1c4322b1854b927a903cdc33b8bb52b02b3dbe2bdaf5407deae0dfc",
+      "solid_triangles": 24,
+      "min_area_m2": 0.0007771473393631823,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000650076": {
+      "sha256": "a22d723bdf9efbd9ab07d862b7dc20259b76e3e351d2789f8377757a042ebfcf",
+      "solid_triangles": 20,
+      "min_area_m2": 13.312305863304905,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000650099": {
+      "sha256": "cc88f995391efe975973d622b584a1734d745e2011fea905c534b21f92240286",
+      "solid_triangles": 90,
+      "min_area_m2": 0.02571515821916796,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000650101": {
+      "sha256": "fd95b95ac09a2c27bc3d52f96f9b24c3575747fe7e2bcf861a93b1e5084ddf05",
+      "solid_triangles": 112,
+      "min_area_m2": 0.0002653951164292433,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000760345": {
+      "sha256": "d5b2c4857a312eb18cb66652e6d3a5e79e4ace3fefe01e9acb457e67a7fb75fd",
+      "solid_triangles": 548,
+      "min_area_m2": 0.0003632612026929083,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000760361": {
+      "sha256": "edb5bd1f98a9142ff8793a1c796ef06a7a123688c3d39cb119f567e669f71ab4",
+      "solid_triangles": 42,
+      "min_area_m2": 0.01118143091545736,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100010047812": {
+      "sha256": "6b26c040c31f808c3924c4d3402bcc5a87a787847937e3d0139c757b7d79e4b6",
+      "solid_triangles": 60,
+      "min_area_m2": 0.0008175808352554908,
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

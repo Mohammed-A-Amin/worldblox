@@ -1,0 +1,1083 @@
+{
+  "source": "0097f80af5b1cfa411e9d7491533f269b83125cedbb9c1c8f5c6e8a5d3acd7a4",
+  "rows": [
+    {
+      "node": 5120572270,
+      "building": "w24025437",
+      "name": "McCone Hall",
+      "kind": "mapped_access_points",
+      "threshold": 97.63812521353654,
+      "paving_m": [
+        null,
+        null,
+        97.63812568075741,
+        97.63919727218887,
+        97.63926568217406
+      ]
+    },
+    {
+      "node": 4378691934,
+      "building": "r18935",
+      "name": "Cory Hall",
+      "kind": "mapped_access_points",
+      "threshold": 108.15130048017615,
+      "paving_m": [
+        108.19934726893258,
+        108.17532411098051,
+        108.15130093420866,
+        108.12727775743681,
+        108.10325458066495
+      ]
+    },
+    {
+      "node": 4378691937,
+      "building": "r18935",
+      "name": "Cory Hall",
+      "kind": "mapped_access_points",
+      "threshold": 114.66500174064961,
+      "paving_m": [
+        114.66614456717495,
+        114.66852807309405,
+        114.66500225086926,
+        114.66061353238528,
+        114.65572853553385
+      ]
+    },
+    {
+      "node": 4378691939,
+      "building": "r18935",
+      "name": "Cory Hall",
+      "kind": "mapped_access_points",
+      "threshold": 115.37929860354146,
+      "paving_m": [
+        115.39797986629762,
+        115.39029327779599,
+        115.37929903519938,
+        115.36830476400208,
+        115.35731049280474
+      ]
+    },
+    {
+      "node": 8395357175,
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "kind": "mapped_access_points",
+      "threshold": 102.27114238313149,
+      "paving_m": [
+        102.30225390428305,
+        102.30069780956589,
+        102.29914171484873,
+        102.29758570423266,
+        102.29602979619803
+      ]
+    },
+    {
+      "node": 12646995346,
+      "building": "w24024353",
+      "name": "Hearst Memorial Mining Building",
+      "kind": "mapped_access_points",
+      "threshold": 104.09322216289897,
+      "paving_m": [
+        104.10348359596907,
+        104.09835270357053,
+        104.09322181117197,
+        104.08809091877343,
+        104.08295989633417
+      ]
+    },
+    {
+      "node": 3038364435,
+      "building": "w24025042",
+      "name": "Giannini Hall",
+      "kind": "mapped_access_points",
+      "threshold": 79.40074169921876,
+      "paving_m": [
+        79.46662139892578,
+        79.46662139892578,
+        79.46662139892578,
+        79.46662139892578,
+        79.46662139892578
+      ]
+    },
+    {
+      "node": 12233615942,
+      "building": "w1321995812",
+      "name": null,
+      "kind": "mapped_doors",
+      "threshold": 85.71403123286461,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 2334715048,
+      "building": "w24025038",
+      "name": "Haviland Hall",
+      "kind": "mapped_doors",
+      "threshold": 85.55569470214844,
+      "paving_m": [
+        85.4140625,
+        85.4140625,
+        85.4140625,
+        85.4140625,
+        85.4140625
+      ]
+    },
+    {
+      "node": 12233615938,
+      "building": "w24025038",
+      "name": "Haviland Hall",
+      "kind": "mapped_doors",
+      "threshold": 85.63443797288724,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12752956755,
+      "building": "w24025038",
+      "name": "Haviland Hall",
+      "kind": "mapped_doors",
+      "threshold": 85.55099816224727,
+      "paving_m": [
+        85.57738882905446,
+        85.56419300325412,
+        85.55099717695838,
+        85.53780188949294,
+        85.52460668139676
+      ]
+    },
+    {
+      "node": 12198049648,
+      "building": "w24024499.0",
+      "name": "Campbell Hall",
+      "kind": "mapped_access_points",
+      "threshold": 103.27075098296422,
+      "paving_m": [
+        103.2713121423509,
+        103.27240962126523,
+        103.27075139932882,
+        103.26819886522058,
+        103.26564629054464
+      ]
+    },
+    {
+      "node": 12646824190,
+      "building": "w24024504",
+      "name": "Pimentel Hall",
+      "kind": "mapped_access_points",
+      "threshold": 108.02021472510576,
+      "paving_m": [
+        107.80031720639526,
+        107.91026566051123,
+        108.0202141146272,
+        108.13016286781745,
+        108.24011140066243
+      ]
+    },
+    {
+      "node": 12737847174,
+      "building": "w24024684",
+      "name": "Mulford Hall",
+      "kind": "mapped_doors",
+      "threshold": 73.79017689679753,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12737847190,
+      "building": "w24024684",
+      "name": "Mulford Hall",
+      "kind": "mapped_doors",
+      "threshold": 73.969487221591,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 9336410150,
+      "building": "r21101411",
+      "name": "Doe Memorial Library",
+      "kind": "mapped_access_points",
+      "threshold": 90.1258389389989,
+      "paving_m": [
+        90.11890325106131,
+        90.12237064833977,
+        90.1258382994247,
+        90.12930630462074,
+        90.1260661204504
+      ]
+    },
+    {
+      "node": 12882576590,
+      "building": "w24024508",
+      "name": "Bancroft Library",
+      "kind": "mapped_doors",
+      "threshold": 89.92001746790669,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 9336406082,
+      "building": "w24024508",
+      "name": "Bancroft Library",
+      "kind": "mapped_access_points",
+      "threshold": 90.67107997437644,
+      "paving_m": [
+        null,
+        90.65304850339005,
+        90.67107876361088,
+        90.68910902383172,
+        90.70713963390851
+      ]
+    },
+    {
+      "node": 4301518133,
+      "building": "w874446647",
+      "name": "Physics North",
+      "kind": "mapped_access_points",
+      "threshold": 99.30736553955079,
+      "paving_m": [
+        99.17086791992188,
+        99.17086791992188,
+        99.17086791992188,
+        99.17086791992188,
+        99.17086791992188
+      ]
+    },
+    {
+      "node": 12648598723,
+      "building": "w24025037",
+      "name": "Gilman Hall",
+      "kind": "mapped_doors",
+      "threshold": 100.22659234146282,
+      "paving_m": [
+        100.1876760622456,
+        100.20713472543528,
+        100.22659338862496,
+        100.24605205181464,
+        100.26551071500432
+      ]
+    },
+    {
+      "node": 12251571619,
+      "building": "w24025448",
+      "name": "Faculty Club",
+      "kind": "mapped_doors",
+      "threshold": 98.79707348632813,
+      "paving_m": [
+        98.8081283569336,
+        98.8081283569336,
+        98.8081283569336,
+        98.8081283569336,
+        null
+      ]
+    },
+    {
+      "node": 8436435884,
+      "building": "w874446648",
+      "name": "Physics South",
+      "kind": "mapped_doors",
+      "threshold": 100.72261059570313,
+      "paving_m": [
+        100.51886749267578,
+        100.51886749267578,
+        100.51886749267578,
+        100.51886749267578,
+        100.51886749267578
+      ]
+    },
+    {
+      "node": 8436435886,
+      "building": "w874446648",
+      "name": "Physics South",
+      "kind": "mapped_doors",
+      "threshold": 103.36067211914063,
+      "paving_m": [
+        103.29300689697266,
+        103.29300689697266,
+        103.29300689697266,
+        103.29300689697266,
+        103.29300689697266
+      ]
+    },
+    {
+      "node": 12773351559,
+      "building": "w1371942534",
+      "name": "Earl F. Cheit Hall",
+      "kind": "mapped_doors",
+      "threshold": 109.39479894206606,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12773351544,
+      "building": "w1379450170",
+      "name": null,
+      "kind": "mapped_doors",
+      "threshold": 105.10639511348852,
+      "paving_m": [
+        105.11131039026388,
+        105.10885281969628,
+        105.10639524912867,
+        105.10393767856105,
+        105.10148010799345
+      ]
+    },
+    {
+      "node": 5081960524,
+      "building": "w24025450",
+      "name": "Women's Faculty Club",
+      "kind": "mapped_access_points",
+      "threshold": 100.6475526123047,
+      "paving_m": [
+        100.63005828857422,
+        100.63005828857422,
+        100.63005828857422,
+        100.63005828857422,
+        100.63005828857422
+      ]
+    },
+    {
+      "node": 12195923322,
+      "building": "w24025450",
+      "name": "Women's Faculty Club",
+      "kind": "mapped_access_points",
+      "threshold": 99.87970216303724,
+      "paving_m": [
+        99.88434037397144,
+        99.88202099138421,
+        99.87970160879699,
+        99.87738222620979,
+        99.87506284362256
+      ]
+    },
+    {
+      "node": 12251571601,
+      "building": "w25887540",
+      "name": "Senior Hall",
+      "kind": "mapped_doors",
+      "threshold": 98.42654711130183,
+      "paving_m": [
+        98.3754723979194,
+        98.40100941655982,
+        98.42654643520022,
+        98.45208345384066,
+        98.47762047248106
+      ]
+    },
+    {
+      "node": 12669043937,
+      "building": "w431329214",
+      "name": "Chou Hall (North Academic Building)",
+      "kind": "mapped_access_points",
+      "threshold": 104.18357444367982,
+      "paving_m": [
+        104.16124660904848,
+        104.17240980045311,
+        104.18357345260779,
+        104.20134644509443,
+        104.22039103375396
+      ]
+    },
+    {
+      "node": 1419647326,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_doors",
+      "threshold": 72.13932049560547,
+      "paving_m": [
+        72.12702178955078,
+        72.12702178955078,
+        72.12702178955078,
+        72.12702178955078,
+        72.12702178955078
+      ]
+    },
+    {
+      "node": 12313157283,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_doors",
+      "threshold": 71.08868420410157,
+      "paving_m": [
+        71.05512237548828,
+        71.05512237548828,
+        71.05512237548828,
+        71.05512237548828,
+        71.05512237548828
+      ]
+    },
+    {
+      "node": 12629801918,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_doors",
+      "threshold": 73.00390637207032,
+      "paving_m": [
+        72.96052551269531,
+        72.96052551269531,
+        72.96052551269531,
+        72.96052551269531,
+        72.96052551269531
+      ]
+    },
+    {
+      "node": 9531601723,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 73.14034283447266,
+      "paving_m": [
+        73.02375793457031,
+        73.02375793457031,
+        73.02375793457031,
+        73.02375793457031,
+        73.02375793457031
+      ]
+    },
+    {
+      "node": 9531601738,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 74.72925345377062,
+      "paving_m": [
+        74.7215765215162,
+        74.72541514333575,
+        74.7292537651553,
+        74.73309210920384,
+        74.73693045202042
+      ]
+    },
+    {
+      "node": 12313159439,
+      "building": "r94099",
+      "name": "Valley Life Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 72.271992818325,
+      "paving_m": [
+        72.2546183708139,
+        72.26330563675131,
+        72.27199290268874,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12629801913,
+      "building": "w24024679",
+      "name": "Weill Hall",
+      "kind": "mapped_access_points",
+      "threshold": 71.84660376153012,
+      "paving_m": [
+        71.8486037622249,
+        71.84762759258484,
+        71.84660404186629,
+        71.84558046992473,
+        71.84455689798314
+      ]
+    },
+    {
+      "node": 12385509505,
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "kind": "mapped_doors",
+      "threshold": 81.64920819091797,
+      "paving_m": [
+        null,
+        81.7304916381836,
+        81.7304916381836,
+        81.7304916381836,
+        null
+      ]
+    },
+    {
+      "node": 12669301685,
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "kind": "mapped_doors",
+      "threshold": 78.74078392085563,
+      "paving_m": [
+        78.75953851493482,
+        78.75016124263266,
+        78.74078397033053,
+        78.73140669802837,
+        78.72202942572623
+      ]
+    },
+    {
+      "node": 12796525854,
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "kind": "mapped_doors",
+      "threshold": 81.02038770886674,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12648489510,
+      "building": "r18934",
+      "name": "Dwinelle Hall",
+      "kind": "mapped_access_points",
+      "threshold": 81.38834063669323,
+      "paving_m": [
+        81.3819125757209,
+        81.3851266749323,
+        81.38834077414369,
+        81.39155487335506,
+        81.39476897256647
+      ]
+    },
+    {
+      "node": 8451378160,
+      "building": "r7981332",
+      "name": "Wheeler Hall",
+      "kind": "mapped_doors",
+      "threshold": 89.78785091712096,
+      "paving_m": [
+        89.80382745965287,
+        89.79583955462006,
+        89.78785164958727,
+        89.77986374455448,
+        89.77187583952168
+      ]
+    },
+    {
+      "node": 12632518271,
+      "building": "r7981332",
+      "name": "Wheeler Hall",
+      "kind": "mapped_doors",
+      "threshold": 89.69073662528092,
+      "paving_m": [
+        89.62080546453916,
+        89.6557715135784,
+        89.69073756261764,
+        89.72570360265306,
+        89.7357133491522
+      ]
+    },
+    {
+      "node": 8451378031,
+      "building": "r7981332",
+      "name": "Wheeler Hall",
+      "kind": "mapped_access_points",
+      "threshold": 89.79994625209837,
+      "paving_m": [
+        89.80233668366628,
+        89.80114130370542,
+        89.79994592374453,
+        89.79875054378364,
+        89.79755516382278
+      ]
+    },
+    {
+      "node": 12632518269,
+      "building": "w24024509",
+      "name": "South Hall",
+      "kind": "mapped_doors",
+      "threshold": 92.20426109414949,
+      "paving_m": [
+        92.1976822507553,
+        92.20117633597387,
+        92.20426261565657,
+        92.2021092928357,
+        92.19995592808836
+      ]
+    },
+    {
+      "node": 12634724190,
+      "building": "w24025422",
+      "name": "Philosophy Hall",
+      "kind": "mapped_doors",
+      "threshold": 90.49451862727648,
+      "paving_m": [
+        90.52269332555724,
+        90.51921396625671,
+        90.51051827753109,
+        90.49928655738971,
+        90.48805483724831
+      ]
+    },
+    {
+      "node": 12632083052,
+      "building": "w24025422",
+      "name": "Philosophy Hall",
+      "kind": "mapped_access_points",
+      "threshold": 92.2595673828125,
+      "paving_m": [
+        92.13896179199219,
+        92.13896179199219,
+        92.13896179199219,
+        92.13896179199219,
+        92.13896179199219
+      ]
+    },
+    {
+      "node": 12198049645,
+      "building": "w24024670",
+      "name": "Morrison Hall",
+      "kind": "mapped_doors",
+      "threshold": 98.59751101980507,
+      "paving_m": [
+        98.59443877921429,
+        98.59597518269844,
+        98.59751158618259,
+        98.59449198401948,
+        98.59498219104105
+      ]
+    },
+    {
+      "node": 12198049646,
+      "building": "w24024671",
+      "name": "Hertz Hall",
+      "kind": "mapped_doors",
+      "threshold": 98.65742694557734,
+      "paving_m": [
+        98.65877206165187,
+        98.65809924817522,
+        98.65742643469859,
+        98.65675363732595,
+        98.6560808656795
+      ]
+    },
+    {
+      "node": 12646721243,
+      "building": "w24025047",
+      "name": "Hargrove Music Library",
+      "kind": "mapped_access_points",
+      "threshold": 93.3851428889515,
+      "paving_m": [
+        93.34767067788165,
+        93.36397472701132,
+        93.385143889391,
+        93.40631197149592,
+        93.42748016897005
+      ]
+    },
+    {
+      "node": 9531606441,
+      "building": "w1090888165",
+      "name": "Minor Hall Addition",
+      "kind": "mapped_access_points",
+      "threshold": 100.80215270939766,
+      "paving_m": [
+        100.81236132299583,
+        100.80725720456071,
+        100.80215308612559,
+        100.80160064729394,
+        100.8023151940462
+      ]
+    },
+    {
+      "node": 9991868841,
+      "building": "w1090888165",
+      "name": "Minor Hall Addition",
+      "kind": "mapped_access_points",
+      "threshold": 100.81183555527032,
+      "paving_m": [
+        100.80989339100658,
+        100.81086464395952,
+        100.81183587429373,
+        100.81280710462798,
+        100.81377833496222
+      ]
+    },
+    {
+      "node": 4631431332,
+      "building": "w24025046",
+      "name": "Calvin Laboratory",
+      "kind": "mapped_access_points",
+      "threshold": 108.71689984745056,
+      "paving_m": [
+        108.7073736432305,
+        108.71213726024534,
+        108.71690087726017,
+        108.72166449427499,
+        108.72642811128983
+      ]
+    },
+    {
+      "node": 12251587106,
+      "building": "w32224838",
+      "name": "Student Services Building",
+      "kind": "mapped_access_points",
+      "threshold": 109.59781905624027,
+      "paving_m": [
+        null,
+        null,
+        109.59781951447982,
+        109.59820555920214,
+        109.59859160392445
+      ]
+    },
+    {
+      "node": 12865714320,
+      "building": "w37060579",
+      "name": "Magnes Collection of Jewish Art and Life",
+      "kind": "mapped_doors",
+      "threshold": 59.386666312158226,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 12865714328,
+      "building": "w37060579",
+      "name": "Magnes Collection of Jewish Art and Life",
+      "kind": "mapped_doors",
+      "threshold": 59.16719679335844,
+      "paving_m": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 9321319999,
+      "building": "w37060599",
+      "name": "Allston Place",
+      "kind": "mapped_access_points",
+      "threshold": 59.89308149262541,
+      "paving_m": [
+        59.89360819182604,
+        59.893074886738724,
+        59.89308148836835,
+        59.89355291554704,
+        59.89402434302817
+      ]
+    },
+    {
+      "node": 14141376701,
+      "building": "w37060599",
+      "name": "Allston Place",
+      "kind": "mapped_access_points",
+      "threshold": 59.92698819097237,
+      "paving_m": [
+        59.92298541540403,
+        59.92498679313659,
+        59.92698817086914,
+        59.92898954860169,
+        59.931569610438906
+      ]
+    },
+    {
+      "node": 12629741787,
+      "building": "w24025427",
+      "name": "Alumni House",
+      "kind": "mapped_access_points",
+      "threshold": 76.71871861230427,
+      "paving_m": [
+        76.71991421132184,
+        76.71931658492102,
+        76.71871895852018,
+        76.71812133211935,
+        76.71752370571852
+      ]
+    },
+    {
+      "node": 12650939052,
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "kind": "mapped_doors",
+      "threshold": 79.41060649682387,
+      "paving_m": [
+        79.4189907503541,
+        79.42279245928829,
+        79.42660639759139,
+        79.43038926050554,
+        79.43417212341966
+      ]
+    },
+    {
+      "node": 12635027178,
+      "building": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "kind": "mapped_access_points",
+      "threshold": 79.81885836024288,
+      "paving_m": [
+        79.81453965730746,
+        79.81687048344219,
+        79.81885793252644,
+        79.82084542192491,
+        79.82283291132337
+      ]
+    },
+    {
+      "node": 9531600019,
+      "building": "r11307388",
+      "name": "Social Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 89.37002508432803,
+      "paving_m": [
+        89.37988863798628,
+        89.37495665746214,
+        89.37002457458145,
+        89.3650926663456,
+        89.36016079812926
+      ]
+    },
+    {
+      "node": 9531600034,
+      "building": "r11307388",
+      "name": "Social Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 89.40872667825248,
+      "paving_m": [
+        89.40899312222437,
+        89.40885948166579,
+        89.40872590061069,
+        89.4085923195556,
+        89.4084587385005
+      ]
+    },
+    {
+      "node": 9531600062,
+      "building": "r11307388",
+      "name": "Social Sciences Building",
+      "kind": "mapped_access_points",
+      "threshold": 89.22114379324566,
+      "paving_m": [
+        89.22592126754826,
+        89.22353296844219,
+        89.22114466933613,
+        89.21875613167975,
+        89.21636720809757
+      ]
+    },
+    {
+      "node": 3205732449,
+      "building": "w24025028",
+      "name": "Sproul Hall",
+      "kind": "mapped_access_points",
+      "threshold": 83.7164994506836,
+      "paving_m": [
+        83.81620788574219,
+        83.81620788574219,
+        83.81620788574219,
+        83.81620788574219,
+        83.81620788574219
+      ]
+    },
+    {
+      "node": 12629442937,
+      "building": "w24025032",
+      "name": null,
+      "kind": "mapped_access_points",
+      "threshold": 89.37405201011543,
+      "paving_m": [
+        89.39932850755511,
+        89.38669007430714,
+        89.37405164105918,
+        89.36141320781122,
+        89.34877492874801
+      ]
+    },
+    {
+      "node": 12374918480,
+      "building": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "kind": "mapped_doors",
+      "threshold": 96.96408115424538,
+      "paving_m": [
+        96.94666746787901,
+        96.95537460693659,
+        96.96408174599419,
+        96.97278888505177,
+        96.98149602410936
+      ]
+    },
+    {
+      "node": 12333503601,
+      "building": "w308186254",
+      "name": null,
+      "kind": "mapped_doors",
+      "threshold": 96.86780954623414,
+      "paving_m": [
+        96.86307327613626,
+        96.86544059004717,
+        96.86780790395808,
+        96.87017505525668,
+        96.86848001858456
+      ]
+    },
+    {
+      "node": 12597161459,
+      "building": "w313188630",
+      "name": "\u03a3\u039d",
+      "kind": "mapped_doors",
+      "threshold": 98.84042164563067,
+      "paving_m": [
+        98.78036006835654,
+        98.81039027156064,
+        98.8404204747647,
+        98.87045060545718,
+        98.88685640461439
+      ]
+    },
+    {
+      "node": 12597161462,
+      "building": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "kind": "mapped_doors",
+      "threshold": 100.40952313232422,
+      "paving_m": [
+        100.36734771728516,
+        100.36734771728516,
+        100.36734771728516,
+        100.36734771728516,
+        100.36734771728516
+      ]
+    },
+    {
+      "node": 12123191590,
+      "building": "w109191426",
+      "name": "2251 College Building (Archaeological Research Facility)",
+      "kind": "mapped_access_points",
+      "threshold": 103.77595859941184,
+      "paving_m": [
+        103.77835955591084,
+        103.77715940514219,
+        103.77595925437353,
+        103.77475910360486,
+        103.77355828422199
+      ]
+    },
+    {
+      "node": 10726612977,
+      "building": "w27293995.0",
+      "name": "The Law Building",
+      "kind": "mapped_access_points",
+      "threshold": 103.82729047023217,
+      "paving_m": [
+        103.838705510023,
+        103.83299788361127,
+        103.82729025719955,
+        103.82158255547571,
+        103.81587483443231
+      ]
+    },
+    {
+      "node": 12167126512,
+      "building": "w27293997.0",
+      "name": "Simon Hall",
+      "kind": "mapped_access_points",
+      "threshold": 109.03615663119842,
+      "paving_m": [
+        109.04333982939708,
+        109.03974824620248,
+        109.03615666300789,
+        null,
+        null
+      ]
+    },
+    {
+      "node": 1419619773,
+      "building": "w24025442",
+      "name": "Recreational Sports Facility",
+      "kind": "mapped_doors",
+      "threshold": 73.01240780121609,
+      "paving_m": [
+        73.01246229029175,
+        73.01243493172284,
+        73.01240757349063,
+        73.01238021525845,
+        73.01235285702624
+      ]
+    },
+    {
+      "node": 8417825621,
+      "building": "w24025442",
+      "name": "Recreational Sports Facility",
+      "kind": "mapped_access_points",
+      "threshold": 72.5021998326585,
+      "paving_m": [
+        72.53784382145298,
+        72.52002187386027,
+        72.50219992626758,
+        72.47984178394837,
+        72.44700788058981
+      ]
+    },
+    {
+      "node": 8451378020,
+      "building": "w24025442",
+      "name": "Recreational Sports Facility",
+      "kind": "mapped_access_points",
+      "threshold": 70.75972866217623,
+      "paving_m": [
+        70.74252699963736,
+        70.75112780335454,
+        70.75972860707172,
+        70.7683294107889,
+        70.77693170530524
+      ]
+    },
+    {
+      "node": 12900768289,
+      "building": "r1734952.0",
+      "name": "Spieker Aquatics Complex",
+      "kind": "mapped_doors",
+      "threshold": 76.00150998534713,
+      "paving_m": [
+        75.98714826227483,
+        75.99432919889847,
+        76.0015101355221,
+        76.00869103265038,
+        76.0244925716377
+      ]
+    },
+    {
+      "node": 12717371068,
+      "building": "w24025033",
+      "name": "Bakar BioEnginuity Hub",
+      "kind": "mapped_doors",
+      "threshold": 92.75357328047693,
+      "paving_m": [
+        92.75406484949634,
+        92.75381930470105,
+        92.75357375990575,
+        92.75332821511046,
+        92.75308267031517
+      ]
+    }
+  ]
+}

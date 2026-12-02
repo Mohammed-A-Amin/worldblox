@@ -1,0 +1,61 @@
+{
+  "w1412262629": {
+    "split": {
+      "paths": [
+        "w834826784"
+      ],
+      "status": "fitted",
+      "samples": 1935,
+      "coverage_within_3m": 0.9573125463994061,
+      "plane": [
+        0.00011781889811112134,
+        -0.0005342316730779126,
+        20.98859196744224
+      ],
+      "center": [
+        118.8594315245478,
+        185.41602067183462
+      ],
+      "mapped_level": 1.0
+    },
+    "osm_building": {
+      "building": "yes",
+      "building:levels": "1",
+      "note": "lower level podium at Defoe Place"
+    },
+    "paths": {
+      "w834826784": {
+        "material": "pavers",
+        "stations": 135,
+        "on_deck": [
+          0,
+          135
+        ]
+      }
+    },
+    "all": [
+      {
+        "n": 716,
+        "within_25cm": 532,
+        "mae": 0.7350786981693517
+      },
+      {
+        "n": 716,
+        "within_25cm": 523,
+        "mae": 1.0834117352738921
+      }
+    ],
+    "path": [
+      {
+        "n": 39,
+        "within_25cm": 28,
+        "mae": 1.365649200185844
+      },
+      {
+        "n": 39,
+        "within_25cm": 27,
+        "mae": 1.6894954191861398
+      }
+    ]
+  }
+}

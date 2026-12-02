@@ -1,0 +1,37 @@
+{
+  "package": {
+    "node": "r03_c07_w1090888146_0_0_0_building",
+    "collapsed_triangles": 0,
+    "prior_faces": 308,
+    "gallery_faces": 210,
+    "max_retained_roof_uv_fit_error": 5.167884553625157e-08,
+    "method": "surveyed_roof_deck"
+  },
+  "fit": {
+    "training_cells": 163,
+    "coverage_within_2m": 1.0,
+    "plane": [
+      -0.0008824243418198972,
+      0.0027006894808266476,
+      105.11352760736197
+    ],
+    "center": [
+      1057.7805032880733,
+      465.12190449937594
+    ],
+    "before": {
+      "held_cells": 111,
+      "within_25cm": 68,
+      "mae_m": 0.571700596637134,
+      "high_returns": 76,
+      "high_within_25cm": 4
+    },
+    "after": {
+      "held_cells": 111,
+      "within_25cm": 111,
+      "mae_m": 0.07045519414178844,
+      "high_returns": 76,
+      "high_within_25cm": 0
+    }
+  }
+}

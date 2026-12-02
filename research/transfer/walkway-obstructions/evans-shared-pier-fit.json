@@ -1,0 +1,209 @@
+[
+  {
+    "side": 0,
+    "model": {
+      "pitch_m": 6.099999999999955,
+      "right_phase_m": 4.1600000000000446,
+      "width_m": 0.5999999999999999,
+      "face_depth_m": 3.4353289441237846,
+      "sites": [
+        {
+          "station_m": 10.26,
+          "front_m": 3.388624370562633,
+          "side_points": 12,
+          "front_points": 15,
+          "observed_inner_m": 1.239077016841342
+        },
+        {
+          "station_m": 22.45999999999991,
+          "front_m": 3.411427073544966,
+          "side_points": 11,
+          "front_points": 19,
+          "observed_inner_m": 1.1961367480027674
+        },
+        {
+          "station_m": 28.559999999999867,
+          "front_m": 3.424798318632262,
+          "side_points": 4,
+          "front_points": 20,
+          "observed_inner_m": 1.6312482017459393
+        },
+        {
+          "station_m": 34.65999999999982,
+          "front_m": 3.440857923204798,
+          "side_points": 7,
+          "front_points": 18,
+          "observed_inner_m": 1.8545356162300601
+        },
+        {
+          "station_m": 46.85999999999973,
+          "front_m": 3.4727522875505734,
+          "side_points": 11,
+          "front_points": 20,
+          "observed_inner_m": 1.3250196514523278
+        }
+      ]
+    },
+    "folds": {
+      "604": {
+        "width_m": 0.5599999999999998,
+        "pitch_m": 6.099999999999955,
+        "sites": 3,
+        "held_points": 83,
+        "median_distance_m": 0.04804726460858788
+      },
+      "612": null
+    },
+    "shared_prior": null
+  },
+  {
+    "side": 2,
+    "model": {
+      "pitch_m": 6.079999999999954,
+      "right_phase_m": 4.220000000000235,
+      "width_m": 0.64,
+      "face_depth_m": 3.054338548731364,
+      "sites": [
+        {
+          "station_m": 4.220000000000239,
+          "front_m": 2.997093480272297,
+          "side_points": 8,
+          "front_points": 26,
+          "observed_inner_m": 0.8532920536562818
+        },
+        {
+          "station_m": 10.300000000000193,
+          "front_m": 3.0310306568139618,
+          "side_points": 16,
+          "front_points": 22,
+          "observed_inner_m": 0.8711466818811626
+        },
+        {
+          "station_m": 16.380000000000145,
+          "front_m": 3.038000294946717,
+          "side_points": 7,
+          "front_points": 21,
+          "observed_inner_m": 1.3828934653442975
+        },
+        {
+          "station_m": 22.4600000000001,
+          "front_m": 3.048430388417534,
+          "side_points": 13,
+          "front_points": 27,
+          "observed_inner_m": 1.017790047447181
+        },
+        {
+          "station_m": 28.540000000000056,
+          "front_m": 3.064897723838038,
+          "side_points": 7,
+          "front_points": 26,
+          "observed_inner_m": 1.1723483925200942
+        },
+        {
+          "station_m": 34.620000000000005,
+          "front_m": 3.0942564290893753,
+          "side_points": 12,
+          "front_points": 23,
+          "observed_inner_m": 1.0661416029976607
+        },
+        {
+          "station_m": 40.69999999999996,
+          "front_m": 3.0865532354197995,
+          "side_points": 13,
+          "front_points": 16,
+          "observed_inner_m": 0.9376325264211509
+        },
+        {
+          "station_m": 46.779999999999916,
+          "front_m": 3.092266173940075,
+          "side_points": 12,
+          "front_points": 23,
+          "observed_inner_m": 1.0007907552576185
+        }
+      ]
+    },
+    "folds": {
+      "603": {
+        "width_m": 0.64,
+        "pitch_m": 6.079999999999954,
+        "sites": 8,
+        "held_points": 253,
+        "median_distance_m": 0.03048430146955816
+      },
+      "611": {
+        "width_m": 0.68,
+        "pitch_m": 6.079999999999954,
+        "sites": 8,
+        "held_points": 269,
+        "median_distance_m": 0.03601745760946784
+      }
+    },
+    "shared_prior": [
+      6.099999999999955,
+      0.6199999999999999
+    ]
+  },
+  {
+    "side": 3,
+    "model": {
+      "pitch_m": 6.099999999999955,
+      "right_phase_m": 2.3200000000001353,
+      "width_m": 0.6399999999999999,
+      "face_depth_m": 2.981301999760799,
+      "sites": [
+        {
+          "station_m": 8.42000000000009,
+          "front_m": 2.9882504249378083,
+          "side_points": 14,
+          "front_points": 4,
+          "observed_inner_m": 2.2449433198380726
+        },
+        {
+          "station_m": 14.520000000000046,
+          "front_m": 2.9394642448471333,
+          "side_points": 31,
+          "front_points": 5,
+          "observed_inner_m": 1.208904588783212
+        },
+        {
+          "station_m": 26.719999999999956,
+          "front_m": 2.9800572318417706,
+          "side_points": 31,
+          "front_points": 4,
+          "observed_inner_m": 1.286165197502176
+        }
+      ]
+    },
+    "folds": {
+      "603": {
+        "width_m": 0.5999999999999999,
+        "pitch_m": 6.099999999999955,
+        "sites": 2,
+        "held_points": 24,
+        "median_distance_m": 0.07840942361223369
+      },
+      "604": {
+        "width_m": 0.6399999999999999,
+        "pitch_m": 6.099999999999955,
+        "sites": 2,
+        "held_points": 0,
+        "median_distance_m": null
+      },
+      "611": {
+        "width_m": 0.36,
+        "pitch_m": 4.079999999999998,
+        "sites": 0,
+        "held_points": 0,
+        "median_distance_m": null
+      },
+      "612": {
+        "width_m": 0.6799999999999998,
+        "pitch_m": 6.099999999999955,
+        "sites": 2,
+        "held_points": 0,
+        "median_distance_m": null
+      }
+    },
+    "shared_prior": null
+  }
+]

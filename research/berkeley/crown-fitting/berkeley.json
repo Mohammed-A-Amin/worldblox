@@ -1,0 +1,5414 @@
+{
+  "region": "berkeley",
+  "bounds_wsen": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "sources": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "survey": {
+    "primary_lidar": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+    "evaluation_only_lidar": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+    "naip": "fcb830e8cda45b8d6d760349252e815e47417919a54175cd438cb68c44db633f"
+  },
+  "eligible_peaks": 769,
+  "gltf_sha256": {
+    "center": "fbb7135eb7d1db772e95f308f2ba7a68b315d0a8c3bb9b35adfd12d264797d10",
+    "disk_p90": "257ade04a017ad61086e56ea82cb399943373f42a17a3be6382a857d9f40d356",
+    "local_surface": "a1b17d285e1d7b09d364fb12ea14612b917a48439d3ff352dd52a1f6acabda64"
+  },
+  "summary": {
+    "buffer": {
+      "accepted": 30,
+      "fitted": 28,
+      "older": {
+        "crowns": 29,
+        "cells": 567,
+        "mean_per_crown_absolute_m": {
+          "center": 1.6188314956533139,
+          "disk_p90": 1.6976473241424368,
+          "local_surface": 1.7062357704877436
+        }
+      },
+      "older_green": {
+        "crowns": 10,
+        "cells": 111,
+        "mean_per_crown_absolute_m": {
+          "center": 1.8384627256342667,
+          "disk_p90": 1.8775860348712297,
+          "local_surface": 1.827885161469315
+        }
+      }
+    },
+    "east": {
+      "accepted": 149,
+      "fitted": 132,
+      "older": {
+        "crowns": 145,
+        "cells": 2978,
+        "mean_per_crown_absolute_m": {
+          "center": 1.9574660045046068,
+          "disk_p90": 2.1578664715647182,
+          "local_surface": 1.9604634738842857
+        }
+      },
+      "older_green": {
+        "crowns": 74,
+        "cells": 983,
+        "mean_per_crown_absolute_m": {
+          "center": 2.134049381270313,
+          "disk_p90": 2.357807706128126,
+          "local_surface": 2.1024787187784737
+        }
+      }
+    },
+    "west": {
+      "accepted": 79,
+      "fitted": 61,
+      "older": {
+        "crowns": 77,
+        "cells": 1661,
+        "mean_per_crown_absolute_m": {
+          "center": 1.7734090266590707,
+          "disk_p90": 1.8514367164036831,
+          "local_surface": 1.8278190326011259
+        }
+      },
+      "older_green": {
+        "crowns": 29,
+        "cells": 358,
+        "mean_per_crown_absolute_m": {
+          "center": 2.548788653288627,
+          "disk_p90": 2.5047820450300295,
+          "local_surface": 2.4941424686914657
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "survey-crown:360.5:413.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 62,
+        "mean_absolute_m": {
+          "center": 5.060327347328521,
+          "disk_p90": 4.493505388505558,
+          "local_surface": 4.530848308157167
+        }
+      },
+      "older_green": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 5.083612000974665,
+          "disk_p90": 4.508508105135704,
+          "local_surface": 4.538930637611332
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1268.5:171.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 68,
+        "mean_absolute_m": {
+          "center": 1.2462604738697687,
+          "disk_p90": 1.2464345154873484,
+          "local_surface": 1.3723409779761984
+        }
+      },
+      "older_green": {
+        "cells": 60,
+        "mean_absolute_m": {
+          "center": 1.2597847895593186,
+          "disk_p90": 1.259963911462692,
+          "local_surface": 1.3992150536734258
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1392.5:173.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 33,
+      "older": {
+        "cells": 32,
+        "mean_absolute_m": {
+          "center": 1.0114695733508166,
+          "disk_p90": 1.0142266551583008,
+          "local_surface": 1.1444962977285007
+        }
+      },
+      "older_green": {
+        "cells": 26,
+        "mean_absolute_m": {
+          "center": 1.0327746588567674,
+          "disk_p90": 1.0348765790668257,
+          "local_surface": 1.207012986603845
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1440.5:717.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 62,
+        "mean_absolute_m": {
+          "center": 1.4806444255179267,
+          "disk_p90": 1.4979978096389928,
+          "local_surface": 1.3732943131733877
+        }
+      },
+      "older_green": {
+        "cells": 50,
+        "mean_absolute_m": {
+          "center": 1.5635931096537934,
+          "disk_p90": 1.5860017830960493,
+          "local_surface": 1.472569982104813
+        }
+      }
+    },
+    {
+      "id": "survey-crown:577.5:338.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 67,
+        "mean_absolute_m": {
+          "center": 1.8672011226271252,
+          "disk_p90": 1.6656751084580887,
+          "local_surface": 1.7095583942490455
+        }
+      },
+      "older_green": {
+        "cells": 36,
+        "mean_absolute_m": {
+          "center": 1.9922356047975411,
+          "disk_p90": 1.7791507219490579,
+          "local_surface": 1.828059780176629
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1197.5:490.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 37,
+        "mean_absolute_m": {
+          "center": 0.8250246357738057,
+          "disk_p90": 1.215923256491604,
+          "local_surface": 0.9613699578681253
+        }
+      },
+      "older_green": {
+        "cells": 15,
+        "mean_absolute_m": {
+          "center": 0.6102270366576675,
+          "disk_p90": 1.0989314396814394,
+          "local_surface": 0.7852764691540386
+        }
+      }
+    },
+    {
+      "id": "survey-crown:360.5:405.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 23,
+        "mean_absolute_m": {
+          "center": 4.618295046615975,
+          "disk_p90": 4.554146841649357,
+          "local_surface": 4.823304559946053
+        }
+      },
+      "older_green": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 5.261322630314968,
+          "disk_p90": 5.203126180896797,
+          "local_surface": 5.5091050342240715
+        }
+      }
+    },
+    {
+      "id": "survey-crown:82.5:4.5",
+      "zone": "west",
+      "status": "crosses_outer_boundary"
+    },
+    {
+      "id": "survey-crown:507.5:216.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 7,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.42483129653407,
+          "disk_p90": 1.42483129653407,
+          "local_surface": 1.42483129653407
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.6315106455337627,
+          "disk_p90": 1.6315106455337627,
+          "local_surface": 1.6315106455337627
+        }
+      }
+    },
+    {
+      "id": "survey-crown:377.5:391.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 53,
+      "older": {
+        "cells": 42,
+        "mean_absolute_m": {
+          "center": 4.760690920676554,
+          "disk_p90": 4.114360285280376,
+          "local_surface": 4.112002984118687
+        }
+      },
+      "older_green": {
+        "cells": 31,
+        "mean_absolute_m": {
+          "center": 4.695431310076018,
+          "disk_p90": 4.036432848564788,
+          "local_surface": 4.017496569154254
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1241.5:800.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 62,
+        "mean_absolute_m": {
+          "center": 2.3727942948227416,
+          "disk_p90": 1.9247850968461655,
+          "local_surface": 2.1657643655523424
+        }
+      },
+      "older_green": {
+        "cells": 59,
+        "mean_absolute_m": {
+          "center": 2.3699603446190105,
+          "disk_p90": 1.916794922757821,
+          "local_surface": 2.1511314047239596
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1379.5:600.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 69,
+        "mean_absolute_m": {
+          "center": 0.8997494898071711,
+          "disk_p90": 0.9053123865754079,
+          "local_surface": 1.0130531419858295
+        }
+      },
+      "older_green": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 0.7743080145572361,
+          "disk_p90": 0.7873352150659361,
+          "local_surface": 1.0124995200881022
+        }
+      }
+    },
+    {
+      "id": "survey-crown:598.5:142.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 64,
+        "mean_absolute_m": {
+          "center": 0.6801599273341308,
+          "disk_p90": 0.6105075281344146,
+          "local_surface": 0.7460220055172588
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.9067346265108114,
+          "disk_p90": 0.7935459930849333,
+          "local_surface": 0.9768497321079508
+        }
+      }
+    },
+    {
+      "id": "survey-crown:225.5:544.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.48812802217555756,
+          "disk_p90": 0.4880708690296196,
+          "local_surface": 0.6901000883934604
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1216.5:775.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 63,
+      "older": {
+        "cells": 57,
+        "mean_absolute_m": {
+          "center": 1.3590583938488756,
+          "disk_p90": 1.9103822558373842,
+          "local_surface": 1.6996677810037382
+        }
+      },
+      "older_green": {
+        "cells": 40,
+        "mean_absolute_m": {
+          "center": 1.207668610944029,
+          "disk_p90": 1.723879044129355,
+          "local_surface": 1.5549589791487837
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1259.5:462.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.3423168348929614,
+          "disk_p90": 0.3431959493400601,
+          "local_surface": 0.5503567219268793
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 0.15087429618611262,
+          "disk_p90": 0.15252336662506613,
+          "local_surface": 0.3418031523370881
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1274.5:176.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 1.4905271271794647,
+          "disk_p90": 1.4182835628499277,
+          "local_surface": 1.7040149817488868
+        }
+      },
+      "older_green": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 1.4681916253739171,
+          "disk_p90": 1.3905730128366987,
+          "local_surface": 1.6785488457281836
+        }
+      }
+    },
+    {
+      "id": "survey-crown:932.5:20.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 67,
+        "mean_absolute_m": {
+          "center": 1.6842529627454381,
+          "disk_p90": 1.8120733839968266,
+          "local_surface": 1.3413114424021513
+        }
+      },
+      "older_green": {
+        "cells": 38,
+        "mean_absolute_m": {
+          "center": 2.025742292159143,
+          "disk_p90": 2.168817556970795,
+          "local_surface": 1.6958168791403418
+        }
+      }
+    },
+    {
+      "id": "survey-crown:477.5:377.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 15,
+      "older": {
+        "cells": 15,
+        "mean_absolute_m": {
+          "center": 2.416678705152814,
+          "disk_p90": 2.414469105151821,
+          "local_surface": 2.8528127240708776
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 2.5052808546036625,
+          "disk_p90": 2.4753641475317636,
+          "local_surface": 3.2872122982147993
+        }
+      }
+    },
+    {
+      "id": "survey-crown:498.5:176.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 51,
+      "older": {
+        "cells": 49,
+        "mean_absolute_m": {
+          "center": 2.4007536648766177,
+          "disk_p90": 2.5209831038954102,
+          "local_surface": 2.1783920612601375
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 3.957554785746133,
+          "disk_p90": 4.154865522140447,
+          "local_surface": 3.1366967147592604
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1497.5:396.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 66,
+        "mean_absolute_m": {
+          "center": 1.4507630752870129,
+          "disk_p90": 2.217449453671227,
+          "local_surface": 1.39862489656371
+        }
+      },
+      "older_green": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 1.4754243012621728,
+          "disk_p90": 2.6633374708832065,
+          "local_surface": 1.416792164894634
+        }
+      }
+    },
+    {
+      "id": "survey-crown:8.5:128.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 61,
+      "older": {
+        "cells": 59,
+        "mean_absolute_m": {
+          "center": 1.398988613469269,
+          "disk_p90": 1.5375688146107267,
+          "local_surface": 1.3630812261769678
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 2.565220799392975,
+          "disk_p90": 2.8016226742455643,
+          "local_surface": 2.382026647497355
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1037.5:716.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 0.8002533776378354,
+          "disk_p90": 0.9693445553768509,
+          "local_surface": 0.9725817512901676
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 0.986074488876973,
+          "disk_p90": 1.1048423124808213,
+          "local_surface": 1.1527355065044809
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1297.5:545.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 69,
+        "mean_absolute_m": {
+          "center": 1.8433261910718257,
+          "disk_p90": 1.8703749254760071,
+          "local_surface": 1.3067754890867445
+        }
+      },
+      "older_green": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.9532445133849488,
+          "disk_p90": 1.990308038228185,
+          "local_surface": 1.269915188802664
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1419.5:622.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 67,
+        "mean_absolute_m": {
+          "center": 1.327984049896065,
+          "disk_p90": 1.6167358639230556,
+          "local_surface": 1.2934376595486554
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.2724939033974059,
+          "disk_p90": 1.3117042722180858,
+          "local_surface": 1.0981256756181128
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1189.5:521.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.47907804912834073,
+          "disk_p90": 0.4788156127406135,
+          "local_surface": 0.6135216077903023
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.3259232866924293,
+          "disk_p90": 0.31924157597502756,
+          "local_surface": 0.24169421205773034
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1273.5:467.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.359137929697618,
+          "disk_p90": 1.3420257554594361,
+          "local_surface": 1.0979011342979024
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1023.5:150.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 67,
+        "mean_absolute_m": {
+          "center": 1.6890057842672852,
+          "disk_p90": 1.7145836171166644,
+          "local_surface": 1.2124733772267617
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.1396753340506507,
+          "disk_p90": 2.1733786078805593,
+          "local_surface": 1.3628957325683047
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1455.5:631.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 68,
+      "older": {
+        "cells": 61,
+        "mean_absolute_m": {
+          "center": 2.1249480256271562,
+          "disk_p90": 2.271473857736432,
+          "local_surface": 2.3325836082433393
+        }
+      },
+      "older_green": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.9012562971288418,
+          "disk_p90": 2.0128570830962302,
+          "local_surface": 2.0452613822666277
+        }
+      }
+    },
+    {
+      "id": "survey-crown:286.5:249.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 62,
+        "mean_absolute_m": {
+          "center": 3.4484907738890116,
+          "disk_p90": 3.1405832514476404,
+          "local_surface": 3.456416723919934
+        }
+      },
+      "older_green": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 4.107349479506077,
+          "disk_p90": 3.8091959890960716,
+          "local_surface": 4.0654482745973155
+        }
+      }
+    },
+    {
+      "id": "survey-crown:499.5:443.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.301473294999716,
+          "disk_p90": 1.3014790180820819,
+          "local_surface": 1.6061851898570554
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 2.6766319648881023,
+          "disk_p90": 2.676624335493571,
+          "local_surface": 2.479776264027464
+        }
+      }
+    },
+    {
+      "id": "survey-crown:764.5:561.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 31,
+      "older": {
+        "cells": 31,
+        "mean_absolute_m": {
+          "center": 1.9599598584158044,
+          "disk_p90": 2.3294510804123116,
+          "local_surface": 1.6800563177207064
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 3.967664383186275,
+          "disk_p90": 5.079336492572246,
+          "local_surface": 3.088249441486795
+        }
+      }
+    },
+    {
+      "id": "survey-crown:824.5:541.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 68,
+        "mean_absolute_m": {
+          "center": 1.6739483860816784,
+          "disk_p90": 1.7273885559583653,
+          "local_surface": 1.3620824564724923
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.8610198265704452,
+          "disk_p90": 1.3568145410164334,
+          "local_surface": 1.2676259308229956
+        }
+      }
+    },
+    {
+      "id": "survey-crown:266.5:292.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.7870096384199132,
+          "disk_p90": 1.763704324445919,
+          "local_surface": 1.9006467002475727
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:902.5:541.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 69,
+        "mean_absolute_m": {
+          "center": 0.8814653382539189,
+          "disk_p90": 1.1470670745913942,
+          "local_surface": 0.9029907309954485
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.8257580501076234,
+          "disk_p90": 1.1405756243884078,
+          "local_surface": 0.8958209475830934
+        }
+      }
+    },
+    {
+      "id": "survey-crown:929.5:461.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.2970217291428299,
+          "disk_p90": 1.2970217291428299,
+          "local_surface": 1.2970217291428299
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.38614981211995314,
+          "disk_p90": 0.38614981211995314,
+          "local_surface": 0.38614981211995314
+        }
+      }
+    },
+    {
+      "id": "survey-crown:352.5:427.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 67,
+      "older": {
+        "cells": 65,
+        "mean_absolute_m": {
+          "center": 1.5715140517168478,
+          "disk_p90": 1.3689634529246277,
+          "local_surface": 1.6489034839058503
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.2021728843848318,
+          "disk_p90": 1.0824363150862055,
+          "local_surface": 1.3360118635459688
+        }
+      }
+    },
+    {
+      "id": "survey-crown:761.5:670.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 27,
+        "mean_absolute_m": {
+          "center": 1.280394250584256,
+          "disk_p90": 1.3693790305320532,
+          "local_surface": 1.209172187197367
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1060.5:51.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 39,
+      "older": {
+        "cells": 38,
+        "mean_absolute_m": {
+          "center": 1.380847963682295,
+          "disk_p90": 1.4968221067860816,
+          "local_surface": 1.4030490639411568
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 0.5667534325919031,
+          "disk_p90": 0.5054586306917689,
+          "local_surface": 0.7503702239927748
+        }
+      }
+    },
+    {
+      "id": "survey-crown:537.5:157.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 17,
+      "older": {
+        "cells": 17,
+        "mean_absolute_m": {
+          "center": 0.7623513580543969,
+          "disk_p90": 0.8522060787565631,
+          "local_surface": 0.7378889977163062
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:770.5:231.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 67,
+        "mean_absolute_m": {
+          "center": 3.2015979150853124,
+          "disk_p90": 3.2342218569890733,
+          "local_surface": 3.1155366823278565
+        }
+      },
+      "older_green": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 3.618534424959471,
+          "disk_p90": 3.649632151479237,
+          "local_surface": 3.2648146189720935
+        }
+      }
+    },
+    {
+      "id": "survey-crown:460.5:375.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 69,
+        "mean_absolute_m": {
+          "center": 1.4821651595902385,
+          "disk_p90": 1.4976579180505134,
+          "local_surface": 1.5007085165058835
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1342.5:715.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 69,
+      "older": {
+        "cells": 69,
+        "mean_absolute_m": {
+          "center": 1.1158380853155863,
+          "disk_p90": 1.107823660726128,
+          "local_surface": 1.1241349985606781
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.33273541325372946,
+          "disk_p90": 0.6197132831957504,
+          "local_surface": 1.1162491760847217
+        }
+      }
+    },
+    {
+      "id": "survey-crown:510.5:206.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.9191770822129683,
+          "disk_p90": 0.9191770822129683,
+          "local_surface": 0.9191770822129683
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1103.5:91.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 57,
+      "older": {
+        "cells": 55,
+        "mean_absolute_m": {
+          "center": 4.144392301530476,
+          "disk_p90": 5.097218756306271,
+          "local_surface": 3.8199981240315255
+        }
+      },
+      "older_green": {
+        "cells": 39,
+        "mean_absolute_m": {
+          "center": 3.1708921592822343,
+          "disk_p90": 4.474661506680561,
+          "local_surface": 2.9478847209396113
+        }
+      }
+    },
+    {
+      "id": "survey-crown:566.5:417.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 57,
+      "older": {
+        "cells": 47,
+        "mean_absolute_m": {
+          "center": 1.6078733727539953,
+          "disk_p90": 1.4715477829053862,
+          "local_surface": 1.543498298742175
+        }
+      },
+      "older_green": {
+        "cells": 38,
+        "mean_absolute_m": {
+          "center": 1.7356765403032781,
+          "disk_p90": 1.5904919919035543,
+          "local_surface": 1.613730186308694
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1005.5:116.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 55,
+      "older": {
+        "cells": 54,
+        "mean_absolute_m": {
+          "center": 1.6669441349353011,
+          "disk_p90": 1.4189864293537289,
+          "local_surface": 1.6294794584824668
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.7006025992469265,
+          "disk_p90": 1.4846900014897468,
+          "local_surface": 1.404200250358595
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1289.5:176.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 53,
+      "older": {
+        "cells": 44,
+        "mean_absolute_m": {
+          "center": 1.5610427990788274,
+          "disk_p90": 1.7285783045697798,
+          "local_surface": 1.6963292772368477
+        }
+      },
+      "older_green": {
+        "cells": 41,
+        "mean_absolute_m": {
+          "center": 1.6392842205423153,
+          "disk_p90": 1.814005763505518,
+          "local_surface": 1.769540885897215
+        }
+      }
+    },
+    {
+      "id": "survey-crown:715.5:30.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 52,
+      "older": {
+        "cells": 50,
+        "mean_absolute_m": {
+          "center": 1.0414863708151327,
+          "disk_p90": 1.046580143812663,
+          "local_surface": 0.9966362379991852
+        }
+      },
+      "older_green": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.895182062840055,
+          "disk_p90": 0.8719984564533276,
+          "local_surface": 0.8428560587832679
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1164.5:299.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 45,
+        "mean_absolute_m": {
+          "center": 0.9375941953187588,
+          "disk_p90": 0.8895697319110689,
+          "local_surface": 0.8439269999278256
+        }
+      },
+      "older_green": {
+        "cells": 29,
+        "mean_absolute_m": {
+          "center": 1.0646799826920321,
+          "disk_p90": 1.0196238511438878,
+          "local_surface": 0.9518614156204726
+        }
+      }
+    },
+    {
+      "id": "survey-crown:775.5:555.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.3059701467087477,
+          "disk_p90": 1.3501364646099925,
+          "local_surface": 1.4737922373518109
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1534.5:681.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.5007283542395962,
+          "disk_p90": 1.5204402117050262,
+          "local_surface": 1.3121494236960836
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.359923921637602,
+          "disk_p90": 1.05639906854924,
+          "local_surface": 0.04402400275029095
+        }
+      }
+    },
+    {
+      "id": "survey-crown:529.5:573.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.7080844089977963,
+          "disk_p90": 0.7142226016133262,
+          "local_surface": 1.0976634797054727
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 0.28693330089118757,
+          "disk_p90": 0.2904507734445995,
+          "local_surface": 0.5086288896447115
+        }
+      }
+    },
+    {
+      "id": "survey-crown:285.5:16.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 45,
+        "mean_absolute_m": {
+          "center": 1.108555381029831,
+          "disk_p90": 1.1652696610134237,
+          "local_surface": 1.060538978961521
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.6930813175388337,
+          "disk_p90": 2.0436596535504385,
+          "local_surface": 1.7615442328031676
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1507.5:792.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.8371064588793796,
+          "disk_p90": 0.9197408538363138,
+          "local_surface": 0.883774316430124
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.8316909924070299,
+          "disk_p90": 0.8697977671912661,
+          "local_surface": 0.8588204662173982
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1175.5:206.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 46,
+      "older": {
+        "cells": 31,
+        "mean_absolute_m": {
+          "center": 3.2678486652819365,
+          "disk_p90": 3.8441912861674705,
+          "local_surface": 2.806940688492543
+        }
+      },
+      "older_green": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 2.9525740107876857,
+          "disk_p90": 3.055206944668001,
+          "local_surface": 2.3597371809613557
+        }
+      }
+    },
+    {
+      "id": "survey-crown:331.5:211.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 51,
+      "older": {
+        "cells": 51,
+        "mean_absolute_m": {
+          "center": 3.123494297207913,
+          "disk_p90": 2.8529363785294053,
+          "local_surface": 3.2910131840420638
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.6011871950854273,
+          "disk_p90": 2.277995554485713,
+          "local_surface": 2.76015397786895
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1251.5:698.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 2.4149449442941715,
+          "disk_p90": 2.6898728398385905,
+          "local_surface": 2.3884155944182526
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 1.6525414504987097,
+          "disk_p90": 1.8447063874986707,
+          "local_surface": 1.463298152071663
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1496.5:627.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.620027802343341,
+          "disk_p90": 0.6127124255477965,
+          "local_surface": 0.6986167716368641
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.1114595664156468,
+          "disk_p90": 0.3588479877049622,
+          "local_surface": 0.8899327615064863
+        }
+      }
+    },
+    {
+      "id": "survey-crown:924.5:533.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 31,
+        "mean_absolute_m": {
+          "center": 1.9057637936110094,
+          "disk_p90": 2.0323393403281846,
+          "local_surface": 1.9082681335772667
+        }
+      },
+      "older_green": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 1.7838802970686283,
+          "disk_p90": 1.9129551867420003,
+          "local_surface": 1.7967751795442877
+        }
+      }
+    },
+    {
+      "id": "survey-crown:504.5:64.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 35,
+      "older": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 1.1510236514335979,
+          "disk_p90": 1.238310355026817,
+          "local_surface": 1.095538969208258
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:608.5:507.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.6338218162767781,
+          "disk_p90": 1.869509747237445,
+          "local_surface": 1.8292165686057975
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.12128441653794653,
+          "disk_p90": 1.4433098752548261,
+          "local_surface": 0.9964403963873281
+        }
+      }
+    },
+    {
+      "id": "survey-crown:918.5:536.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 20,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.0130825481996406,
+          "disk_p90": 2.2042110293229653,
+          "local_surface": 1.934406461556062
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.250212290568007,
+          "disk_p90": 2.5693425823782463,
+          "local_surface": 2.2052153519948066
+        }
+      }
+    },
+    {
+      "id": "survey-crown:938.5:672.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 17,
+      "older": {
+        "cells": 17,
+        "mean_absolute_m": {
+          "center": 1.2504474659844036,
+          "disk_p90": 1.1864982644879785,
+          "local_surface": 1.2466213033315388
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1515.5:739.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.2067716993286353,
+          "disk_p90": 1.2067716993286353,
+          "local_surface": 1.2067716993286353
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.2067716993286353,
+          "disk_p90": 1.2067716993286353,
+          "local_surface": 1.2067716993286353
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1129.5:54.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 43,
+        "mean_absolute_m": {
+          "center": 5.800846385184708,
+          "disk_p90": 6.890317547454158,
+          "local_surface": 5.656172886938576
+        }
+      },
+      "older_green": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 6.66506461574677,
+          "disk_p90": 7.530233754373837,
+          "local_surface": 6.464572138013885
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1443.5:619.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 44,
+        "mean_absolute_m": {
+          "center": 0.8088686933605206,
+          "disk_p90": 0.8543731068269215,
+          "local_surface": 0.9197610990884212
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:756.5:627.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.8328653738261507,
+          "disk_p90": 0.7630133928475133,
+          "local_surface": 1.0034200042793675
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 0.651509583402491,
+          "disk_p90": 0.6054095550254152,
+          "local_surface": 0.7950041948204856
+        }
+      }
+    },
+    {
+      "id": "survey-crown:891.5:79.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 43,
+      "older": {
+        "cells": 42,
+        "mean_absolute_m": {
+          "center": 2.414026963450711,
+          "disk_p90": 3.433488670017919,
+          "local_surface": 2.4709279431316706
+        }
+      },
+      "older_green": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 0.9636526796187477,
+          "disk_p90": 2.6850178333111225,
+          "local_surface": 1.1948583068093912
+        }
+      }
+    },
+    {
+      "id": "survey-crown:773.5:246.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 44,
+      "older": {
+        "cells": 34,
+        "mean_absolute_m": {
+          "center": 1.986625119991329,
+          "disk_p90": 2.0702769696840844,
+          "local_surface": 2.2334131506912445
+        }
+      },
+      "older_green": {
+        "cells": 34,
+        "mean_absolute_m": {
+          "center": 1.986625119991329,
+          "disk_p90": 2.0702769696840844,
+          "local_surface": 2.2334131506912445
+        }
+      }
+    },
+    {
+      "id": "survey-crown:197.5:41.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.9211700600257189,
+          "disk_p90": 0.9211700600257189,
+          "local_surface": 0.9211700600257189
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.9671461419338243,
+          "disk_p90": 0.9671461419338243,
+          "local_surface": 0.9671461419338243
+        }
+      }
+    },
+    {
+      "id": "survey-crown:584.5:168.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 43,
+      "older": {
+        "cells": 43,
+        "mean_absolute_m": {
+          "center": 2.5600737368936635,
+          "disk_p90": 3.0990841677009517,
+          "local_surface": 2.504678129460139
+        }
+      },
+      "older_green": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.862034790432949,
+          "disk_p90": 3.449758316295817,
+          "local_surface": 2.6958253011696147
+        }
+      }
+    },
+    {
+      "id": "survey-crown:493.5:67.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 43,
+      "older": {
+        "cells": 41,
+        "mean_absolute_m": {
+          "center": 1.082381727859751,
+          "disk_p90": 1.5733778618823968,
+          "local_surface": 1.2736251167561616
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.1127638828114488,
+          "disk_p90": 1.619421619040781,
+          "local_surface": 1.2899484965192574
+        }
+      }
+    },
+    {
+      "id": "survey-crown:603.5:549.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 23,
+        "mean_absolute_m": {
+          "center": 0.8796696901637826,
+          "disk_p90": 0.8594514835481357,
+          "local_surface": 0.9079015012050412
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1410.5:665.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 43,
+      "older": {
+        "cells": 42,
+        "mean_absolute_m": {
+          "center": 2.7799395898405392,
+          "disk_p90": 4.335768318096295,
+          "local_surface": 2.5923804961851524
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 5.807635571280633,
+          "disk_p90": 4.368730988563567,
+          "local_surface": 4.843424127725536
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1206.5:367.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 0.9265412735511118,
+          "disk_p90": 0.7852362835082274,
+          "local_surface": 0.7354479742673786
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.1006483673424554,
+          "disk_p90": 0.43890414755449286,
+          "local_surface": 0.45183107799360017
+        }
+      }
+    },
+    {
+      "id": "survey-crown:454.5:79.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 5.746224895854187,
+          "disk_p90": 5.211544444800832,
+          "local_surface": 5.495725302935852
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 2.6931620460104497,
+          "disk_p90": 2.304019461558603,
+          "local_surface": 2.522241575973112
+        }
+      }
+    },
+    {
+      "id": "survey-crown:131.5:181.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.4082514245541853,
+          "disk_p90": 1.9178378759128145,
+          "local_surface": 2.020071004349554
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.4600417538708683,
+          "disk_p90": 2.0665732326013426,
+          "local_surface": 1.8433422989920132
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1048.5:158.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 0.9469353210003076,
+          "disk_p90": 0.980921788972729,
+          "local_surface": 0.9821059679361781
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.5601972481056748,
+          "disk_p90": 0.6030679027817285,
+          "local_surface": 0.6598445744394013
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1137.5:707.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 8.998458787334972,
+          "disk_p90": 8.915918026691996,
+          "local_surface": 8.936304773925997
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 8.998458787334972,
+          "disk_p90": 8.915918026691996,
+          "local_surface": 8.936304773925997
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1005.5:102.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 43,
+      "older": {
+        "cells": 39,
+        "mean_absolute_m": {
+          "center": 1.1715671881472145,
+          "disk_p90": 1.3387454627504691,
+          "local_surface": 0.8512167633598587
+        }
+      },
+      "older_green": {
+        "cells": 15,
+        "mean_absolute_m": {
+          "center": 1.1151658056102207,
+          "disk_p90": 1.2570329550902812,
+          "local_surface": 0.7181309520068074
+        }
+      }
+    },
+    {
+      "id": "survey-crown:725.5:27.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 45,
+      "older": {
+        "cells": 44,
+        "mean_absolute_m": {
+          "center": 1.3971604787085257,
+          "disk_p90": 1.5501343401270191,
+          "local_surface": 1.5862244751528785
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.8393747206212865,
+          "disk_p90": 1.1223551424223004,
+          "local_surface": 0.9150802521017027
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1086.5:50.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 44,
+      "older": {
+        "cells": 28,
+        "mean_absolute_m": {
+          "center": 1.35438259282281,
+          "disk_p90": 2.2036181096342418,
+          "local_surface": 1.53741802834051
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.1567634504533828,
+          "disk_p90": 2.3724852706608033,
+          "local_surface": 1.4113723261011064
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1258.5:454.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 0.7244299668381173,
+          "disk_p90": 0.731224193237301,
+          "local_surface": 0.8383745454198729
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:588.5:125.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 37,
+        "mean_absolute_m": {
+          "center": 0.6758818832263206,
+          "disk_p90": 0.6265237558177267,
+          "local_surface": 0.891478418854546
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 0.4027702935559656,
+          "disk_p90": 0.39273289668484423,
+          "local_surface": 0.6342787508801919
+        }
+      }
+    },
+    {
+      "id": "survey-crown:950.5:85.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.6738222611199913,
+          "disk_p90": 0.6722886809164916,
+          "local_surface": 0.8598359000801439
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.5082680547937883,
+          "disk_p90": 0.5092535649688088,
+          "local_surface": 0.838278461286972
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1242.5:436.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 24,
+        "mean_absolute_m": {
+          "center": 1.0403378544437423,
+          "disk_p90": 0.9814517868373714,
+          "local_surface": 1.117589513799092
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.063292128620276,
+          "disk_p90": 1.01363028862357,
+          "local_surface": 1.1261853143444032
+        }
+      }
+    },
+    {
+      "id": "survey-crown:766.5:683.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.5315053259483022,
+          "disk_p90": 0.6238020672310166,
+          "local_surface": 0.8647869528889849
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1295.5:387.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.5238927250214043,
+          "disk_p90": 1.8595298809933725,
+          "local_surface": 1.8901006205384248
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.018642534985929,
+          "disk_p90": 2.625533873959551,
+          "local_surface": 2.626877619128038
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1365.5:700.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 0.9218679682413893,
+          "disk_p90": 1.1262184424153998,
+          "local_surface": 1.0261657780590252
+        }
+      },
+      "older_green": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 0.9013946941060865,
+          "disk_p90": 1.1455481916120123,
+          "local_surface": 1.1126125067213861
+        }
+      }
+    },
+    {
+      "id": "survey-crown:893.5:513.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.357010363633333,
+          "disk_p90": 1.6492739548040072,
+          "local_surface": 1.5521056583176986
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.606796888058787,
+          "disk_p90": 1.9440269103250158,
+          "local_surface": 1.8214572740459034
+        }
+      }
+    },
+    {
+      "id": "survey-crown:919.5:342.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 0.6447663829827593,
+          "disk_p90": 0.885146111681779,
+          "local_surface": 0.6884932346184638
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:629.5:381.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 37,
+        "mean_absolute_m": {
+          "center": 1.5111949773369722,
+          "disk_p90": 1.574113122836737,
+          "local_surface": 1.1871053909801397
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.5171957564307281,
+          "disk_p90": 1.5950874228254435,
+          "local_surface": 1.2374394212213151
+        }
+      }
+    },
+    {
+      "id": "survey-crown:824.5:648.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 35,
+        "mean_absolute_m": {
+          "center": 0.9907083096787191,
+          "disk_p90": 1.145730764245708,
+          "local_surface": 1.2405409569988382
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1528.5:641.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 36,
+        "mean_absolute_m": {
+          "center": 1.3441413777837465,
+          "disk_p90": 1.2461088554849908,
+          "local_surface": 1.0388920340108458
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 1.130145664244452,
+          "disk_p90": 0.8900163978650539,
+          "local_surface": 0.9130717984942294
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1280.5:511.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.4456557224998154,
+          "disk_p90": 2.0088882110872257,
+          "local_surface": 1.3513124068348996
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 1.8152589673045014,
+          "disk_p90": 1.997487693903679,
+          "local_surface": 1.7984747977008375
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1313.5:564.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 28,
+        "mean_absolute_m": {
+          "center": 1.9402333355486152,
+          "disk_p90": 2.1391118624881718,
+          "local_surface": 2.2145892552464956
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 3.2315808337736036,
+          "disk_p90": 3.54939837076036,
+          "local_surface": 3.5143275490384647
+        }
+      }
+    },
+    {
+      "id": "survey-crown:597.5:156.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 37,
+        "mean_absolute_m": {
+          "center": 1.609012688398284,
+          "disk_p90": 1.7185336103546136,
+          "local_surface": 1.2590417751966436
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:668.5:198.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 37,
+      "older": {
+        "cells": 36,
+        "mean_absolute_m": {
+          "center": 1.769426856950678,
+          "disk_p90": 2.5182075462131532,
+          "local_surface": 1.862451275454763
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:941.5:220.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 0.7693739598383886,
+          "disk_p90": 1.122686615185686,
+          "local_surface": 0.9827561191443137
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.7630778930826594,
+          "disk_p90": 1.3095657741307534,
+          "local_surface": 0.9796761240811236
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1364.5:706.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.396937396818839,
+          "disk_p90": 1.5268458219473031,
+          "local_surface": 1.6944367652304178
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.3883296064006228,
+          "disk_p90": 1.5533855761935111,
+          "local_surface": 1.769187466737641
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1436.5:236.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 22,
+        "mean_absolute_m": {
+          "center": 1.8757974212719082,
+          "disk_p90": 1.8954282392314639,
+          "local_surface": 2.036524935559767
+        }
+      },
+      "older_green": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 1.8582341096312658,
+          "disk_p90": 1.878188243758258,
+          "local_surface": 2.055494243448379
+        }
+      }
+    },
+    {
+      "id": "survey-crown:867.5:11.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.2651878436135178,
+          "disk_p90": 2.3882591162977413,
+          "local_surface": 2.4859742797888518
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.2651878436135178,
+          "disk_p90": 2.3882591162977413,
+          "local_surface": 2.4859742797888518
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1286.5:446.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 2.332005216694376,
+          "disk_p90": 3.7650969192239483,
+          "local_surface": 2.6055111787436385
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:882.5:494.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 0.6186308316282038,
+          "disk_p90": 0.8206454148872794,
+          "local_surface": 0.671021208528068
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 0.31089827287847527,
+          "disk_p90": 0.32837126281326096,
+          "local_surface": 0.5051938715849266
+        }
+      }
+    },
+    {
+      "id": "survey-crown:571.5:94.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 23,
+        "mean_absolute_m": {
+          "center": 1.6728002377890896,
+          "disk_p90": 1.7211710030751475,
+          "local_surface": 1.4772864785729465
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 4.247802691556398,
+          "disk_p90": 4.392646464767086,
+          "local_surface": 3.129218933405941
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1274.5:442.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.5871248264013218,
+          "disk_p90": 2.0048891999457683,
+          "local_surface": 1.8725768025549945
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.4955962598216033,
+          "disk_p90": 3.096595421465423,
+          "local_surface": 2.744558678963678
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1321.5:558.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.8314340505698024,
+          "disk_p90": 2.0365635333790424,
+          "local_surface": 2.043748809294632
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:133.5:301.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 1.6377491187251672,
+          "disk_p90": 2.000509219177933,
+          "local_surface": 2.0780352879125563
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:565.5:106.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 0.7548834488176556,
+          "disk_p90": 0.7841250566959513,
+          "local_surface": 0.8294949785989041
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1257.5:782.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.6214476946385399,
+          "disk_p90": 1.8017415023855228,
+          "local_surface": 1.6894018329876843
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.2128275406169253,
+          "disk_p90": 2.4553008595036148,
+          "local_surface": 2.240075320288321
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1161.5:241.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 27,
+      "older": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 8.990359665873033,
+          "disk_p90": 7.67705454570809,
+          "local_surface": 8.419741712722171
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:558.5:75.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 25,
+        "mean_absolute_m": {
+          "center": 2.3372876090583112,
+          "disk_p90": 3.33111388052987,
+          "local_surface": 1.6587456035301995
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.053318027619619,
+          "disk_p90": 3.616505174402451,
+          "local_surface": 1.8286671880167205
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1143.5:278.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 23,
+        "mean_absolute_m": {
+          "center": 1.2645777597056864,
+          "disk_p90": 1.2449380716443625,
+          "local_surface": 1.100558295513476
+        }
+      },
+      "older_green": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.2343271627212844,
+          "disk_p90": 1.2153855215175928,
+          "local_surface": 1.0796411597251787
+        }
+      }
+    },
+    {
+      "id": "survey-crown:772.5:706.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.0387648814642025,
+          "disk_p90": 2.3458600614404435,
+          "local_surface": 2.2516593133033584
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.0299590279985376,
+          "disk_p90": 2.3578699936010787,
+          "local_surface": 2.295989838468892
+        }
+      }
+    },
+    {
+      "id": "survey-crown:934.5:532.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 2.9019565334753237,
+          "disk_p90": 4.88603080072701,
+          "local_surface": 3.2136120544116595
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.377478352430792,
+          "disk_p90": 5.495451624330919,
+          "local_surface": 3.4800395115575995
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1103.5:70.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 25,
+      "older": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 1.915850980704063,
+          "disk_p90": 2.8209345956345575,
+          "local_surface": 2.0881234561179145
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.1204255152275095,
+          "disk_p90": 3.26436805205251,
+          "local_surface": 2.2903463041518566
+        }
+      }
+    },
+    {
+      "id": "survey-crown:539.5:240.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.1334372360195264,
+          "disk_p90": 1.2958072611526925,
+          "local_surface": 1.2866471893351095
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 0.6299364890419051,
+          "disk_p90": 1.970941427224967,
+          "local_surface": 1.1879522127770201
+        }
+      }
+    },
+    {
+      "id": "survey-crown:251.5:36.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.8683786838380627,
+          "disk_p90": 1.8683786838380627,
+          "local_surface": 1.8683786838380627
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1558.5:628.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 18,
+        "mean_absolute_m": {
+          "center": 1.9727120414922328,
+          "disk_p90": 3.6726262505601537,
+          "local_surface": 1.9966683616630168
+        }
+      },
+      "older_green": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.8870303590761097,
+          "disk_p90": 3.419114753858898,
+          "local_surface": 1.9393825245656728
+        }
+      }
+    },
+    {
+      "id": "survey-crown:756.5:567.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 20,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.8180476936582153,
+          "disk_p90": 1.4432161801613541,
+          "local_surface": 1.4865162562572694
+        }
+      },
+      "older_green": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.848587528027562,
+          "disk_p90": 1.4613798928074928,
+          "local_surface": 1.479185144365553
+        }
+      }
+    },
+    {
+      "id": "survey-crown:828.5:532.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.260650062575161,
+          "disk_p90": 1.4323354447139598,
+          "local_surface": 1.4628092389565315
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:386.5:395.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 3.475976099710325,
+          "disk_p90": 4.447417179150397,
+          "local_surface": 3.271700919858301
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 4.6584486163135495,
+          "disk_p90": 5.687574771290485,
+          "local_surface": 3.5764760966449813
+        }
+      }
+    },
+    {
+      "id": "survey-crown:958.5:669.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.6359349727912125,
+          "disk_p90": 2.0345365039676966,
+          "local_surface": 1.8029306469882855
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:959.5:674.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 0.9703532966259644,
+          "disk_p90": 1.2147398920849894,
+          "local_surface": 1.2437058942897223
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:625.5:370.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 22,
+        "mean_absolute_m": {
+          "center": 1.1357811283785375,
+          "disk_p90": 1.853328011639134,
+          "local_surface": 1.5948676514246172
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1095.5:123.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 23,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 9.617856237158891,
+          "disk_p90": 9.726314485768711,
+          "local_surface": 9.017182900204254
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 12.173819132705367,
+          "disk_p90": 12.284364581962961,
+          "local_surface": 11.106299208374054
+        }
+      }
+    },
+    {
+      "id": "survey-crown:839.5:534.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 1.5304809972972002,
+          "disk_p90": 1.542363302258103,
+          "local_surface": 1.3684138710476432
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.2960089892377695,
+          "disk_p90": 0.29634673513898946,
+          "local_surface": 0.30155641112826714
+        }
+      }
+    },
+    {
+      "id": "survey-crown:995.5:565.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.9118378790192347,
+          "disk_p90": 3.6755067456379926,
+          "local_surface": 2.089816389024674
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 2.8065039105299783,
+          "disk_p90": 4.807632789183221,
+          "local_surface": 2.9805255794217325
+        }
+      }
+    },
+    {
+      "id": "survey-crown:851.5:249.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 4.943550846579737,
+          "disk_p90": 5.455417482325049,
+          "local_surface": 5.649605219886965
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 4.7880876348467325,
+          "disk_p90": 5.2805570825555606,
+          "local_surface": 5.436916303208458
+        }
+      }
+    },
+    {
+      "id": "survey-crown:164.5:144.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.1149539894150693,
+          "disk_p90": 2.115266032840269,
+          "local_surface": 2.074263911961716
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.3772912861617044,
+          "disk_p90": 1.3775836233163374,
+          "local_surface": 1.191373073247999
+        }
+      }
+    },
+    {
+      "id": "survey-crown:876.5:36.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.9282414982899417,
+          "disk_p90": 0.9487642099087594,
+          "local_surface": 0.9398395177856665
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.9282414982899417,
+          "disk_p90": 0.9487642099087594,
+          "local_surface": 0.9398395177856665
+        }
+      }
+    },
+    {
+      "id": "survey-crown:553.5:183.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 0.9718094435365625,
+          "disk_p90": 0.9859211543043447,
+          "local_surface": 1.2435992734817471
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 0.9718094435365625,
+          "disk_p90": 0.9859211543043447,
+          "local_surface": 1.2435992734817471
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1260.5:491.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.9043541859283155,
+          "disk_p90": 0.9184550995775661,
+          "local_surface": 0.9177256499428602
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1313.5:548.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.5359128519217344,
+          "disk_p90": 1.7366968086412182,
+          "local_surface": 1.6520674177316355
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.7581943493571657,
+          "disk_p90": 1.954687213248269,
+          "local_surface": 1.695116933628438
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1443.5:218.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.7735193278955232,
+          "disk_p90": 1.926163625558591,
+          "local_surface": 1.6471557467480733
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.3598613688676053,
+          "disk_p90": 1.4997355587897563,
+          "local_surface": 1.316607778185715
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1185.5:782.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.0403599773069259,
+          "disk_p90": 1.0374692398436385,
+          "local_surface": 1.3142821089651415
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:794.5:55.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 19,
+      "older": {
+        "cells": 17,
+        "mean_absolute_m": {
+          "center": 2.68380835516168,
+          "disk_p90": 2.6838229963324447,
+          "local_surface": 2.959906992650214
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 2.599224252816427,
+          "disk_p90": 2.599238180943774,
+          "local_surface": 2.89003774639732
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1299.5:529.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.168013656031692,
+          "disk_p90": 2.1682592606447058,
+          "local_surface": 2.410459130931841
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 3.1518768316087176,
+          "disk_p90": 3.152097298064959,
+          "local_surface": 3.3264386235033214
+        }
+      }
+    },
+    {
+      "id": "survey-crown:825.5:231.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 14,
+        "mean_absolute_m": {
+          "center": 1.307744363240148,
+          "disk_p90": 2.0245321243594057,
+          "local_surface": 1.2625339305815098
+        }
+      },
+      "older_green": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.1928115072859669,
+          "disk_p90": 1.8367312010875723,
+          "local_surface": 1.1805799249494313
+        }
+      }
+    },
+    {
+      "id": "survey-crown:950.5:435.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 15,
+        "mean_absolute_m": {
+          "center": 1.9123205756549253,
+          "disk_p90": 2.3634191103741915,
+          "local_surface": 1.9871338348567358
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 3.1513344799619887,
+          "disk_p90": 3.216551384915949,
+          "local_surface": 3.1947105918579837
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1421.5:663.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 17,
+      "older": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 3.3687405478460324,
+          "disk_p90": 3.5977669899698768,
+          "local_surface": 3.7645612613379136
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 5.567791465924562,
+          "disk_p90": 5.957225256575043,
+          "local_surface": 6.039078160224278
+        }
+      }
+    },
+    {
+      "id": "survey-crown:800.5:713.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.8116796599642586,
+          "disk_p90": 0.808315425757071,
+          "local_surface": 1.0107172973003553
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:647.5:197.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 0.9035465842163006,
+          "disk_p90": 0.7106909141928038,
+          "local_surface": 1.1057117584231744
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:140.5:582.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.5349480941337426,
+          "disk_p90": 3.938466022100183,
+          "local_surface": 3.278186658322852
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1141.5:739.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.5050750063980524,
+          "disk_p90": 0.597648209947383,
+          "local_surface": 0.5514902982577294
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.2535501164417724,
+          "disk_p90": 0.4053164610171507,
+          "local_surface": 0.36238676062244224
+        }
+      }
+    },
+    {
+      "id": "survey-crown:326.5:382.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 20,
+      "older": {
+        "cells": 14,
+        "mean_absolute_m": {
+          "center": 4.010415333255635,
+          "disk_p90": 4.002332836073276,
+          "local_surface": 3.912918185230999
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 3.504158785235046,
+          "disk_p90": 3.496461135903945,
+          "local_surface": 3.607207675066769
+        }
+      }
+    },
+    {
+      "id": "survey-crown:968.5:39.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.1388509722572437,
+          "disk_p90": 1.0343944387650577,
+          "local_surface": 0.8773270572821987
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.5728621533430385,
+          "disk_p90": 0.11257438179606538,
+          "local_surface": 0.33783019913457224
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1189.5:324.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 2.229049826778733,
+          "disk_p90": 2.221119630897848,
+          "local_surface": 2.3222790932820736
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1095.5:112.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 9.067654670604211,
+          "disk_p90": 12.425399272597147,
+          "local_surface": 8.191608155397127
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 7.722949054067338,
+          "disk_p90": 10.912430154298432,
+          "local_surface": 6.870435692361465
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1247.5:24.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 8.542717816913816,
+          "disk_p90": 8.499515044389938,
+          "local_surface": 7.848852117418232
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 7.954463310156882,
+          "disk_p90": 7.900976160484096,
+          "local_surface": 7.042450784441438
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1477.5:719.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 20,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.3730922519376663,
+          "disk_p90": 1.3885995439659742,
+          "local_surface": 1.4792025278480578
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.325866732679998,
+          "disk_p90": 1.3556684059576405,
+          "local_surface": 1.3647196792231888
+        }
+      }
+    },
+    {
+      "id": "survey-crown:901.5:118.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 19,
+        "mean_absolute_m": {
+          "center": 1.7907826009516412,
+          "disk_p90": 1.8987615301587482,
+          "local_surface": 1.7204423526930157
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.286158543391803,
+          "disk_p90": 2.362688438818129,
+          "local_surface": 2.270684482560135
+        }
+      }
+    },
+    {
+      "id": "survey-crown:591.5:345.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 16,
+        "mean_absolute_m": {
+          "center": 0.650728994324858,
+          "disk_p90": 1.256189640892817,
+          "local_surface": 0.8668910911457921
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:883.5:542.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 17,
+        "mean_absolute_m": {
+          "center": 1.312247549334388,
+          "disk_p90": 1.397326914691537,
+          "local_surface": 1.3179188432023334
+        }
+      },
+      "older_green": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.1605911802588325,
+          "disk_p90": 1.2466924415748537,
+          "local_surface": 1.2500839589217592
+        }
+      }
+    },
+    {
+      "id": "survey-crown:820.5:629.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.7940626666261292,
+          "disk_p90": 0.8181189271811825,
+          "local_surface": 1.366899918542136
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1348.5:579.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.8108193098842622,
+          "disk_p90": 1.6962796451572588,
+          "local_surface": 1.9138703250102136
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1185.5:373.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 3.807409966306629,
+          "disk_p90": 3.5933267052083253,
+          "local_surface": 3.676968411173031
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 6.450156166733815,
+          "disk_p90": 6.214803916167924,
+          "local_surface": 5.81306326480383
+        }
+      }
+    },
+    {
+      "id": "survey-crown:560.5:232.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 7,
+      "older": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 1.3688342259908026,
+          "disk_p90": 1.3688342259908026,
+          "local_surface": 1.3688342259908026
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:940.5:393.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 2.068696138529396,
+          "disk_p90": 1.995076598582624,
+          "local_surface": 1.7444106604732381
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1497.5:603.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7684724497376123,
+          "disk_p90": 0.7684724497376123,
+          "local_surface": 0.7684724497376123
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.7197020799939935,
+          "disk_p90": 0.7197020799939935,
+          "local_surface": 0.7197020799939935
+        }
+      }
+    },
+    {
+      "id": "survey-crown:759.5:647.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 21,
+        "mean_absolute_m": {
+          "center": 1.6527678421897118,
+          "disk_p90": 1.8467917120648876,
+          "local_surface": 1.6837235130747334
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1110.5:73.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 20,
+        "mean_absolute_m": {
+          "center": 0.5307280230456357,
+          "disk_p90": 0.6237451237498618,
+          "local_surface": 0.5345439735674333
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 0.5014213088055044,
+          "disk_p90": 0.8524827798364593,
+          "local_surface": 0.6416100788625082
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1044.5:134.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 21,
+      "older": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:682.5:33.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 2.303731897893877,
+          "disk_p90": 2.1668549341755123,
+          "local_surface": 2.109646369887159
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 3.465654152037736,
+          "disk_p90": 3.300742113946704,
+          "local_surface": 3.1314921001544356
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1168.5:733.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.662453287419255,
+          "disk_p90": 1.474908864871171,
+          "local_surface": 1.4755952066177718
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.2801183084920322,
+          "disk_p90": 1.170729694308264,
+          "local_surface": 1.2435910693705934
+        }
+      }
+    },
+    {
+      "id": "survey-crown:279.5:240.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.1492425111897195,
+          "disk_p90": 1.1053686714152708,
+          "local_surface": 1.1511170316134263
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.2517959234521232,
+          "disk_p90": 1.2049437885094623,
+          "local_surface": 1.23308528177491
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1120.5:42.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.0188625892882233,
+          "disk_p90": 0.887823001242308,
+          "local_surface": 1.1874151674609834
+        }
+      },
+      "older_green": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.1101636739626515,
+          "disk_p90": 0.9509281407001083,
+          "local_surface": 1.3172774473708728
+        }
+      }
+    },
+    {
+      "id": "survey-crown:630.5:160.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.4561039736068095,
+          "disk_p90": 1.6880869804889826,
+          "local_surface": 1.7567090349480807
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.7304381019023864,
+          "disk_p90": 0.7797543522539527,
+          "local_surface": 0.9015447484107995
+        }
+      }
+    },
+    {
+      "id": "survey-crown:743.5:22.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.5494529291580494,
+          "disk_p90": 1.8114297955494645,
+          "local_surface": 1.7826825583803243
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:935.5:596.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.2041545823661395,
+          "disk_p90": 1.4342785408360839,
+          "local_surface": 1.5106313487170326
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.086423494731747,
+          "disk_p90": 1.4183338733201605,
+          "local_surface": 1.5323930270971147
+        }
+      }
+    },
+    {
+      "id": "survey-crown:894.5:96.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 0.5867907448355076,
+          "disk_p90": 0.8855831351718209,
+          "local_surface": 0.7307149253059002
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.03648116156507797,
+          "disk_p90": 0.5461105772977248,
+          "local_surface": 0.18175669128322625
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1215.5:509.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 7,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 0.7807883874287711,
+          "disk_p90": 0.7807883874287711,
+          "local_surface": 0.7807883874287711
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.4977016546550999,
+          "disk_p90": 0.4977016546550999,
+          "local_surface": 0.4977016546550999
+        }
+      }
+    },
+    {
+      "id": "survey-crown:494.5:336.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 10,
+        "mean_absolute_m": {
+          "center": 1.709380947953555,
+          "disk_p90": 1.692173652687454,
+          "local_surface": 1.8589702946676936
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.6215703782643263,
+          "disk_p90": 1.603964176475036,
+          "local_surface": 1.7788754820005326
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1049.5:29.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 4.334604275273553,
+          "disk_p90": 4.052589118078591,
+          "local_surface": 3.586226944300285
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 3.165556584637116,
+          "disk_p90": 3.230808428211688,
+          "local_surface": 3.502599543113419
+        }
+      }
+    },
+    {
+      "id": "survey-crown:618.5:364.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 0.7480447567595744,
+          "disk_p90": 0.8107314493452745,
+          "local_surface": 1.0019328739143758
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1513.5:609.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.4445927185182796,
+          "disk_p90": 2.8186370862907992,
+          "local_surface": 3.0455666239666073
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.4445927185182796,
+          "disk_p90": 2.8186370862907992,
+          "local_surface": 3.0455666239666073
+        }
+      }
+    },
+    {
+      "id": "survey-crown:812.5:280.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 0.8562936488593669,
+          "disk_p90": 0.9306697120970961,
+          "local_surface": 0.8798178533121975
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:820.5:129.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.5286458908067515,
+          "disk_p90": 2.056836111063555,
+          "local_surface": 2.355947249268598
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.9253928201750767,
+          "disk_p90": 2.4662705982254636,
+          "local_surface": 2.7977812274326865
+        }
+      }
+    },
+    {
+      "id": "survey-crown:750.5:577.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.206466325379106,
+          "disk_p90": 1.1951915402909712,
+          "local_surface": 1.2633246201059556
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.372165530955246,
+          "disk_p90": 1.3609993610252928,
+          "local_surface": 1.4168376913710348
+        }
+      }
+    },
+    {
+      "id": "survey-crown:984.5:37.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 0.6389475676450812,
+          "disk_p90": 0.7331948942844411,
+          "local_surface": 0.7524905545857075
+        }
+      },
+      "older_green": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 0.6545131862381055,
+          "disk_p90": 0.7652131862085932,
+          "local_surface": 0.7808875190821425
+        }
+      }
+    },
+    {
+      "id": "survey-crown:830.5:260.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.2241904543351947,
+          "disk_p90": 1.477508502041916,
+          "local_surface": 1.4553633738341014
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.2241904543351947,
+          "disk_p90": 1.477508502041916,
+          "local_surface": 1.4553633738341014
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1542.5:771.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.2071329674569513,
+          "disk_p90": 1.8708926487446587,
+          "local_surface": 1.556561818408992
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 1.6332054132081595,
+          "disk_p90": 2.478441101926805,
+          "local_surface": 1.9749042140834092
+        }
+      }
+    },
+    {
+      "id": "survey-crown:932.5:208.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.3068946172142775,
+          "disk_p90": 1.3100462392382939,
+          "local_surface": 1.2554806995765735
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.0344843810314188,
+          "disk_p90": 0.9457709659881033,
+          "local_surface": 0.216433094078198
+        }
+      }
+    },
+    {
+      "id": "survey-crown:445.5:607.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 12,
+        "mean_absolute_m": {
+          "center": 1.4295646846474834,
+          "disk_p90": 1.507362737879422,
+          "local_surface": 1.6689585207063555
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:261.5:353.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.5147862466479051,
+          "disk_p90": 0.5928749401406838,
+          "local_surface": 0.5494301197727431
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.43286848972359593,
+          "disk_p90": 0.42638744362849224,
+          "local_surface": 0.3560714064156727
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1162.5:229.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 5.394694490093462,
+          "disk_p90": 6.850323559182147,
+          "local_surface": 4.975008620608985
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 5.60933388933676,
+          "disk_p90": 8.109851210382953,
+          "local_surface": 5.158496208069511
+        }
+      }
+    },
+    {
+      "id": "survey-crown:875.5:700.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.438178629893268,
+          "disk_p90": 1.5058749547215244,
+          "local_surface": 1.5483708835797456
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1217.5:384.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 13,
+        "mean_absolute_m": {
+          "center": 1.5657668720466824,
+          "disk_p90": 1.6016165596801846,
+          "local_surface": 1.5345716223641273
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 2.1018990659866006,
+          "disk_p90": 2.167962418600567,
+          "local_surface": 2.1204705362262075
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1555.5:692.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 7,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 0.5229034423828166,
+          "disk_p90": 0.5229034423828166,
+          "local_surface": 0.5229034423828166
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1103.5:76.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.9394516036150626,
+          "disk_p90": 0.96004736542598,
+          "local_surface": 0.9358194022608369
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.161067092803819,
+          "disk_p90": 1.2071666431634753,
+          "local_surface": 1.2013144429169813
+        }
+      }
+    },
+    {
+      "id": "survey-crown:921.5:286.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.4113608660989251,
+          "disk_p90": 0.5556358674400883,
+          "local_surface": 0.5322218517257574
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:546.5:238.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 1.5546550010349256,
+          "disk_p90": 1.837693616936358,
+          "local_surface": 1.5056436754682068
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 2.0037111314618934,
+          "disk_p90": 2.7458547819832972,
+          "local_surface": 1.794123119565569
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1113.5:92.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 0.7955863544572966,
+          "disk_p90": 0.7956569209784732,
+          "local_surface": 0.9401123041300536
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1281.5:418.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.7449077887844974,
+          "disk_p90": 1.2079527039204077,
+          "local_surface": 1.190044127857574
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1058.5:26.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 13,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 6.233217009721585,
+          "disk_p90": 6.301229322162248,
+          "local_surface": 6.003788767169345
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 8.669789908436456,
+          "disk_p90": 5.609112891502207,
+          "local_surface": 8.407450699024196
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1190.5:369.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 11,
+      "older": {
+        "cells": 11,
+        "mean_absolute_m": {
+          "center": 4.566747336154131,
+          "disk_p90": 5.154596237563533,
+          "local_surface": 4.155803765617882
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 6.839148012797082,
+          "disk_p90": 7.888562231444681,
+          "local_surface": 6.252591355072795
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1181.5:251.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 7.871024739019402,
+          "disk_p90": 7.814843203116403,
+          "local_surface": 7.854339118805553
+        }
+      },
+      "older_green": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 7.871024739019402,
+          "disk_p90": 7.814843203116403,
+          "local_surface": 7.854339118805553
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1393.5:639.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 3.1482795514454147,
+          "disk_p90": 3.438777510372948,
+          "local_surface": 3.168664439039962
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 3.9215823455490693,
+          "disk_p90": 4.220597117177931,
+          "local_surface": 3.889654233380753
+        }
+      }
+    },
+    {
+      "id": "survey-crown:913.5:272.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.3885029907625395,
+          "disk_p90": 1.7499181802886081,
+          "local_surface": 1.781193517593234
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1156.5:289.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.6975091539921578,
+          "disk_p90": 0.7192897596078309,
+          "local_surface": 0.8457045741941821
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.6994326443235508,
+          "disk_p90": 1.0518472898831703,
+          "local_surface": 0.8451850529293665
+        }
+      }
+    },
+    {
+      "id": "survey-crown:403.5:80.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.3500649141226767,
+          "disk_p90": 0.3479140828312224,
+          "local_surface": 0.530678866404407
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.5206638257409253,
+          "disk_p90": 0.5078718751585853,
+          "local_surface": 0.9415661225557841
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1200.5:508.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.107507775778921,
+          "disk_p90": 2.126663223654104,
+          "local_surface": 2.2214845814831943
+        }
+      },
+      "older_green": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 2.2622329831955703,
+          "disk_p90": 2.2815664362019827,
+          "local_surface": 2.3716118030519624
+        }
+      }
+    },
+    {
+      "id": "survey-crown:624.5:66.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7950805086703212,
+          "disk_p90": 0.7950805086703212,
+          "local_surface": 0.7950805086703212
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7950805086703212,
+          "disk_p90": 0.7950805086703212,
+          "local_surface": 0.7950805086703212
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1231.5:406.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.7233774402309004,
+          "disk_p90": 0.8588048579415326,
+          "local_surface": 1.004926560803055
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.2857615282792523,
+          "disk_p90": 0.4092818690659499,
+          "local_surface": 0.5241136826230388
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1142.5:390.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.937485170073027,
+          "disk_p90": 1.0501991649707412,
+          "local_surface": 1.2851095006162945
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:385.5:162.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 8.071016882944711,
+          "disk_p90": 6.777418868578612,
+          "local_surface": 7.942251762990832
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 8.275451520134531,
+          "disk_p90": 6.969787016951596,
+          "local_surface": 8.175424061793805
+        }
+      }
+    },
+    {
+      "id": "survey-crown:806.5:236.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.4423159811235517,
+          "disk_p90": 0.5168604293251285,
+          "local_surface": 0.6117555003681159
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:723.5:445.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.4030474475797061,
+          "disk_p90": 1.3313510871077814,
+          "local_surface": 1.392838986498666
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:407.5:18.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.4317804568041118,
+          "disk_p90": 0.490025981736314,
+          "local_surface": 0.7120539066319019
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1309.5:194.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 1.0902496018368666,
+          "disk_p90": 1.5576363547152745,
+          "local_surface": 1.467227623614967
+        }
+      },
+      "older_green": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 1.2697879952367022,
+          "disk_p90": 1.716324923523885,
+          "local_surface": 1.6424567179486615
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1446.5:238.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 1.4594329791181384,
+          "disk_p90": 1.855981066729072,
+          "local_surface": 1.3998402749394405
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.696461333720555,
+          "disk_p90": 2.1930813760023,
+          "local_surface": 1.6745984170542498
+        }
+      }
+    },
+    {
+      "id": "survey-crown:824.5:564.5",
+      "zone": "buffer",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.0175860560710295,
+          "disk_p90": 0.6317949365756242,
+          "local_surface": 0.7514741228462564
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:393.5:163.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7301236812821259,
+          "disk_p90": 0.8028881144312721,
+          "local_surface": 0.8585348778151172
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1095.5:759.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 1.1379008024305683,
+          "disk_p90": 1.1102838848094052,
+          "local_surface": 1.291432048893725
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1184.5:284.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 6.817743089463976,
+          "disk_p90": 6.937432142453563,
+          "local_surface": 6.959447468769576
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1208.5:489.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.6298273975403044,
+          "disk_p90": 3.637837061147871,
+          "local_surface": 2.550877255777389
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1297.5:187.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.123555200897834,
+          "disk_p90": 2.3633762326749914,
+          "local_surface": 1.6615808276548054
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.426847060135316,
+          "disk_p90": 2.7250604049573184,
+          "local_surface": 1.7690088909691042
+        }
+      }
+    },
+    {
+      "id": "survey-crown:543.5:232.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.7957481597756745,
+          "disk_p90": 0.9573537548232767,
+          "local_surface": 1.1345614259806258
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:868.5:372.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.4300003051757828,
+          "disk_p90": 0.4342227511935764,
+          "local_surface": 0.4506474177263726
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:586.5:581.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 0.6007538662294647,
+          "disk_p90": 0.6836194919249073,
+          "local_surface": 0.6911249122768134
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1376.5:149.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 8,
+        "mean_absolute_m": {
+          "center": 2.0259750371405154,
+          "disk_p90": 2.145914472670796,
+          "local_surface": 2.1747753686846423
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.8938305905814918,
+          "disk_p90": 2.021739651316816,
+          "local_surface": 2.185702844532045
+        }
+      }
+    },
+    {
+      "id": "survey-crown:952.5:483.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.713250405174372,
+          "disk_p90": 1.7502059763791067,
+          "local_surface": 1.9480400244666842
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:580.5:92.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.2023940222681186,
+          "disk_p90": 1.14678655466978,
+          "local_surface": 1.206945059772031
+        }
+      },
+      "older_green": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.3136526728838476,
+          "disk_p90": 1.2567292278083053,
+          "local_surface": 1.3192423140269187
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1133.5:394.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.3458651792391692,
+          "disk_p90": 1.3489407164858846,
+          "local_surface": 1.4196370458885434
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.153752242263238,
+          "disk_p90": 2.156799473810622,
+          "local_surface": 2.131201116871196
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1510.5:674.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 5.677917426980735,
+          "disk_p90": 3.029078404950863,
+          "local_surface": 4.064381468426388
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 6.206493861168724,
+          "disk_p90": 3.375373867289561,
+          "local_surface": 4.332557300109649
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1555.5:650.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.8496700952256333,
+          "disk_p90": 0.8650707203396379,
+          "local_surface": 0.540246979789579
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.8357341264896974,
+          "disk_p90": 0.8991819163181987,
+          "local_surface": 0.45275785734382623
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1542.5:677.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.4799927465171772,
+          "disk_p90": 1.5184461805555556,
+          "local_surface": 1.3933761405047689
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1006.5:506.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.7937939731180677,
+          "disk_p90": 1.7937939731180677,
+          "local_surface": 1.7937939731180677
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1240.5:716.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 2.060028076171875,
+          "disk_p90": 2.2715588844381025,
+          "local_surface": 2.0389398153790683
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 2.3934173583984375,
+          "disk_p90": 2.6353327433268228,
+          "local_surface": 2.4351781796413214
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1132.5:384.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 7,
+        "mean_absolute_m": {
+          "center": 1.6397230632624147,
+          "disk_p90": 1.8886274996754773,
+          "local_surface": 1.8169697465468764
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.4077535673273758,
+          "disk_p90": 1.6079808694788227,
+          "local_surface": 1.6088739051971856
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1495.5:382.5",
+      "zone": "east",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 6,
+        "mean_absolute_m": {
+          "center": 1.19150181741693,
+          "disk_p90": 1.5289510808550801,
+          "local_surface": 1.332094773792581
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 1.3611672759189233,
+          "disk_p90": 1.7143944566758407,
+          "local_surface": 1.5041370533077298
+        }
+      }
+    },
+    {
+      "id": "survey-crown:443.5:78.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 6.358211234650418,
+          "disk_p90": 7.414068188031008,
+          "local_surface": 6.868266974229783
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:537.5:133.5",
+      "zone": "west",
+      "status": "fitted",
+      "primary_sites": 9,
+      "older": {
+        "cells": 9,
+        "mean_absolute_m": {
+          "center": 1.666428666764511,
+          "disk_p90": 1.8306742994224312,
+          "local_surface": 1.8583742147962015
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:587.5:444.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.3061913887948975,
+          "disk_p90": 1.3061913887948975,
+          "local_surface": 1.3061913887948975
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:522.5:441.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.7939823203532832,
+          "disk_p90": 0.7939823203532832,
+          "local_surface": 0.7939823203532832
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1019.5:140.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:690.5:591.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:518.5:71.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.6132670799202486,
+          "disk_p90": 0.6132670799202486,
+          "local_surface": 0.6132670799202486
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1436.5:258.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.9673549032966605,
+          "disk_p90": 0.9673549032966605,
+          "local_surface": 0.9673549032966605
+        }
+      },
+      "older_green": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.9673549032966605,
+          "disk_p90": 0.9673549032966605,
+          "local_surface": 0.9673549032966605
+        }
+      }
+    },
+    {
+      "id": "survey-crown:563.5:91.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7133324285646523,
+          "disk_p90": 0.7133324285646523,
+          "local_surface": 0.7133324285646523
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1403.5:629.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.6953902167181241,
+          "disk_p90": 0.6953902167181241,
+          "local_surface": 0.6953902167181241
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:529.5:136.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.7634997201272427,
+          "disk_p90": 0.7634997201272427,
+          "local_surface": 0.7634997201272427
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 0.40874930031810663,
+          "disk_p90": 0.40874930031810663,
+          "local_surface": 0.40874930031810663
+        }
+      }
+    },
+    {
+      "id": "survey-crown:590.5:89.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 1.7232585187611527,
+          "disk_p90": 1.7232585187611527,
+          "local_surface": 1.7232585187611527
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.1746989130853507,
+          "disk_p90": 1.1746989130853507,
+          "local_surface": 1.1746989130853507
+        }
+      }
+    },
+    {
+      "id": "survey-crown:551.5:170.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.4925429309996872,
+          "disk_p90": 1.4925429309996872,
+          "local_surface": 1.4925429309996872
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:551.5:81.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 3.2373109649418126,
+          "disk_p90": 3.2373109649418126,
+          "local_surface": 3.2373109649418126
+        }
+      },
+      "older_green": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 3.5953658751141937,
+          "disk_p90": 3.5953658751141937,
+          "local_surface": 3.5953658751141937
+        }
+      }
+    },
+    {
+      "id": "survey-crown:839.5:252.5",
+      "zone": "buffer",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 2.2049768621381958,
+          "disk_p90": 2.2049768621381958,
+          "local_surface": 2.2049768621381958
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1206.5:343.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.7617748296225244,
+          "disk_p90": 0.7617748296225244,
+          "local_surface": 0.7617748296225244
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.2930591685627206,
+          "disk_p90": 1.2930591685627206,
+          "local_surface": 1.2930591685627206
+        }
+      }
+    },
+    {
+      "id": "survey-crown:912.5:326.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.6485213795972509,
+          "disk_p90": 1.6485213795972509,
+          "local_surface": 1.6485213795972509
+        }
+      },
+      "older_green": {
+        "cells": 3,
+        "mean_absolute_m": {
+          "center": 1.6485213795972509,
+          "disk_p90": 1.6485213795972509,
+          "local_surface": 1.6485213795972509
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1153.5:240.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.9854822171801287,
+          "disk_p90": 2.9854822171801287,
+          "local_surface": 2.9854822171801287
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:368.5:224.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 1.534785417673561,
+          "disk_p90": 1.534785417673561,
+          "local_surface": 1.534785417673561
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:509.5:291.5",
+      "zone": "west",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.009818376703953,
+          "disk_p90": 1.009818376703953,
+          "local_surface": 1.009818376703953
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.8331934758706012,
+          "disk_p90": 1.8331934758706012,
+          "local_surface": 1.8331934758706012
+        }
+      }
+    },
+    {
+      "id": "survey-crown:1024.5:114.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 1.5049617779730198,
+          "disk_p90": 1.5049617779730198,
+          "local_surface": 1.5049617779730198
+        }
+      },
+      "older_green": {
+        "cells": 1,
+        "mean_absolute_m": {
+          "center": 1.892267051604719,
+          "disk_p90": 1.892267051604719,
+          "local_surface": 1.892267051604719
+        }
+      }
+    },
+    {
+      "id": "survey-crown:768.5:373.5",
+      "zone": "buffer",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 2.7158221068480835,
+          "disk_p90": 2.7158221068480835,
+          "local_surface": 2.7158221068480835
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1429.5:296.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 2.820867816338665,
+          "disk_p90": 2.820867816338665,
+          "local_surface": 2.820867816338665
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:890.5:172.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 4,
+        "mean_absolute_m": {
+          "center": 0.7445702638581722,
+          "disk_p90": 0.7445702638581722,
+          "local_surface": 0.7445702638581722
+        }
+      },
+      "older_green": {
+        "cells": 2,
+        "mean_absolute_m": {
+          "center": 0.6321450148513605,
+          "disk_p90": 0.6321450148513605,
+          "local_surface": 0.6321450148513605
+        }
+      }
+    },
+    {
+      "id": "survey-crown:890.5:696.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.394000244140625,
+          "disk_p90": 0.394000244140625,
+          "local_surface": 0.394000244140625
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    },
+    {
+      "id": "survey-crown:1485.5:386.5",
+      "zone": "east",
+      "status": "retained",
+      "primary_sites": 5,
+      "older": {
+        "cells": 5,
+        "mean_absolute_m": {
+          "center": 0.9191675264331423,
+          "disk_p90": 0.9191675264331423,
+          "local_surface": 0.9191675264331423
+        }
+      },
+      "older_green": {
+        "cells": 0,
+        "mean_absolute_m": {}
+      }
+    }
+  ],
+  "triangles_per_variant": {
+    "center": 28784,
+    "disk_p90": 28784,
+    "local_surface": 28784
+  }
+}

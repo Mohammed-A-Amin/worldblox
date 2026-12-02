@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -9,6 +10,8 @@ import numpy as np
 import trimesh
 
 PALETTE = {
+    "paint_white": (232, 231, 217),
+    "paint_yellow": (231, 189, 59),
     "asphalt": (88, 89, 89),
     "concrete": (179, 173, 157),
     "pavers": (165, 147, 130),
@@ -36,7 +39,17 @@ def write_json(path, value):
 
 
 def store_glb(scene, path):
-    raw = scene.export(file_type="glb", include_normals=True)
+    def planar_normals(tree):
+        # Missing NORMAL requests face normals in glTF. Preserve smooth terrain and crowns.
+        for mesh in tree["meshes"]:
+            name = mesh.get("name", "")
+            if name.endswith(("_building", "_mapped_doors", "_surveyed_wall_bands")) or re.fullmatch(
+                r"r\d+_c\d+_(concrete|brick|asphalt|pavers|wall|retained_soil|stone_column|paint_white|paint_yellow)_\d+", name
+            ):
+                for primitive in mesh["primitives"]:
+                    primitive["attributes"].pop("NORMAL", None)
+
+    raw = scene.export(file_type="glb", include_normals=True, tree_postprocessor=planar_normals)
     path.write_bytes(raw)
     return hashlib.sha256(raw).hexdigest()
 
@@ -74,6 +87,24 @@ def scenery_groups(items):
             yield material, trimesh.util.concatenate(batch)
 
 
+def linear_colors(colors):
+    """Encode sRGB palette bytes in the linear-light space used by glTF COLOR_0."""
+    colors = np.asarray(colors, dtype=np.uint8).copy()
+    value = colors[:, :3].astype(float) / 255
+    linear = np.where(value <= 0.04045, value / 12.92, ((value + 0.055) / 1.055) ** 2.4)
+    colors[:, :3] = np.rint(255 * linear).astype(np.uint8)
+    return colors
+
+
+def split_corner_colors(mesh, rgba):
+    """Give shared corners separate color indices where adjoining faces differ."""
+    rgba = np.broadcast_to(rgba, (len(mesh.faces), 3, 4))
+    keys = np.column_stack((mesh.faces.ravel(), rgba.reshape(-1, 4)))
+    unique, indices = np.unique(keys, axis=0, return_inverse=True)
+    return trimesh.Trimesh(mesh.vertices[unique[:, 0]], indices.reshape(-1, 3),
+                           vertex_colors=unique[:, 1:].astype(np.uint8), process=False)
+
+
 def add_local(local_scene, assembled, mesh, name, origin, scene_center):
     if not len(mesh.faces) or not np.isfinite(mesh.vertices).all():
         raise ValueError(f"Empty or nonfinite mesh {name}")
@@ -81,16 +112,11 @@ def add_local(local_scene, assembled, mesh, name, origin, scene_center):
         raise ValueError(f"Too many triangles in {name}")
     # Clipped crowns can contain isolated vertices with no defined surface normal.
     mesh.remove_unreferenced_vertices()
+    if mesh.visual.kind == "face" and name.endswith("_building"):
+        mesh = split_corner_colors(mesh, mesh.visual.face_colors[:, None, :])
     if mesh.visual.kind in ("face", "vertex"):
-        # Source palettes use sRGB bytes. glTF COLOR_0 uses linear-light values.
         attr = mesh.visual.kind + "_colors"
-        colors = getattr(mesh.visual, attr).copy()
-        value = colors[:, :3].astype(float) / 255
-        linear = np.where(
-            value <= 0.04045, value / 12.92, ((value + 0.055) / 1.055) ** 2.4
-        )
-        colors[:, :3] = np.rint(255 * linear).astype(np.uint8)
-        setattr(mesh.visual, attr, colors)
+        setattr(mesh.visual, attr, linear_colors(getattr(mesh.visual, attr)))
     mesh.apply_translation(-origin)
     local_scene.add_geometry(mesh, node_name=name, geom_name=name)
     transform = np.eye(4)

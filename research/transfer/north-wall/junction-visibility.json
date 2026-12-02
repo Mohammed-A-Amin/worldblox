@@ -1,0 +1,94 @@
+{
+  "resolution": [
+    450,
+    293
+  ],
+  "camera": "north-gate-curb-crosswalk/cameras.json",
+  "probes": [
+    {
+      "pixel": [
+        211,
+        177
+      ],
+      "before": "r00_c04_concrete_2",
+      "after": "r00_c04_asphalt_0",
+      "position_xz_m": [
+        602.2626421948597,
+        39.01643972809876
+      ]
+    },
+    {
+      "pixel": [
+        298,
+        160
+      ],
+      "before": "r00_c04_concrete_2",
+      "after": "r00_c04_asphalt_0",
+      "position_xz_m": [
+        603.13796262943,
+        36.774038605051885
+      ]
+    },
+    {
+      "pixel": [
+        155,
+        175
+      ],
+      "before": "r00_c04_asphalt_0",
+      "after": "r00_c04_asphalt_0",
+      "position_xz_m": [
+        600.8661730786488,
+        39.462393097239385
+      ]
+    },
+    {
+      "pixel": [
+        300,
+        202
+      ],
+      "before": "r00_c04_measured_asphalt_margin",
+      "after": "r00_c04_measured_asphalt_margin",
+      "position_xz_m": [
+        604.6289599438832,
+        39.553518585520635
+      ]
+    },
+    {
+      "pixel": [
+        90,
+        242
+      ],
+      "before": "r00_c04_measured_asphalt_margin",
+      "after": "r00_c04_measured_asphalt_margin",
+      "position_xz_m": [
+        603.184105207555,
+        42.07015066559876
+      ]
+    },
+    {
+      "pixel": [
+        240,
+        162
+      ],
+      "before": "r00_c04_concrete_2",
+      "after": "r00_c04_asphalt_0",
+      "position_xz_m": [
+        601.871834089391,
+        37.517813019114385
+      ]
+    },
+    {
+      "pixel": [
+        325,
+        154
+      ],
+      "before": "r00_c04_concrete_2",
+      "after": "r00_c04_asphalt_0",
+      "position_xz_m": [
+        603.4314501782582,
+        35.82253103669251
+      ]
+    }
+  ],
+  "removed_concrete_m3": 2.5303491780704803
+}

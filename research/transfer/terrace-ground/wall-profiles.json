@@ -1,0 +1,1212 @@
+[
+  {
+    "way": "w223940131",
+    "tile": "r00_c02",
+    "rows": [
+      {
+        "station": 43.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 43.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 44.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 44.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 45.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 45.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 46.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 46.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 47.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 47.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 48.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 48.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 49.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 49.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 50.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 50.50000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 51.00000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w223940131",
+    "tile": "r00_c03",
+    "rows": [
+      {
+        "station": 132.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 133.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 133.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 134.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 134.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 135.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 135.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 136.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 136.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 137.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 137.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 138.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 138.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 139.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 139.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 140.49999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 140.99999999999997,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w619390567",
+    "tile": "r00_c04",
+    "rows": [
+      {
+        "station": 0.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.1,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.1000000000000005,
+        "construction": {
+          "offset": 0.6999999999999995,
+          "rise": 0.5750000000000455,
+          "high": 97.37,
+          "low": 96.79499999999996
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 5,
+          "high_count": 5,
+          "low": 96.77999999999975,
+          "high": 97.32999999999993,
+          "rise_error": -0.024999999999863576
+        }
+      },
+      {
+        "station": 2.6000000000000005,
+        "construction": {
+          "offset": 0.5999999999999995,
+          "rise": 0.5600000000000591,
+          "high": 97.37,
+          "low": 96.80999999999995
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 6,
+          "high_count": 7,
+          "low": 96.80999999999995,
+          "high": 97.31999999999971,
+          "rise_error": -0.050000000000295586
+        }
+      },
+      {
+        "station": 3.1000000000000005,
+        "construction": {
+          "offset": 0.3999999999999996,
+          "rise": 0.5950000000000273,
+          "high": 97.40499999999997,
+          "low": 96.80999999999995
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 5,
+          "high_count": 5,
+          "low": 96.77999999999975,
+          "high": 97.31999999999971,
+          "rise_error": -0.055000000000063665
+        }
+      },
+      {
+        "station": 3.6000000000000005,
+        "construction": {
+          "offset": 0.3999999999999996,
+          "rise": 0.5900000000000318,
+          "high": 97.40999999999997,
+          "low": 96.81999999999994
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 3,
+          "high_count": 3,
+          "low": 96.77999999999975,
+          "high": 97.34000000000015,
+          "rise_error": -0.029999999999631655
+        }
+      },
+      {
+        "station": 4.1000000000000005,
+        "construction": {
+          "offset": 0.3999999999999996,
+          "rise": 0.5699999999999363,
+          "high": 97.41999999999996,
+          "low": 96.85000000000002
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 5,
+          "high_count": 5,
+          "low": 96.81999999999971,
+          "high": 97.36999999999989,
+          "rise_error": -0.019999999999754436
+        }
+      },
+      {
+        "station": 4.6000000000000005,
+        "construction": {
+          "offset": 0.49999999999999956,
+          "rise": 0.6100000000000136,
+          "high": 97.46000000000004,
+          "low": 96.85000000000002
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 5,
+          "high_count": 3,
+          "low": 96.81999999999971,
+          "high": 97.39000000000033,
+          "rise_error": -0.039999999999395186
+        }
+      }
+    ]
+  },
+  {
+    "way": "w407995242",
+    "tile": "r01_c01",
+    "rows": [
+      {
+        "station": 0.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.1,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 5.100000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 5.600000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 6.100000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 6.600000000000001,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w1023479343",
+    "tile": "r01_c03",
+    "rows": [
+      {
+        "station": 18.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 19.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 19.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 20.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 20.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 21.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 21.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 22.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 22.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 23.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 23.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 24.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 24.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 25.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 25.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 26.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 26.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w1321995815",
+    "tile": "r01_c04",
+    "rows": [
+      {
+        "station": 10.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 11.499999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 11.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 12.499999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 12.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 13.499999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 13.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 14.499999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 14.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 15.499999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 15.999999999999961,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 16.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 16.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 17.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 17.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 18.49999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 18.99999999999996,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w1110683636",
+    "tile": "r01_c06",
+    "rows": [
+      {
+        "station": 0.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.1,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w1110683636",
+    "tile": "r01_c07",
+    "rows": [
+      {
+        "station": 31.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 31.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 32.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 32.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 33.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 33.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 34.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 34.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 35.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 35.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 36.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 36.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 37.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 37.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 38.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 38.500000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 39.000000000000036,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w407995258",
+    "tile": "r02_c01",
+    "rows": [
+      {
+        "station": 0.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.1,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 1.6,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 2.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.1000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.6000000000000005,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w128463530",
+    "tile": "r02_c04",
+    "rows": [
+      {
+        "station": 22.999999999999954,
+        "construction": {
+          "offset": 0.8999999999999995,
+          "rise": 1.7899999999999636,
+          "high": 90.13,
+          "low": 88.34000000000003
+        },
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 23.499999999999954,
+        "construction": {
+          "offset": 0.8999999999999995,
+          "rise": 1.7849999999999682,
+          "high": 90.13,
+          "low": 88.34500000000003
+        },
+        "older": null,
+        "older_side_bands": {
+          "low_count": 4,
+          "high_count": 2,
+          "low": 88.57999999999947,
+          "high": 90.05999999999949,
+          "rise_error": -0.30499999999995
+        }
+      },
+      {
+        "station": 23.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 24.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 24.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 25.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 25.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 26.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 26.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 27.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 27.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 28.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 28.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 29.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 29.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 30.499999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 30.999999999999954,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w1323968565",
+    "tile": "r03_c07",
+    "rows": [
+      {
+        "station": 2.9999999999999796,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.4999999999999796,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 3.9999999999999796,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.49999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 4.99999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 5.49999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 5.99999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 6.49999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 6.99999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 7.49999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 7.99999999999998,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 8.499999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 8.999999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 9.499999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 9.999999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 10.499999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 10.999999999999979,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  },
+  {
+    "way": "w410353243",
+    "tile": "r04_c07",
+    "rows": [
+      {
+        "station": 14.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 15.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 15.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 16.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 16.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 17.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 17.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 18.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 18.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 19.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 19.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 20.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 20.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 21.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 21.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 22.499999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      },
+      {
+        "station": 22.999999999999968,
+        "construction": null,
+        "older": null,
+        "older_side_bands": null
+      }
+    ]
+  }
+]

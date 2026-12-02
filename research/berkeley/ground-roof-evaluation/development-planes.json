@@ -1,0 +1,141 @@
+{
+  "baseline": {
+    "buildings": 17,
+    "combined_score": 0.5050111631623652,
+    "coverage": 1.0,
+    "median_abs_m": 0.22870835096033915,
+    "p90_abs_m": 1.3128480722521207,
+    "samples": 3152,
+    "triangles": 31436
+  },
+  "buildings_with_plane_snap": 17,
+  "candidate": {
+    "buildings": 17,
+    "combined_score": 0.5023424495607444,
+    "coverage": 1.0,
+    "median_abs_m": 0.21402903592748856,
+    "p90_abs_m": 1.378033966757511,
+    "samples": 3152,
+    "triangles": 31436
+  },
+  "development_ids": [
+    "w826209326",
+    "w826209321",
+    "w826209383",
+    "w410353241",
+    "w431330066",
+    "w431330064",
+    "w28997604",
+    "w1013163022",
+    "w1460053152",
+    "w431328517",
+    "w37061251",
+    "w417682513",
+    "w24024680",
+    "w24025042",
+    "r11307388",
+    "w24025027",
+    "r21101411"
+  ],
+  "development_only": true,
+  "fraction_interior_roof_edge_length_under_1_degree": {
+    "baseline": 0.1561504750250233,
+    "candidate": 0.29655873116698694
+  },
+  "per_building_snap_counts": [
+    [
+      36,
+      41,
+      1
+    ],
+    [
+      4,
+      54,
+      1
+    ],
+    [
+      3,
+      75,
+      2
+    ],
+    [
+      49,
+      95,
+      2
+    ],
+    [
+      70,
+      128,
+      2
+    ],
+    [
+      204,
+      298,
+      3
+    ],
+    [
+      99,
+      232,
+      4
+    ],
+    [
+      49,
+      193,
+      5
+    ],
+    [
+      2,
+      253,
+      4
+    ],
+    [
+      284,
+      382,
+      3
+    ],
+    [
+      151,
+      330,
+      5
+    ],
+    [
+      269,
+      492,
+      5
+    ],
+    [
+      322,
+      595,
+      5
+    ],
+    [
+      129,
+      544,
+      7
+    ],
+    [
+      701,
+      886,
+      4
+    ],
+    [
+      808,
+      1222,
+      4
+    ],
+    [
+      374,
+      2056,
+      8
+    ]
+  ],
+  "source_snapshot": {
+    "map": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "vertices_snapped": 3554,
+  "vertices_total": 7876
+}

@@ -1,0 +1,11 @@
+{
+  "frozen_detector_sha256": "fac83f3468c10ec35635b66464ac79ac5dc9b2c1df7a3af76e284d59bc1b543d",
+  "definition":"Rectangular clear portal including a transom housed within the same casing. A same-floor two-leaf portal is one target. Basement and raised porch require separate architectural floor lines. Include full wall runs; isolated balcony/window openings are outside the floor-contact task.",
+  "cases":[
+    {"id":"theatre312","split":"development","input":"build/measured-elevations/native-000.png","panel":[110,310,1162,593],"truth":[[370,529.5,398,593],[606,470,661.2,593],[869.2,529.5,897.2,593]],"note":"Pre-existing F25 manual drawing measurements; sheet shows the front-left and rear-right halves. Apertures are present on both faces."},
+    {"id":"theatre308","split":"second_sheet_same_building","input":"build/measured-elevations/detail-308.png","panel":[443,488,979,629],"truth":[[577.5,597,595,629],[699,567.5,727,629],[831,597,848,629]],"note":"Independent sheet of the same stage design. Complete drawn facade in the lower panel. Source previously viewed for F25, new detector frozen before this test."},
+    {"id":"muir_east_main","split":"new_building","input":".cache/measured-elevations/muir-east.tif","panel":[345,596,1075,729],"truth":[[405,640,436,729]],"note":"House main east and porch elevation floor; compound aperture with transom behind rail. Right porch support is not a door."},
+    {"id":"muir_east_lower","split":"new_building","input":".cache/measured-elevations/muir-east.tif","panel":[203,682,347,764],"truth":[[269,692,302,764]],"note":"Lower east wing on a separate architectural level. One double-leaf portal beneath arch; adjacent shorter element with sash and sill is a window."},
+    {"id":"muir_north","split":"new_building_additional_sheet","input":".cache/measured-elevations/muir-north.tif","panel":[375,595,945,729],"truth":[[417,631,445,726],[633,627,686,729],[879,631,906,726]],"note":"Supplemental north sheet retained after library API resource returned printed sheet four (north) during retrieval of the east elevation. Includes both side-wing doors. Parameters unchanged."}
+  ]
+}

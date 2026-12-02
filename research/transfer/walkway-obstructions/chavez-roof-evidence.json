@@ -1,0 +1,30 @@
+{
+  "changed_cells": 143,
+  "estimated_area_m2": 3.2175,
+  "flights": {
+    "CA_AlamedaCo_3_2021": {
+      "nearby_floor_rays": 2311,
+      "blocked_before": 1820,
+      "blocked_after": 1539,
+      "freed": 281,
+      "newly_blocked": 0,
+      "near_changed_patch": 285,
+      "close_to_old_top": 13,
+      "close_to_new_top": 260,
+      "old_only": 0,
+      "new_only": 247
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "nearby_floor_rays": 89,
+      "blocked_before": 65,
+      "blocked_after": 54,
+      "freed": 11,
+      "newly_blocked": 0,
+      "near_changed_patch": 11,
+      "close_to_old_top": 0,
+      "close_to_new_top": 10,
+      "old_only": 0,
+      "new_only": 10
+    }
+  }
+}

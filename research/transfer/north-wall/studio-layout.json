@@ -1,0 +1,20 @@
+{
+  "width": 3.126289335638159,
+  "height": 2.0815266501158494,
+  "center_station": 22.18685533218092,
+  "head": 108.5,
+  "uprights": [
+    0.5,
+    0.23297897111798677,
+    -0.01557855114059381,
+    -0.2659027047635736,
+    -0.5
+  ],
+  "rails": [
+    0,
+    0.2839781154818557,
+    0.7081076055016622,
+    1
+  ],
+  "basis": "Four stereo intervals, provisional eastern jamb at end of survey roof step"
+}

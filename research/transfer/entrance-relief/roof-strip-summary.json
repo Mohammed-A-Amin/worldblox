@@ -1,0 +1,33 @@
+{
+  "transfer": {
+    "screened": 12,
+    "graded": 8,
+    "cells": 7145,
+    "changed": 5,
+    "improved": 5,
+    "worsened": [],
+    "cells_weighted_mae_m": {
+      "base": 1.0057496750555988,
+      "naive": 0.8715562239598285,
+      "guarded": 0.9483516520109402
+    }
+  },
+  "expanded": {
+    "screened": 38,
+    "graded": 34,
+    "cells": 19589,
+    "changed": 31,
+    "improved": 30,
+    "worsened": [
+      {
+        "name": "Hearst Greek Theatre",
+        "increase_m": 0.0004774199503003729
+      }
+    ],
+    "cells_weighted_mae_m": {
+      "base": 2.032095947806865,
+      "naive": 1.5589285467808114,
+      "guarded": 1.8193962956313012
+    }
+  }
+}

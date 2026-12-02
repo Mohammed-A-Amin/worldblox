@@ -1,0 +1,97 @@
+{
+  "all_2018_to_photo": {
+    "count_within_m": {
+      "0.5": 165,
+      "1": 298,
+      "2": 448,
+      "5": 465
+    },
+    "median_m": 0.7179098723872331,
+    "n": 465,
+    "p90_m": 1.5577878818973983
+  },
+  "cloud_protocol_sha256": "cfeae9000793aa763573c61d6c6f7b5fa0076b00416ade4635a3a21896b9c280",
+  "cloud_source_count": 358306,
+  "fit_sha256": "6dcecfb418eca8d7cb959bdbcae28c26894af58d0deef8b2ad7560836e8c06fe",
+  "height_bands": {
+    "high_ge75": {
+      "independent_to_photo": {
+        "count_within_m": {
+          "0.5": 31,
+          "1": 87,
+          "2": 147,
+          "5": 153
+        },
+        "median_m": 0.9151605582394257,
+        "n": 153,
+        "p90_m": 1.512040143468809
+      },
+      "photo_points": 2448
+    },
+    "shaft_25_to_55": {
+      "independent_to_photo": {
+        "count_within_m": {
+          "0.5": 9,
+          "1": 27,
+          "2": 64,
+          "5": 74
+        },
+        "median_m": 1.2775461511267516,
+        "n": 74,
+        "p90_m": 2.070845213678405
+      },
+      "photo_points": 5703
+    },
+    "upper_55_to_75": {
+      "independent_to_photo": {
+        "count_within_m": {
+          "0.5": 125,
+          "1": 184,
+          "2": 237,
+          "5": 238
+        },
+        "median_m": 0.4745479355434551,
+        "n": 238,
+        "p90_m": 1.2905424450572265
+      },
+      "photo_points": 31948
+    }
+  },
+  "kept_ge25m_photo_points": 40099,
+  "map_sha256": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+  "mapped_footprint_center_xy": [
+    806.6673158171994,
+    -370.71437488142436
+  ],
+  "mapped_way": "w24024507",
+  "nearby_ground_cells": 213,
+  "nearby_ground_navd88_m": 98.52166748046875,
+  "reference_dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "top": {
+    "apex_above_highest_2018_return_m": -0.9142906098513492,
+    "apex_inside_mapped_footprint": true,
+    "apex_to_highest_2018_return_xy_m": 2.7069023522662805,
+    "apex_to_mapped_footprint_center_xy_m": 3.1043686742964596,
+    "estimated_height_above_nearby_ground_m": 89.12404190967939,
+    "highest_sampled_2018_return_xyz": [
+      808.0660767571644,
+      -371.2899968631564,
+      188.5599999999995
+    ],
+    "mapped_height_tag_m": 93.6
+  },
+  "used_raw_nodes": {
+    "ept-data/0-0-0-0.laz": "84e3cb13d9cf02fc44710805ff74406a6e48d0dc0edfbb30abcbd5640e96ce43",
+    "ept-data/1-0-0-0.laz": "aef192978ccbb9168d9635328e87d8652cf06ee49f5b1dbed9d161e38cbc6d5a",
+    "ept-data/10-489-142-477.laz": "70028a9c96c23c127604e2ff36917e96843ef6329ec5b544a3556ab7c006f718",
+    "ept-data/2-1-0-1.laz": "ffb562bcd8be3d0f1b5111e54b53bc0392d6c661dbbeef74a36bd3acfaa7e765",
+    "ept-data/3-3-1-3.laz": "117190940edf872a12dccd4eafcc9163cb5a19d87a7d27d4cb592b5d88180843",
+    "ept-data/4-7-2-7.laz": "3e6e1f76d3470dc9cbd1994ae17449c07a54ffa43b98e585f26c2bf129369cb9",
+    "ept-data/5-15-4-14.laz": "450a27bce69fdde4318414cec34c7905e104833c027449bab8451b18f98e31e6",
+    "ept-data/5-15-4-15.laz": "bda4fbaea341f17ab948cf2b29cfbe0c0348a7ea02fb88e1af0dbcaaf85bee54",
+    "ept-data/6-30-8-29.laz": "c65114f41768057f96e41d4202f6e65bb06ca79dc9b33c9d25f9fa11c01ce5c2",
+    "ept-data/7-61-17-59.laz": "a80cfbcc7839e9c205a16aa3d84514e54942e0a469302d11fed7425633cb6645",
+    "ept-data/8-122-35-119.laz": "9e7baa762e9a4e37afcdb4d6291e3f9412321a52159ed9bf807727a0e4638033",
+    "ept-data/9-244-71-238.laz": "90caa8303f1898f40525cfde33bb422de5d600ab32c33f3b94fbdb9bbfa7a85b"
+  }
+}

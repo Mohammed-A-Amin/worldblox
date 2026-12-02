@@ -1,0 +1,119 @@
+[
+  {
+    "building": "Wheeler Hall",
+    "skip": "ambiguous or missing footprint"
+  },
+  {
+    "building": "North Gate Hall",
+    "node": "r00_c04_w24025048_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 57.69979916301542,
+    "cells": 1162,
+    "primary_level_m": 108.98000000000002,
+    "vertices_changed": 15,
+    "base_mae_m": 0.7992917683400245,
+    "naive_mae_m": 0.7424617361033761,
+    "guarded_mae_m": 0.7894190346614077,
+    "reopened_mae_m": 0.7894190457490731
+  },
+  {
+    "building": "Haviland Hall",
+    "node": "r01_c03_w24025038_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 27.210138740434715,
+    "cells": 534,
+    "primary_level_m": 102.82999999999993,
+    "vertices_changed": 0,
+    "base_mae_m": 0.46251918191431274,
+    "naive_mae_m": 0.4578454289966179,
+    "guarded_mae_m": 0.46251918191431274
+  },
+  {
+    "building": "Hilgard Hall",
+    "node": "r01_c02_w24025040_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 58.0795072298491,
+    "cells": 1095,
+    "primary_level_m": 96.68999999999994,
+    "vertices_changed": 17,
+    "base_mae_m": 1.0751883839524634,
+    "naive_mae_m": 0.9977869629236515,
+    "guarded_mae_m": 1.0611927804230532,
+    "reopened_mae_m": 1.0611928235023884
+  },
+  {
+    "building": "Gilman Hall",
+    "node": "r02_c06_w24025037_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 29.21855118861879,
+    "cells": 727,
+    "primary_level_m": 119.44999999999993,
+    "vertices_changed": 49,
+    "base_mae_m": 0.7157909918227476,
+    "naive_mae_m": 0.44484915413856607,
+    "guarded_mae_m": 0.47808198835729104,
+    "reopened_mae_m": 0.47808196123774505
+  },
+  {
+    "building": "Hildebrand Hall",
+    "node": "r02_c06_w24025035_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 29.08843864357784,
+    "cells": 734,
+    "primary_level_m": 119.75999999999999,
+    "vertices_changed": 50,
+    "base_mae_m": 0.796868547937999,
+    "naive_mae_m": 0.5496346755753753,
+    "guarded_mae_m": 0.5906882820575667,
+    "reopened_mae_m": 0.5906883843031246
+  },
+  {
+    "building": "Morrison Hall",
+    "node": "r03_c06_w24024670_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 61.630423445312,
+    "cells": 1029,
+    "primary_level_m": 106.40999999999997,
+    "vertices_changed": 26,
+    "base_mae_m": 2.0556241256726553,
+    "naive_mae_m": 1.69138551797635,
+    "guarded_mae_m": 1.9981306255956826,
+    "reopened_mae_m": 1.998130618446813
+  },
+  {
+    "building": "Mulford Hall",
+    "node": "r02_c01_w24024684_0_0_0_building",
+    "roof_shape": null,
+    "length_m": 68.93662299664311,
+    "cells": 1329,
+    "primary_level_m": 90.41999999999996,
+    "vertices_changed": 0,
+    "base_mae_m": 0.5374264821170767,
+    "naive_mae_m": 0.5339891967415074,
+    "guarded_mae_m": 0.5374264821170767
+  },
+  {
+    "building": "Campbell Hall",
+    "skip": "ambiguous or missing footprint"
+  },
+  {
+    "building": "International House",
+    "skip": "ambiguous or missing footprint"
+  },
+  {
+    "building": "The Law Building",
+    "skip": "ambiguous or missing footprint"
+  },
+  {
+    "building": "\u0398\u0394\u03a7",
+    "node": "r05_c07_w410353255_0_0_0_building",
+    "roof_shape": "gabled",
+    "length_m": 22.710324810001268,
+    "cells": 535,
+    "primary_level_m": 103.88,
+    "vertices_changed": 0,
+    "base_mae_m": 1.6789332422403145,
+    "naive_mae_m": 1.589753218611343,
+    "guarded_mae_m": 1.6789332422403145
+  }
+]

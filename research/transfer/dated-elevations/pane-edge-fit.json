@@ -1,0 +1,19 @@
+{
+  "east_training_examples": 106,
+  "bound_correction_px": [
+    -1.0,
+    0.5,
+    -1.0,
+    2.0
+  ],
+  "facades": {
+    "east": {
+      "measured": 106,
+      "fallback": 0
+    },
+    "south": {
+      "measured": 73,
+      "fallback": 1
+    }
+  }
+}

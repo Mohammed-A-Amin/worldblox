@@ -1,0 +1,44 @@
+{
+  "w1090888149": {
+    "all_mesh_body_overlaps": {},
+    "older_stations": 2,
+    "within_25cm": 2,
+    "worst_adjacent_m": 0.024550793416054262
+  },
+  "w1090888159": {
+    "all_mesh_body_overlaps": {},
+    "older_stations": 20,
+    "within_25cm": 20,
+    "worst_adjacent_m": 3.58438200009914e-06
+  },
+  "w1090888160": {
+    "all_mesh_body_overlaps": {},
+    "older_stations": 46,
+    "within_25cm": 46,
+    "worst_adjacent_m": 0.04989697230199397
+  },
+  "w1090888161": {
+    "all_mesh_body_overlaps": {},
+    "older_stations": 50,
+    "within_25cm": 50,
+    "worst_adjacent_m": 0.029976513976038177
+  },
+  "w1090888162": {
+    "all_mesh_body_overlaps": {
+      "r03_c07_w1090888165_0_0_0_building": {
+        "hits": 6,
+        "first_m": 55.85,
+        "last_m": 56.03
+      }
+    },
+    "older_stations": 93,
+    "within_25cm": 93,
+    "worst_adjacent_m": 4.452404607427397
+  },
+  "w1090888163": {
+    "all_mesh_body_overlaps": {},
+    "older_stations": 48,
+    "within_25cm": 48,
+    "worst_adjacent_m": 0.0002614017124926704
+  }
+}

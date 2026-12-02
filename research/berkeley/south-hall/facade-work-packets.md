@@ -1,0 +1,25 @@
+# Measuring a building in a delivered GLB
+
+A facade packet identifies a building's expected sides, its reconstruction photos and the observations available for independent evaluation. A side with no accepted view stays open. Candidate files found by discovery still need exterior identification, an explicit capture session, rights metadata, camera registration and visibility checks before they can be graded. Keep a shared identifier for images from the same capture session, including alternate crops and exports. [Commons discovery utility](../../../scripts/discover_building_photos.py)
+
+**Reproduce the campus result** from the project root with the generator environment and OpenCV installed.
+
+```python
+from worldblox.facade_evaluation import FacadeArtifact, assess_facades
+
+campus = FacadeArtifact("build/south-hall-final/campus-with-south-hall.glb")
+report = assess_facades(campus, "research/berkeley/south-hall/facade-packet.json")
+print(report["faces"], report["views"][0]["groups"])
+```
+
+The evaluator hashes the actual GLB, resolves 58 placed nodes by name, moves the regional photo camera into the file's local metric frame, and traces rays at the fixed labels. This reproduced 14/16 facade-opening hits, 3/8 dormer-opening hits and 12/12 solid-surface hits on the August 2018 east view. The 51 skyline columns reproduced 2 px median and 8 px 90th-percentile error. The other three sides have no independent grade in the packet. The detailed model's east-side representation is an evaluation replay, since the first blind model had a different hash. The diagnostic acceptance thresholds were set after that pilot. [Packet](facade-packet.json) · [Per-pixel corpus result](campus-facade-grade.json) · [Original camera and benchmark](photo-evaluation.md)
+
+## Another place
+
+1. Give the target stable building and exterior-wall identifiers. Four named elevations work for South Hall. Buildings with courtyards or more complex outlines can use individual facade-segment IDs. A blank work packet can be constructed with `empty_facade_packet(feature_id, faces, campus.sha256)` and evaluated against the same cached `FacadeArtifact`. An empty packet records no grade.
+2. Add the SHA-256, capture session, creator, source URL and license of each evaluation photo. List the capture sessions and image hashes used for reconstruction or tuning. Record which wall is actually pictured. Reserve an independent view before choosing rules. Supply the pinhole camera intrinsics, camera-to-regional 4×4 transform, control count and pixel residual. The image coordinates are zero-based, with X to the right and Y down. All geometry and camera origins use the same east/up/south meter frame.
+3. Freeze the original-photo SHA-256, image size and manually or automatically verified labels in a JSON annotation. It can be a relative file with its raw-byte SHA-256 or embedded JSON with its sorted, compact UTF-8 JSON hash. Record explicit decoder-compatible mesh-name patterns that identify modeled apertures. Each probe group names an annotation field and the expected first surface, either `opening` or `solid`. Supply a silhouette field and opening kernel to test the projected roofline. Exclude translucent or occluded features that cannot be confidently labeled. The rays test the selected building only. An unseen courtyard, an upright photograph reused as a texture, a current material shade or a recess depth needs separate measurements.
+4. Bind the precise output hash, selected mesh nodes and assembly origin with `retarget_facade_packet(...)`. Validate the replacement's geometry ownership/placement before rebinding. A stale hash or absent selected node raises an error. Rebinding reruns measurements. The evaluation returns actual hit nodes and distances for inspection. The [South Hall campus assembly receipt](../../../build/south-hall-final/campus-with-south-hall.json) records the separate placement verification.
+5. Freeze probe counts, minimum match fractions, maximum camera error and skyline thresholds before a fresh experiment. For a new held-out session set `role="heldout"`, `reservation="reserved"`, specify the first candidate's `blind_model_sha256` and a `preregistration` record, and pass the same persistent `exposure_ledger` SQLite file for all experiment workers. The first claimant records both the photo and capture session before measuring. Interruptions consume that opportunity conservatively. Later evaluations return replay. For archived views set `reservation="exposed"`. Reusing a construction photo or another image from its session returns fit-only even when a packet calls it a holdout. Session identity and the accuracy of the supplied camera and annotations remain evidence the researcher must establish. An empty or recreated ledger loses its history.
+
+Per-face `blind_sample_gate_passed` refers only to the sampled photo probes and optional skyline on that face. A reference can be geometrically independent and still predate a renovation. A separate visit, construction drawing or scan is necessary when the available images cannot establish current condition, rear-wall geometry or protrusion depth.

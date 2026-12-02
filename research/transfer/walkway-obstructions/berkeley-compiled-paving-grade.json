@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "w1090888144",
+    "way": "w1090888160",
+    "material": "concrete",
+    "stations": 57,
+    "before": 0,
+    "after": 57
+  },
+  {
+    "feature": "w1090888144",
+    "way": "w1090888163",
+    "material": "concrete",
+    "stations": 67,
+    "before": 0,
+    "after": 67
+  },
+  {
+    "feature": "w1090888145",
+    "way": "w1090888162",
+    "material": "concrete",
+    "stations": 139,
+    "before": 0,
+    "after": 139
+  },
+  {
+    "feature": "w1090888146",
+    "way": "w1090888149",
+    "material": "concrete",
+    "stations": 6,
+    "before": 0,
+    "after": 6
+  },
+  {
+    "feature": "w1090888146",
+    "way": "w1090888161",
+    "material": "concrete",
+    "stations": 75,
+    "before": 0,
+    "after": 75
+  }
+]

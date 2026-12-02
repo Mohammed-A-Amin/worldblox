@@ -1,0 +1,34 @@
+{
+  "campus-anchor-mullions": {
+    "east": {
+      "panes": 212,
+      "fit_strip_supported": 212,
+      "check_strip_supported": 211,
+      "rays_hit": 211,
+      "rays_hit_frame": 78
+    },
+    "south": {
+      "panes": 148,
+      "fit_strip_supported": 148,
+      "check_strip_supported": 148,
+      "rays_hit": 148,
+      "rays_hit_frame": 28
+    }
+  },
+  "campus-anchor-crossbars": {
+    "east": {
+      "panes": 212,
+      "fit_strip_supported": 212,
+      "check_strip_supported": 211,
+      "rays_hit": 211,
+      "rays_hit_frame": 211
+    },
+    "south": {
+      "panes": 148,
+      "fit_strip_supported": 148,
+      "check_strip_supported": 148,
+      "rays_hit": 148,
+      "rays_hit_frame": 141
+    }
+  }
+}

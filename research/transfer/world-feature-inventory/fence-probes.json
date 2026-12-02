@@ -1,0 +1,66 @@
+{
+  "gate-12576918332": {
+    "sites": 11,
+    "top_hits": [
+      0,
+      0
+    ],
+    "columns_with_any_material_surface": [
+      0,
+      0
+    ]
+  },
+  "gate-12629801916": {
+    "sites": 11,
+    "top_hits": [
+      0,
+      0
+    ],
+    "columns_with_any_material_surface": [
+      0,
+      0
+    ]
+  },
+  "w1341427605:rail0": {
+    "sites": 43,
+    "top_hits": [
+      0,
+      43
+    ]
+  },
+  "w1341427609:rail0": {
+    "sites": 26,
+    "top_hits": [
+      0,
+      26
+    ]
+  },
+  "w1358876284:rail0": {
+    "sites": 122,
+    "top_hits": [
+      0,
+      122
+    ]
+  },
+  "w1358876284:rail1": {
+    "sites": 63,
+    "top_hits": [
+      0,
+      63
+    ]
+  },
+  "w1382160070:rail0": {
+    "sites": 16,
+    "top_hits": [
+      0,
+      16
+    ]
+  },
+  "w1382160070:rail1": {
+    "sites": 15,
+    "top_hits": [
+      0,
+      15
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "frame160_intervals": {
+    "500": [
+      [
+        256,
+        311
+      ],
+      [
+        331,
+        382
+      ],
+      [
+        403,
+        452
+      ]
+    ],
+    "550": [
+      [
+        263,
+        315
+      ],
+      [
+        335,
+        387
+      ],
+      [
+        406,
+        455
+      ]
+    ]
+  },
+  "validation": {
+    "fitted": {
+      "160": {
+        "opening": {
+          "missing": 0,
+          "opened": 54,
+          "total": 69
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 0,
+          "total": 49
+        }
+      },
+      "250": {
+        "opening": {
+          "missing": 0,
+          "opened": 0,
+          "total": 4
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 1,
+          "total": 4
+        }
+      },
+      "280": {
+        "opening": {
+          "missing": 0,
+          "opened": 3,
+          "total": 4
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 1,
+          "total": 4
+        }
+      }
+    },
+    "original": {
+      "160": {
+        "opening": {
+          "missing": 0,
+          "opened": 60,
+          "total": 69
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 39,
+          "total": 49
+        }
+      },
+      "250": {
+        "opening": {
+          "missing": 0,
+          "opened": 3,
+          "total": 4
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 2,
+          "total": 4
+        }
+      },
+      "280": {
+        "opening": {
+          "missing": 0,
+          "opened": 3,
+          "total": 4
+        },
+        "solid": {
+          "missing": 0,
+          "opened": 2,
+          "total": 4
+        }
+      }
+    }
+  }
+}

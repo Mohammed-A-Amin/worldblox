@@ -1,0 +1,34 @@
+{
+  "campus-evans-stair-link": {
+    "CA_AlamedaCo_3_2021": {
+      "n": 120,
+      "mae_m": 3.2794079649763117,
+      "median_error_m": 4.045953007705322,
+      "p90_error_m": 6.802970353057856,
+      "within_25cm": 46
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "n": 9,
+      "mae_m": 5.716739700011214,
+      "median_error_m": 5.739245634253066,
+      "p90_error_m": 6.820629859342773,
+      "within_25cm": 0
+    }
+  },
+  "campus-terrace-link": {
+    "CA_AlamedaCo_3_2021": {
+      "n": 120,
+      "mae_m": 0.09760351566342489,
+      "median_error_m": 0.015000000000000568,
+      "p90_error_m": 0.13000152587891023,
+      "within_25cm": 119
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "n": 9,
+      "mae_m": 0.059444444444444064,
+      "median_error_m": 0.060003662109380684,
+      "p90_error_m": 0.07200109863281341,
+      "within_25cm": 9
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "buildings": [
+    [
+      "w185769363",
+      "Davis House"
+    ],
+    [
+      "w185769351",
+      "African American Theme House"
+    ],
+    [
+      "w40413745",
+      "Freeborn Hall"
+    ],
+    [
+      "w24024504",
+      "Pimentel Hall"
+    ],
+    [
+      "w24907719",
+      "Foothill Hillside 4"
+    ],
+    [
+      "r94099",
+      "Valley Life Sciences Building"
+    ],
+    [
+      "w1090888144",
+      "Minor Hall Addition"
+    ],
+    [
+      "w25079275",
+      "Grimes Engineering Center"
+    ],
+    [
+      "w24024351",
+      "Davis Hall"
+    ],
+    [
+      "w42638919",
+      "Berkleyan Apartments"
+    ],
+    [
+      "w31871980",
+      "Earl Warren Hall"
+    ],
+    [
+      "w270518509",
+      "\u0394\u0394\u0394"
+    ],
+    [
+      "w35894521",
+      "Foothill Hillside 5"
+    ],
+    [
+      "w669491483",
+      "Bauer Wurster Hall"
+    ],
+    [
+      "w319200451",
+      "National Energy Research Scientific Computing Center (NERSC)"
+    ],
+    [
+      "w1090888146",
+      "Minor Hall Addition"
+    ],
+    [
+      "w1345306086",
+      "Bancroft Dance Studio"
+    ],
+    [
+      "w37061262",
+      "Durant Food Court"
+    ],
+    [
+      "w28134907",
+      "Hazardous Materials Facility"
+    ],
+    [
+      "w431122967",
+      "Hearst Greek Theatre"
+    ],
+    [
+      "w24025026",
+      "Durant Hall"
+    ],
+    [
+      "r11307388",
+      "Social Sciences Building"
+    ],
+    [
+      "w1460048471",
+      "The Gateway"
+    ],
+    [
+      "w1013163023",
+      "Residence Inn by Marriott Berkeley"
+    ]
+  ],
+  "rules": {
+    "transfer_wall_projections.py": "8f8f4aa3b817e2bfe775590a5110cb256e91cff0e53d896f41ce6d6331879840",
+    "projection_patch.py": "3ede403436788aa2d06d3418a0f981f4071f4d9db7ffcd510962b75d94ef8841",
+    "package_projection_patches.py": "7b0ffa9f417e20e08afcb639e165daaa959859c120178fdd8d52ca271def0314"
+  }
+}

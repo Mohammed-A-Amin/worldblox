@@ -54,7 +54,8 @@ def verify(path):
             count = len(m.faces)
             if count < 1 or count > MAX_TRIANGLES or not np.isfinite(m.vertices).all():
                 raise ValueError("Mesh violates export bounds: " + node)
-            if not m.is_watertight and m.visual.kind == "texture":
+            if not m.is_watertight:
+                # UV seams and hard normals can both split a physically shared edge.
                 m = m.copy()
                 m.merge_vertices(merge_tex=True, merge_norm=True)
             if not m.is_watertight or not m.is_winding_consistent:

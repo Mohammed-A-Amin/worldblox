@@ -1,0 +1,17 @@
+{
+  "CA_AlamedaCo_3_2021": {
+    "aligned_returns": 156,
+    "outside_part": 95,
+    "strips": [
+      603.0,
+      611.0
+    ]
+  },
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+    "aligned_returns": 4,
+    "outside_part": 1,
+    "strips": [
+      3731.0
+    ]
+  }
+}

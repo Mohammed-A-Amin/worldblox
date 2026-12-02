@@ -1,0 +1,84 @@
+[
+  {
+    "package": "campus-surveyed-gate-seated",
+    "grades": {
+      "support": {
+        "cells": 453,
+        "walk_mean_m": 0.7736069263621399,
+        "walk_median_m": 0.49470634060968166,
+        "walk_within25cm": 115,
+        "paved_cells": 109,
+        "paved_within25cm": 0
+      },
+      "surface": {
+        "cells": 67,
+        "walk_mean_m": 8.760044312324148,
+        "walk_median_m": 8.291133449230259,
+        "walk_within25cm": 0,
+        "paved_cells": 12,
+        "paved_within25cm": 0
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 0.22506835010112525,
+        "station_m": 13.869010407156338,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.22118237532652074,
+        "station_m": 13.869010407156338,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.22838455257199541,
+        "station_m": 13.869010407156338,
+        "changes_over15cm": 2
+      }
+    ]
+  },
+  {
+    "package": "campus-surveyed-bridge-joined",
+    "grades": {
+      "support": {
+        "cells": 453,
+        "walk_mean_m": 0.08959445143220927,
+        "walk_median_m": 0.08789516088167204,
+        "walk_within25cm": 453,
+        "paved_cells": 453,
+        "paved_within25cm": 453
+      },
+      "surface": {
+        "cells": 67,
+        "walk_mean_m": 7.229652161116811,
+        "walk_median_m": 7.72239414096471,
+        "walk_within25cm": 6,
+        "paved_cells": 67,
+        "paved_within25cm": 6
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 0.0628902353740699,
+        "station_m": -7.7302680957920575,
+        "changes_over15cm": 0
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.05698944244994664,
+        "station_m": -7.7302680957920575,
+        "changes_over15cm": 0
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.061072264674308485,
+        "station_m": -7.957628922138882,
+        "changes_over15cm": 0
+      }
+    ]
+  }
+]

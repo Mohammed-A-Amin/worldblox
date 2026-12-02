@@ -1,0 +1,20 @@
+{
+  "w24025048": {
+    "meshes": 1046,
+    "changed": [
+      "r00_c04_w24025048_0_0_0_building"
+    ],
+    "triangles": 978,
+    "components": 1,
+    "all_positive": true
+  },
+  "r1734951": {
+    "meshes": 1046,
+    "changed": [
+      "r04_c06_r1734951_0_0_0_building"
+    ],
+    "triangles": 3998,
+    "components": 1,
+    "all_positive": true
+  }
+}

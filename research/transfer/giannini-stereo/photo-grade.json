@@ -1,0 +1,161 @@
+{
+  "constructor_sha256": "dfda04f1801d36ef9b4eeaf5d1f892b2b2c389b91b5d570ca93a8235a89b1a3c",
+  "guarded_vs_sparse_camera": {
+    "new_premature": 0,
+    "rays_gaining_a_hit": 7
+  },
+  "held_f32_checks": {
+    "flat": {
+      "late_over_25cm": 20,
+      "missing": 5,
+      "premature_over_25cm": 15,
+      "total": 161,
+      "within_25cm": 121
+    },
+    "guarded": {
+      "late_over_25cm": 2,
+      "missing": 13,
+      "premature_over_25cm": 1,
+      "total": 161,
+      "within_25cm": 145
+    },
+    "sparse": {
+      "late_over_25cm": 2,
+      "missing": 20,
+      "premature_over_25cm": 1,
+      "total": 161,
+      "within_25cm": 138
+    },
+    "stereo": {
+      "late_over_25cm": 2,
+      "missing": 13,
+      "premature_over_25cm": 1,
+      "total": 161,
+      "within_25cm": 145
+    },
+    "support-flat": {
+      "late_over_25cm": 11,
+      "missing": 27,
+      "premature_over_25cm": 11,
+      "total": 161,
+      "within_25cm": 112
+    }
+  },
+  "held_f32_observations_by_camera": {
+    "DSC_0328.JPG": 0,
+    "DSC_0348.JPG": 161
+  },
+  "native_wall_normals": {
+    "common_vs_sparse": {
+      "changed_over_1mm": 0,
+      "lost_original": 0,
+      "sites": 527
+    },
+    "flat": {
+      "ambiguous": 0,
+      "covered": 626,
+      "mae_covered_m": 0.23651308554580916,
+      "missing": 0,
+      "p90_covered_m": 0.7026722842407634,
+      "total": 626,
+      "within_25cm": 433,
+      "within_5cm": 339
+    },
+    "guarded": {
+      "ambiguous": 0,
+      "covered": 562,
+      "mae_covered_m": 0.04538363697323482,
+      "missing": 64,
+      "p90_covered_m": 0.099278036402444,
+      "total": 626,
+      "within_25cm": 547,
+      "within_5cm": 430
+    },
+    "new_guarded_only": {
+      "flat": {
+        "covered": 35,
+        "mae_covered_m": 0.2904662426455721,
+        "missing": 0,
+        "p90_covered_m": 0.7031530826908339,
+        "total": 35,
+        "within_25cm": 21,
+        "within_5cm": 11
+      },
+      "guarded": {
+        "covered": 35,
+        "mae_covered_m": 0.08537761092037419,
+        "missing": 0,
+        "p90_covered_m": 0.2512364700618696,
+        "total": 35,
+        "within_25cm": 31,
+        "within_5cm": 24
+      },
+      "sparse": {
+        "covered": 0,
+        "mae_covered_m": null,
+        "missing": 35,
+        "p90_covered_m": null,
+        "total": 35,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "stereo": {
+        "covered": 35,
+        "mae_covered_m": 0.08537761092037419,
+        "missing": 0,
+        "p90_covered_m": 0.2512364700618696,
+        "total": 35,
+        "within_25cm": 31,
+        "within_5cm": 24
+      },
+      "support-flat": {
+        "covered": 0,
+        "mae_covered_m": null,
+        "missing": 35,
+        "p90_covered_m": null,
+        "total": 35,
+        "within_25cm": 0,
+        "within_5cm": 0
+      }
+    },
+    "sparse": {
+      "ambiguous": 0,
+      "covered": 527,
+      "mae_covered_m": 0.042727490695910565,
+      "missing": 99,
+      "p90_covered_m": 0.09739503640406443,
+      "total": 626,
+      "within_25cm": 516,
+      "within_5cm": 406
+    },
+    "stereo": {
+      "ambiguous": 0,
+      "covered": 562,
+      "mae_covered_m": 0.04538363697323482,
+      "missing": 64,
+      "p90_covered_m": 0.099278036402444,
+      "total": 626,
+      "within_25cm": 547,
+      "within_5cm": 430
+    },
+    "support-flat": {
+      "ambiguous": 0,
+      "covered": 527,
+      "mae_covered_m": 0.21080644850324884,
+      "missing": 99,
+      "p90_covered_m": 0.6873339154793947,
+      "total": 626,
+      "within_25cm": 387,
+      "within_5cm": 315
+    }
+  },
+  "original_envelope_m2": 96.0,
+  "projected_covered_m2": {
+    "flat": 95.99999552322662,
+    "guarded": 50.636713626413616,
+    "sparse": 42.03195554779456,
+    "stereo": 50.85609559122581,
+    "support-flat": 42.03195569233777
+  },
+  "raw_eligible_held_tracks": 716
+}

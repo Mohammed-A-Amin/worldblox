@@ -2,6 +2,10 @@
 
 Worldblox turns a WGS84 rectangle into real-scale exterior meshes for Roblox Studio. The first build covers a 1,566 × 810 m rectangle around UC Berkeley, including the main campus, Greek Theatre and Memorial Stadium. Coordinates determine the boundary. Assets include every part of the agreed rectangle, including the blocks on its edges.
 
+[Teammate handoff](HANDOFF.md) · [Progress report and visual comparisons](WORLDBLOX.md) · [Repository agent skill](.agents/skills/worldblox-generator/SKILL.md)
+
+[Generation trial ledger](research/TRIALS.md) · [Regional generation strategy](research/region-to-roblox.md)
+
 ## Generate the Berkeley campus
 
 From a project checkout with Python 3.12 and internet access:
@@ -16,6 +20,24 @@ python -m worldblox.coverage build/berkeley
 python -m pytest -q
 ```
 
+The command above uses the worldwide source stack in every bounding box, including Berkeley. For historical comparisons only, add `--regional-evidence` to enable local survey data and registered landmark facades.
+
+Add `--fit-roofs` to adjust roof heights where the survey has direct surface measurements and a usable vegetation screen. Supply `--roof-guides DIRECTORY` to use source-matched native roof planes wherever eight neighboring measurements support them. Both options retain the original floor and footprint, and the manifest records evidence and abstentions for each ordinary shell. [Campus results and exact commands](research/berkeley/roofer/campus-results.md)
+
+With source-matched `--roof-guides DIRECTORY`, the optional `--select-planar-roofs` compares complete native solids against the existing shell using the surface raster. For the Berkeley pilot, `python research/transfer/bridge-decks/roof_cells.py BASE_COMPILED_REGION NATIVE_GUIDES FRESH_OBSERVATIONS_DIR` prepares metre-cell median elevations from the native solver's classified construction returns. Supply `--roof-guides NATIVE_GUIDES --roof-observations FRESH_OBSERVATIONS_DIR` to select using those cells. The compiler checks the source snapshot and cell archive digest, evaluates eaves and interiors separately, and preserves the original foundation when selecting a simpler, closed shell. Mapped entrance recesses, raised walking decks, and hosts with attached geometry are excluded from replacement. [Paired measurements on every selected building](research/transfer/bridge-decks/checked-planar-grade.json)
+
+Add `--fit-walking-decks` to fit an exposed elevated walking surface where a mapped upper-level path crosses a building and native surface measurements support the same elevation across its footprint. Inside a fitted footprint, the compiler places the path material on the deck. A bridge tag, conflicting levels, or a second coherent upper surface prevents the whole-part fit. The default global elevation and land-cover adapter has no direct roof observations. The Berkeley survey build can use `--regional-evidence --fit-walking-decks`.
+
+The optional `--trial-path-entrances` pass places a recessed opening where a mapped entrance coincides with an outdoor path endpoint and a supported exterior wall. The entrance position comes from the map. The 16 cm depth is an estimate. It is available on both flat-colored and aerial-textured shells. [Berkeley readback](research/transfer/entrance-relief/surveyed-pocket-grade.json)
+
+Add `--wall-observations DIRECTORY` to reconstruct projecting wall details from registered LiDAR. The directory contains `edges.json` and `primary_lidar.npz`. Prepare it for the selected bounding box with `python research/berkeley/wall-observability/extract.py --package EXISTING_PACKAGE --cache SURVEY_CACHE --output DIRECTORY --construction-only` using the supported survey cache format. A separate earlier flight is optional for grading. The compiler checks source identity, looks for repeated depth changes along exposed walls, and writes solid geometry where the existing shell supports it. [Cross-flight Berkeley measurements](research/transfer/facade-depth/campus-surveyed-wall-members-fixed.json)
+
+For a different bounding box, `--survey-rasters GROUND_DIR SURFACE_DIR` accepts a matched pair of local elevation snapshots. Each directory contains a floating-point 2D `ground.npy` (the longstanding snapshot filename in both directories) and `source.json` with `bounds` (west, south, east, north), `spacing_m`, `margin_m`, `vertical_datum`, and the NPY file's `sha256`. Both rasters must use elevations in metres, the same datum and dimensions, and the selected bounding box’s local east/south frame. Row and column zero are at minus the margin in both axes. Ground elevations must be finite throughout. Surface gaps may be NaN. Include provider, credit, and capture metadata in each source record for export. [Barbican transfer measurements](research/transfer/walkway-obstructions/barbican-compiled-walking-decks.json)
+
+Add `--fit-ground-preserve-routes` to fit measured bare-earth elevations while preserving existing terrain beneath stairs, bridges and fixed-surface crossings. The Berkeley experiment tested the exported terrain and walking clearances across the campus. [Method, measurements and replay](research/berkeley/constrained-ground-fit/README.md)
+
+Add `--low-relief-paving` to place ordinary pavement 2.8 cm above the terrain facets. On the survey-backed Berkeley grid, this reduced error against an earlier flight on both walkways and other roads. Measured curb and ramp profiles still need separate geometry. [Paving trial](research/transfer/north-wall/low-paving-ground-reference.json)
+
 The first build downloads public source snapshots into `.cache/`. Subsequent builds reuse them. An existing output directory is protected. Use a new path to compare builds. The build with the same cached inputs and frozen rule can be reproduced without any agent requests. Omit `--policy` to use the handwritten roof estimator. Exact future reproduction also requires the recorded source versions. The [snapshot identifiers](research/berkeley/split.json) include hashes of the OSM responses and the 2021 LiDAR snapshot manifest.
 
 To generate another region, pass `--bounds WEST SOUTH EAST NORTH` and a fresh output path. For example:
@@ -28,7 +50,13 @@ The regional frame uses X east, Y up and Z south, in meters. Tiles are 143.36 m 
 
 ## Open in Roblox Studio
 
-1. Open a blank Baseplate. Choose **File → Import** and select `build/berkeley/campus.glb`.
+The latest locally verified full campus is `build/berkeley-walking-survey-v4/campus.glb`. It covers all 66 Berkeley tiles. To inspect the separate walking-distance facade experiment, use `build/giannini-views/giannini-entrance-studio.glb`. Studio verified its 35,014 triangles and real-scale dimensions in a local edit-mode window. The building study has gaps in the measured masonry. [Campus build and seam checks](research/berkeley/eave-edges/README.md#g06--combined-campus-for-studio) · [Entrance measurements and native preview](research/berkeley/giannini-views/README.md)
+
+For the Giannini entrance comparison, open the local **Giannini Hall - Portal and stereo** place with the macOS launcher. The left model uses 70 architectural marks in three photographs; the right model shows the wider automatically measured surface. A separate 77-triangle study used 32 marks in one photograph together with multi-view depth. [Open the comparison](research/berkeley/giannini-portal/open-comparison.command) · [How to rebuild it](research/berkeley/giannini-portal/README.md) · [Reduced supervision results](research/berkeley/giannini-portal-budget/fresh-camera.md)
+
+The [South Hall reconstruction experiment](research/berkeley/south-hall/README.md) generates one detailed building from LiDAR, exterior photographs and architectural references. Its local model is `build/south-hall-final/south-hall.glb`. The native Studio inspection has 58 anchored MeshParts and includes all four elevations, recessed windows, the mansard roof and the accessible entrance beneath the porch.
+
+1. Open a blank Baseplate. Choose **File → Import** and select `build/berkeley-walking-survey-v4/campus.glb` for the verified 66-tile campus, or select the `campus.glb` from your own build output.
 2. Set **Scale Unit** to **Meter**. Enable **Anchored** and **Add to Workspace**. Disable **Merge Meshes** and **Upload to Roblox** for a local inspection. Use the model’s imported scene position to keep its original orientation.
 3. Select the model and press **F** to frame it. The expected horizontal size is **5,593.3 × 2,893.8 studs**. Paste [the size check](scripts/studio_check.luau) in Studio’s Command Bar with the model selected. The separate `scale-28m.glb` has a known 100-stud long axis at the same scale.
 4. For smaller imports, choose files in `tiles/` with **Set Pivot to Scene Origin** enabled. Keep each Model named after its file stem, select the imported Models and run the generated `place_tiles.luau` in the Command Bar. It restores the absolute tile positions relative to the campus center. [Studio importer](https://create.roblox.com/docs/studio/importer) · [Roblox units](https://create.roblox.com/docs/physics/units)
@@ -41,7 +69,11 @@ npm install --prefix /tmp/worldblox-tools gltf-validator@2.0.0-dev.3.10
 node scripts/validate_gltf.cjs build/berkeley /tmp/worldblox-tools/node_modules/gltf-validator
 ```
 
+An optional terrain fitter adjusts the existing vertices to direct bare-earth measurements. Add `--fit-ground` on a survey-backed Berkeley build. The [two-country comparison](research/terrain-fit/README.md) records measured gains and the remaining stair and bridge conflicts. The optional `ifc` extra installs IfcOpenShell for the [regional exterior-source experiment](research/transfer/ifc-exterior/README.md).
+
 ## Run the agents
+
+The [regional generation and evaluation guide](research/region-to-roblox.md) describes local calibration, automatic street-frame selection and grading the emitted mesh for every building and tile. Its commands cover the whole Berkeley selection and transfer runs outside California.
 
 Six concurrent proposals per round tune the shared roof reconstruction rule. Programs can branch on measured sample count, height spread and near-infrared vegetation fraction. The numerical grader exports and reloads a roof mesh, intersects vertical rays at withheld measurements, and scores height errors and coverage. Three rounds produce 18 model proposals, compared with 18 seeded random rules at the same geometry budget. Program selection uses western development buildings. Final grading uses disjoint eastern buildings and an older LiDAR flight. Two reviewers separately inspected a baseline render and its source evidence. Their feedback led to textured roofs, hard roof edges and restored sports-field markings. Facade registration is a separate vision stage. [Experiment records](research/berkeley/) · [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve/tree/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7) · [Facade derivation](worldblox/data/facades/README.md)
 
@@ -62,4 +94,6 @@ The Codex backend requires an available model and a signed-in Codex CLI. To use 
 
 Each row covers the same 1,113 reference points on 11 buildings with the same 11,248 graded triangles. The program with the best development score produced the lowest pooled held-out errors. Random search had the highest held-out building-weighted score. This is a small pilot. The reference measures airborne surfaces and can include vegetation or buildings that changed between flights. In a separate Arnis-Roblox comparison on the 807 points covered by both systems, median error was 3.71 m for Arnis and 0.27 m for Worldblox. The comparison includes the benefit of Worldblox's higher-resolution data. [Per-building results](research/berkeley/results.json) · [Arnis benchmark and commands](research/berkeley/arnis-run.md)
 
-Most facades are plain exterior shells. The central east facade of South Hall has 12 distinct photo-supported windows and 171.95 m² of rectified masonry. The two photographs are from the same 2013 session. The exporter records inferred relief and unobserved sides. The class project currently produces geometry for local inspection. [Milestones and limitations](PLAN.md)
+The walking-scale build adds a real opening beneath South Hall’s entrance arch, projecting piers, landings, stair geometry, and 12 framed windows. Two CC0 photographs from one 2013 session constrain the central east facade. Roofs elsewhere still use the Worldblox LiDAR interpolator. Native Roofer generated a separate South Hall candidate with 434 triangles and lower median roof-height error, alongside a larger 90th-percentile error. [Facade reconstruction](worldblox/data/facades/README.md) · [Roofer comparison](research/berkeley/ground-roof-evaluation/README.md)
+
+Across the grid, mapped positions support 79 walls and 34 modeled doors on 24 building features. Most wall detail remains unobserved. To inspect a new build at ground level, run `python -m worldblox.street_review build/berkeley` against its exported meshes. The local comparison assembly is `build/berkeley-walking-scale/campus.glb`. The earlier 926-mesh assembly was inspected in Studio. The walking-scale assembly has been checked in Blender and with the glTF validator. [Source coverage and measured improvements](research/berkeley/source-assessment.md) · [Milestones](PLAN.md)

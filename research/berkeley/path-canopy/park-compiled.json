@@ -1,0 +1,39 @@
+{
+  "after": "5264bae73bfe2e3432645c7634afe8ca11091d04670b10a9c08652dcb3b7da99",
+  "before": "e49639020c410112df314a5750d62908fac0823cdfd925790a2adc2ed61039b5",
+  "gltf_files_without_warnings_or_errors": 11,
+  "mesh_changes": {
+    "added": [],
+    "modified": [
+      "r00_c00_bark_1",
+      "r00_c00_foliage_4",
+      "r01_c00_bark_1",
+      "r01_c00_foliage_3",
+      "r01_c01_bark_1",
+      "r01_c01_foliage_3",
+      "r02_c01_bark_1",
+      "r02_c01_foliage_3"
+    ],
+    "moved": [],
+    "removed": []
+  },
+  "scene": {
+    "meshes_with_topology_defects": [],
+    "paved_surface_seam_area_m2": 53.27078970202022,
+    "paved_surface_unmatched_seam_area_m2": 0.00444990404040451,
+    "physical_extents_m": [
+      352.16688415527346,
+      74.08191919326782,
+      421.77398559570315
+    ],
+    "reloaded_meshes": 148,
+    "shared_edges_with_paved_surfaces": 10,
+    "shared_terrain_edges_checked": 12,
+    "studio_import": "requires local Roblox Studio inspection",
+    "tiles": 9,
+    "triangles": 138812,
+    "unique_building_features": 92
+  },
+  "trial_matched_radii": 44,
+  "unchanged_nodes": 140
+}

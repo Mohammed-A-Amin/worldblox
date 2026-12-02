@@ -1,0 +1,18 @@
+{
+  "r1734979.0": {
+    "parts": 4,
+    "reference_positions": 117680,
+    "shared_hits": 117680,
+    "hit_disagreements": 0,
+    "maximum_difference_m": 2.2379848928721913e-05,
+    "over_1mm": 0
+  },
+  "w24025050.0": {
+    "parts": 2,
+    "reference_positions": 17234,
+    "shared_hits": 17234,
+    "hit_disagreements": 0,
+    "maximum_difference_m": 1.2364457063540613e-05,
+    "over_1mm": 0
+  }
+}

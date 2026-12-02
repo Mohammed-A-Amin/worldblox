@@ -1,0 +1,195 @@
+{
+  "tiles": 66,
+  "meshes": 1198,
+  "faces": 1549260,
+  "normal_policy": {
+    "authored": 412,
+    "flat": 786
+  },
+  "max_packed_error_m": 4.272460941479039e-06,
+  "studio-art-balconies": {
+    "runtime": {
+      "camera": "204.599976, 149.226456, 114.694679, -0.741212726, 0.144192204, 0.655600667, 0, 0.976656914, -0.214805022, -0.671270192, -0.15921621, -0.72391057",
+      "source": "0882ff3acb0358a3912826541ae225421503e980900e72ce96cda2e789b4756e",
+      "sizeStuds": [
+        652.8502197265625,
+        98.44041442871094,
+        554.3336181640625
+      ],
+      "version": "0.748.0.7481526",
+      "triangles": 31916,
+      "parts": 28
+    },
+    "parts": [
+      {
+        "vertices": 1936,
+        "maxErrorMeters": 6.042172099114396e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_repeated_projections",
+        "samples": 25,
+        "faces": 2904,
+        "colorCount": 1936
+      },
+      {
+        "vertices": 912,
+        "maxErrorMeters": 7.400119284284302e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_bay_backing",
+        "samples": 25,
+        "faces": 1368,
+        "colorCount": 912
+      }
+    ],
+    "completed": true
+  },
+  "studio-art-balconies-planar": {
+    "runtime": {
+      "camera": "204.599976, 149.226456, 114.694679, -0.741212726, 0.144192204, 0.655600667, 0, 0.976656914, -0.214805022, -0.671270192, -0.15921621, -0.72391057",
+      "source": "0882ff3acb0358a3912826541ae225421503e980900e72ce96cda2e789b4756e",
+      "sizeStuds": [
+        652.8502197265625,
+        98.44041442871094,
+        554.3336181640625
+      ],
+      "version": "0.748.0.7481526",
+      "triangles": 31916,
+      "parts": 28
+    },
+    "parts": [
+      {
+        "vertices": 5808,
+        "maxErrorMeters": 6.042172099114396e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_repeated_projections",
+        "samples": 25,
+        "faces": 2904,
+        "colorCount": 5808
+      },
+      {
+        "vertices": 2736,
+        "maxErrorMeters": 7.400119284284302e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_bay_backing",
+        "samples": 25,
+        "faces": 1368,
+        "colorCount": 2736
+      }
+    ],
+    "completed": true
+  },
+  "studio-art-balconies-daylight": {
+    "runtime": {
+      "camera": "204.599976, 149.226456, 114.694679, -0.741212726, 0.144192204, 0.655600667, 0, 0.976656914, -0.214805022, -0.671270192, -0.15921621, -0.72391057",
+      "source": "0882ff3acb0358a3912826541ae225421503e980900e72ce96cda2e789b4756e",
+      "sizeStuds": [
+        652.8502197265625,
+        98.44041442871094,
+        554.3336181640625
+      ],
+      "version": "0.748.0.7481526",
+      "triangles": 31916,
+      "parts": 28
+    },
+    "parts": [
+      {
+        "vertices": 5808,
+        "maxErrorMeters": 6.042172099114396e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_repeated_projections",
+        "samples": 25,
+        "faces": 2904,
+        "colorCount": 5808
+      },
+      {
+        "vertices": 2736,
+        "maxErrorMeters": 7.400119284284302e-06,
+        "part": "r04_c07_w24025043_e0013_transfer_ledge_bay_backing",
+        "samples": 25,
+        "faces": 1368,
+        "colorCount": 2736
+      }
+    ],
+    "completed": true
+  },
+  "swatches": [
+    {
+      "sample_rgb": [
+        [
+          120.0,
+          126.0,
+          104.0
+        ],
+        [
+          175.0,
+          185.0,
+          180.0
+        ],
+        [
+          167.0,
+          176.0,
+          171.0
+        ]
+      ],
+      "linear_vs_texture_mean_abs": 54.666666666666664,
+      "srgb_vs_texture_mean_abs": 8.666666666666666
+    },
+    {
+      "sample_rgb": [
+        [
+          19.0,
+          31.0,
+          39.0
+        ],
+        [
+          73.0,
+          101.0,
+          121.0
+        ],
+        [
+          64.0,
+          89.0,
+          108.0
+        ]
+      ],
+      "linear_vs_texture_mean_abs": 57.333333333333336,
+      "srgb_vs_texture_mean_abs": 11.333333333333334
+    },
+    {
+      "sample_rgb": [
+        [
+          36.0,
+          65.0,
+          33.0
+        ],
+        [
+          106.0,
+          150.0,
+          100.0
+        ],
+        [
+          96.0,
+          137.0,
+          88.0
+        ]
+      ],
+      "linear_vs_texture_mean_abs": 62.333333333333336,
+      "srgb_vs_texture_mean_abs": 11.666666666666666
+    },
+    {
+      "sample_rgb": [
+        [
+          18.0,
+          25.0,
+          30.0
+        ],
+        [
+          75.0,
+          89.0,
+          101.0
+        ],
+        [
+          67.0,
+          80.0,
+          92.0
+        ]
+      ],
+      "linear_vs_texture_mean_abs": 55.333333333333336,
+      "srgb_vs_texture_mean_abs": 8.666666666666666
+    }
+  ]
+}

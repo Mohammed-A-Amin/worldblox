@@ -1,0 +1,58 @@
+[
+  {
+    "run": 0,
+    "length_m": 3.25,
+    "posts": 0,
+    "held_upper": 4,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 4
+  },
+  {
+    "run": 1,
+    "length_m": 3.66196597469541,
+    "posts": 0,
+    "held_upper": 4,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 3
+  },
+  {
+    "run": 2,
+    "length_m": 5.2,
+    "posts": 0,
+    "held_upper": 3,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 2
+  },
+  {
+    "run": 3,
+    "length_m": 5.2,
+    "posts": 0,
+    "held_upper": 7,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 7
+  },
+  {
+    "run": 4,
+    "length_m": 7.800000000000001,
+    "posts": 0,
+    "held_upper": 7,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 3
+  },
+  {
+    "run": 5,
+    "length_m": 9.65237521780271,
+    "posts": 0,
+    "held_upper": 5,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 5
+  },
+  {
+    "run": 6,
+    "length_m": 22.75,
+    "posts": 0,
+    "held_upper": 17,
+    "original_deck_within_15cm": 0,
+    "edge_within_15cm": 14
+  }
+]

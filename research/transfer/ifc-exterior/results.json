@@ -1,0 +1,296 @@
+{
+  "nijmegen-ifc": {
+    "assembly_children": 20,
+    "bodies_fully_cut_by_openings": 50,
+    "boundary_disagrees_with_explicit_exterior": 0,
+    "bytes": 4583032,
+    "components": 1378,
+    "credit": "© original owners, Dataset Schependomlaan. Design IFC by ROOT bv for Hendriks Bouw en Ontwikkeling. Dataset collected by Stijn van Schaijk.",
+    "explicit_exterior_components": 1358,
+    "extent_glb_xyz_m": [
+      23.43600034713745,
+      14.7795450091362,
+      23.515000343322754
+    ],
+    "external_assemblies_exported_through_parts": 4,
+    "geometry_types": {
+      "IfcBeam": 162,
+      "IfcBuildingElementPart": 20,
+      "IfcColumn": 22,
+      "IfcDoor": 85,
+      "IfcMember": 9,
+      "IfcRailing": 77,
+      "IfcSlab": 151,
+      "IfcWall": 510,
+      "IfcWallStandardCase": 83,
+      "IfcWindow": 259
+    },
+    "glb_sha256": "5fed9820c89634d378fa5747472b64dec3f83b7dcbaf62772d7ae5e5a8f473a7",
+    "ifcopenshell_version": "0.9.0.post1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "max_component_extent_error_m": 0.000001722961300743009,
+    "max_symmetric_face_center_distance_m": 0.0000010480875362127495,
+    "max_symmetric_vertex_distance_m": 0.0000011008161737741521,
+    "nodes": 48,
+    "peak_triangles_per_mesh": 20000,
+    "schema": "IFC2X3",
+    "source_length_unit_m": 0.001,
+    "source_sha256": "2c3565ca1904f2aa61adab92024cf3755b2c5b21a498144d3094d7cb58cebec7",
+    "source_url": "https://github.com/openBIMstandards/Archive-DataSetSchependomlaan/blob/e6971d897b60f04ea28b4e3f2acf80d05f269197/Design%20model%20IFC/IFC%20Schependomlaan.ifc",
+    "triangles": 87034,
+    "unassigned_material_nodes": 2,
+    "unmeshed_exterior_bodies": 50,
+    "windows_and_doors": {
+      "Door": {
+        "corroborated_despite_flag": 0,
+        "distinct_explicit_filled_openings": 19,
+        "explicit_exterior": 85,
+        "exported": 85,
+        "total": 205
+      },
+      "Window": {
+        "corroborated_despite_flag": 0,
+        "distinct_explicit_filled_openings": 40,
+        "explicit_exterior": 259,
+        "exported": 259,
+        "total": 259
+      }
+    },
+    "validator_version": "2.0.0-dev.3.10",
+    "gltf_errors": 0,
+    "gltf_warnings": 0,
+    "gltf_hints": 144
+  },
+  "digitalhub-ifc": {
+    "assembly_children": 0,
+    "bodies_fully_cut_by_openings": 0,
+    "boundary_disagrees_with_explicit_exterior": 0,
+    "bytes": 935612,
+    "components": 112,
+    "credit": "Copyright (c) 2020 RWTH Aachen University - E3D Institute of Energy Efficiency and Sustainable Building",
+    "explicit_exterior_components": 112,
+    "extent_glb_xyz_m": [
+      63.75399875640869,
+      12.019999623298645,
+      20.35400080680847
+    ],
+    "external_assemblies_exported_through_parts": 0,
+    "geometry_types": {
+      "IfcDoor": 8,
+      "IfcRoof": 1,
+      "IfcSlab": 3,
+      "IfcWall": 100
+    },
+    "glb_sha256": "ab7f98f28a967a53d17f66acc7f2cfeff46b4fbca56e8bd123aa65c953404dc4",
+    "ifcopenshell_version": "0.9.0.post1",
+    "license_url": "https://github.com/RWTH-E3D/DigitalHub/blob/36565d529b4dadeca625de2b793d7e16700171e9/LICENSE",
+    "max_component_extent_error_m": 0.0000016784667948854803,
+    "max_symmetric_face_center_distance_m": 0.000001899297985567043,
+    "max_symmetric_vertex_distance_m": 0.0000019485459797372677,
+    "nodes": 15,
+    "peak_triangles_per_mesh": 9664,
+    "schema": "IFC4",
+    "source_length_unit_m": 1,
+    "source_sha256": "19d7d02d53c2b88e86890ee236297b12bbb0f7748030cd32ff6a22762e9966bb",
+    "source_url": "https://github.com/RWTH-E3D/DigitalHub/blob/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-ARC_v2.ifc",
+    "triangles": 17524,
+    "unassigned_material_nodes": 1,
+    "unmeshed_exterior_bodies": 3,
+    "windows_and_doors": {
+      "Door": {
+        "corroborated_despite_flag": 0,
+        "distinct_explicit_filled_openings": 8,
+        "explicit_exterior": 8,
+        "exported": 8,
+        "total": 64
+      },
+      "Window": {
+        "corroborated_despite_flag": 0,
+        "distinct_explicit_filled_openings": 0,
+        "explicit_exterior": 0,
+        "exported": 0,
+        "total": 47
+      }
+    },
+    "validator_version": "2.0.0-dev.3.10",
+    "gltf_errors": 0,
+    "gltf_warnings": 0,
+    "gltf_hints": 41
+  },
+  "digitalhub-ifc-corroborated": {
+    "assembly_children": 0,
+    "bodies_fully_cut_by_openings": 0,
+    "boundary_disagrees_with_explicit_exterior": 6,
+    "bytes": 3362764,
+    "components": 159,
+    "credit": "Copyright (c) 2020 RWTH Aachen University - E3D Institute of Energy Efficiency and Sustainable Building",
+    "explicit_exterior_components": 112,
+    "extent_glb_xyz_m": [
+      63.75399875640869,
+      12.019999623298645,
+      20.35400080680847
+    ],
+    "external_assemblies_exported_through_parts": 0,
+    "geometry_types": {
+      "IfcDoor": 8,
+      "IfcRoof": 1,
+      "IfcSlab": 3,
+      "IfcWall": 100,
+      "IfcWindow": 47
+    },
+    "glb_sha256": "176b97ede43ec4592c7d720fbc6b1027f8fc8aee8600e91e013c94cecce67e8f",
+    "ifcopenshell_version": "0.9.0.post1",
+    "license_url": "https://github.com/RWTH-E3D/DigitalHub/blob/36565d529b4dadeca625de2b793d7e16700171e9/LICENSE",
+    "max_component_extent_error_m": 0.0000016784667948854803,
+    "max_symmetric_face_center_distance_m": 0.000002003419069519382,
+    "max_symmetric_vertex_distance_m": 0.0000020769643463410115,
+    "nodes": 21,
+    "peak_triangles_per_mesh": 20000,
+    "schema": "IFC4",
+    "source_length_unit_m": 1,
+    "source_sha256": "19d7d02d53c2b88e86890ee236297b12bbb0f7748030cd32ff6a22762e9966bb",
+    "source_url": "https://github.com/RWTH-E3D/DigitalHub/blob/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-ARC_v2.ifc",
+    "triangles": 63368,
+    "unassigned_material_nodes": 1,
+    "unmeshed_exterior_bodies": 3,
+    "windows_and_doors": {
+      "Door": {
+        "corroborated_despite_flag": 0,
+        "distinct_explicit_filled_openings": 8,
+        "explicit_exterior": 8,
+        "exported": 8,
+        "total": 64
+      },
+      "Window": {
+        "corroborated_despite_flag": 47,
+        "distinct_explicit_filled_openings": 47,
+        "explicit_exterior": 0,
+        "exported": 47,
+        "total": 47
+      }
+    },
+    "validator_version": "2.0.0-dev.3.10",
+    "gltf_errors": 0,
+    "gltf_warnings": 0,
+    "gltf_hints": 59
+  },
+  "nijmegen_construction_scan": {
+    "assumed_m_per_las_unit": 0.001,
+    "construction_stage": "week 30",
+    "glb_sha256": "5fed9820c89634d378fa5747472b64dec3f83b7dcbaf62772d7ae5e5a8f473a7",
+    "groups": {
+      "Door": {
+        "-2,0": {
+          "median_nearest_point_m": 0.34739653387922653,
+          "within_0.20m": 0.3427,
+          "within_0.50m": 0.6224
+        },
+        "0,-2": {
+          "median_nearest_point_m": 0.4174351342579464,
+          "within_0.20m": 0.2431,
+          "within_0.50m": 0.5497
+        },
+        "0,0": {
+          "median_nearest_point_m": 0.28198831474079394,
+          "within_0.20m": 0.3992,
+          "within_0.50m": 0.6578
+        },
+        "0,2": {
+          "median_nearest_point_m": 0.7349438477482098,
+          "within_0.20m": 0.1783,
+          "within_0.50m": 0.3877
+        },
+        "2,0": {
+          "median_nearest_point_m": 0.42312291688189413,
+          "within_0.20m": 0.3344,
+          "within_0.50m": 0.5507
+        }
+      },
+      "Railing": {
+        "-2,0": {
+          "median_nearest_point_m": 0.2477767973202638,
+          "within_0.20m": 0.4362,
+          "within_0.50m": 0.6768
+        },
+        "0,-2": {
+          "median_nearest_point_m": 0.3573835178533207,
+          "within_0.20m": 0.3428,
+          "within_0.50m": 0.5963
+        },
+        "0,0": {
+          "median_nearest_point_m": 0.27522800582941664,
+          "within_0.20m": 0.3964,
+          "within_0.50m": 0.6689
+        },
+        "0,2": {
+          "median_nearest_point_m": 0.7281168535623983,
+          "within_0.20m": 0.0777,
+          "within_0.50m": 0.3744
+        },
+        "2,0": {
+          "median_nearest_point_m": 0.24780806461653387,
+          "within_0.20m": 0.4372,
+          "within_0.50m": 0.6771
+        }
+      },
+      "Wall": {
+        "-2,0": {
+          "median_nearest_point_m": 0.5290261251692361,
+          "within_0.20m": 0.2192,
+          "within_0.50m": 0.481
+        },
+        "0,-2": {
+          "median_nearest_point_m": 0.7114816621170534,
+          "within_0.20m": 0.1503,
+          "within_0.50m": 0.3738
+        },
+        "0,0": {
+          "median_nearest_point_m": 0.46285576326989114,
+          "within_0.20m": 0.2474,
+          "within_0.50m": 0.5289
+        },
+        "0,2": {
+          "median_nearest_point_m": 0.5776918586277715,
+          "within_0.20m": 0.2278,
+          "within_0.50m": 0.4635
+        },
+        "2,0": {
+          "median_nearest_point_m": 0.6063725336137775,
+          "within_0.20m": 0.2098,
+          "within_0.50m": 0.4403
+        }
+      },
+      "Window": {
+        "-2,0": {
+          "median_nearest_point_m": 0.41270651161874355,
+          "within_0.20m": 0.2767,
+          "within_0.50m": 0.5588
+        },
+        "0,-2": {
+          "median_nearest_point_m": 0.6725791884027676,
+          "within_0.20m": 0.1423,
+          "within_0.50m": 0.3887
+        },
+        "0,0": {
+          "median_nearest_point_m": 0.30729548511054827,
+          "within_0.20m": 0.3481,
+          "within_0.50m": 0.6723
+        },
+        "0,2": {
+          "median_nearest_point_m": 0.45234689322099286,
+          "within_0.20m": 0.2506,
+          "within_0.50m": 0.5314
+        },
+        "2,0": {
+          "median_nearest_point_m": 0.47454673284313575,
+          "within_0.20m": 0.2696,
+          "within_0.50m": 0.5154
+        }
+      }
+    },
+    "las_crs": null,
+    "las_sha256": "1e28e3115941206a693fb0fbdc2f7cb397feb9bde024e6c8c6c8eed58bcf7faa",
+    "sampling_points_per_class": 10000,
+    "scan_points": 1503436
+  }
+}

@@ -417,6 +417,20 @@ class Survey:
     def ground(self, x, z):
         return self._sample(self._ground, x, z, linear=True)
 
+    def ground_observations(self, bounds):
+        """Direct construction-flight ground cell means for fitting terrain faces."""
+        from .terrain_fit import raster_centers
+
+        xy = raster_centers(bounds, RESOLUTION, (0.5 * RESOLUTION - HALO,) * 2)
+        return xy, self.observed_ground(xy[:, 0], xy[:, 1])
+
+    def surface_observations(self, bounds):
+        """Return native construction-flight surface samples without filling gaps."""
+        from .terrain_fit import raster_centers
+
+        xy = raster_centers(bounds, RESOLUTION, (0.5 * RESOLUTION - HALO,) * 2)
+        return xy, self.surface(*xy.T)
+
     def observed_ground(self, x, z):
         return self._sample(self._observed_ground, x, z)
 

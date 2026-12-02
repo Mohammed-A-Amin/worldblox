@@ -1,0 +1,489 @@
+{
+  "bay_pitch_median_m": 3.786667564194903,
+  "east_osm_stair_wall_m": 37.8139354652788,
+  "gis_control_errors_m": {
+    "fit": [
+      {
+        "error_m": 2.104987707989265,
+        "vertex": 0
+      },
+      {
+        "error_m": 1.488657223732772,
+        "vertex": 1
+      },
+      {
+        "error_m": 1.5184616059610332,
+        "vertex": 2
+      },
+      {
+        "error_m": 1.0083130747523716,
+        "vertex": 3
+      },
+      {
+        "error_m": 1.4763007887348134,
+        "vertex": 6
+      },
+      {
+        "error_m": 0.8468145089498598,
+        "vertex": 7
+      },
+      {
+        "error_m": 1.1574792547083737,
+        "vertex": 8
+      },
+      {
+        "error_m": 1.1073697732182886,
+        "vertex": 9
+      }
+    ],
+    "withheld": [
+      {
+        "error_m": 2.556764693072706,
+        "vertex": 4
+      },
+      {
+        "error_m": 1.9634613466306405,
+        "vertex": 5
+      },
+      {
+        "error_m": 0.5346367499500422,
+        "vertex": 10
+      },
+      {
+        "error_m": 1.9000139238847193,
+        "vertex": 12
+      }
+    ]
+  },
+  "historic_west_colonnade_pier_x_px": [
+    452,
+    489,
+    526,
+    563,
+    599,
+    637,
+    678,
+    715,
+    752,
+    792,
+    827,
+    865
+  ],
+  "input_sha256": {
+    "1919_pdf": "98a05b384b50a282c6fd4cd3ed24920a47eae915a044b80811ae9cd0fd85bffc",
+    "2018_pdf": "ccf64bff10520228295c15d302c97e9238e4d0be536301f938a62edaeaa6a734",
+    "plan_raster": "8fbb76405d190f876d49a9437f2063282b4e23130d748723e6c86b0046d2e713"
+  },
+  "longitudinal_extent_comparison_m": {
+    "engineering_report_nominal": 86.25840000000001,
+    "projected_major_vertices": 87.40051448750314
+  },
+  "metres_per_drawing_px": 0.10232579116419516,
+  "report_nominal_storey_m": 4.572,
+  "rows_by_photo": [
+    {
+      "camera_focal_px": [
+        384.69860326918763,
+        390.74808123163933
+      ],
+      "count": 20,
+      "orthogonal_axis_disagreement_deg": 0.38424785715257315,
+      "photo_row_center_pitch_m": 4.716792053809855,
+      "reprojection_px_median_p90": [
+        0.8332918987188603,
+        1.4388344849795127
+      ],
+      "source": "hilgard-3",
+      "windows_relative_to_lower_row": [
+        {
+          "bay_from_door": -5,
+          "center_on_relative_wall_m": [
+            -19.1152925516583,
+            4.730094352091556
+          ],
+          "height_m": 3.3271555900099496,
+          "row": 0,
+          "width_m": 2.2655906448733
+        },
+        {
+          "bay_from_door": -4,
+          "center_on_relative_wall_m": [
+            -15.34689658523898,
+            4.753476470163597
+          ],
+          "height_m": 3.29053276235046,
+          "row": 0,
+          "width_m": 2.2656494298109
+        },
+        {
+          "bay_from_door": -3,
+          "center_on_relative_wall_m": [
+            -11.613500947426054,
+            4.75649906567152
+          ],
+          "height_m": 3.3015998907817927,
+          "row": 0,
+          "width_m": 2.265223763569069
+        },
+        {
+          "bay_from_door": -2,
+          "center_on_relative_wall_m": [
+            -7.880804328846946,
+            4.7350786756172925
+          ],
+          "height_m": 3.358597462616488,
+          "row": 0,
+          "width_m": 2.287897778923813
+        },
+        {
+          "bay_from_door": -1,
+          "center_on_relative_wall_m": [
+            -4.044293811216186,
+            4.733410227316959
+          ],
+          "height_m": 3.2798637001584634,
+          "row": 0,
+          "width_m": 2.2374523828694537
+        },
+        {
+          "bay_from_door": 1,
+          "center_on_relative_wall_m": [
+            4.0636820501731385,
+            4.737587774148203
+          ],
+          "height_m": 3.356119627383144,
+          "row": 0,
+          "width_m": 2.3628748731909033
+        },
+        {
+          "bay_from_door": 2,
+          "center_on_relative_wall_m": [
+            7.871515387183925,
+            4.755646181359855
+          ],
+          "height_m": 3.362938068102875,
+          "row": 0,
+          "width_m": 2.366607000940487
+        },
+        {
+          "bay_from_door": 3,
+          "center_on_relative_wall_m": [
+            11.670246125044336,
+            4.735772770631827
+          ],
+          "height_m": 3.351883094189911,
+          "row": 0,
+          "width_m": 2.411874470726984
+        },
+        {
+          "bay_from_door": 4,
+          "center_on_relative_wall_m": [
+            15.516470887818043,
+            4.725400019358068
+          ],
+          "height_m": 3.4469572655263807,
+          "row": 0,
+          "width_m": 2.500287357131504
+        },
+        {
+          "bay_from_door": 5,
+          "center_on_relative_wall_m": [
+            19.321592549248827,
+            4.839848219985643
+          ],
+          "height_m": 3.2572674970011484,
+          "row": 0,
+          "width_m": 2.2494480882860994
+        },
+        {
+          "bay_from_door": -5,
+          "center_on_relative_wall_m": [
+            -19.144553702935735,
+            0.09026688422135587
+          ],
+          "height_m": 3.4367032296505493,
+          "row": 1,
+          "width_m": 2.403387550764358
+        },
+        {
+          "bay_from_door": -4,
+          "center_on_relative_wall_m": [
+            -15.338152353616344,
+            0.07279262847938417
+          ],
+          "height_m": 3.3178577852265736,
+          "row": 1,
+          "width_m": 2.2967904629430906
+        },
+        {
+          "bay_from_door": -3,
+          "center_on_relative_wall_m": [
+            -11.608037982499308,
+            0.04407187835700349
+          ],
+          "height_m": 3.3090616275214293,
+          "row": 1,
+          "width_m": 2.2802149086197727
+        },
+        {
+          "bay_from_door": -2,
+          "center_on_relative_wall_m": [
+            -7.863353471864926,
+            0.02932622331196255
+          ],
+          "height_m": 3.381693583298147,
+          "row": 1,
+          "width_m": 2.2983703720189794
+        },
+        {
+          "bay_from_door": -1,
+          "center_on_relative_wall_m": [
+            -4.054710112360739,
+            -0.0039243798462880175
+          ],
+          "height_m": 3.3487002560394608,
+          "row": 1,
+          "width_m": 2.2287995816967747
+        },
+        {
+          "bay_from_door": 1,
+          "center_on_relative_wall_m": [
+            4.02540014179972,
+            -0.02862105436820417
+          ],
+          "height_m": 3.3646289884121288,
+          "row": 1,
+          "width_m": 2.376720013120136
+        },
+        {
+          "bay_from_door": 2,
+          "center_on_relative_wall_m": [
+            7.858993008200161,
+            -0.003001081509853898
+          ],
+          "height_m": 3.409996326534695,
+          "row": 1,
+          "width_m": 2.3932716321116754
+        },
+        {
+          "bay_from_door": 3,
+          "center_on_relative_wall_m": [
+            11.679402266760974,
+            0.04544480909649318
+          ],
+          "height_m": 3.3957216680493554,
+          "row": 1,
+          "width_m": 2.410137421443081
+        },
+        {
+          "bay_from_door": 4,
+          "center_on_relative_wall_m": [
+            15.521057688368144,
+            0.04969747196730334
+          ],
+          "height_m": 3.4708343679835316,
+          "row": 1,
+          "width_m": 2.522464095600378
+        },
+        {
+          "bay_from_door": 5,
+          "center_on_relative_wall_m": [
+            19.33272893639783,
+            0.06577825803959869
+          ],
+          "height_m": 3.48448354667941,
+          "row": 1,
+          "width_m": 2.398716434189496
+        }
+      ]
+    },
+    {
+      "camera_focal_px": [
+        377.7800564511342,
+        383.7555274275475
+      ],
+      "count": 16,
+      "orthogonal_axis_disagreement_deg": 0.3800494276608646,
+      "photo_row_center_pitch_m": 4.681710442517081,
+      "reprojection_px_median_p90": [
+        1.1012161741084503,
+        2.955691539897505
+      ],
+      "source": "hilgard-4",
+      "windows_relative_to_lower_row": [
+        {
+          "bay_from_door": -4,
+          "center_on_relative_wall_m": [
+            -15.33283470579734,
+            4.6472262901982395
+          ],
+          "height_m": 3.189229111889355,
+          "row": 0,
+          "width_m": 2.0784832924170873
+        },
+        {
+          "bay_from_door": -3,
+          "center_on_relative_wall_m": [
+            -11.583495884955893,
+            4.693284334680891
+          ],
+          "height_m": 3.1705457729461344,
+          "row": 0,
+          "width_m": 2.1865503054647126
+        },
+        {
+          "bay_from_door": -2,
+          "center_on_relative_wall_m": [
+            -7.804928227637655,
+            4.691088673374223
+          ],
+          "height_m": 3.1658206230301875,
+          "row": 0,
+          "width_m": 2.1893112342923198
+        },
+        {
+          "bay_from_door": -1,
+          "center_on_relative_wall_m": [
+            -4.0426955185160045,
+            4.788502447263979
+          ],
+          "height_m": 3.187660056051009,
+          "row": 0,
+          "width_m": 2.201805222551222
+        },
+        {
+          "bay_from_door": 1,
+          "center_on_relative_wall_m": [
+            3.9642532889338864,
+            4.781816886896687
+          ],
+          "height_m": 3.2105243724308954,
+          "row": 0,
+          "width_m": 2.3315975628193986
+        },
+        {
+          "bay_from_door": 2,
+          "center_on_relative_wall_m": [
+            7.781404834750111,
+            4.772846928408609
+          ],
+          "height_m": 3.2643227938191695,
+          "row": 0,
+          "width_m": 2.39919245399493
+        },
+        {
+          "bay_from_door": 3,
+          "center_on_relative_wall_m": [
+            11.709461810146657,
+            4.727776012528554
+          ],
+          "height_m": 3.3914514507454228,
+          "row": 0,
+          "width_m": 2.4691256092068716
+        },
+        {
+          "bay_from_door": 4,
+          "center_on_relative_wall_m": [
+            15.601776100077643,
+            4.703617221421729
+          ],
+          "height_m": 3.2938877370464876,
+          "row": 0,
+          "width_m": 2.32667644473902
+        },
+        {
+          "bay_from_door": -4,
+          "center_on_relative_wall_m": [
+            -15.37766501445443,
+            0.08351886468879116
+          ],
+          "height_m": 3.3493006851668827,
+          "row": 1,
+          "width_m": 2.1911221567645214
+        },
+        {
+          "bay_from_door": -3,
+          "center_on_relative_wall_m": [
+            -11.577092818182832,
+            0.06813957471291399
+          ],
+          "height_m": 3.3233341688137568,
+          "row": 1,
+          "width_m": 2.221373233410569
+        },
+        {
+          "bay_from_door": -2,
+          "center_on_relative_wall_m": [
+            -7.800949950481033,
+            0.05664061064916487
+          ],
+          "height_m": 3.265641978995893,
+          "row": 1,
+          "width_m": 2.2306379531094307
+        },
+        {
+          "bay_from_door": -1,
+          "center_on_relative_wall_m": [
+            -4.185602940568396,
+            0.06493685020304785
+          ],
+          "height_m": 3.1977567014141512,
+          "row": 1,
+          "width_m": 1.9785274333720881
+        },
+        {
+          "bay_from_door": 1,
+          "center_on_relative_wall_m": [
+            4.173911880189403,
+            0.010326039401212628
+          ],
+          "height_m": 3.2667383059577872,
+          "row": 1,
+          "width_m": 1.9685865223137093
+        },
+        {
+          "bay_from_door": 2,
+          "center_on_relative_wall_m": [
+            7.785779010033761,
+            0.023809399643353213
+          ],
+          "height_m": 3.2827448405435598,
+          "row": 1,
+          "width_m": 2.3405893978619408
+        },
+        {
+          "bay_from_door": 3,
+          "center_on_relative_wall_m": [
+            11.672799338862811,
+            0.03212706959490036
+          ],
+          "height_m": 3.341398087628098,
+          "row": 1,
+          "width_m": 2.274401336381603
+        },
+        {
+          "bay_from_door": 4,
+          "center_on_relative_wall_m": [
+            15.544881258940922,
+            0.05762136843207388
+          ],
+          "height_m": 3.46706235251316,
+          "row": 1,
+          "width_m": 2.2272204664012163
+        }
+      ]
+    }
+  ],
+  "two_view_agreement": {
+    "absolute_height_difference_m_median_p90": [
+      0.09995946237240516,
+      0.1520065415526013
+    ],
+    "absolute_width_difference_m_median_p90": [
+      0.08863000136792487,
+      0.2727578887619242
+    ],
+    "paired_bays_by_storey": 16
+  },
+  "west_osm_span_m": 58.0795072298491
+}

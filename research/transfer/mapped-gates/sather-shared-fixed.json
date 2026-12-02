@@ -1,0 +1,20 @@
+[
+  {
+    "package": "campus-surveyed-entrance-pockets",
+    "older_points": 31,
+    "median_distance_m": 5.447538600734252,
+    "mean_distance_m": 5.614164898355016,
+    "within_25cm": 0,
+    "blocked_head_height_rays": 0,
+    "walk_rays": 21
+  },
+  {
+    "package": "campus-surveyed-gate-shared",
+    "older_points": 31,
+    "median_distance_m": 0.10809387207063992,
+    "mean_distance_m": 0.1523223899939888,
+    "within_25cm": 26,
+    "blocked_head_height_rays": 0,
+    "walk_rays": 21
+  }
+]

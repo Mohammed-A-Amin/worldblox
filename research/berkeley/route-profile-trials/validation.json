@@ -1,0 +1,20 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "observed_surface": {
+      "sha256": "ad05dd18a1c56c058f44eb279d050fb772920c3518dd16273c685b1b1ab86dfc",
+      "errors": 0,
+      "warnings": 0
+    },
+    "supported": {
+      "sha256": "320ffa25147e85fa790fdde7e470bd4b54938e3175a3eb46f74a30d8ac01fd01",
+      "errors": 0,
+      "warnings": 0
+    },
+    "unrestricted": {
+      "sha256": "1d902a153759ca8eef435ba3928ce198cbf91c9c9aa6a885706b5955a73a2558",
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

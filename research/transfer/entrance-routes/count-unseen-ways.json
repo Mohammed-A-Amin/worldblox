@@ -1,0 +1,198 @@
+{
+  "eligible_pairs": 290,
+  "observed_pairs": 94,
+  "observed_ways": 94,
+  "source": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "trials": {
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed": {
+      "samples": 94,
+      "median_m": 0.7111053466796875,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.9935293558240487,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.9557895660400391,
+        "median_m": 0.7313804626464844,
+        "p90_m": 1.5123977661132815,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 1.092254638671875
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.0994873046875
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": -0.295318603515625
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.10492706298828125
+          }
+        }
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-count0.12": {
+      "samples": 94,
+      "median_m": 0.7111053466796875,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.9881039635108422,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.8282928466796875,
+        "median_m": 0.6187973022460938,
+        "p90_m": 1.3824989318847658,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 0.9884872436523438
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.22088623046875
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": -0.1542205810546875
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.24864959716796875
+          }
+        }
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-count0.9": {
+      "samples": 94,
+      "median_m": 0.6811244747068486,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.9674007086488076,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.341766357421875,
+        "median_m": 0.21998977661132812,
+        "p90_m": 0.5849548339843751,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 0.4499969482421875
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.9000015258789062
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": 0.7629165649414062
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.899993896484375
+          }
+        }
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.12": {
+      "samples": 94,
+      "median_m": 0.7111053466796875,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.9869375589490487,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.8040580749511719,
+        "median_m": 0.6098861694335938,
+        "p90_m": 1.316642761230469,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 0.9693984985351562
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.2818603515625
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": -0.06832122802734375
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.17962646484375
+          }
+        }
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.9": {
+      "samples": 94,
+      "median_m": 0.6304843685056767,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.962788333835809,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.24221229553222656,
+        "median_m": 0.25475311279296875,
+        "p90_m": 0.3195167541503906,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 0.5536422729492188
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.9058685302734375
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": 1.3626937866210938
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.34796905517578125
+          }
+        }
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.35-protected": {
+      "samples": 94,
+      "median_m": 0.6811244747068486,
+      "p90_m": 2.465371704101563,
+      "mean_m": 0.9831966395518162,
+      "tagged": {
+        "samples": 4,
+        "mean_m": 0.7129707336425781,
+        "median_m": 0.4733009338378906,
+        "p90_m": 1.4078514099121096,
+        "ways": {
+          "w1341433078": {
+            "observed_m": 0.2400054931640625,
+            "mesh_m": 0.7437667846679688
+          },
+          "w299781167": {
+            "observed_m": 0.7099990844726562,
+            "mesh_m": 0.60003662109375
+          },
+          "w314733753": {
+            "observed_m": 1.5,
+            "mesh_m": -0.295318603515625
+          },
+          "w360161672": {
+            "observed_m": -0.6700057983398438,
+            "mesh_m": -0.22716522216796875
+          }
+        }
+      }
+    }
+  },
+  "tagged_rise_screen": {
+    "samples": 4,
+    "last_export_mean_error_m": 0.7129707336425781,
+    "count_prior_mean_errors_m": {
+      "0.12": 0.1649998474121094,
+      "0.15": 0.13874740600585936,
+      "0.18": 0.27749740600585937
+    },
+    "direction_agrees": 4
+  }
+}

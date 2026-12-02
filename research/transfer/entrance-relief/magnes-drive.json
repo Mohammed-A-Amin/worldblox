@@ -1,0 +1,12 @@
+[
+  {
+    "frames": 4,
+    "points": 93,
+    "mean_reprojection_px": 1.1872107093780333
+  },
+  {
+    "frames": 3,
+    "points": 29,
+    "mean_reprojection_px": 0.7017039119593007
+  }
+]

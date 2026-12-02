@@ -1,0 +1,194 @@
+{
+  "available_labels": {
+    "berlin": 153,
+    "chicago": 171,
+    "melbourne": 737,
+    "santiago": 139,
+    "tokyo": 127
+  },
+  "berkeley_eligible": 49,
+  "berkeley_graded": 12,
+  "better": 7,
+  "buildings": [
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w826209243",
+      "median_error_m": [
+        2.130000686645502,
+        3.7300010681152287
+      ],
+      "name": null,
+      "reference_sites": 10
+    },
+    {
+      "estimated_height_m": 19.200000000000003,
+      "id": "w24025037",
+      "median_error_m": [
+        7.501667785644528,
+        3.6983329772949247
+      ],
+      "name": "Gilman Hall",
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w312181848",
+      "median_error_m": [
+        1.233335113525385,
+        0.6541732788085994
+      ],
+      "name": "\u0394\u039a\u0395",
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w313188875",
+      "median_error_m": [
+        1.6316630554199207,
+        0.11999633789062614
+      ],
+      "name": "Berkeley Hillel Reutlinger Center",
+      "reference_sites": 10
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w270518509",
+      "median_error_m": [
+        2.4200027465820284,
+        0.8200042724609347
+      ],
+      "name": "\u0394\u0394\u0394",
+      "reference_sites": 11
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598465",
+      "median_error_m": [
+        3.2250030517578097,
+        1.7049987792968722
+      ],
+      "name": "\u039a\u0391\u0398",
+      "reference_sites": 10
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598508",
+      "median_error_m": [
+        2.595001373291012,
+        0.9950028991699185
+      ],
+      "name": null,
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 6.4,
+      "id": "w473598532",
+      "median_error_m": [
+        0.8100047302246054,
+        0.930003662109371
+      ],
+      "name": null,
+      "reference_sites": 5
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598447",
+      "median_error_m": [
+        1.5449943542480469,
+        2.654995269775384
+      ],
+      "name": "\u039b",
+      "reference_sites": 12
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598491",
+      "median_error_m": [
+        2.7700019836425724,
+        1.2950019836425781
+      ],
+      "name": null,
+      "reference_sites": 8
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598522",
+      "median_error_m": [
+        1.0724992370605406,
+        2.6333322143554625
+      ],
+      "name": null,
+      "reference_sites": 26
+    },
+    {
+      "estimated_height_m": 9.600000000000001,
+      "id": "w473598566",
+      "median_error_m": [
+        2.1399993896484375,
+        3.049998779296871
+      ],
+      "name": "\u03a6\u039a\u03a3",
+      "reference_sites": 6
+    }
+  ],
+  "geographic_folds": {
+    "berlin": {
+      "median_absolute_error_m": [
+        14.0,
+        12.8,
+        10.0
+      ],
+      "n": 153
+    },
+    "chicago": {
+      "median_absolute_error_m": [
+        113.0,
+        103.0,
+        58.639999999999986
+      ],
+      "n": 171
+    },
+    "melbourne": {
+      "median_absolute_error_m": [
+        5.0,
+        35.5,
+        14.0
+      ],
+      "n": 737
+    },
+    "santiago": {
+      "median_absolute_error_m": [
+        8.8,
+        12.239999999999998,
+        10.0
+      ],
+      "n": 139
+    },
+    "tokyo": {
+      "median_absolute_error_m": [
+        60.05,
+        48.05,
+        30.0
+      ],
+      "n": 127
+    }
+  },
+  "median_building_error_m": [
+    2.13500003814697,
+    1.5000003814697251
+  ],
+  "nairobi_eligible": 0,
+  "p90_building_error_m": [
+    3.179502944946286,
+    3.6334995574951194
+  ],
+  "reference_sites": 116,
+  "retained_labels": {
+    "berlin": 153,
+    "chicago": 171,
+    "melbourne": 737,
+    "santiago": 139,
+    "tokyo": 127
+  },
+  "worse": 5
+}

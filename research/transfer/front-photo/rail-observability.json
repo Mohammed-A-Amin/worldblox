@@ -1,0 +1,64 @@
+{
+  "feature": "w224673580",
+  "length_m": 13.878097753353567,
+  "tags": {
+    "access": "permissive",
+    "covered": "no",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "indoor": "no",
+    "lit": "yes",
+    "step_count": "31",
+    "surface": "brick",
+    "tactile_paving": "no"
+  },
+  "counts": {
+    "CA_AlamedaCo_3_2021": {
+      "-0.4": {
+        "all_elevations": 239,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      },
+      "0": {
+        "all_elevations": 215,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      },
+      "0.4": {
+        "all_elevations": 216,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      }
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "-0.4": {
+        "all_elevations": 9,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      },
+      "0": {
+        "all_elevations": 8,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      },
+      "0.4": {
+        "all_elevations": 7,
+        "within_40cm": 0,
+        "within_12cm": 0,
+        "occupied_half_meter_bins": 0,
+        "median_signed_error_m": null
+      }
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+ "image": "DSC_0303.JPG",
+ "size": [
+  1000,
+  666
+ ],
+ "scope": "All window-bay envelopes in the central nearly frontal gray elevation, including the cropped lower right. The other courtyard elevations, gates, left portico and courtyard cladding fall outside the audit. Foreground vent partly hides the second lower opening. Manually marked before seeing projections. Rectangles include some masonry at oblique corners.",
+ "audit_polygons": [
+  [
+   [
+    256,
+    150
+   ],
+   [
+    906,
+    123
+   ],
+   [
+    980,
+    391
+   ],
+   [
+    255,
+    416
+   ]
+  ],
+  [
+   [
+    475,
+    430
+   ],
+   [
+    999,
+    420
+   ],
+   [
+    1000,
+    575
+   ],
+   [
+    476,
+    580
+   ]
+  ]
+ ],
+ "boxes": [
+  {
+   "box": [
+    283,
+    167,
+    369,
+    247
+   ],
+   "clipped": false,
+   "center_probe": [
+    326,
+    207
+   ]
+  },
+  {
+   "box": [
+    388,
+    161,
+    472,
+    242
+   ],
+   "clipped": false,
+   "center_probe": [
+    430,
+    201
+   ]
+  },
+  {
+   "box": [
+    491,
+    156,
+    577,
+    236
+   ],
+   "clipped": false,
+   "center_probe": [
+    534,
+    196
+   ]
+  },
+  {
+   "box": [
+    593,
+    150,
+    687,
+    231
+   ],
+   "clipped": false,
+   "center_probe": [
+    640,
+    190
+   ]
+  },
+  {
+   "box": [
+    695,
+    145,
+    794,
+    226
+   ],
+   "clipped": false,
+   "center_probe": [
+    744,
+    185
+   ]
+  },
+  {
+   "box": [
+    799,
+    139,
+    908,
+    219
+   ],
+   "clipped": false,
+   "center_probe": [
+    853,
+    179
+   ]
+  },
+  {
+   "box": [
+    264,
+    288,
+    361,
+    401
+   ],
+   "clipped": false,
+   "center_probe": [
+    312,
+    344
+   ]
+  },
+  {
+   "box": [
+    378,
+    283,
+    471,
+    396
+   ],
+   "clipped": false,
+   "center_probe": [
+    424,
+    339
+   ]
+  },
+  {
+   "box": [
+    495,
+    278,
+    593,
+    392
+   ],
+   "clipped": false,
+   "center_probe": [
+    544,
+    335
+   ]
+  },
+  {
+   "box": [
+    605,
+    273,
+    712,
+    387
+   ],
+   "clipped": false,
+   "center_probe": [
+    658,
+    330
+   ]
+  },
+  {
+   "box": [
+    718,
+    269,
+    836,
+    382
+   ],
+   "clipped": false,
+   "center_probe": [
+    777,
+    325
+   ]
+  },
+  {
+   "box": [
+    831,
+    264,
+    960,
+    378
+   ],
+   "clipped": false,
+   "center_probe": [
+    895,
+    321
+   ]
+  },
+  {
+   "box": [
+    499,
+    447,
+    607,
+    564
+   ],
+   "clipped": false,
+   "center_probe": [
+    553,
+    505
+   ]
+  },
+  {
+   "box": [
+    621,
+    443,
+    743,
+    560
+   ],
+   "clipped": false,
+   "center_probe": [
+    682,
+    501
+   ]
+  },
+  {
+   "box": [
+    749,
+    438,
+    879,
+    557
+   ],
+   "clipped": false,
+   "center_probe": [
+    814,
+    497
+   ]
+  },
+  {
+   "box": [
+    875,
+    433,
+    1000,
+    554
+   ],
+   "clipped": true,
+   "center_probe": [
+    937,
+    493
+   ]
+  }
+ ],
+ "solid_probes": [
+  [
+   377,
+   207
+  ],
+  [
+   484,
+   186
+  ],
+  [
+   585,
+   193
+  ],
+  [
+   385,
+   259
+  ],
+  [
+   599,
+   320
+  ],
+  [
+   715,
+   338
+  ],
+  [
+   634,
+   420
+  ],
+  [
+   755,
+   423
+  ],
+  [
+   479,
+   501
+  ],
+  [
+   897,
+   567
+  ]
+ ]
+}

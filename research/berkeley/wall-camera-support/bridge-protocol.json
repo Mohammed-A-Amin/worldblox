@@ -1,0 +1,6 @@
+{
+ "purpose": "Sensitivity to long temporal gaps in the initial four street frames; freeze before inspecting intervening pixels.",
+ "split": "Within each pair of selected same-sequence endpoints, select the closest unused stored construction camera index to the 25%, 50%, 75% index stations, ties choosing the smaller sequence index. Reject dates after 2018. At most six additional image originals. Preserve previous items and photo holds.",
+ "fit": "Use the same CPU COLMAP, cameras from original EXIF or its default heuristic, exhaustive matching and seed. Audit count of reconstruction components, registered cameras and target-facade matches independently of GPS.",
+ "physical_gate": "Any relative model requires multiple ties on independently identifiable architectural surfaces in at least two pixels views, usable camera calibration and metric source controls of adequate span (including along-wall and height, with an independent check). GPS/heading by themselves cannot locate a single airborne plane along its length or vertically. Without such controls do not generate apertures. A single deterministically sampled pair of 2018 sequences at one building is investigated."
+}

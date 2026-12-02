@@ -1,0 +1,854 @@
+{
+  "area": {
+    "guarded": {
+      "covered_m2": 136.1021519521857,
+      "envelope_m2": 273.5304306010687,
+      "pct_covered": 49.75759064653552,
+      "unsupported_m2": 137.428278648883
+    },
+    "map-flat": {
+      "covered_m2": 273.53038518787685,
+      "envelope_m2": 273.5304306010687,
+      "pct_covered": 99.99998339738956,
+      "unsupported_m2": 4.541319185591419e-05
+    },
+    "native-relief": {
+      "covered_m2": 113.9308470481123,
+      "envelope_m2": 273.5304306010687,
+      "pct_covered": 41.65198248610046,
+      "unsupported_m2": 159.5995835529564
+    },
+    "stereo-gap": {
+      "covered_m2": 137.02916984335948,
+      "envelope_m2": 273.5304306010687,
+      "pct_covered": 50.096499150842234,
+      "unsupported_m2": 136.50126075770922
+    },
+    "support-flat": {
+      "covered_m2": 113.93675310075453,
+      "envelope_m2": 273.5304306010687,
+      "pct_covered": 41.65414168009918,
+      "unsupported_m2": 159.5936775003142
+    }
+  },
+  "construction_sha256": "ed2cb2e6c6d3fed3a0bc5fc8c2378a0b16d91d123c0841274b7be54d42acc2fd",
+  "five_control_registration_fixed_laser_sites": {
+    "evaluation_only_lidar": {
+      "changed_common_over_1mm": 0,
+      "common_sparse_stereo": {
+        "guarded": {
+          "covered": 9,
+          "mae_covered_m": 1.1627870867331092,
+          "missing": 0,
+          "p90_covered_m": 1.4251523138066198,
+          "total": 9,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 9,
+          "mae_covered_m": 0.7117505420280222,
+          "missing": 0,
+          "p90_covered_m": 1.1844425969707513,
+          "total": 9,
+          "within_25cm": 2,
+          "within_5cm": 1
+        },
+        "native-relief": {
+          "covered": 9,
+          "mae_covered_m": 1.1627870867331092,
+          "missing": 0,
+          "p90_covered_m": 1.4251523138066198,
+          "total": 9,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 9,
+          "mae_covered_m": 1.1627870867331092,
+          "missing": 0,
+          "p90_covered_m": 1.4251523138066198,
+          "total": 9,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 8,
+          "mae_covered_m": 0.8704753566688856,
+          "missing": 1,
+          "p90_covered_m": 1.2818930095605359,
+          "total": 9,
+          "within_25cm": 1,
+          "within_5cm": 0
+        }
+      },
+      "guarded": {
+        "ambiguous_intersections": 0,
+        "covered": 10,
+        "mae_covered_m": 1.1439845026904205,
+        "missing": 6,
+        "p90_covered_m": 1.4228135582277857,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "lost_sparse_sites": 0,
+      "map-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 16,
+        "mae_covered_m": 0.7991446186672007,
+        "missing": 0,
+        "p90_covered_m": 1.2999714746541864,
+        "total": 16,
+        "within_25cm": 2,
+        "within_5cm": 1
+      },
+      "native-relief": {
+        "ambiguous_intersections": 0,
+        "covered": 9,
+        "mae_covered_m": 1.1627870867331092,
+        "missing": 7,
+        "p90_covered_m": 1.4251523138066198,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "new_support": {
+        "guarded": {
+          "covered": 1,
+          "mae_covered_m": 0.974761246306223,
+          "missing": 0,
+          "p90_covered_m": 0.974761246306223,
+          "total": 1,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 1,
+          "mae_covered_m": 0.47889920117362306,
+          "missing": 0,
+          "p90_covered_m": 0.47889920117362306,
+          "total": 1,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 1,
+          "p90_covered_m": null,
+          "total": 1,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 1,
+          "mae_covered_m": 0.974761246306223,
+          "missing": 0,
+          "p90_covered_m": 0.974761246306223,
+          "total": 1,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 1,
+          "p90_covered_m": null,
+          "total": 1,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "stereo-gap": {
+        "ambiguous_intersections": 0,
+        "covered": 10,
+        "mae_covered_m": 1.1439845026904205,
+        "missing": 6,
+        "p90_covered_m": 1.4228135582277857,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "support-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 8,
+        "mae_covered_m": 0.8704753566688856,
+        "missing": 8,
+        "p90_covered_m": 1.2818930095605359,
+        "total": 16,
+        "within_25cm": 1,
+        "within_5cm": 0
+      }
+    },
+    "primary_lidar": {
+      "changed_common_over_1mm": 0,
+      "common_sparse_stereo": {
+        "guarded": {
+          "covered": 126,
+          "mae_covered_m": 0.567041458204932,
+          "missing": 0,
+          "p90_covered_m": 1.3480410949298995,
+          "total": 126,
+          "within_25cm": 35,
+          "within_5cm": 8
+        },
+        "map-flat": {
+          "covered": 123,
+          "mae_covered_m": 0.8724004582540495,
+          "missing": 3,
+          "p90_covered_m": 1.4193118264183588,
+          "total": 126,
+          "within_25cm": 18,
+          "within_5cm": 4
+        },
+        "native-relief": {
+          "covered": 126,
+          "mae_covered_m": 0.567041458204932,
+          "missing": 0,
+          "p90_covered_m": 1.3480410949298995,
+          "total": 126,
+          "within_25cm": 35,
+          "within_5cm": 8
+        },
+        "stereo-gap": {
+          "covered": 126,
+          "mae_covered_m": 0.567041458204932,
+          "missing": 0,
+          "p90_covered_m": 1.3480410949298995,
+          "total": 126,
+          "within_25cm": 35,
+          "within_5cm": 8
+        },
+        "support-flat": {
+          "covered": 99,
+          "mae_covered_m": 0.8504522511853443,
+          "missing": 27,
+          "p90_covered_m": 1.4255361071032344,
+          "total": 126,
+          "within_25cm": 15,
+          "within_5cm": 4
+        }
+      },
+      "guarded": {
+        "ambiguous_intersections": 0,
+        "covered": 134,
+        "mae_covered_m": 0.547277112371032,
+        "missing": 514,
+        "p90_covered_m": 1.3106098165522133,
+        "total": 648,
+        "within_25cm": 40,
+        "within_5cm": 10
+      },
+      "lost_sparse_sites": 0,
+      "map-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 361,
+        "mae_covered_m": 0.6835228565681256,
+        "missing": 287,
+        "p90_covered_m": 1.323129591490732,
+        "total": 648,
+        "within_25cm": 76,
+        "within_5cm": 15
+      },
+      "native-relief": {
+        "ambiguous_intersections": 0,
+        "covered": 126,
+        "mae_covered_m": 0.567041458204932,
+        "missing": 522,
+        "p90_covered_m": 1.3480410949298995,
+        "total": 648,
+        "within_25cm": 35,
+        "within_5cm": 8
+      },
+      "new_support": {
+        "guarded": {
+          "covered": 8,
+          "mae_covered_m": 0.23598866548710656,
+          "missing": 0,
+          "p90_covered_m": 0.4954705448369131,
+          "total": 8,
+          "within_25cm": 5,
+          "within_5cm": 2
+        },
+        "map-flat": {
+          "covered": 8,
+          "mae_covered_m": 0.9503073216632314,
+          "missing": 0,
+          "p90_covered_m": 1.3039822759901571,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 8,
+          "p90_covered_m": null,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 8,
+          "mae_covered_m": 0.23598866548710656,
+          "missing": 0,
+          "p90_covered_m": 0.4954705448369131,
+          "total": 8,
+          "within_25cm": 5,
+          "within_5cm": 2
+        },
+        "support-flat": {
+          "covered": 1,
+          "mae_covered_m": 0.9893173630566947,
+          "missing": 7,
+          "p90_covered_m": 0.9893173630566947,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "stereo-gap": {
+        "ambiguous_intersections": 0,
+        "covered": 134,
+        "mae_covered_m": 0.547277112371032,
+        "missing": 514,
+        "p90_covered_m": 1.3106098165522133,
+        "total": 648,
+        "within_25cm": 40,
+        "within_5cm": 10
+      },
+      "support-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 131,
+        "mae_covered_m": 0.8193663169115056,
+        "missing": 517,
+        "p90_covered_m": 1.4183505946445356,
+        "total": 648,
+        "within_25cm": 18,
+        "within_5cm": 4
+      }
+    }
+  },
+  "grades": {
+    "evaluation_only_lidar": {
+      "changed_common_over_1mm": 0,
+      "common_sparse_stereo": {
+        "guarded": {
+          "covered": 8,
+          "mae_covered_m": 0.7411260899664908,
+          "missing": 0,
+          "p90_covered_m": 1.2112794675824938,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 8,
+          "mae_covered_m": 1.4641445221698932,
+          "missing": 0,
+          "p90_covered_m": 1.8423200346611108,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 8,
+          "mae_covered_m": 0.7411260899664908,
+          "missing": 0,
+          "p90_covered_m": 1.2112794675824938,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 8,
+          "mae_covered_m": 0.7411260899664908,
+          "missing": 0,
+          "p90_covered_m": 1.2112794675824938,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 8,
+          "mae_covered_m": 1.3719192680255108,
+          "missing": 0,
+          "p90_covered_m": 1.7500944502096847,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "guarded": {
+        "ambiguous_intersections": 0,
+        "covered": 10,
+        "mae_covered_m": 0.8924091816405625,
+        "missing": 6,
+        "p90_covered_m": 1.7612066374604847,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "lost_sparse_sites": 0,
+      "map-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 16,
+        "mae_covered_m": 1.553637479401038,
+        "missing": 0,
+        "p90_covered_m": 2.0379274138896326,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "native-relief": {
+        "ambiguous_intersections": 0,
+        "covered": 8,
+        "mae_covered_m": 0.7411260899664908,
+        "missing": 8,
+        "p90_covered_m": 1.2112794675824938,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "new_support": {
+        "guarded": {
+          "covered": 2,
+          "mae_covered_m": 1.4975415483368497,
+          "missing": 0,
+          "p90_covered_m": 2.003756212631845,
+          "total": 2,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 2,
+          "mae_covered_m": 1.4928651794492758,
+          "missing": 0,
+          "p90_covered_m": 1.6891235743446253,
+          "total": 2,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 2,
+          "p90_covered_m": null,
+          "total": 2,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 2,
+          "mae_covered_m": 1.4975415483368497,
+          "missing": 0,
+          "p90_covered_m": 2.003756212631845,
+          "total": 2,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 2,
+          "p90_covered_m": null,
+          "total": 2,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "stereo-gap": {
+        "ambiguous_intersections": 0,
+        "covered": 11,
+        "mae_covered_m": 0.8891722446627592,
+        "missing": 5,
+        "p90_covered_m": 1.7201951662110282,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "support-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 8,
+        "mae_covered_m": 1.3719192680255108,
+        "missing": 8,
+        "p90_covered_m": 1.7500944502096847,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      }
+    },
+    "primary_lidar": {
+      "changed_common_over_1mm": 0,
+      "common_sparse_stereo": {
+        "guarded": {
+          "covered": 229,
+          "mae_covered_m": 2.0564037379293754,
+          "missing": 0,
+          "p90_covered_m": 2.687779028985551,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 229,
+          "mae_covered_m": 2.268925011807894,
+          "missing": 0,
+          "p90_covered_m": 2.840468799717023,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 229,
+          "mae_covered_m": 2.0564037379293754,
+          "missing": 0,
+          "p90_covered_m": 2.687779028985551,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 229,
+          "mae_covered_m": 2.0564037379293754,
+          "missing": 0,
+          "p90_covered_m": 2.687779028985551,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 229,
+          "mae_covered_m": 2.1766993720899137,
+          "missing": 0,
+          "p90_covered_m": 2.748250786123021,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "guarded": {
+        "ambiguous_intersections": 0,
+        "covered": 296,
+        "mae_covered_m": 2.0312463470693625,
+        "missing": 352,
+        "p90_covered_m": 2.7329539625184127,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "lost_sparse_sites": 0,
+      "map-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 648,
+        "mae_covered_m": 2.357936511563579,
+        "missing": 0,
+        "p90_covered_m": 2.892921206968758,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "native-relief": {
+        "ambiguous_intersections": 0,
+        "covered": 229,
+        "mae_covered_m": 2.0564037379293754,
+        "missing": 419,
+        "p90_covered_m": 2.687779028985551,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "new_support": {
+        "guarded": {
+          "covered": 67,
+          "mae_covered_m": 1.945260638010511,
+          "missing": 0,
+          "p90_covered_m": 2.769969220457778,
+          "total": 67,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "covered": 67,
+          "mae_covered_m": 2.1397144589238826,
+          "missing": 0,
+          "p90_covered_m": 2.7809695900982887,
+          "total": 67,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 67,
+          "p90_covered_m": null,
+          "total": 67,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 67,
+          "mae_covered_m": 1.945260638010511,
+          "missing": 0,
+          "p90_covered_m": 2.769969220457778,
+          "total": 67,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 67,
+          "p90_covered_m": null,
+          "total": 67,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "stereo-gap": {
+        "ambiguous_intersections": 0,
+        "covered": 296,
+        "mae_covered_m": 2.0312463470693625,
+        "missing": 352,
+        "p90_covered_m": 2.7329539625184127,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "support-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 229,
+        "mae_covered_m": 2.1766993720899137,
+        "missing": 419,
+        "p90_covered_m": 2.748250786123021,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      }
+    },
+    "withheld_same_capture_tracks": {
+      "changed_common_over_1mm": 0,
+      "common_sparse_stereo": {
+        "guarded": {
+          "covered": 2004,
+          "mae_covered_m": 0.0905546669462478,
+          "missing": 0,
+          "p90_covered_m": 0.20686408243648208,
+          "total": 2004,
+          "within_25cm": 1851,
+          "within_5cm": 1219
+        },
+        "map-flat": {
+          "covered": 2004,
+          "mae_covered_m": 0.8002667322224155,
+          "missing": 0,
+          "p90_covered_m": 1.5062587074922433,
+          "total": 2004,
+          "within_25cm": 429,
+          "within_5cm": 97
+        },
+        "native-relief": {
+          "covered": 2004,
+          "mae_covered_m": 0.0905546669462478,
+          "missing": 0,
+          "p90_covered_m": 0.20686408243648208,
+          "total": 2004,
+          "within_25cm": 1851,
+          "within_5cm": 1219
+        },
+        "stereo-gap": {
+          "covered": 2004,
+          "mae_covered_m": 0.0905546669462478,
+          "missing": 0,
+          "p90_covered_m": 0.20686408243648208,
+          "total": 2004,
+          "within_25cm": 1851,
+          "within_5cm": 1219
+        },
+        "support-flat": {
+          "covered": 2004,
+          "mae_covered_m": 0.7926115570197677,
+          "missing": 0,
+          "p90_covered_m": 1.595436788184899,
+          "total": 2004,
+          "within_25cm": 476,
+          "within_5cm": 127
+        }
+      },
+      "guarded": {
+        "ambiguous_intersections": 3,
+        "covered": 2256,
+        "mae_covered_m": 0.11972370883147533,
+        "missing": 846,
+        "p90_covered_m": 0.27140142876276,
+        "total": 3102,
+        "within_25cm": 2015,
+        "within_5cm": 1294
+      },
+      "lost_sparse_sites": 0,
+      "map-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 3102,
+        "mae_covered_m": 0.8366176519846992,
+        "missing": 0,
+        "p90_covered_m": 1.7900279869923776,
+        "total": 3102,
+        "within_25cm": 657,
+        "within_5cm": 152
+      },
+      "native-relief": {
+        "ambiguous_intersections": 0,
+        "covered": 2004,
+        "mae_covered_m": 0.0905546669462478,
+        "missing": 1098,
+        "p90_covered_m": 0.20686408243648208,
+        "total": 3102,
+        "within_25cm": 1851,
+        "within_5cm": 1219
+      },
+      "new_support": {
+        "guarded": {
+          "covered": 252,
+          "mae_covered_m": 0.35168704191876105,
+          "missing": 0,
+          "p90_covered_m": 0.9617480599800549,
+          "total": 252,
+          "within_25cm": 164,
+          "within_5cm": 75
+        },
+        "map-flat": {
+          "covered": 252,
+          "mae_covered_m": 0.6406371729837149,
+          "missing": 0,
+          "p90_covered_m": 1.2139592812334323,
+          "total": 252,
+          "within_25cm": 64,
+          "within_5cm": 21
+        },
+        "native-relief": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 252,
+          "p90_covered_m": null,
+          "total": 252,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "stereo-gap": {
+          "covered": 252,
+          "mae_covered_m": 0.35168704191876105,
+          "missing": 0,
+          "p90_covered_m": 0.9617480599800549,
+          "total": 252,
+          "within_25cm": 164,
+          "within_5cm": 75
+        },
+        "support-flat": {
+          "covered": 0,
+          "mae_covered_m": null,
+          "missing": 252,
+          "p90_covered_m": null,
+          "total": 252,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "stereo-gap": {
+        "ambiguous_intersections": 3,
+        "covered": 2261,
+        "mae_covered_m": 0.12165828915171499,
+        "missing": 841,
+        "p90_covered_m": 0.2735436527291403,
+        "total": 3102,
+        "within_25cm": 2017,
+        "within_5cm": 1295
+      },
+      "support-flat": {
+        "ambiguous_intersections": 0,
+        "covered": 2004,
+        "mae_covered_m": 0.7926115570197677,
+        "missing": 1098,
+        "p90_covered_m": 1.595436788184899,
+        "total": 3102,
+        "within_25cm": 476,
+        "within_5cm": 127
+      }
+    }
+  },
+  "held_camera_rays": {
+    "fixed_premature_over_25cm": 0,
+    "methods": {
+      "guarded": {
+        "hit": 963,
+        "late_over_25cm": 60,
+        "no_hit": 489,
+        "premature_over_25cm": 74,
+        "total": 1452,
+        "within_25cm": 829
+      },
+      "map-flat": {
+        "hit": 1402,
+        "late_over_25cm": 531,
+        "no_hit": 50,
+        "premature_over_25cm": 659,
+        "total": 1452,
+        "within_25cm": 212
+      },
+      "native-relief": {
+        "hit": 922,
+        "late_over_25cm": 57,
+        "no_hit": 530,
+        "premature_over_25cm": 69,
+        "total": 1452,
+        "within_25cm": 796
+      },
+      "stereo-gap": {
+        "hit": 968,
+        "late_over_25cm": 60,
+        "no_hit": 484,
+        "premature_over_25cm": 78,
+        "total": 1452,
+        "within_25cm": 830
+      },
+      "support-flat": {
+        "hit": 731,
+        "late_over_25cm": 234,
+        "no_hit": 721,
+        "premature_over_25cm": 326,
+        "total": 1452,
+        "within_25cm": 171
+      }
+    },
+    "new_premature_over_25cm": 5,
+    "observations_per_camera": {
+      "frame_00001.jpeg": 4,
+      "frame_00017.jpeg": 44,
+      "frame_00033.jpeg": 67,
+      "frame_00049.jpeg": 35,
+      "frame_00065.jpeg": 3,
+      "frame_00081.jpeg": 10,
+      "frame_00097.jpeg": 53,
+      "frame_00113.jpeg": 5,
+      "frame_00129.jpeg": 93,
+      "frame_00161.jpeg": 100,
+      "frame_00193.jpeg": 100,
+      "frame_00225.jpeg": 100,
+      "frame_00241.jpeg": 100,
+      "frame_00257.jpeg": 100,
+      "frame_00273.jpeg": 100,
+      "frame_00289.jpeg": 100,
+      "frame_00305.jpeg": 100,
+      "frame_00321.jpeg": 49,
+      "frame_00337.jpeg": 100,
+      "frame_00353.jpeg": 55,
+      "frame_00401.jpeg": 2,
+      "frame_00417.jpeg": 5,
+      "frame_00433.jpeg": 55,
+      "frame_00449.jpeg": 72
+    },
+    "previously_missing_now_within_25cm": 33,
+    "raw_tracks": 1108,
+    "rays_gaining_a_hit": 41
+  }
+}

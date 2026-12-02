@@ -1,0 +1,118 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": [
+      {
+        "depth_m": 3.152,
+        "area_m2": 19.75,
+        "measured_cells": 72,
+        "bounds": [
+          1.25,
+          101.25,
+          2.75,
+          115.25
+        ],
+        "strips": [
+          604,
+          612
+        ],
+        "rectangle": {
+          "supported_fraction": 0.9880952380952381,
+          "conflicting_fraction": 0.0,
+          "accepted": true
+        },
+        "modeled_area_m2": 21.0
+      },
+      {
+        "depth_m": 3.891,
+        "area_m2": 90.25,
+        "measured_cells": 327,
+        "bounds": [
+          7.75,
+          101.25,
+          19.75,
+          119.25
+        ],
+        "strips": [
+          604,
+          612
+        ],
+        "rectangle": {
+          "supported_fraction": 0.6585648148148148,
+          "conflicting_fraction": 0.1840277777777778,
+          "accepted": false
+        },
+        "modeled_area_m2": 90.25
+      }
+    ],
+    "primary_consensus": true,
+    "evaluations": {
+      "0": {
+        "spatial_votes": {
+          "603": {
+            "blocks": 1,
+            "median_gain_m": -0.15099243398425477,
+            "fraction_improved": 0.0
+          },
+          "604": {
+            "blocks": 3,
+            "median_gain_m": 0.11167213996627101,
+            "fraction_improved": 1.0
+          },
+          "611": {
+            "blocks": 1,
+            "median_gain_m": -0.05834742995578135,
+            "fraction_improved": 0.0
+          },
+          "612": {
+            "blocks": 3,
+            "median_gain_m": 0.014604998790816559,
+            "fraction_improved": 0.6666666666666666
+          }
+        },
+        "common": 23897,
+        "changed": 58,
+        "changes_by_strip": {
+          "603": 12,
+          "604": 17,
+          "611": 6,
+          "612": 23
+        },
+        "changed_mae_m": [
+          0.4692191749736303,
+          0.4711527707656671
+        ]
+      },
+      "1": {
+        "spatial_votes": {
+          "3731": {
+            "blocks": 1,
+            "median_gain_m": 0.15081996124282115,
+            "fraction_improved": 1.0
+          }
+        },
+        "common": 290,
+        "changed": 1,
+        "changes_by_strip": {
+          "3731": 1
+        },
+        "changed_mae_m": [
+          0.7904434272833938,
+          0.6396234660405726
+        ]
+      }
+    },
+    "faces": [
+      1756,
+      1732
+    ]
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "before": "4eff01b34325ad1ab6010e3af7d223e5fb6736c2d280d62d2fbe0ca41bf06a7a",
+  "after": "fa89963eb9712ae5048e410d2cb7b7d1c2a03833447f9eb08fa3d446426c02ac",
+  "mapped": 130,
+  "interior_sites": 73,
+  "probes_per_site": 231,
+  "rows": [
+    {
+      "node": 14063042609,
+      "tile": "r00_c00",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 6.806729668795697e-07
+    },
+    {
+      "node": 13286529407,
+      "tile": "r00_c00",
+      "before": 210,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 3.0121629635004865e-07
+    },
+    {
+      "node": 13286542636,
+      "tile": "r00_c00",
+      "before": 201,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 5.925690622632374e-07
+    },
+    {
+      "node": 14063042600,
+      "tile": "r00_c00",
+      "before": 223,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 3.033242439443029e-07
+    },
+    {
+      "node": 13286542640,
+      "tile": "r00_c00",
+      "before": 225,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 4.5228725298329664e-07
+    },
+    {
+      "node": 10711420995,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 4.185186597283064e-08
+    },
+    {
+      "node": 14069792249,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 10711420993,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 13294794445,
+      "tile": "r00_c01",
+      "before": 217,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.1473929859562304e-06
+    },
+    {
+      "node": 14074301560,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 7.711139033972358e-07
+    },
+    {
+      "node": 13286542648,
+      "tile": "r00_c01",
+      "before": 227,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.319205622962727e-06
+    },
+    {
+      "node": 13286542649,
+      "tile": "r00_c01",
+      "before": 223,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 9.872976036717773e-07
+    },
+    {
+      "node": 14069790145,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 14074301515,
+      "tile": "r00_c01",
+      "before": 222,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 9.270139749162354e-07
+    },
+    {
+      "node": 13286542650,
+      "tile": "r00_c01",
+      "before": 229,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.243478980228474e-06
+    },
+    {
+      "node": 14069792250,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 14069790146,
+      "tile": "r00_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 10711420934,
+      "tile": "r00_c04",
+      "before": 216,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.5600951996930235e-06
+    },
+    {
+      "node": 10711420990,
+      "tile": "r00_c04",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 7.321059882769987e-07
+    },
+    {
+      "node": 10711420938,
+      "tile": "r00_c04",
+      "before": 222,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.4366893594797148e-06
+    },
+    {
+      "node": 10711420937,
+      "tile": "r00_c04",
+      "before": 217,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.723690559174429e-06
+    },
+    {
+      "node": 10711420936,
+      "tile": "r00_c04",
+      "before": 217,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 2.007831575667751e-06
+    },
+    {
+      "node": 10711420935,
+      "tile": "r00_c04",
+      "before": 223,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.537972813991928e-06
+    },
+    {
+      "node": 9916532098,
+      "tile": "r01_c00",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 14063042602,
+      "tile": "r01_c00",
+      "before": 223,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 3.103240899804405e-07
+    },
+    {
+      "node": 10711466911,
+      "tile": "r01_c00",
+      "before": 221,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 9.308695716470083e-07
+    },
+    {
+      "node": 10711466910,
+      "tile": "r01_c00",
+      "before": 215,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 6.757371373566912e-07
+    },
+    {
+      "node": 14063042601,
+      "tile": "r01_c00",
+      "before": 218,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 3.346327179798436e-07
+    },
+    {
+      "node": 9916532099,
+      "tile": "r01_c00",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 12233615926,
+      "tile": "r01_c03",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.5451844070923926e-06
+    },
+    {
+      "node": 8499177759,
+      "tile": "r01_c04",
+      "before": 158,
+      "after": 158,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 260915500,
+      "tile": "r01_c05",
+      "before": 224,
+      "after": 224,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378145,
+      "tile": "r01_c05",
+      "before": 214,
+      "after": 214,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378181,
+      "tile": "r01_c05",
+      "before": 224,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 2.0865543746140247e-06
+    },
+    {
+      "node": 4301522708,
+      "tile": "r01_c05",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378140,
+      "tile": "r01_c05",
+      "before": 146,
+      "after": 230,
+      "lost": 0,
+      "max_paired_height_change_m": 1.8513596486968709e-06
+    },
+    {
+      "node": 4301520741,
+      "tile": "r01_c06",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8436435873,
+      "tile": "r01_c06",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378053,
+      "tile": "r01_c06",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378141,
+      "tile": "r01_c06",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378143,
+      "tile": "r01_c06",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378117,
+      "tile": "r01_c07",
+      "before": 166,
+      "after": 230,
+      "lost": 0,
+      "max_paired_height_change_m": 1.356419438991452e-06
+    },
+    {
+      "node": 12796525873,
+      "tile": "r02_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 5.468828785382129e-07
+    },
+    {
+      "node": 10726613451,
+      "tile": "r02_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 6.127799743183004e-07
+    },
+    {
+      "node": 1419647301,
+      "tile": "r02_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8451378229,
+      "tile": "r02_c05",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.8469984368607584e-06
+    },
+    {
+      "node": 8451378228,
+      "tile": "r02_c05",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 2.1903305906789683e-06
+    },
+    {
+      "node": 9509585695,
+      "tile": "r02_c07",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.2216115337082556e-06
+    },
+    {
+      "node": 12084093477,
+      "tile": "r03_c01",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 9531600048,
+      "tile": "r03_c05",
+      "before": 121,
+      "after": 230,
+      "lost": 0,
+      "max_paired_height_change_m": 7.518770459569168e-07
+    },
+    {
+      "node": 9531600057,
+      "tile": "r03_c05",
+      "before": 217,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 7.402761568187088e-07
+    },
+    {
+      "node": 8436435819,
+      "tile": "r03_c07",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8436435820,
+      "tile": "r03_c07",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 9531606445,
+      "tile": "r03_c07",
+      "before": 221,
+      "after": 221,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 9509603382,
+      "tile": "r03_c08",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 9515373410,
+      "tile": "r04_c00",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.0321032251070505e-07
+    },
+    {
+      "node": 11595396137,
+      "tile": "r04_c00",
+      "before": 205,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.89468523537073e-07
+    },
+    {
+      "node": 12084093478,
+      "tile": "r04_c01",
+      "before": 204,
+      "after": 204,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8477756862,
+      "tile": "r04_c07",
+      "before": 223,
+      "after": 223,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 4279441453,
+      "tile": "r04_c07",
+      "before": 222,
+      "after": 222,
+      "lost": 0,
+      "max_paired_height_change_m": 0.0
+    },
+    {
+      "node": 8436435768,
+      "tile": "r04_c09",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 7.833372279719697e-07
+    },
+    {
+      "node": 8436435767,
+      "tile": "r04_c09",
+      "before": 222,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.318900388014299e-06
+    },
+    {
+      "node": 11953109804,
+      "tile": "r05_c00",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.0333521105465593e-07
+    },
+    {
+      "node": 9515373371,
+      "tile": "r05_c03",
+      "before": 224,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 6.795035147888484e-07
+    },
+    {
+      "node": 9515373392,
+      "tile": "r05_c03",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 2.252514264000638e-07
+    },
+    {
+      "node": 9515406931,
+      "tile": "r05_c04",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.2125371320337308e-06
+    },
+    {
+      "node": 9515406932,
+      "tile": "r05_c04",
+      "before": 229,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 6.279983999490923e-07
+    },
+    {
+      "node": 9515373388,
+      "tile": "r05_c04",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 4.2991843685058484e-07
+    },
+    {
+      "node": 9515406933,
+      "tile": "r05_c04",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 1.1265823971484679e-06
+    },
+    {
+      "node": 9515406934,
+      "tile": "r05_c04",
+      "before": 213,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 8.959908548433759e-07
+    },
+    {
+      "node": 9515406935,
+      "tile": "r05_c04",
+      "before": 215,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 7.75652058138121e-07
+    },
+    {
+      "node": 9515373363,
+      "tile": "r05_c05",
+      "before": 186,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 2.9055327743776616e-07
+    },
+    {
+      "node": 9515373377,
+      "tile": "r05_c05",
+      "before": 231,
+      "after": 231,
+      "lost": 0,
+      "max_paired_height_change_m": 9.397237974440031e-07
+    }
+  ]
+}

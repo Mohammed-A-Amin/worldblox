@@ -1,0 +1,26 @@
+{
+  "source_sheet": "16502b869e851b41f054a19e0b01284b2ea3656d1288e16774be10d9c5f7bce3",
+  "scope": "reviewed HABS drawing outline, south elevation; local metric coordinates, +X right and +Y up from submitted wall-panel lower left, no wall depth or world registration",
+  "class": "door",
+  "id": "s_left_slab",
+  "rectangle_m": [
+    [
+      5.839968,
+      0.36576
+    ],
+    [
+      6.486144,
+      0.36576
+    ],
+    [
+      6.486144,
+      2.279904
+    ],
+    [
+      5.839968,
+      2.279904
+    ]
+  ],
+  "width_m": 0.646176,
+  "height_m": 1.9141439999999998
+}

@@ -1,0 +1,438 @@
+{
+  "existing_E11_sha256": "88d5a613a52d73e77921ef7dd39e09a7957959ec8cde5df22ba76f1e7fd22e70",
+  "geometries": {
+    "directional": "9be82dee2e08f473342018dad916d545f97d55e90912ce474a0742072e3569ef",
+    "existing": "2077896ac6a195ed9cca7e1f0b8d2b6b07df1a9018de041696b9d2d702bc47cb",
+    "fixed_width": "08e49c9c899601dd340df7fea785a67ef819803c746d563d90dad77935f0d69a",
+    "isotropic": "c1be33662058ec1030fe6fa654bae37da47b19e76a8274afd4266519434c2694"
+  },
+  "groups": {
+    "all": {
+      "fitted_with_any_directional_support": 12,
+      "metrics": {
+        "directional": {
+          "across_crown_p90_mae_m": 2.291789811537414,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.291789811537414,
+          "equal_crown_mean_signed_radius_error_m": -2.291789811537414,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2613214705550395,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.24359557333422854
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "existing": {
+          "across_crown_p90_mae_m": 2.6125130595487187,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.6125130595487187,
+          "equal_crown_mean_signed_radius_error_m": -2.6125130595487187,
+          "improved_crowns_over_5cm": 0,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.1438521834696616,
+            "older_return_hits": 48,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.2223136494245973
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "fixed_width": {
+          "across_crown_p90_mae_m": 2.280324373707896,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.280324373707896,
+          "equal_crown_mean_signed_radius_error_m": -2.280324373707896,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2586876440866166,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.23581152908819747
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "isotropic": {
+          "across_crown_p90_mae_m": 2.280324373707896,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.280324373707896,
+          "equal_crown_mean_signed_radius_error_m": -2.280324373707896,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2586876440866166,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.23581152908819747
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        }
+      },
+      "scored_crowns": 1,
+      "supported_comparison_sectors": 6,
+      "total": 12
+    },
+    "transfer": {
+      "fitted_with_any_directional_support": 12,
+      "metrics": {
+        "directional": {
+          "across_crown_p90_mae_m": 2.291789811537414,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.291789811537414,
+          "equal_crown_mean_signed_radius_error_m": -2.291789811537414,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2613214705550395,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.24359557333422854
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "existing": {
+          "across_crown_p90_mae_m": 2.6125130595487187,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.6125130595487187,
+          "equal_crown_mean_signed_radius_error_m": -2.6125130595487187,
+          "improved_crowns_over_5cm": 0,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.1438521834696616,
+            "older_return_hits": 48,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.2223136494245973
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "fixed_width": {
+          "across_crown_p90_mae_m": 2.280324373707896,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.280324373707896,
+          "equal_crown_mean_signed_radius_error_m": -2.280324373707896,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2586876440866166,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.23581152908819747
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        },
+        "isotropic": {
+          "across_crown_p90_mae_m": 2.280324373707896,
+          "equal_crown_fraction_measured_boundary_inside": 0.0,
+          "equal_crown_mean_absolute_radius_error_m": 2.280324373707896,
+          "equal_crown_mean_signed_radius_error_m": -2.280324373707896,
+          "improved_crowns_over_5cm": 1,
+          "secondary_upper_surface": {
+            "crowns": 1,
+            "mean_equal_crown_absolute_height_error_m": 2.2586876440866166,
+            "older_return_hits": 56,
+            "older_return_sites": 75
+          },
+          "size_centered_azimuth": {
+            "crowns": 1,
+            "equal_crown_error_m": 0.23581152908819747
+          },
+          "triangles": 960,
+          "worsened_crowns_over_5cm": 0
+        }
+      },
+      "scored_crowns": 1,
+      "supported_comparison_sectors": 6,
+      "total": 12
+    }
+  },
+  "placebo_protocol_sha256": "57a06401d2e27eacb368f7459fa34bd299149b8ff649cf7a1b171fc6bed7700c",
+  "protocol_sha256": "865b145b6a8a9b52f97adf73d644ffca6a31c81d11525f6331936c47c21c5fe3",
+  "raw_selection": "LAS vegetation classes 3-5, or class 1 from pulses with multiple returns; all local kept samples were class 1.",
+  "records": [
+    {
+      "construction_points_in_neighborhood": 4317,
+      "construction_supported_sectors": 24,
+      "id": "survey-crown:106.5:144.5",
+      "reference_ground_offset_m": -0.09014654159545898,
+      "reference_neighborhood_points": 44,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 42,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 478,
+      "construction_supported_sectors": 17,
+      "id": "survey-crown:125.5:122.5",
+      "reference_ground_offset_m": null,
+      "reference_neighborhood_points": 4,
+      "registration_ground_pairs": 6,
+      "status": "unregistered",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 602,
+      "construction_supported_sectors": 14,
+      "id": "survey-crown:136.5:77.5",
+      "reference_ground_offset_m": -0.05970573425292969,
+      "reference_neighborhood_points": 8,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 18,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 4414,
+      "construction_supported_sectors": 24,
+      "errors": {
+        "directional": {
+          "fraction_inside": 0.0,
+          "mae": 2.291789811537414,
+          "mae_by_layer": [
+            2.218345169540531,
+            null,
+            2.4386790955311786
+          ],
+          "signed_mean": -2.291789811537414,
+          "size_centered_azimuth_mae": 0.24359557333422854
+        },
+        "existing": {
+          "fraction_inside": 0.0,
+          "mae": 2.6125130595487187,
+          "mae_by_layer": [
+            2.5533420889517187,
+            null,
+            2.730855000742718
+          ],
+          "signed_mean": -2.6125130595487187,
+          "size_centered_azimuth_mae": 0.2223136494245973
+        },
+        "fixed_width": {
+          "fraction_inside": 0.0,
+          "mae": 2.280324373707896,
+          "mae_by_layer": [
+            2.2011470127962545,
+            null,
+            2.4386790955311786
+          ],
+          "signed_mean": -2.280324373707896,
+          "size_centered_azimuth_mae": 0.23581152908819747
+        },
+        "isotropic": {
+          "fraction_inside": 0.0,
+          "mae": 2.280324373707896,
+          "mae_by_layer": [
+            2.2011470127962545,
+            null,
+            2.4386790955311786
+          ],
+          "signed_mean": -2.280324373707896,
+          "size_centered_azimuth_mae": 0.23581152908819747
+        }
+      },
+      "height": {
+        "directional": {
+          "eligible": 75,
+          "hits": 56,
+          "mae": 2.2613214705550395,
+          "paired": 48
+        },
+        "existing": {
+          "eligible": 75,
+          "hits": 48,
+          "mae": 2.1438521834696616,
+          "paired": 48
+        },
+        "fixed_width": {
+          "eligible": 75,
+          "hits": 56,
+          "mae": 2.2586876440866166,
+          "paired": 48
+        },
+        "isotropic": {
+          "eligible": 75,
+          "hits": 56,
+          "mae": 2.2586876440866166,
+          "paired": 48
+        }
+      },
+      "id": "survey-crown:151.5:25.5",
+      "reference_ground_offset_m": -0.08578968048095703,
+      "reference_neighborhood_points": 146,
+      "reference_supported_sectors": 6,
+      "registration_ground_pairs": 25,
+      "status": "scored",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 1695,
+      "construction_supported_sectors": 23,
+      "id": "survey-crown:154.5:59.5",
+      "reference_ground_offset_m": -0.11999988555908203,
+      "reference_neighborhood_points": 18,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 31,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 3525,
+      "construction_supported_sectors": 23,
+      "id": "survey-crown:160.5:12.5",
+      "reference_ground_offset_m": -0.09038424491882324,
+      "reference_neighborhood_points": 79,
+      "reference_supported_sectors": 2,
+      "registration_ground_pairs": 32,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 2605,
+      "construction_supported_sectors": 24,
+      "id": "survey-crown:163.5:42.5",
+      "reference_ground_offset_m": -0.11676502227783203,
+      "reference_neighborhood_points": 24,
+      "reference_supported_sectors": 1,
+      "registration_ground_pairs": 20,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 2594,
+      "construction_supported_sectors": 21,
+      "id": "survey-crown:170.5:10.5",
+      "reference_ground_offset_m": -0.36750030517578125,
+      "reference_neighborhood_points": 42,
+      "reference_supported_sectors": 1,
+      "registration_ground_pairs": 55,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 736,
+      "construction_supported_sectors": 16,
+      "id": "survey-crown:206.5:164.5",
+      "reference_ground_offset_m": -0.046250343322753906,
+      "reference_neighborhood_points": 8,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 18,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 2344,
+      "construction_supported_sectors": 24,
+      "id": "survey-crown:225.5:133.5",
+      "reference_ground_offset_m": -0.10416603088378906,
+      "reference_neighborhood_points": 52,
+      "reference_supported_sectors": 2,
+      "registration_ground_pairs": 38,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 557,
+      "construction_supported_sectors": 11,
+      "id": "survey-crown:229.5:112.5",
+      "reference_ground_offset_m": -0.10916709899902344,
+      "reference_neighborhood_points": 4,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 29,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    },
+    {
+      "construction_points_in_neighborhood": 1195,
+      "construction_supported_sectors": 20,
+      "id": "survey-crown:48.5:135.5",
+      "reference_ground_offset_m": -0.12416672706604004,
+      "reference_neighborhood_points": 18,
+      "reference_supported_sectors": 0,
+      "registration_ground_pairs": 119,
+      "status": "insufficient_independent_sector_support",
+      "triangles": 80,
+      "zone": "transfer"
+    }
+  ],
+  "sources": {
+    "evaluation_only_lidar": {
+      "assigned_classes": {
+        "1": 447
+      },
+      "assigned_to_fixed_crowns": 447,
+      "dataset": "ARRA-CA_SanFranCoast_2010",
+      "extracted_sha256": "d7a70a58b1e59d4a3aef34c44a3114c20ffd2aadf250a4021266e659bf03280e",
+      "overlapping_verified_nodes": 15,
+      "seconds": 0.2990344159770757,
+      "sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+      "source_classes_with_halo": {
+        "1": 96034,
+        "10": 126,
+        "2": 37208,
+        "7": 46,
+        "9": 3826
+      },
+      "source_nodes": 15
+    },
+    "primary_lidar": {
+      "assigned_classes": {
+        "1": 25062
+      },
+      "assigned_to_fixed_crowns": 25062,
+      "dataset": "CA_AlamedaCo_2_2021",
+      "extracted_sha256": "54fc8155a3c5972e8f35186b56599e3dfd15a0ce9774cec91c4fdb743c9167e9",
+      "overlapping_verified_nodes": 36,
+      "seconds": 0.6294064579997212,
+      "sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3",
+      "source_classes_with_halo": {
+        "1": 1618053,
+        "2": 336436,
+        "20": 3011,
+        "9": 1526
+      },
+      "source_nodes": 65
+    }
+  }
+}

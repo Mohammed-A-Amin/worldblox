@@ -1,0 +1,12 @@
+{
+  "request_sha256": "95550fc490be6d7c839297feeda78403ae021861f1eb4b077038f92bb4c4efa1",
+  "crop_sha256": "243b259fe3ebb69c557f23ce6d2b6f78cc022035c650b33fcda73e7cc942db77",
+  "label": "door",
+  "box_within_requested_crop": [
+    27.5,
+    29.5,
+    54.0,
+    108.0
+  ],
+  "note": "Plain rectangular exterior doorway cut through horizontally hatched wall. Only one label supplied in the original cropped image."
+}

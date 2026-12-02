@@ -1,0 +1,34 @@
+{
+  "cut_area_m2": 15.24685419788748,
+  "components": 1,
+  "readback": {
+    "campus-chavez-joined": {
+      "CA_AlamedaCo_3_2021": {
+        "rays": 2237,
+        "blocked": 1093,
+        "body_hits": 415,
+        "near_surface": 186
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "rays": 86,
+        "blocked": 41,
+        "body_hits": 13,
+        "near_surface": 4
+      }
+    },
+    "campus-chavez-daylight": {
+      "CA_AlamedaCo_3_2021": {
+        "rays": 2237,
+        "blocked": 728,
+        "body_hits": 415,
+        "near_surface": 205
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "rays": 86,
+        "blocked": 25,
+        "body_hits": 13,
+        "near_surface": 5
+      }
+    }
+  }
+}

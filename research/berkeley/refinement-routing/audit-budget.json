@@ -1,0 +1,60 @@
+{
+  "assembly_sha256": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+  "outside_priority_queue": 134,
+  "known_proxy_discrepancies": 2,
+  "unknown": 59,
+  "known_passes": 73,
+  "possible_number_with_discrepancies_without_any_more_observations": [
+    2,
+    61
+  ],
+  "planned_fixed_audits_of_full_outside_queue_with_new_adjudication": [
+    {
+      "target_fraction": 0.1,
+      "max_findings_in_sample": 0,
+      "required_random_audits": 25
+    },
+    {
+      "target_fraction": 0.1,
+      "max_findings_in_sample": 1,
+      "required_random_audits": 39
+    },
+    {
+      "target_fraction": 0.1,
+      "max_findings_in_sample": 2,
+      "required_random_audits": 51
+    },
+    {
+      "target_fraction": 0.05,
+      "max_findings_in_sample": 0,
+      "required_random_audits": 46
+    },
+    {
+      "target_fraction": 0.05,
+      "max_findings_in_sample": 1,
+      "required_random_audits": 69
+    },
+    {
+      "target_fraction": 0.05,
+      "max_findings_in_sample": 2,
+      "required_random_audits": 88
+    },
+    {
+      "target_fraction": 0.02,
+      "max_findings_in_sample": 0,
+      "required_random_audits": 84
+    },
+    {
+      "target_fraction": 0.02,
+      "max_findings_in_sample": 1,
+      "required_random_audits": 116
+    },
+    {
+      "target_fraction": 0.02,
+      "max_findings_in_sample": 2,
+      "required_random_audits": 132
+    }
+  ],
+  "confidence": 0.95,
+  "interpretation": "Planning examples for a new frozen output and a competent independent adjudicator. No audit was performed. The unit is a feature satisfying a predeclared failure criterion. Date conflicts require adjudication. Budget is fixed before inspecting results."
+}

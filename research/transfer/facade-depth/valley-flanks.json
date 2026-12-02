@@ -1,0 +1,233 @@
+{
+  "3": [
+    {
+      "flight": 0,
+      "station_m": [
+        22.0,
+        26.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "below",
+      "usable": 1,
+      "near_outer": 0,
+      "near_back": 0
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        22.0,
+        26.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "above",
+      "usable": 14,
+      "near_outer": 0,
+      "near_back": 14
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        23.0,
+        42.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 2533,
+      "near_outer": 0,
+      "near_back": 46
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        44.0,
+        49.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 772,
+      "near_outer": 7,
+      "near_back": 65
+    },
+    {
+      "flight": 1,
+      "station_m": [
+        23.0,
+        42.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 92,
+      "near_outer": 0,
+      "near_back": 10
+    },
+    {
+      "flight": 1,
+      "station_m": [
+        44.0,
+        49.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 23,
+      "near_outer": 0,
+      "near_back": 3
+    }
+  ],
+  "4": [
+    {
+      "flight": 0,
+      "station_m": [
+        21.0,
+        29.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "below",
+      "usable": 52,
+      "near_outer": 24,
+      "near_back": 1
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        21.0,
+        29.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "above",
+      "usable": 46,
+      "near_outer": 0,
+      "near_back": 25
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        1.0,
+        11.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 1512,
+      "near_outer": 7,
+      "near_back": 104
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        13.0,
+        34.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 2615,
+      "near_outer": 95,
+      "near_back": 83
+    },
+    {
+      "flight": 1,
+      "station_m": [
+        1.0,
+        11.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 48,
+      "near_outer": 0,
+      "near_back": 9
+    },
+    {
+      "flight": 1,
+      "station_m": [
+        13.0,
+        34.0
+      ],
+      "height_m": [
+        95.25,
+        95.75
+      ],
+      "edge": "above",
+      "usable": 106,
+      "near_outer": 3,
+      "near_back": 14
+    }
+  ],
+  "6": [
+    {
+      "flight": 0,
+      "station_m": [
+        1.0,
+        5.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "below",
+      "usable": 780,
+      "near_outer": 119,
+      "near_back": 62
+    },
+    {
+      "flight": 0,
+      "station_m": [
+        1.0,
+        5.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "above",
+      "usable": 21,
+      "near_outer": 2,
+      "near_back": 14
+    },
+    {
+      "flight": 1,
+      "station_m": [
+        1.0,
+        5.0
+      ],
+      "height_m": [
+        75.25,
+        75.75
+      ],
+      "edge": "below",
+      "usable": 32,
+      "near_outer": 7,
+      "near_back": 3
+    }
+  ]
+}

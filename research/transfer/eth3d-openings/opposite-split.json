@@ -1,0 +1,7 @@
+{
+ "construction":["DSC_0302.JPG","DSC_0304.JPG","DSC_0305.JPG"],
+ "evaluation_image":"DSC_0303.JPG",
+ "selection":"Based solely on camera metadata before any pixel inspection. First subsequence with predominantly east-facing axes (opposite first wall) and consistent upward pitch; first, third and fourth cameras construct, intervening second camera evaluates.",
+ "geometry":"Unchanged whole-frame model, classifier, shared-visible and plane-sweep geometry; no site-specific tuning or input clicks. This is a disjoint camera block inside the same courtyard/dataset.",
+ "labels":"Mark visible glazed structural apertures on facade in evaluation frame before seeing any projected candidates. Large numbers or occlusions may require bounded named eval regions; publish coverage explicitly."
+}

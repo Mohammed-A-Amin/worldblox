@@ -1,0 +1,14 @@
+{
+  "height_m": 15.99999923706055,
+  "levels": 4,
+  "annotation_kinds": {
+    "lower": 25,
+    "upper": 28,
+    "base": 29,
+    "door": 1
+  },
+  "proposed": 156,
+  "truth": 82,
+  "matched": 0,
+  "vertical_only": 0
+}

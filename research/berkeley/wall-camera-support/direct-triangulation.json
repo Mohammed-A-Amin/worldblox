@@ -1,0 +1,355 @@
+{
+ "attribution": "Diagnostic direct SIFT ties in previously drawn building zones; includes glass entrance, masonry and adjoining faces; repeated textures/occluders and target-plane identity remain unresolved. Pixel consistency can be checked in an independent third view only when the same coordinate track extends to that view.",
+ "candidates": [
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 3.7372994533236845,
+   "max_reprojection_original_px": 0.4098164071968421,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     1853.568,
+     1206.336
+    ],
+    [
+     2026.9440000000002,
+     1192.7040000000002
+    ]
+   ],
+   "views": [
+    "332129543",
+    "332129547"
+   ],
+   "xyz_relative": [
+    1.3893995527908665,
+    0.9784694591104565,
+    9.678090445019144
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 3.760646707175593,
+   "max_reprojection_original_px": 0.11752517365978854,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     1857.408,
+     1160.2559999999999
+    ],
+    [
+     2030.4,
+     1125.5040000000001
+    ]
+   ],
+   "views": [
+    "332129543",
+    "332129547"
+   ],
+   "xyz_relative": [
+    1.4098946727236545,
+    0.8132026919289255,
+    9.785969743638175
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 3.7475745360740964,
+   "max_reprojection_original_px": 0.10763585553517849,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     1860.0959999999998,
+     1215.7440000000001
+    ],
+    [
+     2034.0480000000002,
+     1205.76
+    ]
+   ],
+   "views": [
+    "332129543",
+    "332129547"
+   ],
+   "xyz_relative": [
+    1.4254971172939437,
+    1.0206864994632234,
+    9.757161408065956
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 3.80942387962297,
+   "max_reprojection_original_px": 0.7839525172031091,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     1865.8559999999998,
+     1182.912
+    ],
+    [
+     2042.3040000000003,
+     1156.8
+    ]
+   ],
+   "views": [
+    "332129543",
+    "332129547"
+   ],
+   "xyz_relative": [
+    1.4434569454723107,
+    0.8948795212670626,
+    9.770962220124666
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 2.8131355213803415,
+   "max_reprojection_original_px": 0.10981585896972187,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     1946.4959999999999,
+     1059.648
+    ],
+    [
+     2158.4640000000004,
+     921.7920000000001
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    2.901759372282279,
+    1.2146392623376696,
+    20.463194644225588
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.031984403231748,
+   "max_reprojection_original_px": 0.4061764989135624,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2082.432,
+     1049.664
+    ],
+    [
+     2355.648,
+     890.304
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.2628886112870314,
+    1.00098169797095,
+    18.04553637191863
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.2102236124243575,
+   "max_reprojection_original_px": 0.26959271296324594,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2107.9680000000003,
+     1070.592
+    ],
+    [
+     2393.28,
+     914.6879999999999
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.3565972381046025,
+    1.0969702635554375,
+    17.79055895769625
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.33863405109754,
+   "max_reprojection_original_px": 0.9535704519265445,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2134.272,
+     1088.4479999999999
+    ],
+    [
+     2428.224,
+     934.4639999999999
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.4910095686720792,
+    1.181242844812483,
+    17.721784065363053
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.357361452226901,
+   "max_reprojection_original_px": 0.48477164501479225,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2158.4640000000004,
+     1174.848
+    ],
+    [
+     2462.784,
+     1047.168
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.668228973327668,
+    1.6550295849138945,
+    17.789306961780458
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.40597968303716,
+   "max_reprojection_original_px": 0.11163010513714139,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2160.192,
+     1115.904
+    ],
+    [
+     2461.248,
+     970.176
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.66182201532418,
+    1.333067239801744,
+    17.799150954340263
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.3861277247106285,
+   "max_reprojection_original_px": 0.7679361286937867,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2161.728,
+     1156.8
+    ],
+    [
+     2466.0480000000002,
+     1024.32
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.679610617530056,
+    1.5571051743437476,
+    17.78332468481858
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.390710095062783,
+   "max_reprojection_original_px": 0.163618426011648,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2164.8,
+     1143.5520000000001
+    ],
+    [
+     2467.9680000000003,
+     1006.08
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.7054452600603796,
+    1.486479137836445,
+    17.838112561177088
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.401789779769013,
+   "max_reprojection_original_px": 0.3701848249564133,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2185.5359999999996,
+     1134.5279999999998
+    ],
+    [
+     2488.32,
+     993.0240000000001
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    3.882742365780685,
+    1.4510736172661305,
+    18.098203067533024
+   ]
+  },
+  {
+   "front_of_all_cameras": true,
+   "max_pair_ray_angle_deg": 4.517060027699368,
+   "max_reprojection_original_px": 0.22946860244028827,
+   "passed_two_view_numeric": true,
+   "pixel_observations": [
+    [
+     2196.288,
+     767.8079999999999
+    ],
+    [
+     2454.336,
+     540.8639999999999
+    ]
+   ],
+   "views": [
+    "332129547",
+    "332129551"
+   ],
+   "xyz_relative": [
+    4.210218433350101,
+    -0.6470368097022322,
+    19.578049102166784
+   ]
+  }
+ ]
+}

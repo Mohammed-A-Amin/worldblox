@@ -1,0 +1,374 @@
+{
+  "image": "DSC_0328.JPG",
+  "source_sha256": "ba6230b1c2a2980cac18c0493e9007525ffae5771949de95aabc6a7760be03e7",
+  "geometry_seal_sha256": "c4fe0ce328a08e814cb5fbc6494a522cc6b46e3f42d1b46742f9ac33aba63ba3",
+  "size": [
+    1000,
+    666
+  ],
+  "scope": "All identifiable windows with a visible bounding-box center in central 80% of both axes and at least 18 pixels in both dimensions. Group glazed panes by exterior structural frame. Visible slats in a framed shutter assembly count. Other opaque blind bays are explicit ambiguities. Bounding boxes enclose visible frame, with occluding banners/rails included only between visible frame segments. Photographic view-only score, no predicted overlays or laser consumed for labels.",
+  "audit_polygons": [
+    [
+      [
+        100.0,
+        66.60000000000001
+      ],
+      [
+        900.0,
+        66.60000000000001
+      ],
+      [
+        900.0,
+        599.4
+      ],
+      [
+        100.0,
+        599.4
+      ]
+    ]
+  ],
+  "boxes": [
+    {
+      "id": "upper_slatted_1",
+      "box": [
+        199,
+        87,
+        251,
+        155
+      ],
+      "center_probe": [
+        225.0,
+        121.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "upper_slatted_2",
+      "box": [
+        274,
+        62,
+        329,
+        130
+      ],
+      "center_probe": [
+        301.5,
+        96.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "high_glass_1",
+      "box": [
+        354,
+        137,
+        404,
+        207
+      ],
+      "center_probe": [
+        379.0,
+        172.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "high_glass_2",
+      "box": [
+        455,
+        109,
+        513,
+        185
+      ],
+      "center_probe": [
+        484.0,
+        147.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "high_glass_3",
+      "box": [
+        573,
+        72,
+        642,
+        157
+      ],
+      "center_probe": [
+        607.5,
+        114.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "high_glass_4",
+      "box": [
+        701,
+        35,
+        792,
+        126
+      ],
+      "center_probe": [
+        746.5,
+        80.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "large_1",
+      "box": [
+        151,
+        302,
+        200,
+        397
+      ],
+      "center_probe": [
+        175.5,
+        349.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "large_2",
+      "box": [
+        240,
+        281,
+        287,
+        384
+      ],
+      "center_probe": [
+        263.5,
+        332.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "large_3",
+      "box": [
+        338,
+        261,
+        396,
+        375
+      ],
+      "center_probe": [
+        367.0,
+        318.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "large_4",
+      "box": [
+        453,
+        240,
+        515,
+        359
+      ],
+      "center_probe": [
+        484.0,
+        299.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "large_5",
+      "box": [
+        583,
+        217,
+        666,
+        342
+      ],
+      "center_probe": [
+        624.5,
+        279.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_rack_left",
+      "box": [
+        125,
+        473,
+        172,
+        562
+      ],
+      "center_probe": [
+        148.5,
+        517.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_rack_right",
+      "box": [
+        209,
+        456,
+        267,
+        564
+      ],
+      "center_probe": [
+        238.0,
+        510.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_3",
+      "box": [
+        316,
+        448,
+        380,
+        567
+      ],
+      "center_probe": [
+        348.0,
+        507.5
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_4",
+      "box": [
+        444,
+        437,
+        519,
+        569
+      ],
+      "center_probe": [
+        481.5,
+        503.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_5",
+      "box": [
+        592,
+        424,
+        697,
+        570
+      ],
+      "center_probe": [
+        644.5,
+        497.0
+      ],
+      "clipped": false
+    },
+    {
+      "id": "base_6",
+      "box": [
+        770,
+        412,
+        911,
+        571
+      ],
+      "center_probe": [
+        840.5,
+        491.5
+      ],
+      "clipped": false
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "upper_smooth",
+      "box": [
+        116,
+        116,
+        162,
+        172
+      ],
+      "reason": "Blank pale panel under a shared brick arch; no visible shutter slats or glazing."
+    },
+    {
+      "id": "second_smooth_1",
+      "box": [
+        183,
+        184,
+        230,
+        250
+      ],
+      "reason": "Blind bay without visible slats or sash."
+    },
+    {
+      "id": "second_smooth_2",
+      "box": [
+        263,
+        164,
+        313,
+        229
+      ],
+      "reason": "Blind bay without visible slats or sash."
+    },
+    {
+      "id": "large_smooth_1",
+      "box": [
+        726,
+        182,
+        848,
+        325
+      ],
+      "reason": "Broad smooth-panel infill, no visible glazing or slats."
+    },
+    {
+      "id": "top_left_cropped",
+      "box": [
+        364,
+        29,
+        415,
+        102
+      ],
+      "reason": "Recognizable glazed window whose center falls above the 66.6 px audit limit."
+    },
+    {
+      "id": "mid_roof_hidden",
+      "box": [
+        108,
+        207,
+        140,
+        231
+      ],
+      "reason": "Arch and a small piece of plaster above projecting roof; uncertain infill."
+    }
+  ],
+  "solid_probes": [
+    [
+      236,
+      265
+    ],
+    [
+      311,
+      177
+    ],
+    [
+      426,
+      212
+    ],
+    [
+      536,
+      196
+    ],
+    [
+      692,
+      279
+    ],
+    [
+      516,
+      381
+    ],
+    [
+      403,
+      485
+    ],
+    [
+      561,
+      477
+    ],
+    [
+      731,
+      478
+    ],
+    [
+      829,
+      355
+    ]
+  ]
+}

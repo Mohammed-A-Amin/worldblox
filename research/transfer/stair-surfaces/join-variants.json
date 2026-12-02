@@ -1,0 +1,62 @@
+{
+  "mosswood-approach-original": {
+    "join_max_change_per_10cm_m": [
+      0.3057921539920585,
+      0.2302747243955423,
+      0.3601963928190912
+    ],
+    "first_metre_path_max_grade": 0.23681762518748428,
+    "held_points": 19,
+    "held_mae_m": 0.19658368421052705,
+    "within12m_mae_m": 0.22991913043478254,
+    "older_ground_points": 0
+  },
+  "mosswood-approach-new": {
+    "join_max_change_per_10cm_m": [
+      0.05110685067683107,
+      0.09000071811462362,
+      0.3601942080498475
+    ],
+    "first_metre_path_max_grade": 0.511074513811991,
+    "held_points": 19,
+    "held_mae_m": 0.04489210526315751,
+    "within12m_mae_m": 0.08407108695652153,
+    "older_ground_points": 0
+  },
+  "mosswood-approach-overlap": {
+    "join_max_change_per_10cm_m": [
+      0.04488878941913299,
+      0.045773238638844305,
+      0.04608722621244965
+    ],
+    "first_metre_path_max_grade": 0.5110675638667317,
+    "held_points": 19,
+    "held_mae_m": 0.04489210526315751,
+    "within12m_mae_m": 0.08407108695652153,
+    "older_ground_points": 0
+  },
+  "mosswood-approach-linked": {
+    "join_max_change_per_10cm_m": [
+      0.010559902878355842,
+      0.010664032338837615,
+      0.010737183676582163
+    ],
+    "first_metre_path_max_grade": 0.12436179454368812,
+    "held_points": 19,
+    "held_mae_m": 0.04489210526315751,
+    "within12m_mae_m": 0.08208978260869616,
+    "older_ground_points": 0
+  },
+  "mosswood-approach-terminal": {
+    "join_max_change_per_10cm_m": [
+      0.010559902878355842,
+      0.010664032338837615,
+      0.010737183676582163
+    ],
+    "first_metre_path_max_grade": 0.12436179454368812,
+    "held_points": 19,
+    "held_mae_m": 0.04489210526315751,
+    "within12m_mae_m": 0.08208978260869616,
+    "older_ground_points": 0
+  }
+}

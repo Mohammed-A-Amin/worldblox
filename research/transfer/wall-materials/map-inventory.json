@@ -1,0 +1,18 @@
+{
+  "berkeley-campus-upper-doors": {
+    "emitted": 400,
+    "mapped_matches": 400,
+    "wall_materials": {
+      "concrete": 2
+    },
+    "wall_colors": {}
+  },
+  "cambridge-hedges-verified": {
+    "emitted": 263,
+    "mapped_matches": 263,
+    "wall_materials": {
+      "limestone": 4
+    },
+    "wall_colors": {}
+  }
+}

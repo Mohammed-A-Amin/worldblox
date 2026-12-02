@@ -1,0 +1,16 @@
+[
+  {
+    "build": "greenhouse-surveyed-ridges",
+    "pairs": 240,
+    "within_25cm": 22,
+    "median_abs_m": 3.2000243899599,
+    "p90_abs_m": 3.2664769133779727
+  },
+  {
+    "build": "oxford-surveyed-ledge",
+    "pairs": 240,
+    "within_25cm": 198,
+    "median_abs_m": 0.08518899809287461,
+    "p90_abs_m": 3.3148126786623138
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "schema": "worldblox.facades/1",
+  "feature_id": "w24024509",
+  "faces": [
+    "east",
+    "west",
+    "north",
+    "south"
+  ],
+  "target": {
+    "placed_landmark_sha256": "24b243aff1d3c027f4ec7ccfc54822d403e4a3568120150bf2cfdc26020996ef",
+    "sha256": "f7f722b9e9530d230f289d98a05ad18dd18bbca36cc79e4b2d6a0c8fac58a465",
+    "origin_east_up_south_m": [
+      783.0683062573597,
+      57.0,
+      405.1282866519269
+    ],
+    "nodes": [
+      "accessible_door",
+      "balusters",
+      "balusters_02",
+      "blind_slat",
+      "bronze",
+      "cast_bead",
+      "cast_surround",
+      "door_glass",
+      "elevations_base_stone_0",
+      "elevations_base_stone_1",
+      "elevations_breast_coping_0",
+      "elevations_brick_breasts_0",
+      "elevations_capitals_0",
+      "elevations_cast_iron_0",
+      "elevations_cornice_brackets_0",
+      "elevations_courses_0",
+      "elevations_end_panels_0",
+      "elevations_glazing_0",
+      "elevations_pilaster_flutes_0",
+      "elevations_pilasters_0",
+      "elevations_sills_0",
+      "elevations_spandrel_0",
+      "elevations_west_door_joinery_0",
+      "elevations_west_door_leaf_0",
+      "elevations_west_door_liner_0",
+      "elevations_west_transom_0",
+      "elevations_window_hoods_0",
+      "elevations_window_reveals_0",
+      "elevations_window_sash_0",
+      "elevations_window_sash_1",
+      "finials",
+      "globe",
+      "mahogany",
+      "masonry_wall_00",
+      "masonry_wall_01",
+      "masonry_wall_02",
+      "masonry_wall_03",
+      "masonry_wall_04",
+      "masonry_wall_05",
+      "masonry_wall_06",
+      "masonry_wall_07",
+      "masonry_wall_08",
+      "masonry_wall_09",
+      "masonry_wall_10",
+      "masonry_wall_11",
+      "porch_cast",
+      "porch_panel",
+      "porch_stone",
+      "roof_brick",
+      "roof_copper",
+      "roof_glass",
+      "roof_iron",
+      "roof_slate",
+      "roof_stone",
+      "roof_wood",
+      "window_glass_cool",
+      "window_glass_shade",
+      "window_sash"
+    ]
+  },
+  "construction_photos": [
+    {
+      "session": "Daderot/2013-11-15",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04888.JPG",
+      "sha256": "9b9017f3dae1e24a68d222555628311666ee290c1092b8c9197af660d1bd274e"
+    },
+    {
+      "session": "Daderot/2013-11-15",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04885.JPG",
+      "sha256": "5126109e54794342ff74fad8b32455620264ef10f6a5eb8d5558ded2302dee68"
+    },
+    {
+      "session": "University Archives/west circa 1885",
+      "source_url": "https://cshe.berkeley.edu/sites/default/files/chronicle_number_1_copy.pdf#page=14",
+      "sha256": "99da8de19040b678fb87a168b454fe0b2d9678aeb5c1612bee6619a4733d0232"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0345",
+      "sha256": "c4aa03c955c1f3b1e183763b88ce47b44dc78e55065fabb07f2e49485d88baba"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0346",
+      "sha256": "2f31c0bbfe5c8e9909115f108b0de7f9f0ca7d6fdd90c03bbb051f896968f51c"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0347",
+      "sha256": "5c3320b0ea7de7f3f242208bc0f3a91d84db86277101050eb4fe0f6842dadbbb"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0348",
+      "sha256": "1a8c0b9fef74845a4a8e81d1a35acf9fcccf26f1d5534534433407efada7cb0b"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0349",
+      "sha256": "77d76f1b4525f32df14de3c033b429f14e8eb4dfa40ffee0a0ae860b89203c75"
+    },
+    {
+      "session": "UC Berkeley NISEE/retrofit archive",
+      "source_url": "https://nisee.berkeley.edu/elibrary/Image/CR0350",
+      "sha256": "3935fdced7f792029611a56fdca889140ce302ba71199b8247e5e6f56f33b4c8"
+    },
+    {
+      "session": "UC Berkeley access office/alternate entrance",
+      "source_url": "https://odac.berkeley.edu/wayfinding/campus-buildings/south-hall",
+      "sha256": "28c4bfff01206d2907f0919ebb99be41cc26aa2788c17adc19cd727d0772883b"
+    }
+  ],
+  "aperture_node_globs": [
+    "*glazing*",
+    "*glass*",
+    "*observed_openings*",
+    "*windowpane*",
+    "*window_sash*",
+    "*blind_slat*"
+  ],
+  "views": [
+    {
+      "id": "east-2018",
+      "face": "east",
+      "role": "heldout",
+      "blind_model_sha256": "f38835b4ff9ff26cfd862af47c095aff3ecb76ff149ceaf628f574c2eb2b594c",
+      "photo": {
+        "sha256": "3e8d61729f846713c6b6159f69c6d8421b7d96fd5940aa350a5a30e8c61235e3",
+        "session": "HOUYIMIN/2018-08-17",
+        "source_url": "https://commons.wikimedia.org/wiki/File:South_Hall_at_UC_Berkeley.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "HOUYIMIN"
+      },
+      "annotation": {
+        "path": "heldout-2018.json",
+        "sha256": "3f141359090ceba565b95a3b88f52b530f31d103dfe02c0af1712052f2e1763e"
+      },
+      "camera": {
+        "intrinsics_px": [
+          [
+            751.1565157216644,
+            0.0,
+            500.0
+          ],
+          [
+            0.0,
+            751.1565157216644,
+            375.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cv_camera_to_region_m": [
+          [
+            0.4674672533130001,
+            -0.1955064433920821,
+            -0.8621204066571494,
+            773.8286762464721
+          ],
+          [
+            -0.012287355693641214,
+            -0.9765806552322959,
+            0.2148004765267474,
+            94.9189447783659
+          ],
+          [
+            -0.8839249888270412,
+            -0.08981900868493913,
+            -0.4589217337504087,
+            462.2045399757705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "control_count": 15,
+        "control_p90_px": 7.072839364151386
+      },
+      "probe_groups": [
+        {
+          "id": "facade_windows",
+          "field": "facade_window_glass_px",
+          "expects": "opening"
+        },
+        {
+          "id": "dormer_windows",
+          "field": "dormer_glass_px",
+          "expects": "opening"
+        },
+        {
+          "id": "opaque_surfaces",
+          "field": "solid_wall_or_roof_px",
+          "expects": "solid"
+        }
+      ],
+      "silhouette": {
+        "field": "roofline_px",
+        "opening_kernel_wh": [
+          5,
+          7
+        ]
+      },
+      "thresholds": {
+        "basis": "Diagnostic targets selected after the original pilot. Applying them to this already-exposed capture is regression grading. A new site experiment should freeze its own thresholds and holdout before selection.",
+        "min_controls": 8,
+        "max_control_p90_fraction": 0.01,
+        "roofline": {
+          "min_columns": 25,
+          "min_hit_fraction": 1.0,
+          "max_p90_fraction": 0.01
+        },
+        "groups": {
+          "facade_windows": {
+            "min_probes": 16,
+            "min_match_fraction": 0.9
+          },
+          "dormer_windows": {
+            "min_probes": 8,
+            "min_match_fraction": 0.75
+          },
+          "opaque_surfaces": {
+            "min_probes": 12,
+            "min_match_fraction": 0.9
+          }
+        }
+      },
+      "reservation": "exposed"
+    }
+  ],
+  "source_scope": "The east camera/projected controls use the pinned 2013 geometry reference. The 2018 photo session was reserved for the earlier first blind candidate. The current artifact is a replay. Other construction inputs are described in the landmark elevation and roof records. Revalidate the construction-source inventory when binding a new generator."
+}

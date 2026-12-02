@@ -1,0 +1,146 @@
+{
+  "half_widths": {
+    "w184876631/-1": 5.400000000000001,
+    "w184876631/1": 6.600000000000001,
+    "w22016936/-1": 6.600000000000001,
+    "w22016936/1": 8.600000000000001
+  },
+  "held_stations": 35,
+  "held_median_m": 0.0,
+  "held_p90_m": 0.20000000000000018,
+  "added_area_m2": 337.3508965429289,
+  "marks": [
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": false
+    },
+    {
+      "original": false,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": true,
+      "candidate": true
+    },
+    {
+      "original": false,
+      "candidate": true
+    }
+  ]
+}

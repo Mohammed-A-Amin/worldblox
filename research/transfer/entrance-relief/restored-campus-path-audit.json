@@ -1,0 +1,3150 @@
+{
+  "intervals": 141,
+  "probes": 6455,
+  "body_hits": 5428,
+  "cases": [
+    {
+      "way": "w1365665765",
+      "building": "r6411209",
+      "name": "Evans Hall",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 169.44466515280217,
+      "probes": 425,
+      "known": 425,
+      "body_hits": 425,
+      "longest_blocked_probes": 425,
+      "low_only": 0,
+      "location": [
+        782.0153276059698,
+        178.00030634176352,
+        99.6940783462506
+      ],
+      "longest_m": 169.34466515280215
+    },
+    {
+      "way": "w1365856727",
+      "building": "w24025035",
+      "name": "Hildebrand Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 129.19569743470203,
+      "probes": 324,
+      "known": 324,
+      "body_hits": 324,
+      "longest_blocked_probes": 324,
+      "low_only": 0,
+      "location": [
+        1010.317111466667,
+        316.43129002555844,
+        101.83312333882223
+      ],
+      "longest_m": 129.095697434702
+    },
+    {
+      "way": "w1367998729",
+      "building": "w24025440",
+      "name": "Haas Pavilion",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 77.96723744031469,
+      "probes": 196,
+      "known": 196,
+      "body_hits": 196,
+      "longest_blocked_probes": 196,
+      "low_only": 0,
+      "location": [
+        455.7405370755105,
+        664.135645577687,
+        75.95237100438011
+      ],
+      "longest_m": 77.8672374403147
+    },
+    {
+      "way": "w430890029",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 59.145233655194545,
+      "probes": 149,
+      "known": 149,
+      "body_hits": 149,
+      "longest_blocked_probes": 149,
+      "low_only": 0,
+      "location": [
+        771.5617902660956,
+        117.41084321840185,
+        102.2004330470437
+      ],
+      "longest_m": 59.04523365519455
+    },
+    {
+      "way": "w1367993891",
+      "building": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 58.15203011588778,
+      "probes": 147,
+      "known": 147,
+      "body_hits": 147,
+      "longest_blocked_probes": 147,
+      "low_only": 0,
+      "location": [
+        666.6059031693688,
+        691.2521599561933,
+        82.93535172968375
+      ],
+      "longest_m": 58.05203011588779
+    },
+    {
+      "way": "w1090888162",
+      "building": "w1090888145",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2"
+      },
+      "length_m": 55.851266715972876,
+      "probes": 141,
+      "known": 141,
+      "body_hits": 141,
+      "longest_blocked_probes": 141,
+      "low_only": 0,
+      "location": [
+        1020.4525993289811,
+        446.97233030305915,
+        101.31784651402853
+      ],
+      "longest_m": 55.75126671597288
+    },
+    {
+      "way": "w1037015078",
+      "building": "w1013176600",
+      "name": "Stadium Parking Garage",
+      "building_type": "parking",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 55.02183099523162,
+      "probes": 139,
+      "known": 139,
+      "body_hits": 139,
+      "longest_blocked_probes": 139,
+      "low_only": 0,
+      "location": [
+        1207.0502277480987,
+        297.0300503052006,
+        119.78869178777943
+      ],
+      "longest_m": 54.92183099523162
+    },
+    {
+      "way": "w1110681843",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "footway",
+        "location": "roof"
+      },
+      "length_m": 58.021428058843654,
+      "probes": 147,
+      "known": 147,
+      "body_hits": 144,
+      "longest_blocked_probes": 134,
+      "low_only": 3,
+      "location": [
+        725.3816134317793,
+        308.4875959071089,
+        93.96856116655687
+      ],
+      "longest_m": 52.76404062894662
+    },
+    {
+      "way": "w1023479339",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3"
+      },
+      "length_m": 51.36279312431542,
+      "probes": 130,
+      "known": 130,
+      "body_hits": 130,
+      "longest_blocked_probes": 130,
+      "low_only": 0,
+      "location": [
+        779.0919481632708,
+        128.75478480078087,
+        102.42584182137809
+      ],
+      "longest_m": 51.26279312431542
+    },
+    {
+      "way": "w1363267897",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "layer": "-1",
+        "surface": "concrete"
+      },
+      "length_m": 50.12824980685922,
+      "probes": 127,
+      "known": 127,
+      "body_hits": 127,
+      "longest_blocked_probes": 127,
+      "low_only": 0,
+      "location": [
+        561.4751416164714,
+        636.4111179973163,
+        77.1196603537513
+      ],
+      "longest_m": 50.02824980685923
+    },
+    {
+      "way": "w1367993898",
+      "building": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 50.115342883048335,
+      "probes": 127,
+      "known": 127,
+      "body_hits": 127,
+      "longest_blocked_probes": 127,
+      "low_only": 0,
+      "location": [
+        637.6496516353803,
+        667.1089281223477,
+        80.36825103612526
+      ],
+      "longest_m": 50.01534288304834
+    },
+    {
+      "way": "w1034049275",
+      "building": "w24025035",
+      "name": "Hildebrand Hall",
+      "building_type": "university",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete",
+        "tunnel": "building_passage"
+      },
+      "length_m": 47.11355261016207,
+      "probes": 119,
+      "known": 119,
+      "body_hits": 119,
+      "longest_blocked_probes": 119,
+      "low_only": 0,
+      "location": [
+        992.2054081407998,
+        311.58029825085396,
+        100.84271600477148
+      ],
+      "longest_m": 47.01355261016207
+    },
+    {
+      "way": "w1365856722",
+      "building": "w24025036",
+      "name": "Giauque Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 46.437719794282245,
+      "probes": 118,
+      "known": 118,
+      "body_hits": 118,
+      "longest_blocked_probes": 118,
+      "low_only": 0,
+      "location": [
+        955.9949424067499,
+        315.9524375102869,
+        100.58923669499241
+      ],
+      "longest_m": 46.33771979428225
+    },
+    {
+      "way": "w1153344622",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "length_m": 46.11482684042189,
+      "probes": 117,
+      "known": 117,
+      "body_hits": 117,
+      "longest_blocked_probes": 117,
+      "low_only": 0,
+      "location": [
+        1166.125468175283,
+        638.2618533563092,
+        100.82553487310862
+      ],
+      "longest_m": 46.0148268404219
+    },
+    {
+      "way": "w1367997071",
+      "building": "w24025430",
+      "name": "Zellerbach Hall",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway",
+        "layer": "-1"
+      },
+      "length_m": 44.013575142173515,
+      "probes": 112,
+      "known": 112,
+      "body_hits": 112,
+      "longest_blocked_probes": 112,
+      "low_only": 0,
+      "location": [
+        574.6296019089074,
+        694.8766913094884,
+        79.78595810259485
+      ],
+      "longest_m": 43.91357514217352
+    },
+    {
+      "way": "w1535105029",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "footway",
+        "location": "roof"
+      },
+      "length_m": 39.451454480469266,
+      "probes": 100,
+      "known": 100,
+      "body_hits": 100,
+      "longest_blocked_probes": 100,
+      "low_only": 0,
+      "location": [
+        697.675596571749,
+        309.74951224945625,
+        90.39121597012023
+      ],
+      "longest_m": 39.35145448046927
+    },
+    {
+      "way": "w1011972750",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "footway",
+        "location": "roof"
+      },
+      "length_m": 39.14014150096904,
+      "probes": 99,
+      "known": 99,
+      "body_hits": 99,
+      "longest_blocked_probes": 99,
+      "low_only": 0,
+      "location": [
+        700.1829190708077,
+        285.0555150864972,
+        91.43174551552322
+      ],
+      "longest_m": 39.04014150096904
+    },
+    {
+      "way": "w1314520884",
+      "building": "w27293995.0",
+      "name": "The Law Building",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "level:ref": "2"
+      },
+      "length_m": 32.09298456437012,
+      "probes": 82,
+      "known": 82,
+      "body_hits": 82,
+      "longest_blocked_probes": 82,
+      "low_only": 0,
+      "location": [
+        1209.521821590492,
+        631.8104614759441,
+        104.05584326582661
+      ],
+      "longest_m": 31.992984564370122
+    },
+    {
+      "way": "w44075198",
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 30.948749912046164,
+      "probes": 79,
+      "known": 79,
+      "body_hits": 79,
+      "longest_blocked_probes": 79,
+      "low_only": 0,
+      "location": [
+        796.7595851908596,
+        89.91591140131493,
+        103.1937681984315
+      ],
+      "longest_m": 30.848749912046163
+    },
+    {
+      "way": "w1365860774",
+      "building": "w32224854",
+      "name": "Gerson Bakar Faculty Building",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 30.168937199162453,
+      "probes": 77,
+      "known": 77,
+      "body_hits": 77,
+      "longest_blocked_probes": 77,
+      "low_only": 0,
+      "location": [
+        1191.1509092766828,
+        405.8658291617274,
+        114.1637539445815
+      ],
+      "longest_m": 30.068937199162452
+    },
+    {
+      "way": "w1090888161",
+      "building": "w1090888146",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2"
+      },
+      "length_m": 29.969914742067886,
+      "probes": 76,
+      "known": 76,
+      "body_hits": 76,
+      "longest_blocked_probes": 76,
+      "low_only": 0,
+      "location": [
+        1060.1128314953946,
+        465.7897840548141,
+        102.47739983431123
+      ],
+      "longest_m": 29.869914742067884
+    },
+    {
+      "way": "w25932424",
+      "building": "w24024685",
+      "name": "Genetics and Plant Biology",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "surface": "brick",
+        "tunnel": "building_passage"
+      },
+      "length_m": 28.13882955372097,
+      "probes": 72,
+      "known": 72,
+      "body_hits": 72,
+      "longest_blocked_probes": 72,
+      "low_only": 0,
+      "location": [
+        198.31147401546147,
+        217.8503081337671,
+        75.48644536738257
+      ],
+      "longest_m": 28.03882955372097
+    },
+    {
+      "way": "w1090888163",
+      "building": "w1090888144",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2",
+        "surface": "paved"
+      },
+      "length_m": 26.889573579745786,
+      "probes": 69,
+      "known": 69,
+      "body_hits": 61,
+      "longest_blocked_probes": 61,
+      "low_only": 8,
+      "location": [
+        1066.6636753420762,
+        433.27082594618537,
+        103.25676026272669
+      ],
+      "longest_m": 23.637859040952165
+    },
+    {
+      "way": "w1090888160",
+      "building": "w1090888144",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2",
+        "surface": "paved"
+      },
+      "length_m": 22.857016142677544,
+      "probes": 59,
+      "known": 59,
+      "body_hits": 59,
+      "longest_blocked_probes": 59,
+      "low_only": 0,
+      "location": [
+        1055.0069501684293,
+        430.86519750610483,
+        101.33923227568701
+      ],
+      "longest_m": 22.757016142677543
+    },
+    {
+      "way": "w263159506",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "footway",
+        "location": "roof"
+      },
+      "length_m": 22.471993252962207,
+      "probes": 58,
+      "known": 58,
+      "body_hits": 58,
+      "longest_blocked_probes": 58,
+      "low_only": 0,
+      "location": [
+        706.2752544149511,
+        294.08458856688816,
+        91.32171604667249
+      ],
+      "longest_m": 22.371993252962206
+    },
+    {
+      "way": "w1374002892",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 22.664539406295052,
+      "probes": 58,
+      "known": 58,
+      "body_hits": 55,
+      "longest_blocked_probes": 55,
+      "low_only": 2,
+      "location": [
+        1230.6620585377218,
+        626.9845332071322,
+        104.21382918140675
+      ],
+      "longest_m": 21.37693206912163
+    },
+    {
+      "way": "w1365664060",
+      "building": "w24024499.0",
+      "name": "Campbell Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 20.325005644861537,
+      "probes": 52,
+      "known": 52,
+      "body_hits": 52,
+      "longest_blocked_probes": 52,
+      "low_only": 0,
+      "location": [
+        858.2969693493703,
+        275.33828217871053,
+        103.22559857082372
+      ],
+      "longest_m": 20.225005644861536
+    },
+    {
+      "way": "w1037015082",
+      "building": "w128463206",
+      "name": null,
+      "building_type": "yes",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway"
+      },
+      "length_m": 18.967357583441697,
+      "probes": 49,
+      "known": 49,
+      "body_hits": 49,
+      "longest_blocked_probes": 49,
+      "low_only": 0,
+      "location": [
+        1011.3689915566746,
+        239.14733923413928,
+        108.69964069464574
+      ],
+      "longest_m": 18.867357583441695
+    },
+    {
+      "way": "w1363267892",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "layer": "1",
+        "surface": "concrete"
+      },
+      "length_m": 18.871531469318597,
+      "probes": 49,
+      "known": 49,
+      "body_hits": 49,
+      "longest_blocked_probes": 49,
+      "low_only": 0,
+      "location": [
+        573.3632890109074,
+        649.0100745047471,
+        79.82029160449676
+      ],
+      "longest_m": 18.771531469318596
+    },
+    {
+      "way": "w1345304265",
+      "building": "w24025442",
+      "name": "Recreational Sports Facility",
+      "building_type": "yes",
+      "tags": {
+        "colonnade:left": "open",
+        "covered": "colonnade",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 68.06837368192897,
+      "probes": 172,
+      "known": 172,
+      "body_hits": 48,
+      "longest_blocked_probes": 48,
+      "low_only": 87,
+      "location": [
+        350.45801014156245,
+        780.705945963094,
+        70.5790160278831
+      ],
+      "longest_m": 18.681365865793346
+    },
+    {
+      "way": "w262173806",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 18.43240346712958,
+      "probes": 48,
+      "known": 48,
+      "body_hits": 48,
+      "longest_blocked_probes": 48,
+      "low_only": 0,
+      "location": [
+        805.1490373767366,
+        127.14599104629465,
+        102.24297142523312
+      ],
+      "longest_m": 18.332403467129577
+    },
+    {
+      "way": "w1363971184",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "layer": "-1"
+      },
+      "length_m": 17.730652912914522,
+      "probes": 46,
+      "known": 46,
+      "body_hits": 46,
+      "longest_blocked_probes": 46,
+      "low_only": 0,
+      "location": [
+        644.6728358847945,
+        611.4058857406178,
+        83.05590854321433
+      ],
+      "longest_m": 17.63065291291452
+    },
+    {
+      "way": "w1013182109",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "footway"
+      },
+      "length_m": 79.53945215594173,
+      "probes": 200,
+      "known": 200,
+      "body_hits": 159,
+      "longest_blocked_probes": 45,
+      "low_only": 41,
+      "location": [
+        1129.4867315420395,
+        178.67943748327377,
+        123.21489579494322
+      ],
+      "longest_m": 17.56450198422833
+    },
+    {
+      "way": "w903957349",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3"
+      },
+      "length_m": 17.36473608113092,
+      "probes": 45,
+      "known": 45,
+      "body_hits": 45,
+      "longest_blocked_probes": 45,
+      "low_only": 0,
+      "location": [
+        760.2059199195974,
+        153.78943010996417,
+        101.46659030792044
+      ],
+      "longest_m": 17.26473608113092
+    },
+    {
+      "way": "w1374002894",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 14.93435600935768,
+      "probes": 39,
+      "known": 39,
+      "body_hits": 39,
+      "longest_blocked_probes": 39,
+      "low_only": 0,
+      "location": [
+        1223.1262988125247,
+        633.8870260460591,
+        104.12114460707106
+      ],
+      "longest_m": 14.834356009357679
+    },
+    {
+      "way": "w1153344624",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "layer": "1"
+      },
+      "length_m": 14.193002816814538,
+      "probes": 37,
+      "known": 37,
+      "body_hits": 37,
+      "longest_blocked_probes": 37,
+      "low_only": 0,
+      "location": [
+        1151.5723325138042,
+        654.3376799681683,
+        99.74510955810547
+      ],
+      "longest_m": 14.093002816814536
+    },
+    {
+      "way": "w1309152860",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "covered": "no",
+        "highway": "footway",
+        "informal": "no",
+        "lit": "no",
+        "wheelchair": "yes"
+      },
+      "length_m": 15.584215771750426,
+      "probes": 40,
+      "known": 40,
+      "body_hits": 36,
+      "longest_blocked_probes": 36,
+      "low_only": 0,
+      "location": [
+        1221.1723182448695,
+        644.8523363290966,
+        104.13110180650311
+      ],
+      "longest_m": 13.89609107721192
+    },
+    {
+      "way": "w1090888150",
+      "building": "w1090888147",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2",
+        "surface": "paved"
+      },
+      "length_m": 13.478226766231218,
+      "probes": 35,
+      "known": 35,
+      "body_hits": 35,
+      "longest_blocked_probes": 35,
+      "low_only": 0,
+      "location": [
+        1068.1975390540533,
+        452.05638318415265,
+        103.14083018747367
+      ],
+      "longest_m": 13.378226766231217
+    },
+    {
+      "way": "w1309152866",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "bridge": "yes",
+        "covered": "no",
+        "highway": "footway",
+        "informal": "no",
+        "layer": "2",
+        "level:ref": "2",
+        "oneway": "no"
+      },
+      "length_m": 13.24189521846954,
+      "probes": 35,
+      "known": 35,
+      "body_hits": 35,
+      "longest_blocked_probes": 35,
+      "low_only": 0,
+      "location": [
+        1226.7205015389409,
+        624.2804896525369,
+        104.64261828160438
+      ],
+      "longest_m": 13.14189521846954
+    },
+    {
+      "way": "w430890017",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3"
+      },
+      "length_m": 12.883189758927761,
+      "probes": 34,
+      "known": 34,
+      "body_hits": 34,
+      "longest_blocked_probes": 34,
+      "low_only": 0,
+      "location": [
+        758.9898197691489,
+        128.06852068174274,
+        101.27807142549493
+      ],
+      "longest_m": 12.78318975892776
+    },
+    {
+      "way": "w1321995808",
+      "building": "w1321995816",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "layer": "2",
+        "surface": "concrete"
+      },
+      "length_m": 24.818506253709952,
+      "probes": 64,
+      "known": 64,
+      "body_hits": 43,
+      "longest_blocked_probes": 33,
+      "low_only": 21,
+      "location": [
+        529.1345551084496,
+        293.24908358292515,
+        78.03674508697668
+      ],
+      "longest_m": 12.555431747916165
+    },
+    {
+      "way": "w430889514",
+      "building": "w24025036",
+      "name": "Giauque Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "steps",
+        "incline": "down",
+        "layer": "1",
+        "source": "Bing"
+      },
+      "length_m": 11.81842866545205,
+      "probes": 31,
+      "known": 31,
+      "body_hits": 31,
+      "longest_blocked_probes": 31,
+      "low_only": 0,
+      "location": [
+        969.4697661325771,
+        322.2265538352677,
+        100.9106674194336
+      ],
+      "longest_m": 11.718428665452048
+    },
+    {
+      "way": "w431122981",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "footway"
+      },
+      "length_m": 98.44470020196727,
+      "probes": 248,
+      "known": 248,
+      "body_hits": 94,
+      "longest_blocked_probes": 30,
+      "low_only": 154,
+      "location": [
+        1152.8104065483612,
+        209.40801746364295,
+        132.6297210805022
+      ],
+      "longest_m": 11.546543748409107
+    },
+    {
+      "way": "w1363968743",
+      "building": "w24025431",
+      "name": "Zellerbach Playhouse",
+      "building_type": "yes",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "layer": "-1"
+      },
+      "length_m": 11.619501619553947,
+      "probes": 31,
+      "known": 31,
+      "body_hits": 31,
+      "longest_blocked_probes": 31,
+      "low_only": 0,
+      "location": [
+        486.2453966457816,
+        679.2397182564091,
+        76.2700202301218
+      ],
+      "longest_m": 11.519501619553946
+    },
+    {
+      "way": "w903957338",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 11.475396717892721,
+      "probes": 30,
+      "known": 30,
+      "body_hits": 30,
+      "longest_blocked_probes": 30,
+      "low_only": 0,
+      "location": [
+        800.4367559993304,
+        110.75598630582768,
+        102.40848528733689
+      ],
+      "longest_m": 11.37539671789272
+    },
+    {
+      "way": "w1010268842",
+      "building": "w37060599",
+      "name": "Allston Place",
+      "building_type": "apartments",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 11.441273118985572,
+      "probes": 30,
+      "known": 30,
+      "body_hits": 30,
+      "longest_blocked_probes": 30,
+      "low_only": 0,
+      "location": [
+        55.48970593218113,
+        600.5215501719049,
+        60.3989119603312
+      ],
+      "longest_m": 11.341273118985571
+    },
+    {
+      "way": "w1010268843",
+      "building": "w37060599",
+      "name": "Allston Place",
+      "building_type": "apartments",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 10.255320325222769,
+      "probes": 27,
+      "known": 27,
+      "body_hits": 27,
+      "longest_blocked_probes": 27,
+      "low_only": 0,
+      "location": [
+        50.0855734752411,
+        621.6507716650832,
+        59.900338182727864
+      ],
+      "longest_m": 10.155320325222768
+    },
+    {
+      "way": "w311059210",
+      "building": "w24025424",
+      "name": "Stephens Hall",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "tunnel": "building_passage"
+      },
+      "length_m": 10.138183831043136,
+      "probes": 27,
+      "known": 27,
+      "body_hits": 27,
+      "longest_blocked_probes": 27,
+      "low_only": 0,
+      "location": [
+        835.6027397996676,
+        439.5541057816071,
+        93.26492625369495
+      ],
+      "longest_m": 10.038183831043135
+    },
+    {
+      "way": "w1090888159",
+      "building": "r14526854.0",
+      "name": "Minor Hall Addition",
+      "building_type": "university",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "indoor": "no",
+        "layer": "2",
+        "level": "2"
+      },
+      "length_m": 9.977345367702599,
+      "probes": 26,
+      "known": 26,
+      "body_hits": 26,
+      "longest_blocked_probes": 26,
+      "low_only": 0,
+      "location": [
+        1038.1688512015094,
+        431.6151447837822,
+        101.18756129523648
+      ],
+      "longest_m": 9.877345367702597
+    },
+    {
+      "way": "w903957356",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 9.905586645364744,
+      "probes": 26,
+      "known": 26,
+      "body_hits": 26,
+      "longest_blocked_probes": 26,
+      "low_only": 0,
+      "location": [
+        767.2138404938801,
+        147.07142181739357,
+        102.40109091283651
+      ],
+      "longest_m": 9.805586645364743
+    },
+    {
+      "way": "w431122952",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.663579272477495,
+      "probes": 51,
+      "known": 51,
+      "body_hits": 28,
+      "longest_blocked_probes": 26,
+      "low_only": 8,
+      "location": [
+        1098.9237970822012,
+        161.4520739090215,
+        131.36583807532077
+      ],
+      "longest_m": 9.781789636238747
+    },
+    {
+      "way": "w1341427600",
+      "building": "w1341427607",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 9.470735293051696,
+      "probes": 25,
+      "known": 25,
+      "body_hits": 25,
+      "longest_blocked_probes": 25,
+      "low_only": 0,
+      "location": [
+        1069.9253914240155,
+        712.7011516955099,
+        96.28618851020241
+      ],
+      "longest_m": 9.370735293051695
+    },
+    {
+      "way": "w1374002893",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 8.624101672202512,
+      "probes": 23,
+      "known": 23,
+      "body_hits": 23,
+      "longest_blocked_probes": 23,
+      "low_only": 0,
+      "location": [
+        1226.1221949726703,
+        625.8788052563596,
+        104.11786644432966
+      ],
+      "longest_m": 8.52410167220251
+    },
+    {
+      "way": "w431329611",
+      "building": "w109190447",
+      "name": "O'Brien Breezeway",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "layer": "-1",
+        "level": "1"
+      },
+      "length_m": 7.924866734766957,
+      "probes": 21,
+      "known": 21,
+      "body_hits": 21,
+      "longest_blocked_probes": 21,
+      "low_only": 0,
+      "location": [
+        710.3193527953778,
+        156.9361636610283,
+        101.00509081026787
+      ],
+      "longest_m": 7.824866734766958
+    },
+    {
+      "way": "w1365860775",
+      "building": "w32224854",
+      "name": "Gerson Bakar Faculty Building",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 7.8396032185986835,
+      "probes": 21,
+      "known": 21,
+      "body_hits": 21,
+      "longest_blocked_probes": 21,
+      "low_only": 0,
+      "location": [
+        1190.8537539970462,
+        397.21349051903576,
+        113.42070067066282
+      ],
+      "longest_m": 7.739603218598684
+    },
+    {
+      "way": "w1364194329",
+      "building": "w24024508",
+      "name": "Bancroft Library",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "surface": "brick"
+      },
+      "length_m": 7.69886154853514,
+      "probes": 21,
+      "known": 21,
+      "body_hits": 21,
+      "longest_blocked_probes": 21,
+      "low_only": 0,
+      "location": [
+        707.0356066978422,
+        379.99081106247064,
+        90.7093292508783
+      ],
+      "longest_m": 7.59886154853514
+    },
+    {
+      "way": "w1363267894",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "length_m": 7.590230349443329,
+      "probes": 20,
+      "known": 20,
+      "body_hits": 20,
+      "longest_blocked_probes": 20,
+      "low_only": 0,
+      "location": [
+        579.164276968736,
+        651.023041366191,
+        79.97829521656142
+      ],
+      "longest_m": 7.49023034944333
+    },
+    {
+      "way": "w1033362952",
+      "building": "w473599691",
+      "name": "Foothill Hillside 6 - 8",
+      "building_type": "dormitory",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 7.445951523573094,
+      "probes": 20,
+      "known": 20,
+      "body_hits": 20,
+      "longest_blocked_probes": 20,
+      "low_only": 0,
+      "location": [
+        1121.3236177121275,
+        67.3258913117015,
+        139.14673173518625
+      ],
+      "longest_m": 7.3459515235730946
+    },
+    {
+      "way": "w1011972749",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "steps",
+        "incline": "down",
+        "location": "roof",
+        "ramp": "no",
+        "surface": "concrete"
+      },
+      "length_m": 7.328049840434923,
+      "probes": 20,
+      "known": 20,
+      "body_hits": 20,
+      "longest_blocked_probes": 20,
+      "low_only": 0,
+      "location": [
+        696.947669211113,
+        302.07011583334406,
+        90.46439361572266
+      ],
+      "longest_m": 7.228049840434923
+    },
+    {
+      "way": "w473598489",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 7.197941780106661,
+      "probes": 19,
+      "known": 19,
+      "body_hits": 19,
+      "longest_blocked_probes": 19,
+      "low_only": 0,
+      "location": [
+        1148.9075868121195,
+        217.72733037627074,
+        132.55343105029965
+      ],
+      "longest_m": 7.0979417801066615
+    },
+    {
+      "way": "w1013182130",
+      "building": "w1013182110",
+      "name": null,
+      "building_type": "yes",
+      "tags": {
+        "access": "customers",
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 13.25924437213107,
+      "probes": 35,
+      "known": 35,
+      "body_hits": 34,
+      "longest_blocked_probes": 19,
+      "low_only": 1,
+      "location": [
+        1080.38198370822,
+        141.40708817406122,
+        128.42586399197614
+      ],
+      "longest_m": 6.966658785245859
+    },
+    {
+      "way": "w1367993900",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "layer": "-1"
+      },
+      "length_m": 6.8384552139208665,
+      "probes": 19,
+      "known": 19,
+      "body_hits": 19,
+      "longest_blocked_probes": 19,
+      "low_only": 0,
+      "location": [
+        625.4591744244442,
+        614.6291062433753,
+        79.98042607941177
+      ],
+      "longest_m": 6.738455213920867
+    },
+    {
+      "way": "w1013182141",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.033558811011602,
+      "probes": 49,
+      "known": 49,
+      "body_hits": 22,
+      "longest_blocked_probes": 18,
+      "low_only": 16,
+      "location": [
+        1148.8604546101667,
+        193.45800475779646,
+        129.66350103176646
+      ],
+      "longest_m": 6.705635412233276
+    },
+    {
+      "way": "w1013182142",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.22691642009412,
+      "probes": 50,
+      "known": 50,
+      "body_hits": 19,
+      "longest_blocked_probes": 18,
+      "low_only": 11,
+      "location": [
+        1150.1606500615862,
+        205.90841790412313,
+        131.53187561035156
+      ],
+      "longest_m": 6.63586896207347
+    },
+    {
+      "way": "w1365860774",
+      "building": "w1037015080",
+      "name": null,
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 6.6073260085775765,
+      "probes": 18,
+      "known": 18,
+      "body_hits": 18,
+      "longest_blocked_probes": 18,
+      "low_only": 0,
+      "location": [
+        1198.5353282561884,
+        417.2675250362933,
+        115.79804804748764
+      ],
+      "longest_m": 6.507326008577577
+    },
+    {
+      "way": "w1365860773",
+      "building": "w1037015080",
+      "name": null,
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 6.481014432934186,
+      "probes": 18,
+      "known": 18,
+      "body_hits": 18,
+      "longest_blocked_probes": 18,
+      "low_only": 0,
+      "location": [
+        1199.006056760164,
+        424.1745246546443,
+        116.58943661989885
+      ],
+      "longest_m": 6.381014432934187
+    },
+    {
+      "way": "w1013182138",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.834164419575185,
+      "probes": 51,
+      "known": 51,
+      "body_hits": 20,
+      "longest_blocked_probes": 17,
+      "low_only": 11,
+      "location": [
+        1133.3462846387574,
+        162.45814665584905,
+        131.32058715820312
+      ],
+      "longest_m": 6.314932614264059
+    },
+    {
+      "way": "w1013182139",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 20.171605333925886,
+      "probes": 52,
+      "known": 52,
+      "body_hits": 19,
+      "longest_blocked_probes": 17,
+      "low_only": 14,
+      "location": [
+        1142.8912068782613,
+        171.10826102178183,
+        131.03192138671875
+      ],
+      "longest_m": 6.296974222408121
+    },
+    {
+      "way": "w1013182136",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 20.001468282763426,
+      "probes": 52,
+      "known": 52,
+      "body_hits": 17,
+      "longest_blocked_probes": 17,
+      "low_only": 10,
+      "location": [
+        1109.222237208014,
+        156.7041037041463,
+        132.27865600585938
+      ],
+      "longest_m": 6.243597892631662
+    },
+    {
+      "way": "w473598564",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 6.053128883125975,
+      "probes": 17,
+      "known": 17,
+      "body_hits": 17,
+      "longest_blocked_probes": 17,
+      "low_only": 0,
+      "location": [
+        1099.6786598149538,
+        155.81344898705558,
+        132.74984141881558
+      ],
+      "longest_m": 5.953128883125975
+    },
+    {
+      "way": "w1554386341",
+      "building": "w396383943.0",
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "building_type": "museum",
+      "tags": {
+        "bicycle": "dismount",
+        "covered": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 5.982200551555174,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        67.70371638898155,
+        527.7704398135575,
+        60.76172578131618
+      ],
+      "longest_m": 5.882200551555174
+    },
+    {
+      "way": "w1377317986",
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 5.963607778890067,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        795.0070331840491,
+        93.89298110931944,
+        103.26589366584388
+      ],
+      "longest_m": 5.863607778890067
+    },
+    {
+      "way": "w431122946",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 20.42526922511357,
+      "probes": 53,
+      "known": 53,
+      "body_hits": 27,
+      "longest_blocked_probes": 16,
+      "low_only": 12,
+      "location": [
+        1141.1558348258372,
+        216.01499375224768,
+        129.83223504802302
+      ],
+      "longest_m": 5.863058430321224
+    },
+    {
+      "way": "w1367993903",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "incline": "down",
+        "layer": "-1",
+        "wheelchair": "yes"
+      },
+      "length_m": 5.912984622442043,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        636.0369821051252,
+        610.2365849778197,
+        79.82467115546234
+      ],
+      "longest_m": 5.812984622442043
+    },
+    {
+      "way": "w1377317985",
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 5.898323832063195,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        792.5692277557924,
+        86.72690100355396,
+        103.3850348959354
+      ],
+      "longest_m": 5.798323832063195
+    },
+    {
+      "way": "w1363968732",
+      "building": "w24025430",
+      "name": "Zellerbach Hall",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway",
+        "layer": "-1"
+      },
+      "length_m": 5.724098725879864,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        553.9058898861039,
+        673.9704519975538,
+        76.33654796320049
+      ],
+      "longest_m": 5.624098725879865
+    },
+    {
+      "way": "w1013182113",
+      "building": "w1013182110",
+      "name": null,
+      "building_type": "yes",
+      "tags": {
+        "access": "customers",
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 5.680368030858617,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 16,
+      "longest_blocked_probes": 16,
+      "low_only": 0,
+      "location": [
+        1064.8326634685811,
+        128.0590992436047,
+        126.343303703064
+      ],
+      "longest_m": 5.580368030858617
+    },
+    {
+      "way": "w1367998733",
+      "building": "w24025440",
+      "name": "Haas Pavilion",
+      "building_type": "yes",
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up"
+      },
+      "length_m": 5.4177953458626655,
+      "probes": 15,
+      "known": 15,
+      "body_hits": 15,
+      "longest_blocked_probes": 15,
+      "low_only": 0,
+      "location": [
+        458.00475439037416,
+        660.7505779315102,
+        75.9232177734375
+      ],
+      "longest_m": 5.317795345862666
+    },
+    {
+      "way": "w1011972748",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 5.339969568029616,
+      "probes": 15,
+      "known": 15,
+      "body_hits": 15,
+      "longest_blocked_probes": 15,
+      "low_only": 0,
+      "location": [
+        697.375738199348,
+        307.2483387836106,
+        90.411986970954
+      ],
+      "longest_m": 5.2399695680296166
+    },
+    {
+      "way": "w1152840450",
+      "building": "w1037015080",
+      "name": null,
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 5.269813859802374,
+      "probes": 15,
+      "known": 15,
+      "body_hits": 15,
+      "longest_blocked_probes": 15,
+      "low_only": 0,
+      "location": [
+        1198.7766038241657,
+        420.75426865970275,
+        116.73876087073349
+      ],
+      "longest_m": 5.169813859802375
+    },
+    {
+      "way": "w1367998725",
+      "building": "w24025440",
+      "name": "Haas Pavilion",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "incline": "up",
+        "wheelchair": "yes"
+      },
+      "length_m": 5.041387590745629,
+      "probes": 14,
+      "known": 14,
+      "body_hits": 14,
+      "longest_blocked_probes": 14,
+      "low_only": 0,
+      "location": [
+        464.1126475636548,
+        701.7454283966135,
+        76.2554907508826
+      ],
+      "longest_m": 4.941387590745629
+    },
+    {
+      "way": "w1309152879",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "covered": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "lit": "no",
+        "oneway": "no",
+        "ramp": "separate",
+        "step_count": "11",
+        "surface": "concrete",
+        "tactile_paving": "no"
+      },
+      "length_m": 5.801241437596106,
+      "probes": 16,
+      "known": 16,
+      "body_hits": 14,
+      "longest_blocked_probes": 14,
+      "low_only": 1,
+      "location": [
+        1233.1789131088585,
+        642.1702245426243,
+        105.29764556884766
+      ],
+      "longest_m": 4.941075912583292
+    },
+    {
+      "way": "w24026043",
+      "building": "w1562322753",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 5.004233199270951,
+      "probes": 14,
+      "known": 14,
+      "body_hits": 14,
+      "longest_blocked_probes": 14,
+      "low_only": 0,
+      "location": [
+        803.6654181351122,
+        361.34892236646436,
+        98.53119027733872
+      ],
+      "longest_m": 4.904233199270951
+    },
+    {
+      "way": "w1314520874",
+      "building": "w27293997.0",
+      "name": "Simon Hall",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level:ref": "2"
+      },
+      "length_m": 4.966380407239311,
+      "probes": 14,
+      "known": 14,
+      "body_hits": 14,
+      "longest_blocked_probes": 14,
+      "low_only": 0,
+      "location": [
+        1235.7393447758213,
+        622.6958876738883,
+        106.72109840050733
+      ],
+      "longest_m": 4.866380407239311
+    },
+    {
+      "way": "w1013182140",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.335706086341105,
+      "probes": 50,
+      "known": 50,
+      "body_hits": 13,
+      "longest_blocked_probes": 13,
+      "low_only": 18,
+      "location": [
+        1149.316085623697,
+        181.58857703163454,
+        131.38851928710938
+      ],
+      "longest_m": 4.710785164001902
+    },
+    {
+      "way": "w1013182137",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "steps"
+      },
+      "length_m": 19.442886021728956,
+      "probes": 50,
+      "known": 50,
+      "body_hits": 12,
+      "longest_blocked_probes": 12,
+      "low_only": 20,
+      "location": [
+        1121.413610835241,
+        159.68392406499416,
+        130.46705627441406
+      ],
+      "longest_m": 4.342280535490174
+    },
+    {
+      "way": "w311059204",
+      "building": "w1562322753",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones",
+        "wheelchair": "yes"
+      },
+      "length_m": 4.363899612309358,
+      "probes": 12,
+      "known": 12,
+      "body_hits": 12,
+      "longest_blocked_probes": 12,
+      "low_only": 0,
+      "location": [
+        804.5251433507465,
+        363.5712242345833,
+        98.596178777488
+      ],
+      "longest_m": 4.263899612309358
+    },
+    {
+      "way": "w1327128530",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 4.101268518776607,
+      "probes": 12,
+      "known": 12,
+      "body_hits": 12,
+      "longest_blocked_probes": 12,
+      "low_only": 0,
+      "location": [
+        1163.8768891659136,
+        628.5023433439015,
+        100.99153022793514
+      ],
+      "longest_m": 4.001268518776607
+    },
+    {
+      "way": "w1365856724",
+      "building": "w24025036",
+      "name": "Giauque Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 4.039820484456347,
+      "probes": 12,
+      "known": 12,
+      "body_hits": 12,
+      "longest_blocked_probes": 12,
+      "low_only": 0,
+      "location": [
+        955.3942657978143,
+        322.13636231245886,
+        100.61766756557901
+      ],
+      "longest_m": 3.939820484456347
+    },
+    {
+      "way": "w910274512",
+      "building": "r6411209",
+      "name": "Evans Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 3.989391459049199,
+      "probes": 11,
+      "known": 11,
+      "body_hits": 11,
+      "longest_blocked_probes": 11,
+      "low_only": 0,
+      "location": [
+        825.6736293582311,
+        204.59162941329078,
+        103.19336309758408
+      ],
+      "longest_m": 3.8893914590491994
+    },
+    {
+      "way": "w1365856729",
+      "building": "w128463206",
+      "name": null,
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 3.9399421570140216,
+      "probes": 11,
+      "known": 11,
+      "body_hits": 11,
+      "longest_blocked_probes": 11,
+      "low_only": 0,
+      "location": [
+        1005.0670439838574,
+        244.59269219979996,
+        107.43991055771485
+      ],
+      "longest_m": 3.839942157014022
+    },
+    {
+      "way": "w1011972747",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "no",
+        "surface": "concrete"
+      },
+      "length_m": 3.701371934866968,
+      "probes": 11,
+      "known": 11,
+      "body_hits": 11,
+      "longest_blocked_probes": 11,
+      "low_only": 0,
+      "location": [
+        695.1033921532922,
+        304.6921413429119,
+        90.50921630859375
+      ],
+      "longest_m": 3.601371934866968
+    },
+    {
+      "way": "w1381840387",
+      "building": "r6411209",
+      "name": "Evans Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "steps",
+        "layer": "-1"
+      },
+      "length_m": 3.367549430278269,
+      "probes": 10,
+      "known": 10,
+      "body_hits": 10,
+      "longest_blocked_probes": 10,
+      "low_only": 0,
+      "location": [
+        809.6316512402382,
+        167.85936495265844,
+        102.02233123779297
+      ],
+      "longest_m": 3.2675494302782693
+    },
+    {
+      "way": "w1090888157",
+      "building": "r14526854.0",
+      "name": "Minor Hall Addition",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "length_m": 3.329652912523622,
+      "probes": 10,
+      "known": 10,
+      "body_hits": 10,
+      "longest_blocked_probes": 10,
+      "low_only": 0,
+      "location": [
+        1038.2275376633368,
+        431.2936595255053,
+        101.18792525476765
+      ],
+      "longest_m": 3.229652912523622
+    },
+    {
+      "way": "w1381840388",
+      "building": "r6411209",
+      "name": "Evans Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "steps",
+        "layer": "-1"
+      },
+      "length_m": 3.284393935389162,
+      "probes": 10,
+      "known": 10,
+      "body_hits": 10,
+      "longest_blocked_probes": 10,
+      "low_only": 0,
+      "location": [
+        785.8551198645638,
+        174.94865529097035,
+        102.04024505615234
+      ],
+      "longest_m": 3.184393935389162
+    },
+    {
+      "way": "w1013182143",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "footway"
+      },
+      "length_m": 3.198878388852469,
+      "probes": 9,
+      "known": 9,
+      "body_hits": 9,
+      "longest_blocked_probes": 9,
+      "low_only": 0,
+      "location": [
+        1152.1836800454053,
+        215.4108885080317,
+        132.51611223456698
+      ],
+      "longest_m": 3.0988783888524694
+    },
+    {
+      "way": "w1153344623",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "layer": "1"
+      },
+      "length_m": 2.9705545550415247,
+      "probes": 9,
+      "known": 9,
+      "body_hits": 9,
+      "longest_blocked_probes": 9,
+      "low_only": 0,
+      "location": [
+        1143.110067966095,
+        655.7647096096065,
+        100.03125284012616
+      ],
+      "longest_m": 2.870554555041525
+    },
+    {
+      "way": "w1389946256",
+      "building": "w1389946257",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "level": "1",
+        "surface": "brick",
+        "wheelchair": "no"
+      },
+      "length_m": 2.962695352683686,
+      "probes": 9,
+      "known": 9,
+      "body_hits": 9,
+      "longest_blocked_probes": 9,
+      "low_only": 0,
+      "location": [
+        13.033863307929556,
+        661.663550422535,
+        59.35662587125687
+      ],
+      "longest_m": 2.8626953526836862
+    },
+    {
+      "way": "w1321995809",
+      "building": "w1321995816",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "ramp": "no"
+      },
+      "length_m": 2.935781360418008,
+      "probes": 9,
+      "known": 9,
+      "body_hits": 9,
+      "longest_blocked_probes": 9,
+      "low_only": 0,
+      "location": [
+        530.7466065602189,
+        293.30109427693196,
+        79.26727542739559
+      ],
+      "longest_m": 2.835781360418008
+    },
+    {
+      "way": "w1365847665",
+      "building": "w24025424",
+      "name": "Stephens Hall",
+      "building_type": "university",
+      "tags": {
+        "covered": "yes",
+        "highway": "steps",
+        "tunnel": "building_passage"
+      },
+      "length_m": 2.7481486151686627,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        837.7322056735054,
+        445.4344161957965,
+        91.19868061345768
+      ],
+      "longest_m": 2.648148615168663
+    },
+    {
+      "way": "w1314520882",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 2.678531423731395,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        1228.7818245579394,
+        614.8676591148545,
+        104.16933116885697
+      ],
+      "longest_m": 2.578531423731395
+    },
+    {
+      "way": "w1367993896",
+      "building": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "incline": "up",
+        "layer": "-1",
+        "wheelchair": "yes"
+      },
+      "length_m": 2.646983988839381,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        669.0069995109055,
+        699.5703647827162,
+        82.82001543866879
+      ],
+      "longest_m": 2.5469839888393815
+    },
+    {
+      "way": "w473937735",
+      "building": "w473599694",
+      "name": "Stern Hall",
+      "building_type": "dormitory",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 2.5874120608267317,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        1085.118960173146,
+        64.81102285804782,
+        131.62819460603188
+      ],
+      "longest_m": 2.487412060826732
+    },
+    {
+      "way": "w428833982",
+      "building": "w431330584",
+      "name": "Sather Lane Shops",
+      "building_type": "retail",
+      "tags": {
+        "highway": "footway",
+        "name": "Sather Lane",
+        "surface": "paved",
+        "tunnel": "building_passage"
+      },
+      "length_m": 2.5649807012765136,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        626.0034239620271,
+        809.1634350729413,
+        78.78959523472705
+      ],
+      "longest_m": 2.464980701276514
+    },
+    {
+      "way": "w1321995797",
+      "building": "w24025027",
+      "name": "Moffitt Undergraduate Library",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 2.5580051583482972,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        532.2527968401746,
+        295.13358770814,
+        80.76312501922891
+      ],
+      "longest_m": 2.4580051583482976
+    },
+    {
+      "way": "w1023479340",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "steps",
+        "incline": "down",
+        "level": "3"
+      },
+      "length_m": 2.5028063463021892,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        762.010387945146,
+        133.67539772731254,
+        102.34307098388672
+      ],
+      "longest_m": 2.4028063463021896
+    },
+    {
+      "way": "w1367997077",
+      "building": "w24025430",
+      "name": "Zellerbach Hall",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 2.496779062986528,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        574.9394629031347,
+        693.2092905796245,
+        79.79214638015601
+      ],
+      "longest_m": 2.3967790629865284
+    },
+    {
+      "way": "w1327128532",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 2.4332012665157,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        1165.3861145027097,
+        642.482629433612,
+        100.60839783029591
+      ],
+      "longest_m": 2.3332012665157005
+    },
+    {
+      "way": "w1367998727",
+      "building": "w24025440",
+      "name": "Haas Pavilion",
+      "building_type": "yes",
+      "tags": {
+        "highway": "steps"
+      },
+      "length_m": 2.432871616039791,
+      "probes": 8,
+      "known": 8,
+      "body_hits": 8,
+      "longest_blocked_probes": 8,
+      "low_only": 0,
+      "location": [
+        467.34241801998917,
+        701.5138252533494,
+        76.26522064208984
+      ],
+      "longest_m": 2.3328716160397915
+    },
+    {
+      "way": "w1090888149",
+      "building": "w1090888146",
+      "name": "Minor Hall Addition",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "indoor": "no",
+        "level": "2",
+        "surface": "paved"
+      },
+      "length_m": 2.2971792819937744,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        1068.815820787454,
+        460.1604421190595,
+        102.89813409505352
+      ],
+      "longest_m": 2.1971792819937748
+    },
+    {
+      "way": "w910274556",
+      "building": "r21101300",
+      "name": "Main Stacks",
+      "building_type": "library",
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no"
+      },
+      "length_m": 2.2835001544442246,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        720.0661174979272,
+        279.25780848454394,
+        93.63453674316406
+      ],
+      "longest_m": 2.183500154444225
+    },
+    {
+      "way": "w1377318963",
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 2.2595023184729253,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        739.8020753991375,
+        109.83984944988678,
+        102.1263257511186
+      ],
+      "longest_m": 2.1595023184729256
+    },
+    {
+      "way": "w1377318962",
+      "building": "w24024351",
+      "name": "Davis Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 2.256236281990536,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        737.7174106187952,
+        102.92129423468498,
+        102.39685601736659
+      ],
+      "longest_m": 2.1562362819905365
+    },
+    {
+      "way": "w1363267893",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "covered": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "layer": "-1",
+        "level": "0;1",
+        "lit": "yes",
+        "step_count": "21"
+      },
+      "length_m": 2.105781306410038,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        575.7681385195402,
+        652.6658321292492,
+        80.03582000732422
+      ],
+      "longest_m": 2.0057813064100385
+    },
+    {
+      "way": "w903957339",
+      "building": "w25079275",
+      "name": "Grimes Engineering Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "steps",
+        "incline": "down",
+        "level": "3",
+        "surface": "concrete"
+      },
+      "length_m": 2.1019005228431276,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        802.3106701417701,
+        117.07652513968024,
+        102.07603454589844
+      ],
+      "longest_m": 2.001900522843128
+    },
+    {
+      "way": "w1321995809",
+      "building": "w24025027",
+      "name": "Moffitt Undergraduate Library",
+      "building_type": "university",
+      "tags": {
+        "covered": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "ramp": "no"
+      },
+      "length_m": 2.08057336999,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        530.9228321676147,
+        295.44847207762973,
+        79.6265710745423
+      ],
+      "longest_m": 1.9805733699900003
+    },
+    {
+      "way": "w1321995809",
+      "building": "w24025027",
+      "name": "Moffitt Undergraduate Library",
+      "building_type": "university",
+      "tags": {
+        "covered": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "ramp": "no"
+      },
+      "length_m": 2.0632232583601,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        531.7990718345494,
+        295.18957236859757,
+        80.37864777566946
+      ],
+      "longest_m": 1.9632232583601
+    },
+    {
+      "way": "w1363971187",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 2.016034638956044,
+      "probes": 7,
+      "known": 7,
+      "body_hits": 7,
+      "longest_blocked_probes": 7,
+      "low_only": 0,
+      "location": [
+        645.6200960059087,
+        610.9924452405965,
+        83.20573803988646
+      ],
+      "longest_m": 1.9160346389560439
+    },
+    {
+      "way": "w1389946255",
+      "building": "w1389946257",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "no",
+        "level": "0;1",
+        "ramp": "no",
+        "surface": "brick"
+      },
+      "length_m": 1.9640397097043132,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        10.783445022777363,
+        662.0102012539811,
+        59.32253289222717
+      ],
+      "longest_m": 1.864039709704313
+    },
+    {
+      "way": "w1314520883",
+      "building": "w27293997.0",
+      "name": "Simon Hall",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway",
+        "level:ref": "2"
+      },
+      "length_m": 1.9291480871588087,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        1236.0393082689066,
+        612.8228692613127,
+        108.50058298408099
+      ],
+      "longest_m": 1.8291480871588086
+    },
+    {
+      "way": "w1554386342",
+      "building": "w396383943.0",
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "building_type": "museum",
+      "tags": {
+        "bicycle": "dismount",
+        "covered": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 1.9144279097264594,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        67.60444460324354,
+        526.6640921912397,
+        60.779699042186486
+      ],
+      "longest_m": 1.8144279097264593
+    },
+    {
+      "way": "w1367998726",
+      "building": "w24025440",
+      "name": "Haas Pavilion",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 1.8463111283577087,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        465.22768578046055,
+        701.7811898126048,
+        76.27423903837173
+      ],
+      "longest_m": 1.7463111283577086
+    },
+    {
+      "way": "w1365665764",
+      "building": "r6411209",
+      "name": "Evans Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 1.8452515259778328,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        819.2728253038624,
+        180.3290196564001,
+        103.19613569911954
+      ],
+      "longest_m": 1.7452515259778327
+    },
+    {
+      "way": "w1367993895",
+      "building": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "building_type": "university",
+      "tags": {
+        "highway": "steps",
+        "layer": "-1"
+      },
+      "length_m": 1.6992162621059828,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 6,
+      "longest_blocked_probes": 6,
+      "low_only": 0,
+      "location": [
+        671.0157626517412,
+        720.6893834427974,
+        82.22460174560547
+      ],
+      "longest_m": 1.5992162621059827
+    },
+    {
+      "way": "w1321995797",
+      "building": "w1321995816",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "length_m": 1.5417937498337495,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        531.625811460659,
+        293.2880443107528,
+        79.99677167486891
+      ],
+      "longest_m": 1.4417937498337494
+    },
+    {
+      "way": "w1367997079",
+      "building": "w24025430",
+      "name": "Zellerbach Hall",
+      "building_type": "theatre",
+      "tags": {
+        "highway": "footway",
+        "incline": "up",
+        "layer": "-1",
+        "wheelchair": "yes"
+      },
+      "length_m": 1.5314878927748732,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        572.1610984294218,
+        673.7419569320477,
+        79.80428715981499
+      ],
+      "longest_m": 1.431487892774873
+    },
+    {
+      "way": "w1013182144",
+      "building": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "building_type": "theatre",
+      "tags": {
+        "access": "customers",
+        "highway": "footway"
+      },
+      "length_m": 1.4915980951468915,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        1102.1860227326347,
+        153.7787181090129,
+        132.75834023074728
+      ],
+      "longest_m": 1.3915980951468914
+    },
+    {
+      "way": "w1314520887",
+      "building": "w314724579",
+      "name": "The Law Building South",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 1.476553902191591,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        1221.1351552743156,
+        626.6718217219418,
+        104.14180359386839
+      ],
+      "longest_m": 1.376553902191591
+    },
+    {
+      "way": "w1389946258",
+      "building": "w1389946257",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "level": "0",
+        "surface": "brick"
+      },
+      "length_m": 1.4047010347106612,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        14.148024034381184,
+        661.4357691130751,
+        59.37930195109131
+      ],
+      "longest_m": 1.3047010347106611
+    },
+    {
+      "way": "w1367993901",
+      "building": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "building_type": "yes",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 1.2529378104267677,
+      "probes": 5,
+      "known": 5,
+      "body_hits": 5,
+      "longest_blocked_probes": 5,
+      "low_only": 0,
+      "location": [
+        636.6415411494021,
+        612.9359836428307,
+        79.8751580607576
+      ],
+      "longest_m": 1.1529378104267676
+    },
+    {
+      "way": "w1365856728",
+      "building": "w24025035",
+      "name": "Hildebrand Hall",
+      "building_type": "university",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 1.1105928353824905,
+      "probes": 4,
+      "known": 4,
+      "body_hits": 4,
+      "longest_blocked_probes": 4,
+      "low_only": 0,
+      "location": [
+        1009.3525101318179,
+        312.04738298161476,
+        101.8366510666289
+      ],
+      "longest_m": 1.0105928353824905
+    },
+    {
+      "way": "w1034706057",
+      "building": "w1034706054",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "wheelchair": "yes"
+      },
+      "length_m": 13.743854807878355,
+      "probes": 36,
+      "known": 36,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1080852428",
+      "building": "w1080852429",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "bicycle": "yes",
+        "covered": "yes",
+        "highway": "footway",
+        "surface": "paved"
+      },
+      "length_m": 1.9259148288464571,
+      "probes": 6,
+      "known": 6,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1318006529",
+      "building": "w312354278",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 18.517481819037677,
+      "probes": 48,
+      "known": 48,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1333103009",
+      "building": "w308186255",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "yes",
+        "foot": "permissive",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "concrete"
+      },
+      "length_m": 5.521790497971281,
+      "probes": 15,
+      "known": 15,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1333103014",
+      "building": "w308186255",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "yes",
+        "foot": "permissive",
+        "highway": "footway",
+        "lit": "yes",
+        "note:wheelchair": "Moveable tables and chairs sometimes block footway.",
+        "surface": "concrete",
+        "wheelchair": "limited"
+      },
+      "length_m": 4.559166120748453,
+      "probes": 13,
+      "known": 13,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1365647712",
+      "building": "w312354278",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "highway": "footway"
+      },
+      "length_m": 4.05660196639275,
+      "probes": 12,
+      "known": 12,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w1460053150",
+      "building": "w1460053153",
+      "name": "Undergraduate Academic Building",
+      "building_type": "yes",
+      "tags": {
+        "access": "no",
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "length_m": 16.29435629782244,
+      "probes": 42,
+      "known": 42,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w467678470",
+      "building": "w1080852429",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "bicycle": "yes",
+        "covered": "yes",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 30.964844367918843,
+      "probes": 79,
+      "known": 79,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w669491504",
+      "building": "w1428117489",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "name": "Sather Lane",
+        "surface": "paved"
+      },
+      "length_m": 43.89110880851362,
+      "probes": 111,
+      "known": 111,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    },
+    {
+      "way": "w751212251",
+      "building": "w312354278",
+      "name": null,
+      "building_type": "roof",
+      "tags": {
+        "bicycle": "yes",
+        "covered": "yes",
+        "foot": "yes",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "length_m": 8.460679822702392,
+      "probes": 23,
+      "known": 23,
+      "body_hits": 0,
+      "longest_blocked_probes": 0,
+      "low_only": 0
+    }
+  ]
+}

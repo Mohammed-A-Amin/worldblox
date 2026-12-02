@@ -1,0 +1,383 @@
+{
+  "horizontal_flips": [
+    false,
+    true
+  ],
+  "paid_calls": 0,
+  "results": [
+    {
+      "candidate_template_matches": [
+        {
+          "box": [
+            370.0,
+            530.0,
+            398.0,
+            593.0
+          ],
+          "score": 1.0
+        },
+        {
+          "box": [
+            875.0,
+            530.0,
+            903.0,
+            593.0
+          ],
+          "score": 0.6299523115158081
+        }
+      ],
+      "combined_scores": [
+        {
+          "false_positive": 2,
+          "matched": 2,
+          "matches": [
+            {
+              "iou": 0.679009618163374,
+              "label": 0,
+              "pred": 1
+            },
+            {
+              "iou": 0.6525146962769455,
+              "label": 1,
+              "pred": 3
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 4,
+          "matched": 0,
+          "matches": [],
+          "missed": 2,
+          "threshold": 0.75
+        }
+      ],
+      "excluded_seed_from_grade": true,
+      "held_back_truth": [
+        [
+          606,
+          470,
+          661.2,
+          593
+        ],
+        [
+          869.2,
+          529.5,
+          897.2,
+          593
+        ]
+      ],
+      "panel": "theatre312",
+      "seed": "theatre312",
+      "template_scores": [
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.6525146962769455,
+              "label": 1,
+              "pred": 0
+            }
+          ],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 2,
+          "threshold": 0.75
+        }
+      ]
+    },
+    {
+      "candidate_template_matches": [],
+      "combined_scores": [
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.6966543884940207,
+              "label": 1,
+              "pred": 0
+            }
+          ],
+          "missed": 2,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.75
+        }
+      ],
+      "excluded_seed_from_grade": false,
+      "held_back_truth": [
+        [
+          577.5,
+          597,
+          595,
+          629
+        ],
+        [
+          699,
+          567.5,
+          727,
+          629
+        ],
+        [
+          831,
+          597,
+          848,
+          629
+        ]
+      ],
+      "panel": "theatre308",
+      "seed": "theatre312",
+      "template_scores": [
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.75
+        }
+      ]
+    },
+    {
+      "candidate_template_matches": [],
+      "combined_scores": [
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.732745086512074,
+              "label": 0,
+              "pred": 0
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ],
+      "excluded_seed_from_grade": false,
+      "held_back_truth": [
+        [
+          405,
+          640,
+          436,
+          729
+        ]
+      ],
+      "panel": "muir_east_main",
+      "seed": "muir_north",
+      "template_scores": [
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ]
+    },
+    {
+      "candidate_template_matches": [],
+      "combined_scores": [
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.7813716313555756,
+              "label": 0,
+              "pred": 0
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.7813716313555756,
+              "label": 0,
+              "pred": 0
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.75
+        }
+      ],
+      "excluded_seed_from_grade": false,
+      "held_back_truth": [
+        [
+          269,
+          692,
+          302,
+          764
+        ]
+      ],
+      "panel": "muir_east_lower",
+      "seed": "muir_north",
+      "template_scores": [
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ]
+    },
+    {
+      "candidate_template_matches": [
+        {
+          "box": [
+            417.0,
+            631.0,
+            445.0,
+            726.0
+          ],
+          "score": 1.0
+        },
+        {
+          "box": [
+            879.0,
+            630.0,
+            907.0,
+            725.0
+          ],
+          "score": 0.6867110133171082
+        }
+      ],
+      "combined_scores": [
+        {
+          "false_positive": 0,
+          "matched": 2,
+          "matches": [
+            {
+              "iou": 0.7524041226450844,
+              "label": 0,
+              "pred": 0
+            },
+            {
+              "iou": 0.9445478228507629,
+              "label": 1,
+              "pred": 1
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 2,
+          "matches": [
+            {
+              "iou": 0.7524041226450844,
+              "label": 0,
+              "pred": 0
+            },
+            {
+              "iou": 0.9445478228507629,
+              "label": 1,
+              "pred": 1
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.75
+        }
+      ],
+      "excluded_seed_from_grade": true,
+      "held_back_truth": [
+        [
+          633,
+          627,
+          686,
+          729
+        ],
+        [
+          879,
+          631,
+          906,
+          726
+        ]
+      ],
+      "panel": "muir_north",
+      "seed": "muir_north",
+      "template_scores": [
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.9445478228507629,
+              "label": 1,
+              "pred": 0
+            }
+          ],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 0,
+          "matched": 1,
+          "matches": [
+            {
+              "iou": 0.9445478228507629,
+              "label": 1,
+              "pred": 0
+            }
+          ],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ]
+    }
+  ],
+  "scales_relative_to_floor_band": [
+    0.8,
+    1,
+    1.2
+  ],
+  "site_exemplars": 2,
+  "threshold": 0.6
+}

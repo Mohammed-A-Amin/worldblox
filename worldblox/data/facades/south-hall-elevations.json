@@ -1,0 +1,44 @@
+{
+  "feature": "w24024509",
+  "sources": {
+    "east_2013": {
+      "url": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04888.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "use": "Two east wings, centered chimney breasts, window heads and sash, base masonry, pilasters and cornice. The six lower central bay positions are visible around the projecting porch."
+    },
+    "east_2013_oblique": {
+      "url": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04885.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "use": "Second angle in the same session."
+    },
+    "west_1885": {
+      "url": "https://cshe.berkeley.edu/sites/default/files/chronicle_number_1_copy.pdf#page=14",
+      "credit": "University Archives, photograph circa 1885, reproduced in the Chronicle of the University of California, page 13",
+      "use": "Factual observations from the historical west elevation. Each wing has two window bays flanking a blank chimney breast. The projecting middle section has nine upper bays in three groups of three. Six lower bays flank the central entrance. Historical steps were later removed. Source pixels are not included in the asset."
+    },
+    "retrofit": {
+      "url": "https://nisee.berkeley.edu/elibrary/getpkg?id=CR050008",
+      "credit": "University of California, Berkeley, Earthquake Engineering Online Archive",
+      "use": "CR0346 shows five north-end upper bays, four prominent chimney breasts and lower glazing. CR0347/348 show the southwest corner, repeated roof brackets, decorative panels and windows. CR0349 shows the tall west sash and preserved 18-foot story heights. CR0350 shows the east porch. Inspected public thumbnails. No archive imagery is packaged."
+    },
+    "inventory": {
+      "url": "https://npgallery.nps.gov/GetAsset/4b3da765-50e9-418c-abd9-de031c353301#page=4",
+      "use": "Feature inventory records bracketed end cornices, cast-iron relief panels, fluted pilasters, rusticated stone, east and west porches and relocation of the main stairs to the east."
+    },
+    "map": {
+      "url": "https://www.openstreetmap.org/way/24024509",
+      "use": "Actual wall segments and setbacks. West central OSM entrance node 12632518269 is level 0, east node 12632083042 is level 1."
+    }
+  },
+  "wing_stations_from_east_entrance_m": [-20.24, -13.74, 14.93, 21.21],
+  "east_central_lower_stations_m": [-9.88, -6.83, -3.79, 4.47, 7.63, 10.77],
+  "east_central_upper_stations_m": [-9.88, -6.83, -3.79, -0.55, 1.31, 4.47, 7.63, 10.77],
+  "west_central_upper_stations_m": [-9.63, -7.85, -6.03, -1.70, 0.53, 2.75, 7.00, 8.85, 10.69],
+  "west_central_lower_stations_m": [-8.96, -6.25, -2.39, 3.08, 7.46, 10.16],
+  "end_bay_fractions_west_to_east": [0.13, 0.325, 0.50, 0.675, 0.87],
+  "east_basement_regular_stations_m": [-20.24, -13.74, -9.88, -6.83, 4.47, 7.63, 10.77, 14.93, 21.21],
+  "west_entrance_lonlat": [-122.2586321, 37.8713123],
+  "limitations": "East central registered openings are provided by the original image-registration model. Other bay centers, profiles, material shades, sash divisions, hidden foundation height and molding depths are estimates, even when the bay pattern is observed. The south end is partially seen and repeats the better-supported north disposition. Current west porch depth, glass, and original decorative motifs are unresolved. Historical stairs were omitted."
+}

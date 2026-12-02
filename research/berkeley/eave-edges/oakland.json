@@ -1,0 +1,1134 @@
+{
+  "aligned_station_sensitivity": {
+    "all_edges": 19,
+    "all_parents": 14,
+    "both_wall_proxies": 0,
+    "construction_roof_supported": 10,
+    "independent_roof_supported": 7,
+    "independent_scored_parents": 7,
+    "independently_corroborated_eave_parents": 0,
+    "joint_roof_supported": 7,
+    "metrics": {
+      "apron_045m": {
+        "equal_parent_mean_absolute_m": 0.7428571428571429,
+        "harmed_over_025": 3,
+        "improved_over_025": 3,
+        "mean_absolute_m": 0.7428571428571429,
+        "mean_signed_m": 0.12857142857142853,
+        "median_absolute_m": 0.55,
+        "p90_absolute_m": 1.435,
+        "parent_resampled_difference_vs_zero_ci95_m": [
+          -0.32142857142857145,
+          0.32142857142857145
+        ],
+        "scored": 7
+      },
+      "source_with_zero_fallback": {
+        "equal_parent_mean_absolute_m": 0.4107142857142857,
+        "harmed_over_025": 1,
+        "improved_over_025": 3,
+        "mean_absolute_m": 0.4107142857142857,
+        "mean_signed_m": 0.05357142857142857,
+        "median_absolute_m": 0.375,
+        "p90_absolute_m": 0.55,
+        "parent_resampled_difference_vs_zero_ci95_m": [
+          -0.8035714285714286,
+          0.14285714285714285
+        ],
+        "scored": 7
+      },
+      "zero": {
+        "equal_parent_mean_absolute_m": 0.7142857142857143,
+        "harmed_over_025": 0,
+        "improved_over_025": 0,
+        "mean_absolute_m": 0.7142857142857143,
+        "mean_signed_m": -0.32142857142857145,
+        "median_absolute_m": 0.625,
+        "p90_absolute_m": 1.3500000000000003,
+        "parent_resampled_difference_vs_zero_ci95_m": [
+          0.0,
+          0.0
+        ],
+        "scored": 7
+      }
+    }
+  },
+  "groups": {
+    "all": {
+      "all_edges": 19,
+      "all_parents": 14,
+      "both_wall_proxies": 0,
+      "construction_roof_supported": 10,
+      "independent_roof_supported": 9,
+      "independent_scored_parents": 8,
+      "independently_corroborated_eave_parents": 0,
+      "joint_roof_supported": 8,
+      "metrics": {
+        "apron_045m": {
+          "equal_parent_mean_absolute_m": 0.746875,
+          "harmed_over_025": 5,
+          "improved_over_025": 3,
+          "mean_absolute_m": 0.775,
+          "mean_signed_m": 0.38055555555555554,
+          "median_absolute_m": 0.95,
+          "p90_absolute_m": 1.25,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            -0.16874999999999998,
+            0.33749999999999997
+          ],
+          "scored": 9
+        },
+        "source_with_zero_fallback": {
+          "equal_parent_mean_absolute_m": 0.46875,
+          "harmed_over_025": 1,
+          "improved_over_025": 3,
+          "mean_absolute_m": 0.4444444444444444,
+          "mean_signed_m": 0.2222222222222222,
+          "median_absolute_m": 0.5,
+          "p90_absolute_m": 0.75,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            -0.484375,
+            0.140625
+          ],
+          "scored": 9
+        },
+        "zero": {
+          "equal_parent_mean_absolute_m": 0.640625,
+          "harmed_over_025": 0,
+          "improved_over_025": 0,
+          "mean_absolute_m": 0.6805555555555556,
+          "mean_signed_m": -0.06944444444444445,
+          "median_absolute_m": 0.625,
+          "p90_absolute_m": 1.1,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            0.0,
+            0.0
+          ],
+          "scored": 9
+        }
+      }
+    },
+    "transfer": {
+      "all_edges": 19,
+      "all_parents": 14,
+      "both_wall_proxies": 0,
+      "construction_roof_supported": 10,
+      "independent_roof_supported": 9,
+      "independent_scored_parents": 8,
+      "independently_corroborated_eave_parents": 0,
+      "joint_roof_supported": 8,
+      "metrics": {
+        "apron_045m": {
+          "equal_parent_mean_absolute_m": 0.746875,
+          "harmed_over_025": 5,
+          "improved_over_025": 3,
+          "mean_absolute_m": 0.775,
+          "mean_signed_m": 0.38055555555555554,
+          "median_absolute_m": 0.95,
+          "p90_absolute_m": 1.25,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            -0.16874999999999998,
+            0.33749999999999997
+          ],
+          "scored": 9
+        },
+        "source_with_zero_fallback": {
+          "equal_parent_mean_absolute_m": 0.46875,
+          "harmed_over_025": 1,
+          "improved_over_025": 3,
+          "mean_absolute_m": 0.4444444444444444,
+          "mean_signed_m": 0.2222222222222222,
+          "median_absolute_m": 0.5,
+          "p90_absolute_m": 0.75,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            -0.484375,
+            0.140625
+          ],
+          "scored": 9
+        },
+        "zero": {
+          "equal_parent_mean_absolute_m": 0.640625,
+          "harmed_over_025": 0,
+          "improved_over_025": 0,
+          "mean_absolute_m": 0.6805555555555556,
+          "mean_signed_m": -0.06944444444444445,
+          "median_absolute_m": 0.625,
+          "p90_absolute_m": 1.1,
+          "parent_resampled_difference_vs_zero_ci95_m": [
+            0.0,
+            0.0
+          ],
+          "scored": 9
+        }
+      }
+    }
+  },
+  "map": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+    "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+  },
+  "predict_before_evaluation_sha256": "198dda4c272596c716173db51afc3ce5f0606f7fc827c0d393d66d6d799a76d1",
+  "protocol_sha256": "03d4ab6de40e5a9a5a2aab7ceb9b4ce4df39d68cab66356ac4e9c00f07819073",
+  "raw_flights": {
+    "evaluation_only_lidar": {
+      "cropped_sha256": "501473aec6bfa67b78848f5ab920cf099f554a3fad9462ee6ea655d8443c6e7d",
+      "dataset": "ARRA-CA_SanFranCoast_2010",
+      "edge_point_assignments": 5504,
+      "raw_nodes_read": 15,
+      "seconds": 0.30268079199595377,
+      "snapshot_manifest_sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5"
+    },
+    "primary_lidar": {
+      "cropped_sha256": "0a104cccb2e425e318e3b47c5ca2441825f8de8d765ca579d004ff5194cd232e",
+      "dataset": "CA_AlamedaCo_2_2021",
+      "edge_point_assignments": 75423,
+      "raw_nodes_read": 33,
+      "seconds": 0.5622135839657858,
+      "snapshot_manifest_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3"
+    }
+  },
+  "records": [
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 9,
+          "roof_supported": 2
+        },
+        "stations": 11,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 0,
+      "id": "w315842367-0",
+      "length_m": 38.71181893948425,
+      "parent": "w315842367",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 10
+        },
+        "stations": 11,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 8,
+          "roof_supported": 2,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 11,
+        "ties_over_half_m": 2,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": 0.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 8,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 3,
+          "roof_supported": 8
+        },
+        "stations": 11,
+        "ties_over_half_m": 2,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 2,
+      "id": "w315842367-2",
+      "length_m": 38.71181893746395,
+      "parent": "w315842367",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.5,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 9,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "roof_supported": 9
+        },
+        "stations": 11,
+        "ties_over_half_m": 5,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": 0.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 9,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 9
+        },
+        "stations": 11,
+        "ties_over_half_m": 2,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": -1.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 7,
+        "station_outcomes": {
+          "roof_supported": 7
+        },
+        "stations": 7,
+        "ties_over_half_m": 2,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 3,
+      "id": "w336955020-3",
+      "length_m": 27.741592990915574,
+      "parent": "w336955020",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": -0.5,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": -0.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 7,
+        "station_outcomes": {
+          "roof_supported": 7
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": -1.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 7,
+        "station_outcomes": {
+          "roof_supported": 7
+        },
+        "stations": 7,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 5,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 0,
+      "id": "w336955022-0",
+      "length_m": 26.335689343010234,
+      "parent": "w336955022",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 4,
+          "sparse_horizontal_bins": 2
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 5
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 5,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "missing_interior_or_observed_ground": 3,
+          "roof_supported": 5
+        },
+        "stations": 10,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 6,
+      "id": "w431587487-6",
+      "length_m": 34.30962880153876,
+      "parent": "w431587487",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 10,
+        "station_outcomes": {
+          "roof_supported": 10
+        },
+        "stations": 10,
+        "ties_over_half_m": 9,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 5,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 5
+        },
+        "stations": 9,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 3,
+          "roof_supported": 1
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 7,
+      "id": "w431587487-7",
+      "length_m": 16.94230101053935,
+      "parent": "w431587487",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 1,
+          "roof_supported": 3
+        },
+        "stations": 4,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 1
+        },
+        "stations": 3,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": 0.625,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 4
+        },
+        "stations": 7,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 1,
+      "id": "w431587490-1",
+      "length_m": 27.840273186321443,
+      "parent": "w431587490",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.25,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.25,
+        "median_wall_plane_m": 2.8854846954345703,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "ambiguous_end_bands": 4,
+          "roof_supported": 3
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 3
+      },
+      "reference": {
+        "median_roof_edge_m": 0.625,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "missing_interior_or_observed_ground": 1,
+          "roof_supported": 4
+        },
+        "stations": 7,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "missing_interior_or_observed_ground": 6,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 9,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 1,
+      "id": "w431587509-1",
+      "length_m": 32.59343651335701,
+      "parent": "w431587509",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 7,
+          "missing_interior_or_observed_ground": 2
+        },
+        "stations": 9,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 7,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 9,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 6,
+          "roof_supported": 1,
+          "sparse_horizontal_bins": 2
+        },
+        "stations": 9,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 3,
+      "id": "w431587517-3",
+      "length_m": 33.07038875622362,
+      "parent": "w431587517",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 4,
+          "roof_supported": 2,
+          "sparse_horizontal_bins": 2
+        },
+        "stations": 9,
+        "ties_over_half_m": 2,
+        "wall_stations": 1
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 7,
+          "roof_supported": 2
+        },
+        "stations": 9,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 5,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 5
+        },
+        "stations": 7,
+        "ties_over_half_m": 2,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 13,
+      "id": "w431587519-13",
+      "length_m": 25.105959168394765,
+      "parent": "w431587519",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 7,
+        "station_outcomes": {
+          "roof_supported": 7
+        },
+        "stations": 7,
+        "ties_over_half_m": 4,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": -0.75,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 1,
+          "roof_supported": 4,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 5,
+          "roof_supported": 2
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 11,
+      "id": "w431587522-11",
+      "length_m": 27.811345314141985,
+      "parent": "w431587522",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 6,
+        "station_outcomes": {
+          "roof_supported": 6,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": -0.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 4,
+          "roof_supported": 3
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": 1.875,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "ambiguous_end_bands": 2,
+          "low_or_ambiguous_interior": 2,
+          "roof_supported": 4
+        },
+        "stations": 8,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 5,
+      "id": "w431587522-5",
+      "length_m": 28.636885911666646,
+      "parent": "w431587522",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 1.5,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 1.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 6,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "low_or_ambiguous_interior": 1,
+          "roof_supported": 6
+        },
+        "stations": 8,
+        "ties_over_half_m": 0,
+        "wall_stations": 1
+      },
+      "reference": {
+        "median_roof_edge_m": 1.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 5,
+        "station_outcomes": {
+          "low_or_ambiguous_interior": 1,
+          "missing_interior_or_observed_ground": 1,
+          "roof_supported": 5
+        },
+        "stations": 7,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 2,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 2
+        },
+        "stations": 4,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 1,
+      "id": "w431587530-1",
+      "length_m": 17.494836186627847,
+      "parent": "w431587530",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.75,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.75,
+        "median_wall_plane_m": 0.5916785001754761,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 1,
+          "roof_supported": 3
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 3
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 2,
+          "roof_supported": 1
+        },
+        "stations": 3,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": -0.375,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "roof_supported": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 3,
+      "id": "w431587530-3",
+      "length_m": 17.494836186627854,
+      "parent": "w431587530",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.25,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.25,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "roof_supported": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": -0.5,
+        "median_wall_plane_m": null,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "roof_supported": 3
+        },
+        "stations": 3,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 5,
+          "roof_supported": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 2,
+      "id": "w431587553-2",
+      "length_m": 23.514042886708516,
+      "parent": "w431587553",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "missing_interior_or_observed_ground": 3,
+          "roof_supported": 1,
+          "sparse_horizontal_bins": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 5,
+          "roof_supported": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "low_or_ambiguous_interior": 5,
+          "roof_supported": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 11,
+      "id": "w454050500-11",
+      "length_m": 24.371297551362574,
+      "parent": "w454050500",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 1,
+        "station_outcomes": {
+          "low_or_ambiguous_interior": 5,
+          "roof_supported": 1
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "low_or_ambiguous_interior": 6
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": 1.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 6,
+        "station_outcomes": {
+          "roof_supported": 6
+        },
+        "stations": 6,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 5,
+      "id": "w454050500-5",
+      "length_m": 24.251950279221916,
+      "parent": "w454050500",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.875,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": 0.875,
+        "median_wall_plane_m": null,
+        "roof_stations": 6,
+        "station_outcomes": {
+          "roof_supported": 6
+        },
+        "stations": 6,
+        "ties_over_half_m": 0,
+        "wall_stations": 1
+      },
+      "reference": {
+        "median_roof_edge_m": 1.0,
+        "median_wall_plane_m": null,
+        "roof_stations": 6,
+        "station_outcomes": {
+          "roof_supported": 6
+        },
+        "stations": 6,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 10,
+      "id": "w454050502-10",
+      "length_m": 16.138531024926518,
+      "parent": "w454050502",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": 0.0,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "reference": {
+        "median_roof_edge_m": null,
+        "median_wall_plane_m": null,
+        "roof_stations": 0,
+        "station_outcomes": {
+          "missing_interior_or_observed_ground": 3
+        },
+        "stations": 3,
+        "ties_over_half_m": 0,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    },
+    {
+      "aligned_reference": {
+        "median_roof_edge_m": 0.125,
+        "median_wall_plane_m": null,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "roof_supported": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "corroborated_eave": false,
+      "edge_index": 20,
+      "id": "w475509346-20",
+      "length_m": 18.74665590604658,
+      "parent": "w475509346",
+      "predictions_m": {
+        "apron_045m": 0.45,
+        "source_with_zero_fallback": -0.25,
+        "zero": 0.0
+      },
+      "primary": {
+        "median_roof_edge_m": -0.25,
+        "median_wall_plane_m": -0.1537557989358902,
+        "roof_stations": 4,
+        "station_outcomes": {
+          "roof_supported": 4
+        },
+        "stations": 4,
+        "ties_over_half_m": 0,
+        "wall_stations": 4
+      },
+      "reference": {
+        "median_roof_edge_m": 0.25,
+        "median_wall_plane_m": null,
+        "roof_stations": 3,
+        "station_outcomes": {
+          "ambiguous_end_bands": 1,
+          "roof_supported": 3
+        },
+        "stations": 4,
+        "ties_over_half_m": 1,
+        "wall_stations": 0
+      },
+      "zone": "transfer"
+    }
+  ],
+  "region": "oakland",
+  "selection": {
+    "eligible_beyond_two_per_parent": 2,
+    "eligible_ordinary_parent": 22,
+    "ineligible_parent": 14,
+    "long_segments": 35,
+    "rejected_plan_or_neighbor": 14,
+    "selected_parents": 14
+  },
+  "sensitivity": "Independent shifted stations are primary. Same-origin windows are an observation sensitivity test."
+}

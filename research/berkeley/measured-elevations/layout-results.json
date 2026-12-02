@@ -1,0 +1,420 @@
+{
+  "cases": [
+    {
+      "all_iou": [
+        [
+          0.7337581971665712,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7167420274168748,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.6954316420920618
+        ]
+      ],
+      "id": "theatre312",
+      "input": "build/measured-elevations/native-000.png",
+      "input_sha256": "b23ab9ebdeff80d1fc709b75ee9d6312fc2c40cbf7fd7b065317b3fea192d91d",
+      "normalized_px": [
+        1300,
+        844
+      ],
+      "note": "Pre-existing F25 manual drawing measurements; sheet shows the front-left and rear-right halves. Apertures are present on both faces.",
+      "panel": [
+        110,
+        310,
+        1162,
+        593
+      ],
+      "predictions": [
+        [
+          366.95515625,
+          535.4095,
+          402.24171874999996,
+          593.0
+        ],
+        [
+          603.43703125,
+          457.5845,
+          673.39109375,
+          593.0
+        ],
+        [
+          870.6509374999999,
+          536.18775,
+          904.0803125,
+          593.0
+        ]
+      ],
+      "scores": [
+        {
+          "false_positive": 0,
+          "matched": 3,
+          "matches": [
+            {
+              "iou": 0.7337581971665712,
+              "label": 0,
+              "pred": 0
+            },
+            {
+              "iou": 0.7167420274168748,
+              "label": 1,
+              "pred": 1
+            },
+            {
+              "iou": 0.6954316420920618,
+              "label": 2,
+              "pred": 2
+            }
+          ],
+          "missed": 0,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 3,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.75
+        }
+      ],
+      "source_px": [
+        5100,
+        3312
+      ],
+      "split": "development",
+      "truth": [
+        [
+          370,
+          529.5,
+          398,
+          593
+        ],
+        [
+          606,
+          470,
+          661.2,
+          593
+        ],
+        [
+          869.2,
+          529.5,
+          897.2,
+          593
+        ]
+      ]
+    },
+    {
+      "all_iou": [
+        [
+          0.49689264126249866,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7832089043691556,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8240258599461059
+        ]
+      ],
+      "id": "theatre308",
+      "input": "build/measured-elevations/detail-308.png",
+      "input_sha256": "80c21d8671bedd28c5226b20423a04937182228b48bf8f371dcfb23101468f25",
+      "normalized_px": [
+        1300,
+        841
+      ],
+      "note": "Independent sheet of the same stage design. Complete drawn facade in the lower panel. Source previously viewed for F25, new detector frozen before this test.",
+      "panel": [
+        443,
+        488,
+        979,
+        629
+      ],
+      "predictions": [
+        [
+          577.566875,
+          565.02125,
+          594.839375,
+          629.0
+        ],
+        [
+          696.7559375,
+          573.55175,
+          729.4503125,
+          629.0
+        ],
+        [
+          829.86875,
+          593.327,
+          848.375,
+          629.0
+        ]
+      ],
+      "scores": [
+        {
+          "false_positive": 1,
+          "matched": 2,
+          "matches": [
+            {
+              "iou": 0.7832089043691556,
+              "label": 1,
+              "pred": 1
+            },
+            {
+              "iou": 0.8240258599461059,
+              "label": 2,
+              "pred": 2
+            }
+          ],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 2,
+          "matches": [
+            {
+              "iou": 0.7832089043691556,
+              "label": 1,
+              "pred": 1
+            },
+            {
+              "iou": 0.8240258599461059,
+              "label": 2,
+              "pred": 2
+            }
+          ],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ],
+      "source_px": [
+        2500,
+        1618
+      ],
+      "split": "second_sheet_same_building",
+      "truth": [
+        [
+          577.5,
+          597,
+          595,
+          629
+        ],
+        [
+          699,
+          567.5,
+          727,
+          629
+        ],
+        [
+          831,
+          597,
+          848,
+          629
+        ]
+      ]
+    },
+    {
+      "all_iou": [
+        [
+          0.0
+        ]
+      ],
+      "id": "muir_east_main",
+      "input": ".cache/measured-elevations/muir-east.tif",
+      "input_sha256": "63ec6b8d2560dfe394421c4ee1b10b98c01a1df1a838e22153cfd269a56b159f",
+      "normalized_px": [
+        1300,
+        1020
+      ],
+      "note": "House main east and porch elevation floor; compound aperture with transom behind rail. Right porch support is not a door.",
+      "panel": [
+        345,
+        596,
+        1075,
+        729
+      ],
+      "predictions": [
+        [
+          441.65359375,
+          705.592,
+          446.59953125,
+          729.0
+        ]
+      ],
+      "scores": [
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ],
+      "source_px": [
+        9668,
+        7584
+      ],
+      "split": "new_building",
+      "truth": [
+        [
+          405,
+          640,
+          436,
+          729
+        ]
+      ]
+    },
+    {
+      "all_iou": [
+        [
+          0.0
+        ]
+      ],
+      "id": "muir_east_lower",
+      "input": ".cache/measured-elevations/muir-east.tif",
+      "input_sha256": "63ec6b8d2560dfe394421c4ee1b10b98c01a1df1a838e22153cfd269a56b159f",
+      "normalized_px": [
+        1300,
+        1020
+      ],
+      "note": "Lower east wing on a separate architectural level. One double-leaf portal beneath arch; adjacent shorter element with sash and sill is a window.",
+      "panel": [
+        203,
+        682,
+        347,
+        764
+      ],
+      "predictions": [
+        [
+          207.330625,
+          749.117,
+          222.756875,
+          764.0
+        ]
+      ],
+      "scores": [
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 1,
+          "threshold": 0.75
+        }
+      ],
+      "source_px": [
+        9668,
+        7584
+      ],
+      "split": "new_building",
+      "truth": [
+        [
+          269,
+          692,
+          302,
+          764
+        ]
+      ]
+    },
+    {
+      "all_iou": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "id": "muir_north",
+      "input": ".cache/measured-elevations/muir-north.tif",
+      "input_sha256": "2bd1580bf8e9f07bad97a3743d3acd8c9b9edd16a8c4bad15e81f0ecbc148c9d",
+      "normalized_px": [
+        1300,
+        1019
+      ],
+      "note": "Supplemental north sheet retained after library API resource returned printed sheet four (north) during retrieval of the east elevation. Includes both side-wing doors. Parameters unchanged.",
+      "panel": [
+        375,
+        595,
+        945,
+        729
+      ],
+      "predictions": [
+        [
+          826.454375,
+          712.049,
+          830.558125,
+          729.0
+        ]
+      ],
+      "scores": [
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.5
+        },
+        {
+          "false_positive": 1,
+          "matched": 0,
+          "matches": [],
+          "missed": 3,
+          "threshold": 0.75
+        }
+      ],
+      "source_px": [
+        9672,
+        7584
+      ],
+      "split": "new_building_additional_sheet",
+      "truth": [
+        [
+          417,
+          631,
+          445,
+          726
+        ],
+        [
+          633,
+          627,
+          686,
+          729
+        ],
+        [
+          879,
+          631,
+          906,
+          726
+        ]
+      ]
+    }
+  ],
+  "frozen_detector_sha256": "fac83f3468c10ec35635b66464ac79ac5dc9b2c1df7a3af76e284d59bc1b543d",
+  "input_contract": "Rectangular clear portal including a transom housed within the same casing. A same-floor two-leaf portal is one target. Basement and raised porch require separate architectural floor lines. Include full wall runs; isolated balcony/window openings are outside the floor-contact task."
+}

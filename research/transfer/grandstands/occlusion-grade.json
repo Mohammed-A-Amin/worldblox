@@ -1,0 +1,88 @@
+{
+  "r1734979.0": {
+    "reference_positions": 117680,
+    "overlapping_nodes": {
+      "r03_c10_ground": {
+        "count": 98,
+        "median_above_m": 0.26000222111343163,
+        "overlap_mae_m": 0.6717360722558614,
+        "seating_mae_m": 0.9448062975449594
+      },
+      "r02_c10_ground": {
+        "count": 2296,
+        "median_above_m": 0.15416847298513403,
+        "overlap_mae_m": 0.2328334497775578,
+        "seating_mae_m": 0.18810269662680376
+      },
+      "r02_c09_ground": {
+        "count": 313,
+        "median_above_m": 0.5245626105603094,
+        "overlap_mae_m": 0.6587386379419611,
+        "seating_mae_m": 1.2688642123744942
+      }
+    },
+    "camera_pixels": {
+      "r03_c10_r1734979.0_0_0_2_building": 3667,
+      "r03_c10_r1734979.0_0_0_3_building": 1923,
+      "": 302,
+      "r02_c10_ground": 221,
+      "r02_c10_foliage_3": 156,
+      "r03_c10_r1734979.0_0_0_0_building": 116,
+      "r02_c10_grass_4": 67,
+      "r02_c09_ground": 39,
+      "r02_c10_bark_1": 9
+    }
+  },
+  "w24025050.0": {
+    "reference_positions": 17234,
+    "overlapping_nodes": {
+      "r01_c08_concrete_2": {
+        "count": 54,
+        "median_above_m": 0.10470354625525147,
+        "overlap_mae_m": 0.09525848414944889,
+        "seating_mae_m": 0.22174143740358923
+      },
+      "r01_c08_ground": {
+        "count": 318,
+        "median_above_m": 0.360231008549988,
+        "overlap_mae_m": 0.38679129320396644,
+        "seating_mae_m": 0.5754484740058576
+      },
+      "r01_c07_wall_8": {
+        "count": 1,
+        "median_above_m": 0.05283842625513557,
+        "overlap_mae_m": 0.30716382926502206,
+        "seating_mae_m": 0.2543254030098865
+      },
+      "r01_c07_concrete_2": {
+        "count": 168,
+        "median_above_m": 0.23886223245511928,
+        "overlap_mae_m": 0.24836422212249096,
+        "seating_mae_m": 0.7512228234851877
+      },
+      "r01_c07_concrete_1": {
+        "count": 173,
+        "median_above_m": 0.10934035014727783,
+        "overlap_mae_m": 0.1142172168394726,
+        "seating_mae_m": 0.2143319586312292
+      },
+      "r01_c07_ground": {
+        "count": 596,
+        "median_above_m": 0.2223093472361768,
+        "overlap_mae_m": 0.2697164448976193,
+        "seating_mae_m": 0.4482121693383188
+      }
+    },
+    "camera_pixels": {
+      "r01_c07_w24025050.0_0_0_1_building": 3361,
+      "r01_c08_ground": 1500,
+      "": 1066,
+      "r01_c07_w24025050.0_0_0_0_building": 307,
+      "r01_c07_concrete_1": 134,
+      "r01_c07_ground": 68,
+      "r01_c08_concrete_2": 42,
+      "r00_c08_foliage_3": 20,
+      "r00_c08_grass_4": 2
+    }
+  }
+}

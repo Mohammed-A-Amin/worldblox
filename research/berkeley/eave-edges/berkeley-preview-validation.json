@@ -1,0 +1,20 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "apron_045m": {
+      "sha256": "713a90312bec15a6baf25ea6728eec22967675b8fbd4aa22c2617d1c253e170d",
+      "errors": 0,
+      "warnings": 0
+    },
+    "source_with_zero_fallback": {
+      "sha256": "3e65a3dcb725652d33c5c7253be55fbe3d73d5ab46aa5afaf3211b312f91fb12",
+      "errors": 0,
+      "warnings": 0
+    },
+    "zero": {
+      "sha256": "9256d856c52668a01951ef16863574a3ccd0c2c26aaa7396c53094df2ad86e5f",
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

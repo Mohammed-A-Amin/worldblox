@@ -1,0 +1,84 @@
+[
+  {
+    "package": "campus-surveyed-bridge-joined",
+    "grades": {
+      "support": {
+        "cells": 76,
+        "walk_mean_m": 1.0273961943982135,
+        "walk_median_m": 0.4402984340697458,
+        "walk_within25cm": 1,
+        "paved_cells": 65,
+        "paved_within25cm": 0
+      },
+      "surface": {
+        "cells": 50,
+        "walk_mean_m": 2.113667467809162,
+        "walk_median_m": 0.5684729815589407,
+        "walk_within25cm": 11,
+        "paved_cells": 35,
+        "paved_within25cm": 11
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 1.8774593224296297,
+        "station_m": -1.0873436556298577,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.47841457617879257,
+        "station_m": 6.040798086832547,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.20533465755342206,
+        "station_m": -9.06119713024882,
+        "changes_over15cm": 1
+      }
+    ]
+  },
+  {
+    "package": "campus-shared-crossings",
+    "grades": {
+      "support": {
+        "cells": 76,
+        "walk_mean_m": 0.7660432812588415,
+        "walk_median_m": 0.11288413550177268,
+        "walk_within25cm": 46,
+        "paved_cells": 76,
+        "paved_within25cm": 47
+      },
+      "surface": {
+        "cells": 50,
+        "walk_mean_m": 1.5964000003222356,
+        "walk_median_m": 0.33911077375811516,
+        "walk_within25cm": 17,
+        "paved_cells": 50,
+        "paved_within25cm": 17
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 0.7867576616015413,
+        "station_m": 6.040798086832547,
+        "changes_over15cm": 1
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.01116651397926205,
+        "station_m": 7.973853474618961,
+        "changes_over15cm": 0
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.860815204661094,
+        "station_m": 6.040798086832547,
+        "changes_over15cm": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,704 @@
+{
+  "feature_id": "w24024509",
+  "model_sha256": "f7f722b9e9530d230f289d98a05ad18dd18bbca36cc79e4b2d6a0c8fac58a465",
+  "selected_nodes": 58,
+  "faces": {
+    "east": {
+      "status": "independent_replay",
+      "views": [
+        "east-2018"
+      ],
+      "independent_sessions": [
+        "HOUYIMIN/2018-08-17"
+      ],
+      "blind_sample_gate_passed": false
+    },
+    "west": {
+      "status": "unobserved",
+      "views": [],
+      "independent_sessions": [],
+      "blind_sample_gate_passed": false
+    },
+    "north": {
+      "status": "unobserved",
+      "views": [],
+      "independent_sessions": [],
+      "blind_sample_gate_passed": false
+    },
+    "south": {
+      "status": "unobserved",
+      "views": [],
+      "independent_sessions": [],
+      "blind_sample_gate_passed": false
+    }
+  },
+  "views": [
+    {
+      "view_id": "east-2018",
+      "face": "east",
+      "session": "HOUYIMIN/2018-08-17",
+      "exposure": "independent_replay",
+      "photo_sha256": "3e8d61729f846713c6b6159f69c6d8421b7d96fd5940aa350a5a30e8c61235e3",
+      "annotation_sha256": "3f141359090ceba565b95a3b88f52b530f31d103dfe02c0af1712052f2e1763e",
+      "image_size_px": [
+        1000,
+        750
+      ],
+      "control_p90_px": 7.072839364151386,
+      "control_count": 15,
+      "groups": {
+        "facade_windows": {
+          "matches": 14,
+          "probes": 16
+        },
+        "dormer_windows": {
+          "matches": 3,
+          "probes": 8
+        },
+        "opaque_surfaces": {
+          "matches": 12,
+          "probes": 12
+        }
+      },
+      "samples": [
+        {
+          "group": "facade_windows",
+          "xy": [
+            135,
+            106
+          ],
+          "node": "elevations_glazing_0",
+          "match": true,
+          "distance_m": 19.62011
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            304,
+            195
+          ],
+          "node": "elevations_glazing_0",
+          "match": true,
+          "distance_m": 20.7378
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            405,
+            225
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 22.3822
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            481,
+            255
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 24.09542
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            549,
+            266
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 26.38902
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            582,
+            273
+          ],
+          "node": "window_glass_cool",
+          "match": true,
+          "distance_m": 27.72488
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            637,
+            294
+          ],
+          "node": "window_glass_cool",
+          "match": true,
+          "distance_m": 30.23981
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            679,
+            312
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 32.55327
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            718,
+            335
+          ],
+          "node": "window_sash",
+          "match": true,
+          "distance_m": 34.89578
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            780,
+            348
+          ],
+          "node": "masonry_wall_00",
+          "match": false,
+          "distance_m": 39.93466
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            111,
+            399
+          ],
+          "node": "elevations_glazing_0",
+          "match": true,
+          "distance_m": 17.40183
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            299,
+            416
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 19.06575
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            398,
+            424
+          ],
+          "node": "window_glass_shade",
+          "match": true,
+          "distance_m": 20.67118
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            482,
+            450
+          ],
+          "node": "blind_slat",
+          "match": true,
+          "distance_m": 22.54978
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            645,
+            448
+          ],
+          "node": "porch_cast",
+          "match": false,
+          "distance_m": 24.85622
+        },
+        {
+          "group": "facade_windows",
+          "xy": [
+            732,
+            465
+          ],
+          "node": "window_glass_cool",
+          "match": true,
+          "distance_m": 34.286
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            347,
+            20
+          ],
+          "node": "roof_wood",
+          "match": false,
+          "distance_m": 23.14961
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            405,
+            45
+          ],
+          "node": "roof_wood",
+          "match": false,
+          "distance_m": 24.20532
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            452,
+            74
+          ],
+          "node": "roof_wood",
+          "match": false,
+          "distance_m": 25.0007
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            543,
+            128
+          ],
+          "node": "roof_glass",
+          "match": true,
+          "distance_m": 27.44758
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            579,
+            150
+          ],
+          "node": "roof_glass",
+          "match": true,
+          "distance_m": 28.66007
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            644,
+            180
+          ],
+          "node": "roof_glass",
+          "match": true,
+          "distance_m": 31.62853
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            669,
+            194
+          ],
+          "node": "roof_stone",
+          "match": false,
+          "distance_m": 32.664
+        },
+        {
+          "group": "dormer_windows",
+          "xy": [
+            699,
+            207
+          ],
+          "node": "roof_wood",
+          "match": false,
+          "distance_m": 34.69077
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            267,
+            266
+          ],
+          "node": "masonry_wall_03",
+          "match": true,
+          "distance_m": 19.39035
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            355,
+            211
+          ],
+          "node": "masonry_wall_03",
+          "match": true,
+          "distance_m": 21.35121
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            439,
+            228
+          ],
+          "node": "masonry_wall_02",
+          "match": true,
+          "distance_m": 23.08308
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            505,
+            275
+          ],
+          "node": "masonry_wall_02",
+          "match": true,
+          "distance_m": 24.45089
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            613,
+            280
+          ],
+          "node": "masonry_wall_01",
+          "match": true,
+          "distance_m": 28.87783
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            705,
+            343
+          ],
+          "node": "masonry_wall_00",
+          "match": true,
+          "distance_m": 33.54822
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            350,
+            409
+          ],
+          "node": "masonry_wall_03",
+          "match": true,
+          "distance_m": 19.74893
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            441,
+            449
+          ],
+          "node": "masonry_wall_02",
+          "match": true,
+          "distance_m": 21.39915
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            510,
+            450
+          ],
+          "node": "masonry_wall_02",
+          "match": true,
+          "distance_m": 23.21061
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            493,
+            106
+          ],
+          "node": "roof_slate",
+          "match": true,
+          "distance_m": 26.27797
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            610,
+            175
+          ],
+          "node": "roof_slate",
+          "match": true,
+          "distance_m": 30.01105
+        },
+        {
+          "group": "opaque_surfaces",
+          "xy": [
+            754,
+            267
+          ],
+          "node": "roof_slate",
+          "match": true,
+          "distance_m": 36.9665
+        }
+      ],
+      "roofline": {
+        "samples": 51,
+        "hits": 51,
+        "median_px": 2.0,
+        "p90_px": 8.0,
+        "columns": [
+          [
+            445,
+            34,
+            30
+          ],
+          [
+            453,
+            31,
+            27
+          ],
+          [
+            461,
+            32,
+            30
+          ],
+          [
+            469,
+            43,
+            36
+          ],
+          [
+            477,
+            52,
+            48
+          ],
+          [
+            485,
+            57,
+            58
+          ],
+          [
+            493,
+            61,
+            63
+          ],
+          [
+            501,
+            66,
+            67
+          ],
+          [
+            509,
+            72,
+            70
+          ],
+          [
+            517,
+            76,
+            77
+          ],
+          [
+            525,
+            81,
+            81
+          ],
+          [
+            533,
+            86,
+            86
+          ],
+          [
+            541,
+            86,
+            81
+          ],
+          [
+            549,
+            84,
+            83
+          ],
+          [
+            557,
+            97,
+            90
+          ],
+          [
+            565,
+            105,
+            105
+          ],
+          [
+            573,
+            103,
+            106
+          ],
+          [
+            581,
+            102,
+            103
+          ],
+          [
+            589,
+            115,
+            107
+          ],
+          [
+            597,
+            124,
+            115
+          ],
+          [
+            605,
+            128,
+            128
+          ],
+          [
+            613,
+            133,
+            133
+          ],
+          [
+            621,
+            138,
+            136
+          ],
+          [
+            629,
+            143,
+            141
+          ],
+          [
+            637,
+            147,
+            146
+          ],
+          [
+            645,
+            143,
+            142
+          ],
+          [
+            653,
+            150,
+            146
+          ],
+          [
+            661,
+            162,
+            157
+          ],
+          [
+            669,
+            160,
+            159
+          ],
+          [
+            677,
+            159,
+            160
+          ],
+          [
+            685,
+            175,
+            167
+          ],
+          [
+            693,
+            173,
+            176
+          ],
+          [
+            701,
+            175,
+            174
+          ],
+          [
+            709,
+            182,
+            181
+          ],
+          [
+            717,
+            204,
+            193
+          ],
+          [
+            725,
+            219,
+            210
+          ],
+          [
+            733,
+            232,
+            227
+          ],
+          [
+            741,
+            238,
+            239
+          ],
+          [
+            749,
+            236,
+            242
+          ],
+          [
+            757,
+            237,
+            241
+          ],
+          [
+            765,
+            240,
+            245
+          ],
+          [
+            773,
+            216,
+            217
+          ],
+          [
+            781,
+            211,
+            215
+          ],
+          [
+            789,
+            211,
+            213
+          ],
+          [
+            797,
+            216,
+            217
+          ],
+          [
+            805,
+            220,
+            222
+          ],
+          [
+            813,
+            227,
+            227
+          ],
+          [
+            821,
+            242,
+            270
+          ],
+          [
+            829,
+            287,
+            287
+          ],
+          [
+            837,
+            295,
+            291
+          ],
+          [
+            845,
+            299,
+            295
+          ]
+        ]
+      },
+      "gate": {
+        "status": "below_threshold",
+        "basis": "Diagnostic targets selected after the original pilot. Applying them to this already-exposed capture is regression grading. A new site experiment should freeze its own thresholds and holdout before selection.",
+        "checks": {
+          "camera": true,
+          "facade_windows": false,
+          "dormer_windows": false,
+          "opaque_surfaces": true,
+          "roofline": true
+        }
+      }
+    }
+  ],
+  "faces_with_independent_measurements": 1,
+  "all_faces_pass_blind_sample_gates": false,
+  "scope": "Building-only rays on visible annotated pixels and optional skyline columns. Use externally visible, unoccluded points. Counts do not certify whole walls or unseen details."
+}

@@ -1,0 +1,20 @@
+{
+  "eligible_pairs": 640,
+  "observed_pairs": 275,
+  "observed_ways": 176,
+  "source": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "trials": {
+    "berkeley-service-junctions": {
+      "samples": 275,
+      "median_m": 0.04999542236328125,
+      "p90_m": 0.20999908447265625,
+      "mean_m": 0.09681883361621932
+    },
+    "berkeley-low-paving-cli": {
+      "samples": 275,
+      "median_m": 0.04999542236328125,
+      "p90_m": 0.20999908447265625,
+      "mean_m": 0.09670244933961918
+    }
+  }
+}

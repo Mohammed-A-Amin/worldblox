@@ -1,0 +1,83 @@
+{
+  "w1371002799": {
+    "capacity": 34,
+    "before": {
+      "crown": {
+        "sites": 17,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 16,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    },
+    "after": {
+      "crown": {
+        "sites": 17,
+        "near_expected_height": 17,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 16,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    }
+  },
+  "w1379450167": {
+    "capacity": 18,
+    "before": {
+      "crown": {
+        "sites": 9,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 8,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    },
+    "after": {
+      "crown": {
+        "sites": 9,
+        "near_expected_height": 9,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 8,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    }
+  },
+  "w1411037930": {
+    "capacity": 30,
+    "before": {
+      "crown": {
+        "sites": 15,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 14,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    },
+    "after": {
+      "crown": {
+        "sites": 15,
+        "near_expected_height": 15,
+        "occupied_at_40cm": 0
+      },
+      "gap": {
+        "sites": 14,
+        "near_expected_height": 0,
+        "occupied_at_40cm": 0
+      }
+    }
+  }
+}

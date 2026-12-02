@@ -1,0 +1,920 @@
+{
+  "actual_terrain_seams_verified": 4,
+  "assembly_sha256": "f8a57d61825a6c907414cf739ce0765ef227941d1638598deccc5598be66d3a4",
+  "by_region": {
+    "all": {
+      "older_ground_proxy_all_measured_corridor_cells": {
+        "clearance_guard": {
+          "count": 84,
+          "mean_abs_m": 0.1388,
+          "median_abs_m": 0.1292,
+          "p90_abs_m": 0.2766
+        },
+        "contact_limited": {
+          "count": 84,
+          "mean_abs_m": 0.1364,
+          "median_abs_m": 0.1292,
+          "p90_abs_m": 0.2654
+        },
+        "lower_only": {
+          "count": 84,
+          "mean_abs_m": 0.1288,
+          "median_abs_m": 0.1176,
+          "p90_abs_m": 0.2481
+        },
+        "released": {
+          "count": 84,
+          "mean_abs_m": 0.1417,
+          "median_abs_m": 0.1292,
+          "p90_abs_m": 0.2936
+        },
+        "symmetric": {
+          "count": 84,
+          "mean_abs_m": 0.1339,
+          "median_abs_m": 0.1195,
+          "p90_abs_m": 0.2349
+        }
+      },
+      "older_ground_proxy_on_changed_cells": {
+        "clearance_guard": {
+          "count": 59,
+          "mean_abs_m": 0.1221,
+          "median_abs_m": 0.1117,
+          "p90_abs_m": 0.2502
+        },
+        "contact_limited": {
+          "count": 59,
+          "mean_abs_m": 0.1187,
+          "median_abs_m": 0.1115,
+          "p90_abs_m": 0.2457
+        },
+        "lower_only": {
+          "count": 59,
+          "mean_abs_m": 0.1085,
+          "median_abs_m": 0.0973,
+          "p90_abs_m": 0.2149
+        },
+        "released": {
+          "count": 59,
+          "mean_abs_m": 0.1262,
+          "median_abs_m": 0.1125,
+          "p90_abs_m": 0.2618
+        },
+        "symmetric": {
+          "count": 59,
+          "mean_abs_m": 0.1152,
+          "median_abs_m": 0.1068,
+          "p90_abs_m": 0.2114
+        }
+      },
+      "routes": {
+        "bridge": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        },
+        "road": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 306,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 306,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 306,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 306,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 306,
+            "worst_burial_m": 0.0
+          }
+        },
+        "steps": {
+          "clearance_guard": {
+            "buried": 6,
+            "buried_ways": 2,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 2,
+            "samples": 35,
+            "worst_burial_m": 0.34
+          },
+          "contact_limited": {
+            "buried": 3,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 5,
+            "samples": 35,
+            "worst_burial_m": 0.148
+          },
+          "lower_only": {
+            "buried": 1,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 7,
+            "samples": 35,
+            "worst_burial_m": 0.031
+          },
+          "released": {
+            "buried": 8,
+            "buried_ways": 3,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 35,
+            "worst_burial_m": 0.404
+          },
+          "symmetric": {
+            "buried": 1,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 7,
+            "samples": 35,
+            "worst_burial_m": 0.031
+          }
+        }
+      },
+      "unique_ways": 21
+    },
+    "buffer": {
+      "older_ground_proxy_all_measured_corridor_cells": {
+        "clearance_guard": {
+          "count": 38,
+          "mean_abs_m": 0.1352,
+          "median_abs_m": 0.116,
+          "p90_abs_m": 0.2796
+        },
+        "contact_limited": {
+          "count": 38,
+          "mean_abs_m": 0.1315,
+          "median_abs_m": 0.116,
+          "p90_abs_m": 0.242
+        },
+        "lower_only": {
+          "count": 38,
+          "mean_abs_m": 0.1227,
+          "median_abs_m": 0.1078,
+          "p90_abs_m": 0.242
+        },
+        "released": {
+          "count": 38,
+          "mean_abs_m": 0.1362,
+          "median_abs_m": 0.1175,
+          "p90_abs_m": 0.2796
+        },
+        "symmetric": {
+          "count": 38,
+          "mean_abs_m": 0.1298,
+          "median_abs_m": 0.1084,
+          "p90_abs_m": 0.2356
+        }
+      },
+      "older_ground_proxy_on_changed_cells": {
+        "clearance_guard": {
+          "count": 29,
+          "mean_abs_m": 0.1069,
+          "median_abs_m": 0.1115,
+          "p90_abs_m": 0.2189
+        },
+        "contact_limited": {
+          "count": 29,
+          "mean_abs_m": 0.1022,
+          "median_abs_m": 0.1071,
+          "p90_abs_m": 0.2174
+        },
+        "lower_only": {
+          "count": 29,
+          "mean_abs_m": 0.091,
+          "median_abs_m": 0.0914,
+          "p90_abs_m": 0.1696
+        },
+        "released": {
+          "count": 29,
+          "mean_abs_m": 0.1082,
+          "median_abs_m": 0.1115,
+          "p90_abs_m": 0.2189
+        },
+        "symmetric": {
+          "count": 29,
+          "mean_abs_m": 0.1006,
+          "median_abs_m": 0.0968,
+          "p90_abs_m": 0.1698
+        }
+      },
+      "routes": {
+        "bridge": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        },
+        "road": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 224,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 224,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 224,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 224,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 224,
+            "worst_burial_m": 0.0
+          }
+        },
+        "steps": {
+          "clearance_guard": {
+            "buried": 6,
+            "buried_ways": 2,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 2,
+            "samples": 35,
+            "worst_burial_m": 0.34
+          },
+          "contact_limited": {
+            "buried": 3,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 5,
+            "samples": 35,
+            "worst_burial_m": 0.148
+          },
+          "lower_only": {
+            "buried": 1,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 7,
+            "samples": 35,
+            "worst_burial_m": 0.031
+          },
+          "released": {
+            "buried": 8,
+            "buried_ways": 3,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 35,
+            "worst_burial_m": 0.404
+          },
+          "symmetric": {
+            "buried": 1,
+            "buried_ways": 1,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 7,
+            "samples": 35,
+            "worst_burial_m": 0.031
+          }
+        }
+      },
+      "unique_ways": 12
+    },
+    "east": {
+      "older_ground_proxy_all_measured_corridor_cells": {
+        "clearance_guard": {
+          "count": 21,
+          "mean_abs_m": 0.1406,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2805
+        },
+        "contact_limited": {
+          "count": 21,
+          "mean_abs_m": 0.1382,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2805
+        },
+        "lower_only": {
+          "count": 21,
+          "mean_abs_m": 0.1354,
+          "median_abs_m": 0.0856,
+          "p90_abs_m": 0.2676
+        },
+        "released": {
+          "count": 21,
+          "mean_abs_m": 0.1493,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2992
+        },
+        "symmetric": {
+          "count": 21,
+          "mean_abs_m": 0.1324,
+          "median_abs_m": 0.0882,
+          "p90_abs_m": 0.2353
+        }
+      },
+      "older_ground_proxy_on_changed_cells": {
+        "clearance_guard": {
+          "count": 17,
+          "mean_abs_m": 0.1331,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2727
+        },
+        "contact_limited": {
+          "count": 17,
+          "mean_abs_m": 0.13,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2727
+        },
+        "lower_only": {
+          "count": 17,
+          "mean_abs_m": 0.1269,
+          "median_abs_m": 0.0856,
+          "p90_abs_m": 0.2482
+        },
+        "released": {
+          "count": 17,
+          "mean_abs_m": 0.1438,
+          "median_abs_m": 0.1336,
+          "p90_abs_m": 0.2879
+        },
+        "symmetric": {
+          "count": 17,
+          "mean_abs_m": 0.1232,
+          "median_abs_m": 0.0882,
+          "p90_abs_m": 0.2205
+        }
+      },
+      "routes": {
+        "bridge": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        },
+        "road": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 42,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 42,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 42,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 42,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 42,
+            "worst_burial_m": 0.0
+          }
+        },
+        "steps": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        }
+      },
+      "unique_ways": 5
+    },
+    "west": {
+      "older_ground_proxy_all_measured_corridor_cells": {
+        "clearance_guard": {
+          "count": 25,
+          "mean_abs_m": 0.1427,
+          "median_abs_m": 0.1312,
+          "p90_abs_m": 0.2468
+        },
+        "contact_limited": {
+          "count": 25,
+          "mean_abs_m": 0.1423,
+          "median_abs_m": 0.1312,
+          "p90_abs_m": 0.2463
+        },
+        "lower_only": {
+          "count": 25,
+          "mean_abs_m": 0.1326,
+          "median_abs_m": 0.1295,
+          "p90_abs_m": 0.2159
+        },
+        "released": {
+          "count": 25,
+          "mean_abs_m": 0.1435,
+          "median_abs_m": 0.1312,
+          "p90_abs_m": 0.2477
+        },
+        "symmetric": {
+          "count": 25,
+          "mean_abs_m": 0.1412,
+          "median_abs_m": 0.1355,
+          "p90_abs_m": 0.2159
+        }
+      },
+      "older_ground_proxy_on_changed_cells": {
+        "clearance_guard": {
+          "count": 13,
+          "mean_abs_m": 0.1417,
+          "median_abs_m": 0.1125,
+          "p90_abs_m": 0.2473
+        },
+        "contact_limited": {
+          "count": 13,
+          "mean_abs_m": 0.1408,
+          "median_abs_m": 0.1125,
+          "p90_abs_m": 0.2466
+        },
+        "lower_only": {
+          "count": 13,
+          "mean_abs_m": 0.1237,
+          "median_abs_m": 0.1089,
+          "p90_abs_m": 0.2164
+        },
+        "released": {
+          "count": 13,
+          "mean_abs_m": 0.1432,
+          "median_abs_m": 0.1125,
+          "p90_abs_m": 0.2485
+        },
+        "symmetric": {
+          "count": 13,
+          "mean_abs_m": 0.1376,
+          "median_abs_m": 0.1224,
+          "p90_abs_m": 0.2164
+        }
+      },
+      "routes": {
+        "bridge": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        },
+        "road": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 40,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 40,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 40,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 40,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 40,
+            "worst_burial_m": 0.0
+          }
+        },
+        "steps": {
+          "clearance_guard": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "contact_limited": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "lower_only": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "released": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          },
+          "symmetric": {
+            "buried": 0,
+            "buried_ways": 0,
+            "new_burials": 0,
+            "new_gaps_over_30cm": 0,
+            "new_gaps_over_50cm": 0,
+            "resolved": 0,
+            "samples": 0,
+            "worst_burial_m": 0.0
+          }
+        }
+      },
+      "unique_ways": 4
+    }
+  },
+  "cost": {
+    "candidate_top_triangles": 5804,
+    "largest_top_triangles_in_one_tile": 3087,
+    "released_top_triangles": 4332
+  },
+  "input_source_ids": {
+    "evaluation_only_lidar": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+    "naip": "9cb82901805fbd116f87df1c83fb9fd52cdd8605c23ff116d771493f09c0450f",
+    "primary_lidar": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3"
+  },
+  "osm_responses_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+    "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+  }
+}

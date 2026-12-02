@@ -1,0 +1,764 @@
+{
+ "cases": {
+  "007df1481747f985df4c744f3a2a9a02492ea4a471671f59fc280fb4e22aa630": {
+   "center_xy": [
+    200.0,
+    744.0
+   ],
+   "construction_center_return_hag_m": 0.0447845458984375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "008b1a428b1cf5cb48b12e0ae945cf6368f6559553944722b7f40d5bcf966dc7": {
+   "center_xy": [
+    216.0,
+    696.0
+   ],
+   "construction_center_return_hag_m": 0.06562042236328125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "00e941ef5f009e9f5f070b7135307e5fd4e847ac4c3e872433eb559133112152": {
+   "center_xy": [
+    1384.0,
+    168.0
+   ],
+   "construction_center_return_hag_m": 2.6876983642578125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "few_observed_cells"
+  },
+  "02054cf2fbb82639745bf407a87235bedbdff91cf9e10e40db3e1d58272a930b": {
+   "center_xy": [
+    328.0,
+    632.0
+   ],
+   "construction_center_return_hag_m": 0.0327301025390625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "027599b0453699b02b28054304f66a75fa0464bc6ba7095cca58e6aba5727b4a": {
+   "center_xy": [
+    200.0,
+    680.0
+   ],
+   "construction_center_return_hag_m": 0.05999755859375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "02b3296d1707c775ebdd98bd1ea6dd6ab21983aa04936351cfaa0aa625ac0cdd": {
+   "center_xy": [
+    1560.0,
+    136.0
+   ],
+   "construction_center_return_hag_m": 0.1833343505859375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "034391070fa4e7e5a905bf35a153c93ae7c91f38e8c665d2e2b18d011625e8f5": {
+   "center_xy": [
+    1512.0,
+    136.0
+   ],
+   "construction_center_return_hag_m": 0.5,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "091eebe40e42882137957f21dd567059f757db31089537ed1a7b92e322d23e30": {
+   "center_xy": [
+    184.0,
+    712.0
+   ],
+   "construction_center_return_hag_m": 0.04250335693359375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "091ffc9a7964098c4474457cdd6a91a69bb41816ddd3acdf1f7b00c131f81757": {
+   "center_xy": [
+    1480.0,
+    232.0
+   ],
+   "construction_center_return_hag_m": 0.149658203125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "09a694a4aedd711e5486b5d2bcd7db1288bd7dd219a460fca56495b1bdc22adc": {
+   "center_xy": [
+    920.0,
+    424.0
+   ],
+   "construction_center_return_hag_m": 0.06999969482421875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "09f54a462fe314c74140f5a301c3f42a68af1c84afde30356d2551cea37cd5c1": {
+   "center_xy": [
+    744.0,
+    232.0
+   ],
+   "construction_center_return_hag_m": 0.03556060791015625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "0ccbbb957fe3a111aa692551470ca6087c6d3ad35a394cb556c4eb8b3194ba49": {
+   "center_xy": [
+    1528.0,
+    184.0
+   ],
+   "construction_center_return_hag_m": 0.2141571044921875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "0d2629f5678d3aa0aa151410e20cbb16831ab91cb2dfc9bbc4c502832578c4f1": {
+   "center_xy": [
+    216.0,
+    728.0
+   ],
+   "construction_center_return_hag_m": 0.0588836669921875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "0e4dee0cf43738552efb2b85bc6fe1b8b12e75e456f5694e8f938fb43f2dccce": {
+   "center_xy": [
+    1464.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 1.15374755859375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "0efac3636f02c44fbdf0dcfe96d3425e8a2cc4b99d436bb624830a85a10260fd": {
+   "center_xy": [
+    1448.0,
+    264.0
+   ],
+   "construction_center_return_hag_m": 2.4857177734375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "0f16fc20fed77fee8a30691206e7e01b0ad1b34ace300f6ece8c7689a4172317": {
+   "center_xy": [
+    296.0,
+    712.0
+   ],
+   "construction_center_return_hag_m": 0.03333282470703125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "14be42b02a9cfbb808725a8ea664c93f5985bb7bf53ab101d51b7129741405e7": {
+   "center_xy": [
+    1432.0,
+    136.0
+   ],
+   "construction_center_return_hag_m": 0.340423583984375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_dominant_plane"
+  },
+  "15af21533b37750ff6bd27ca37be213e41a61db475663720f7a172599977ff34": {
+   "center_xy": [
+    216.0,
+    744.0
+   ],
+   "construction_center_return_hag_m": 0.05214691162109375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1693ae66360bd865e502f969981ea2b063460c1a06742ee145e8e8afe90f7fbc": {
+   "center_xy": [
+    488.0,
+    344.0
+   ],
+   "construction_center_return_hag_m": 0.03772735595703125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1932bdd74d0e796e22f11584821985999f370ce88a5c611dd5efadaf3f87cf43": {
+   "center_xy": [
+    696.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 0.0765228271484375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1ac7cd6041d2dd0ebb71d90dc5f2ec8d6b86b4cc0100c148644ec95b8bb4e1c0": {
+   "center_xy": [
+    664.0,
+    232.0
+   ],
+   "construction_center_return_hag_m": 0.08908843994140625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1b1359fe10d7e51b2345192428889d4a3857e190b205127971457daaa75929ed": {
+   "center_xy": [
+    184.0,
+    696.0
+   ],
+   "construction_center_return_hag_m": 0.06000518798828125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1cf5b1530525744f4b19e643b60ced4e28e7ac9dbabb5893ee06a35355c8bbec": {
+   "center_xy": [
+    1496.0,
+    376.0
+   ],
+   "construction_center_return_hag_m": 0.1793365478515625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1d12a6e26fd17669eaae549359110fdeba30cb34bf877138f30d8f66822e5f2c": {
+   "center_xy": [
+    1400.0,
+    184.0
+   ],
+   "construction_center_return_hag_m": 1.7508392333984375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "1fea9534962a127049a0d0617193f5c5aeeb82e29020f9c35ce541474ffca690": {
+   "center_xy": [
+    1432.0,
+    472.0
+   ],
+   "construction_center_return_hag_m": 0.07666778564453125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "21dbe3da5cd84f4e67d449f0ef900559dd0d42e99a02c71ed825c23949b8a250": {
+   "center_xy": [
+    1416.0,
+    280.0
+   ],
+   "construction_center_return_hag_m": 0.174163818359375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "22fc35441825cdddc0c28140eee3af1ac01765436b2fa603bab19f1c46f068d7": {
+   "center_xy": [
+    360.0,
+    680.0
+   ],
+   "construction_center_return_hag_m": 0.0318145751953125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "23aa9afc011f999f8cd503567c08fc6ce8473034195f5f8ae284e6a0ec0dca3e": {
+   "center_xy": [
+    264.0,
+    648.0
+   ],
+   "construction_center_return_hag_m": 0.04083251953125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "23bf5ea71243e7eae7bfb7bdbaabd3c79de23d3e17c7900660f17f7e28202080": {
+   "center_xy": [
+    1560.0,
+    168.0
+   ],
+   "construction_center_return_hag_m": 0.1529998779296875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "24153224506d8d931005785c767adcd91f445bc7e15a4d84f9b108cf2bb65e42": {
+   "center_xy": [
+    1400.0,
+    40.0
+   ],
+   "construction_center_return_hag_m": 0.739990234375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "2964c44b4c959a7bf75cbd5c4ed9d950a24a67d60538605203c96aac0ea7e9e0": {
+   "center_xy": [
+    376.0,
+    344.0
+   ],
+   "construction_center_return_hag_m": 0.0556488037109375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "2a90bdcc8d451a056205443232d4dd942e2cb61fad365145489faae0768c8c6f": {
+   "center_xy": [
+    1448.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 0.353851318359375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "2b34c777112d96c8ae87c0282b2e154157df2e9237bc7570afef0409a707729f": {
+   "center_xy": [
+    1560.0,
+    456.0
+   ],
+   "construction_center_return_hag_m": 0.0584716796875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "2d6cc988425a65ad802851258d7b799c2c978cf7c776c4b460558a44b7a077ee": {
+   "center_xy": [
+    216.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 0.03812408447265625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "low",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "320ad8e8b8702acb11fb5ce201cf91ae8063385cd02cfe315281c91355445c9f": {
+   "center_xy": [
+    856.0,
+    184.0
+   ],
+   "construction_center_return_hag_m": 6.423637390136719,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "weak_or_oblique"
+  },
+  "3765344618144e6a93f5dd8609a61814260a9e00fba6d4b0d3cb44b7bf9b6a0f": {
+   "center_xy": [
+    1096.0,
+    616.0
+   ],
+   "construction_center_return_hag_m": 30.949996948242188,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "no_window_band_returns"
+  },
+  "385a7c0397f79dc86b7775b4b019f4819723d3eed83f03662bc0ffca86046d43": {
+   "center_xy": [
+    920.0,
+    456.0
+   ],
+   "construction_center_return_hag_m": 4.175712585449219,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "insufficient_spread"
+  },
+  "41e7fa10f51791d8e849a9712e515872493527c9482318b650cbaff4e19f797c": {
+   "center_xy": [
+    520.0,
+    440.0
+   ],
+   "construction_center_return_hag_m": 2.4925003051757812,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_dominant_plane"
+  },
+  "5624981b667b5ac702e136889ad3079c1774c77fe2d7a1ffad76ed1c574b899a": {
+   "center_xy": [
+    1544.0,
+    360.0
+   ],
+   "construction_center_return_hag_m": 31.503570556640625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "weak_or_oblique"
+  },
+  "5ad4399382a2d46ef20a50db172480ff5bc0996d963d3de0eae5414b205ee8c5": {
+   "center_xy": [
+    936.0,
+    456.0
+   ],
+   "construction_center_return_hag_m": 13.041999816894531,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "weak_or_oblique"
+  },
+  "6bea87c5ab1ec70668737b25cc01865a9b89929693cddfc18b4d179315a00dc0": {
+   "center_xy": [
+    984.0,
+    536.0
+   ],
+   "construction_center_return_hag_m": 11.595993041992188,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "weak_or_oblique"
+  },
+  "6d929b14d980fbfbc6f6791604efd902a86a0bf94f73c2d56eafcd9738d21804": {
+   "center_xy": [
+    1432.0,
+    296.0
+   ],
+   "construction_center_return_hag_m": 21.1820068359375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_dominant_plane",
+   "primary_status": "weak_or_oblique"
+  },
+  "742324d1ee06c4eda39a347b8bfbfa6795c7bbcdd45f68bb78551416e945da27": {
+   "center_xy": [
+    872.0,
+    520.0
+   ],
+   "construction_center_return_hag_m": 6.506660461425781,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "weak_or_oblique"
+  },
+  "7434b2736bc91d50d6cbaed2f423f0cee2ca00d67c1ed935526269dcc2e02103": {
+   "center_xy": [
+    376.0,
+    312.0
+   ],
+   "construction_center_return_hag_m": 15.446670532226562,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "weak_or_oblique"
+  },
+  "9a33f02d7f5ec0116cff6292424a3178061cdb717508be37446a35a6623c363e": {
+   "center_xy": [
+    1336.0,
+    152.0
+   ],
+   "construction_center_return_hag_m": 6.1026763916015625,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "few_observed_cells"
+  },
+  "a2d4fb8c748267f32d8d0568d87df698dacba87de98e8d03ab38fc215def9110": {
+   "center_xy": [
+    888.0,
+    168.0
+   ],
+   "construction_center_return_hag_m": 10.890007019042969,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "weak_or_oblique"
+  },
+  "a84d131673fe718ca4c06c575e448fd2708a1139ca944a27416ea6dd82602e01": {
+   "center_xy": [
+    1432.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 2.220001220703125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "ad1998951e37b5ede19234f74899bb16d9fe36a7fd2c253951e1e0559889c411": {
+   "center_xy": [
+    408.0,
+    312.0
+   ],
+   "construction_center_return_hag_m": 19.917999267578125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "few_observed_cells"
+  },
+  "b3e7568597c398242df4872438e405eee7193dd8ec5c2ae480bd6665596450a1": {
+   "center_xy": [
+    1544.0,
+    152.0
+   ],
+   "construction_center_return_hag_m": 39.509979248046875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "e29d85178ae8bceee507485d19c0a793cdfef9e0d22961bc855127b2f3ac70bc": {
+   "center_xy": [
+    296.0,
+    360.0
+   ],
+   "construction_center_return_hag_m": 26.83049774169922,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  },
+  "e3512791991d6154180c912402e83e99924ba04a1af576e32be9c6aada9b474f": {
+   "center_xy": [
+    1496.0,
+    392.0
+   ],
+   "construction_center_return_hag_m": 5.7262420654296875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "measured"
+  },
+  "e608b0f3cddab8702eda5f19afbb73568b2f6ab172adfc6267ea6ea096e16670": {
+   "center_xy": [
+    1512.0,
+    72.0
+   ],
+   "construction_center_return_hag_m": 8.2139892578125,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "few_observed_cells",
+   "primary_status": "no_dominant_plane"
+  },
+  "f07771cebb1d2faa1ff3467c10915707d68e2c5886152c0c5468a8d42ac8bea7": {
+   "center_xy": [
+    1416.0,
+    248.0
+   ],
+   "construction_center_return_hag_m": 2.7254486083984375,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "few_observed_cells"
+  },
+  "f66cf7d41a25ba5cb38c64017558fa34ddc96db4478080ae3730a3dd2fe579c4": {
+   "center_xy": [
+    1400.0,
+    168.0
+   ],
+   "construction_center_return_hag_m": 6.82000732421875,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "weak_or_oblique"
+  },
+  "f95d168279ed114f9de4f19ff6696020170add011aceebba086f98a1f59b5386": {
+   "center_xy": [
+    856.0,
+    520.0
+   ],
+   "construction_center_return_hag_m": 9.593330383300781,
+   "cross_grade": {
+    "status": "no_independent_plane"
+   },
+   "family": "elevated",
+   "older_status": "no_window_band_returns",
+   "primary_status": "no_window_band_returns"
+  }
+ },
+ "flights": {
+  "evaluation_only_lidar": {
+   "cropped_sha256": "935a2dfc966ccb648ccd0e9bf2c230b7b09c6930138ca5c7fbf81e0f428d9927",
+   "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+   "edge_point_assignments": 16401,
+   "raw_nodes_read": 75,
+   "seconds": 1.1950835830066353,
+   "snapshot_manifest_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481"
+  },
+  "primary_lidar": {
+   "cropped_sha256": "eaf49748a71e5ff5bb6f9179cfdcd4acb91545e744da4f4010974e6acb481afb",
+   "dataset": "CA_AlamedaCo_3_2021",
+   "edge_point_assignments": 559749,
+   "raw_nodes_read": 350,
+   "seconds": 6.062673999986146,
+   "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  }
+ },
+ "geometry_sanity": {
+  "horizontal_roof_and_ground": "no_window_band_returns",
+  "known_slope": 0.02,
+  "known_wall_offset_m": 0.8,
+  "recovered_offset_m": 0.7999999999999998,
+  "recovered_slope": 0.020000000000000077
+ },
+ "source_map": {
+  "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+  "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+ },
+ "strata": {
+  "elevated": {
+   "cross_confirmed": 0,
+   "older_plane": 0,
+   "possible_disjoint_lattice_centers": 23,
+   "primary_plane": 1,
+   "selected": 23
+  },
+  "low": {
+   "cross_confirmed": 0,
+   "older_plane": 0,
+   "possible_disjoint_lattice_centers": 178,
+   "primary_plane": 0,
+   "selected": 32
+  }
+ }
+}

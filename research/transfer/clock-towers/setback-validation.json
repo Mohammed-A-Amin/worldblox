@@ -1,0 +1,150 @@
+{
+  "no_setback": {
+    "100": {
+      "opening": {
+        "missing": 0,
+        "opened": 4,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      }
+    },
+    "130": {
+      "opening": {
+        "missing": 0,
+        "opened": 20,
+        "total": 50
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 10,
+        "total": 42
+      }
+    },
+    "160": {
+      "opening": {
+        "missing": 0,
+        "opened": 54,
+        "total": 69
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 49
+      }
+    },
+    "190": {
+      "opening": {
+        "missing": 0,
+        "opened": 4,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      }
+    },
+    "250": {
+      "opening": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 1,
+        "total": 4
+      }
+    },
+    "280": {
+      "opening": {
+        "missing": 0,
+        "opened": 3,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 1,
+        "total": 4
+      }
+    }
+  },
+  "setback": {
+    "100": {
+      "opening": {
+        "missing": 0,
+        "opened": 4,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      }
+    },
+    "130": {
+      "opening": {
+        "missing": 0,
+        "opened": 24,
+        "total": 50
+      },
+      "solid": {
+        "missing": 2,
+        "opened": 3,
+        "total": 42
+      }
+    },
+    "160": {
+      "opening": {
+        "missing": 0,
+        "opened": 55,
+        "total": 69
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 49
+      }
+    },
+    "190": {
+      "opening": {
+        "missing": 0,
+        "opened": 4,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      }
+    },
+    "250": {
+      "opening": {
+        "missing": 0,
+        "opened": 3,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 0,
+        "total": 4
+      }
+    },
+    "280": {
+      "opening": {
+        "missing": 0,
+        "opened": 4,
+        "total": 4
+      },
+      "solid": {
+        "missing": 0,
+        "opened": 1,
+        "total": 4
+      }
+    }
+  }
+}

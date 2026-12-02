@@ -1,0 +1,80 @@
+{
+  "bounds_wsen": [
+    4.448800979650834,
+    51.907811799710885,
+    4.44931665247355,
+    51.90830795125534
+  ],
+  "bytes": 94224,
+  "changes": "Selected LoD2.2, triangulated, assigned illustrative semantic colors and transformed to local glTF metre axes.",
+  "credit": "\u00a9 3DBAG by tudelft3d and 3DGI",
+  "credit_url": "https://docs.3dbag.nl/en/copyright/",
+  "downward_roof_triangle_count": 2,
+  "downward_roof_triangle_total_area_m2": 0.0013807991279471217,
+  "exported_parts": 18,
+  "extents_in_project_studs": [
+    124.22143050602503,
+    63.696428707667756,
+    195.56071800845007
+  ],
+  "glb_sha256": "6af0808a9e38949694c690910fdb5ffeadf1dfd04ffe41bcbdc9e9a6063fd946",
+  "gltf_errors": 0,
+  "gltf_warnings": 0,
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "local_extents_east_up_south_m": [
+    34.78200054168701,
+    17.835000038146973,
+    54.75700104236603
+  ],
+  "max_export_vertex_to_source_vertex_m": 2.0389078807395198e-06,
+  "max_source_ring_vertex_to_export_face_m": 2.0373873110185517e-06,
+  "native_bounds_east_north_NAP_height_m": [
+    [
+      90427.55775,
+      435895.856,
+      1.1165017852783206
+    ],
+    [
+      90462.33975000001,
+      435950.613,
+      18.95150178527832
+    ]
+  ],
+  "origin_native_east_north_up_m": [
+    90440.0,
+    435949.0,
+    0.0
+  ],
+  "returned_buildings": 17,
+  "returned_cityobjects": 35,
+  "roof_triangle_plane_slope_range_deg": [
+    0.10643303850543172,
+    89.59832142754999
+  ],
+  "roundtrip_max_native_bounds_delta_m": 1.007108949124813e-06,
+  "semantic_nodes": 54,
+  "semantic_polygons": {
+    "GroundSurface": 18,
+    "RoofSurface": 71,
+    "WallSurface": 253
+  },
+  "single_feature_bytes_sha256": "6857f0fe57b364fd4aa59a3e76cecae437d870af63ab059a9e6cc0c1b803a200",
+  "single_feature_max_export_vertex_to_remote_m": 4.126013191021042e-07,
+  "single_feature_nodes": 3,
+  "single_feature_url": "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100000064286",
+  "source_bytes_sha256": "db8daf9a3c67528aa97dc16d2332534c2ccf0251f76643e0ddbff9f96cc6d70d",
+  "source_lod22_rmse_m_min_median_max": [
+    0.2036995142698288,
+    0.40480971336364746,
+    0.7877511978149414
+  ],
+  "source_point_cloud_identifiers": [
+    "ahn5"
+  ],
+  "source_url": "https://api.3dbag.nl/collections/pand/items?bbox=90392,435903,90462,435953&limit=100",
+  "source_years": [
+    2022
+  ],
+  "triangles": 950,
+  "validator": "2.0.0-dev.3.10"
+}

@@ -1,0 +1,717 @@
+[
+  {
+    "stair": "w1013176531",
+    "path": "w1013176560",
+    "join_deltas_m": [
+      -0.7797,
+      -0.6318,
+      -0.4839
+    ],
+    "stair_end": 0,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 60,
+        "stations": 10,
+        "nearest_m": 0.01072893120481927,
+        "height_m": 124.72446767504518,
+        "slope": 0.25548207257571204,
+        "median_residual_m": 0.0468639182796764
+      },
+      "path": {
+        "points": 47,
+        "stations": 10,
+        "nearest_m": 0.026585078200841064,
+        "height_m": 124.50353314701714,
+        "slope": -0.08519596575464838,
+        "median_residual_m": 0.04326205411275197
+      },
+      "extrapolated_difference_m": -0.2209345280280388
+    },
+    "older": {
+      "stair": {
+        "points": 19,
+        "stations": 9,
+        "nearest_m": 0.0794858416766403,
+        "height_m": 124.68624670375301,
+        "slope": 0.23416372018669132,
+        "median_residual_m": 0.040867241973046475
+      },
+      "path": {
+        "points": 9,
+        "stations": 7,
+        "nearest_m": 0.23338131793222722,
+        "height_m": 124.49194034490638,
+        "slope": -0.10509684175857958,
+        "median_residual_m": 0.022425342708629614
+      },
+      "extrapolated_difference_m": -0.1943063588466316
+    }
+  },
+  {
+    "stair": "w407995256",
+    "path": "w1168068604",
+    "join_deltas_m": [
+      -0.4652,
+      -0.4819,
+      -0.498
+    ],
+    "stair_end": 0,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 25,
+        "stations": 8,
+        "nearest_m": 0.5579600658016829,
+        "height_m": 74.56513822844248,
+        "slope": 0.06588058455574926,
+        "median_residual_m": 0.007415273702719105
+      },
+      "path": {
+        "points": 20,
+        "stations": 7,
+        "nearest_m": 0.8239385383212676
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 7,
+        "stations": 6,
+        "nearest_m": 0.6063748009399235,
+        "height_m": 73.40806498212284,
+        "slope": -0.02440534928460111,
+        "median_residual_m": 0.00715130061804814
+      }
+    }
+  },
+  {
+    "stair": "w1341433078",
+    "path": "w1341433072",
+    "join_deltas_m": [
+      -0.4627,
+      -0.4625,
+      -0.4633
+    ],
+    "stair_end": 0,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 49,
+        "stations": 10,
+        "nearest_m": 0.0301347446082037,
+        "height_m": 106.75588726634713,
+        "slope": 0.11151701750072213,
+        "median_residual_m": 0.045706519649314714
+      },
+      "path": {
+        "points": 21,
+        "stations": 10,
+        "nearest_m": 0.05779681615228116,
+        "height_m": 106.56117111813082,
+        "slope": -0.40519058965400523,
+        "median_residual_m": 0.042643259474083095
+      },
+      "extrapolated_difference_m": -0.19471614821631533
+    },
+    "older": {
+      "stair": {
+        "points": 12,
+        "stations": 8,
+        "nearest_m": 0.19884926156138447,
+        "height_m": 106.69036844766728,
+        "slope": 0.1076518399725141,
+        "median_residual_m": 0.019120305315439623
+      },
+      "path": {
+        "points": 9,
+        "stations": 6,
+        "nearest_m": 0.2772199653063745,
+        "height_m": 106.62661644887928,
+        "slope": -0.4381980842197641,
+        "median_residual_m": 0.05549562013302278
+      },
+      "extrapolated_difference_m": -0.06375199878800686
+    }
+  },
+  {
+    "stair": "w1035238653",
+    "path": "w1037015084",
+    "join_deltas_m": [
+      -0.4468,
+      -0.4236,
+      -0.4005
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 6,
+        "stations": 4,
+        "nearest_m": 0.4338975600953172,
+        "height_m": 106.47954480748535,
+        "slope": 0.004141283619958337,
+        "median_residual_m": 0.013866138407522044
+      },
+      "path": {
+        "points": 1,
+        "stations": 1,
+        "nearest_m": 0.09072398522251557
+      }
+    }
+  },
+  {
+    "stair": "w1309152864",
+    "path": "w1153344623",
+    "join_deltas_m": [
+      -0.3634,
+      -0.4972,
+      -0.6315
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    }
+  },
+  {
+    "stair": "w1365834913",
+    "path": "w1365834914",
+    "join_deltas_m": [
+      -0.3373,
+      -0.3287,
+      -0.329
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 12,
+        "stations": 4,
+        "nearest_m": 0.6280644600417054,
+        "height_m": 84.50940296994081,
+        "slope": -0.3011776470455172,
+        "median_residual_m": 0.029174838019244476
+      },
+      "path": {
+        "points": 28,
+        "stations": 9,
+        "nearest_m": 0.01383945155567775,
+        "height_m": 84.30160841831659,
+        "slope": -0.09536311303428245,
+        "median_residual_m": 0.0249130418615664
+      },
+      "extrapolated_difference_m": -0.20779455162421812
+    },
+    "older": {
+      "stair": {
+        "points": 10,
+        "stations": 7,
+        "nearest_m": 0.11480824950894007,
+        "height_m": 84.40266205453635,
+        "slope": -0.27238976793805636,
+        "median_residual_m": 0.07278508824362007
+      },
+      "path": {
+        "points": 9,
+        "stations": 5,
+        "nearest_m": 0.3596071300444876,
+        "height_m": 84.19598201813731,
+        "slope": -0.06098133918183758,
+        "median_residual_m": 0.03881883936780639
+      },
+      "extrapolated_difference_m": -0.20668003639903532
+    }
+  },
+  {
+    "stair": "w299781057",
+    "path": "w299781052",
+    "join_deltas_m": [
+      -0.3562,
+      -0.3341,
+      -0.3121
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 35,
+        "stations": 10,
+        "nearest_m": 0.12611507079326875,
+        "height_m": 98.24089789156872,
+        "slope": -0.4259326866458141,
+        "median_residual_m": 0.009870386377166085
+      },
+      "path": {
+        "points": 41,
+        "stations": 10,
+        "nearest_m": 0.18482118091728783,
+        "height_m": 98.29901205889732,
+        "slope": 0.007420455004726109,
+        "median_residual_m": 0.005234531027205946
+      },
+      "extrapolated_difference_m": 0.05811416732859698
+    },
+    "older": {
+      "stair": {
+        "points": 3,
+        "stations": 3,
+        "nearest_m": 1.7876544416876268
+      },
+      "path": {
+        "points": 0
+      }
+    }
+  },
+  {
+    "stair": "w1013176568",
+    "path": "w311059230",
+    "join_deltas_m": [
+      -0.3087,
+      -0.3793,
+      -0.4349
+    ],
+    "stair_end": 0,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 51,
+        "stations": 10,
+        "nearest_m": 0.06400125969199807,
+        "height_m": 132.1431504462478,
+        "slope": -0.4271149443896829,
+        "median_residual_m": 0.04306149419399219
+      },
+      "path": {
+        "points": 79,
+        "stations": 10,
+        "nearest_m": 0.028994042288539357,
+        "height_m": 131.9763993853245,
+        "slope": -0.01738494849702011,
+        "median_residual_m": 0.0034954178548076698
+      },
+      "extrapolated_difference_m": -0.16675106092330338
+    },
+    "older": {
+      "stair": {
+        "points": 17,
+        "stations": 9,
+        "nearest_m": 0.03366805382777198,
+        "height_m": 132.0317583323865,
+        "slope": -0.4008996397136449,
+        "median_residual_m": 0.044130108337498086
+      },
+      "path": {
+        "points": 17,
+        "stations": 7,
+        "nearest_m": 0.0682354349816162,
+        "height_m": 131.92393799807562,
+        "slope": -0.023996022956438472,
+        "median_residual_m": 0.0058202099082507175
+      },
+      "extrapolated_difference_m": -0.10782033431087257
+    }
+  },
+  {
+    "stair": "w1375765742",
+    "path": "w1375765746",
+    "join_deltas_m": [
+      -0.3024,
+      -0.3706,
+      -0.4308
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 19,
+        "stations": 8,
+        "nearest_m": 0.03409664596925174,
+        "height_m": 75.43614792161507,
+        "slope": -0.22383844849961249,
+        "median_residual_m": 0.024352952899796776
+      },
+      "path": {
+        "points": 21,
+        "stations": 9,
+        "nearest_m": 0.05130623321826569,
+        "height_m": 75.41397292880168,
+        "slope": 0.04378379126009665,
+        "median_residual_m": 0.010381968626191451
+      },
+      "extrapolated_difference_m": -0.022174992813390304
+    },
+    "older": {
+      "stair": {
+        "points": 7,
+        "stations": 6,
+        "nearest_m": 0.22319980537363682,
+        "height_m": 75.43557366341811,
+        "slope": -0.23937070715822817,
+        "median_residual_m": 0.020797437427823695
+      },
+      "path": {
+        "points": 8,
+        "stations": 7,
+        "nearest_m": 0.013214976644246413,
+        "height_m": 75.39959802280866,
+        "slope": -0.0017146022429230126,
+        "median_residual_m": 0.02403321763307531
+      },
+      "extrapolated_difference_m": -0.035975640609450465
+    }
+  },
+  {
+    "stair": "w1377109126",
+    "path": "w1377109123",
+    "join_deltas_m": [
+      -0.5201,
+      -0.4024,
+      -0.2821
+    ],
+    "stair_end": -1,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 4,
+        "stations": 3,
+        "nearest_m": 0.4872450487445914
+      },
+      "path": {
+        "points": 16,
+        "stations": 8,
+        "nearest_m": 0.13973216806396058
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    }
+  },
+  {
+    "stair": "w1031891200",
+    "path": "w38939354",
+    "join_deltas_m": [
+      -0.3413,
+      -0.3114,
+      -0.27
+    ],
+    "stair_end": 0,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 62,
+        "stations": 11,
+        "nearest_m": 0.04099519377078029,
+        "height_m": 149.04781212646532,
+        "slope": -0.34269251900328945,
+        "median_residual_m": 0.03568533568753196
+      },
+      "path": {
+        "points": 59,
+        "stations": 10,
+        "nearest_m": 0.06975513409678719,
+        "height_m": 148.9781067053708,
+        "slope": 0.08709977684838849,
+        "median_residual_m": 0.006228518323879939
+      },
+      "extrapolated_difference_m": -0.06970542109451117
+    },
+    "older": {
+      "stair": {
+        "points": 10,
+        "stations": 6,
+        "nearest_m": 0.1298058036925543,
+        "height_m": 149.00826476899906,
+        "slope": -0.34074051240741876,
+        "median_residual_m": 0.01984792646200617
+      },
+      "path": {
+        "points": 14,
+        "stations": 9,
+        "nearest_m": 0.006774478208117163,
+        "height_m": 148.9262730153756,
+        "slope": 0.08641432460558966,
+        "median_residual_m": 0.007938859209417615
+      },
+      "extrapolated_difference_m": -0.08199175362344135
+    }
+  },
+  {
+    "stair": "w1168068607",
+    "path": "w234529335",
+    "join_deltas_m": [
+      -0.3107,
+      -0.2898,
+      -0.2689
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 6,
+        "stations": 6,
+        "nearest_m": 0.24588429647219676,
+        "height_m": 73.31311973796907,
+        "slope": 0.1682950589338367,
+        "median_residual_m": 0.03259031615363028
+      },
+      "path": {
+        "points": 11,
+        "stations": 10,
+        "nearest_m": 0.07661759019587665,
+        "height_m": 73.40510242426953,
+        "slope": -0.018483419580210582,
+        "median_residual_m": 0.0041008366113644
+      },
+      "extrapolated_difference_m": 0.09198268630045447
+    }
+  },
+  {
+    "stair": "w1363946359",
+    "path": "w1363946357",
+    "join_deltas_m": [
+      -0.2695,
+      -0.2651,
+      -0.2668
+    ],
+    "stair_end": 0,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 16,
+        "stations": 6,
+        "nearest_m": 0.13204851608281526,
+        "height_m": 89.37857290068209,
+        "slope": 0.00785797187671179,
+        "median_residual_m": 0.0028852153046017293
+      },
+      "path": {
+        "points": 28,
+        "stations": 10,
+        "nearest_m": 0.04837822505425528,
+        "height_m": 89.27481090208572,
+        "slope": -0.23717809167263038,
+        "median_residual_m": 0.08051443998924412
+      },
+      "extrapolated_difference_m": -0.1037619985963687
+    },
+    "older": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    }
+  },
+  {
+    "stair": "w1377094021",
+    "path": "w1377094020",
+    "join_deltas_m": [
+      -0.3818,
+      -0.3213,
+      -0.2608
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 13,
+        "stations": 8,
+        "nearest_m": 0.319536467559524
+      },
+      "path": {
+        "points": 20,
+        "stations": 7,
+        "nearest_m": 0.34568030961262025,
+        "height_m": 82.57287402654843,
+        "slope": -0.05142192477090419,
+        "median_residual_m": 0.019453255413949933
+      }
+    },
+    "older": {
+      "stair": {
+        "points": 1,
+        "stations": 1,
+        "nearest_m": 0.31573605438395635
+      },
+      "path": {
+        "points": 6,
+        "stations": 3,
+        "nearest_m": 0.6719809233615858
+      }
+    }
+  },
+  {
+    "stair": "w1364196434",
+    "path": "w1364196433",
+    "join_deltas_m": [
+      -0.2586,
+      -0.2676,
+      -0.2765
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 13,
+        "stations": 8,
+        "nearest_m": 0.17358342412736258,
+        "height_m": 100.13318029025781,
+        "slope": -0.2519648885564828,
+        "median_residual_m": 0.02701659407889423
+      },
+      "path": {
+        "points": 31,
+        "stations": 8,
+        "nearest_m": 0.03261045321755074,
+        "height_m": 99.99279499652326,
+        "slope": -0.039876590129759665,
+        "median_residual_m": 0.00735154943486549
+      },
+      "extrapolated_difference_m": -0.14038529373455333
+    },
+    "older": {
+      "stair": {
+        "points": 0
+      },
+      "path": {
+        "points": 0
+      }
+    }
+  },
+  {
+    "stair": "w311861382",
+    "path": "w24025452",
+    "join_deltas_m": [
+      -0.265,
+      -0.2613,
+      -0.2575
+    ],
+    "stair_end": 0,
+    "path_end": -1,
+    "primary": {
+      "stair": {
+        "points": 32,
+        "stations": 10,
+        "nearest_m": 0.009381590786421076,
+        "height_m": 132.49005870198255,
+        "slope": -0.48555596156657677,
+        "median_residual_m": 0.006106252863091299
+      },
+      "path": {
+        "points": 52,
+        "stations": 9,
+        "nearest_m": 0.04203127433242555,
+        "height_m": 132.46562964941953,
+        "slope": 0.012832921866011678,
+        "median_residual_m": 0.0038706124489351623
+      },
+      "extrapolated_difference_m": -0.02442905256302197
+    },
+    "older": {
+      "stair": {
+        "points": 9,
+        "stations": 8,
+        "nearest_m": 0.0480690184068797,
+        "height_m": 132.39851110559445,
+        "slope": -0.44810289999900454,
+        "median_residual_m": 0.026679059987387177
+      },
+      "path": {
+        "points": 12,
+        "stations": 7,
+        "nearest_m": 0.09949614179796909,
+        "height_m": 132.38503809576994,
+        "slope": 0.023587974328784806,
+        "median_residual_m": 0.00523996557271289
+      },
+      "extrapolated_difference_m": -0.013473009824508608
+    }
+  },
+  {
+    "stair": "w24026041",
+    "path": "w1099761041",
+    "join_deltas_m": [
+      -0.2934,
+      -0.2748,
+      -0.2562
+    ],
+    "stair_end": -1,
+    "path_end": 0,
+    "primary": {
+      "stair": {
+        "points": 43,
+        "stations": 10,
+        "nearest_m": 0.08223247823603161,
+        "height_m": 98.17311893196965,
+        "slope": -0.46881015350375366,
+        "median_residual_m": 0.0094793602292782
+      },
+      "path": {
+        "points": 44,
+        "stations": 10,
+        "nearest_m": 0.0443943645549876,
+        "height_m": 98.25224664771268,
+        "slope": -0.0013931475387739176,
+        "median_residual_m": 0.0017259355171148627
+      },
+      "extrapolated_difference_m": 0.07912771574302724
+    },
+    "older": {
+      "stair": {
+        "points": 12,
+        "stations": 7,
+        "nearest_m": 0.26257100960475865,
+        "height_m": 98.10927461332038,
+        "slope": -0.4686208462527938,
+        "median_residual_m": 0.00146209171538203
+      },
+      "path": {
+        "points": 12,
+        "stations": 9,
+        "nearest_m": 0.006645755356050741,
+        "height_m": 98.14539192992906,
+        "slope": 0.03273312510425454,
+        "median_residual_m": 0.017939826648756707
+      },
+      "extrapolated_difference_m": 0.03611731660868145
+    }
+  }
+]

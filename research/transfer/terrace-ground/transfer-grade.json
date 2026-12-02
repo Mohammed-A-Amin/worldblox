@@ -1,0 +1,50 @@
+{
+  "wall-terrain-transfer": {
+    "stations": 664,
+    "regions": 12,
+    "ways": 10,
+    "older_points": 1838,
+    "weighted_mae": [
+      0.37627086253138337,
+      0.27534392106820843
+    ],
+    "sites_improved_by_1cm": 11,
+    "sites_worsened_by_1cm": 0,
+    "path_sample_count": 10161,
+    "paths_over_2cm": 54,
+    "path_max_m": 0.2159175348625979,
+    "extra_faces": 4356
+  },
+  "wall-terrain-transfer-2": {
+    "stations": 664,
+    "regions": 12,
+    "ways": 10,
+    "older_points": 1838,
+    "weighted_mae": [
+      0.37627086253138337,
+      0.30710614446490386
+    ],
+    "sites_improved_by_1cm": 10,
+    "sites_worsened_by_1cm": 0,
+    "path_sample_count": 10161,
+    "paths_over_2cm": 366,
+    "path_max_m": 0.30942061876359617,
+    "extra_faces": 784
+  },
+  "wall-terrain-transfer-locked": {
+    "stations": 664,
+    "regions": 12,
+    "ways": 10,
+    "older_points": 1838,
+    "weighted_mae": [
+      0.37627086253138337,
+      0.2930258827882134
+    ],
+    "sites_improved_by_1cm": 10,
+    "sites_worsened_by_1cm": 0,
+    "path_sample_count": 10161,
+    "paths_over_2cm": 0,
+    "path_max_m": 3.7926708671420784e-06,
+    "extra_faces": 4356
+  }
+}

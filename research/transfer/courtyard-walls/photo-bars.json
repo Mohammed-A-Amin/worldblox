@@ -1,0 +1,54 @@
+{
+  "life-ishi.jpg": [
+    {
+      "box": [
+        514,
+        212,
+        538,
+        244
+      ],
+      "vertical": {
+        "fraction": 0.5,
+        "contrast_gray": 116.0
+      },
+      "horizontal": {
+        "fraction": 0.5,
+        "contrast_gray": 67.75
+      }
+    }
+  ],
+  "history-ishi.jpg": [
+    {
+      "box": [
+        209,
+        344,
+        240,
+        382
+      ],
+      "vertical": {
+        "fraction": 0.4838709677419355,
+        "contrast_gray": 87.75
+      },
+      "horizontal": {
+        "fraction": 0.5,
+        "contrast_gray": 111.5
+      }
+    },
+    {
+      "box": [
+        134,
+        343,
+        169,
+        382
+      ],
+      "vertical": {
+        "fraction": 0.4857142857142857,
+        "contrast_gray": 112.5
+      },
+      "horizontal": {
+        "fraction": 0.5128205128205128,
+        "contrast_gray": 147.0
+      }
+    }
+  ]
+}

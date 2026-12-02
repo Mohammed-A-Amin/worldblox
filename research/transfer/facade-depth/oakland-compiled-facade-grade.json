@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "feature": "w475509346",
+      "name": null,
+      "bottom_m": 24.12440002441406,
+      "edge": "w475509346-20",
+      "end": 6.0,
+      "outward_m": 1.0358860492706299,
+      "start": 1.5,
+      "stations": 3,
+      "top_m": 24.275200576782225,
+      "older": 3,
+      "common": 3,
+      "absolute_error_sums": [
+        3.001274738011432,
+        0.9562929286889432
+      ],
+      "within_25cm": [
+        1,
+        2
+      ]
+    }
+  ],
+  "camera_features": [
+    "w475509346"
+  ]
+}

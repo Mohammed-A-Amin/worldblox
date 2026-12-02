@@ -1,0 +1,60 @@
+{
+  "assembly_sha256": "57e240cb73d062b17497b9a8d2b0371b0d76e0140ff7a9b653385b8ded040d4f",
+  "maximum_compaction_and_glb_roundtrip_delta_on_probe_m": 4.608685454599026e-06,
+  "results": {
+    "fresh_offset_points": {
+      "road": {
+        "base_buried": 0,
+        "base_buried_over_50cm": 0,
+        "candidate_buried": 0,
+        "candidate_buried_over_50cm": 0,
+        "expected_material_present": 1390,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 1390
+      },
+      "steps": {
+        "base_buried": 27,
+        "base_buried_over_50cm": 4,
+        "candidate_buried": 25,
+        "candidate_buried_over_50cm": 2,
+        "expected_material_present": 146,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 146
+      }
+    },
+    "previous_centerline": {
+      "road": {
+        "base_buried": 0,
+        "base_buried_over_50cm": 0,
+        "candidate_buried": 0,
+        "candidate_buried_over_50cm": 0,
+        "expected_material_present": 306,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 306
+      },
+      "steps": {
+        "base_buried": 8,
+        "base_buried_over_50cm": 0,
+        "candidate_buried": 6,
+        "candidate_buried_over_50cm": 0,
+        "expected_material_present": 35,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 35
+      }
+    }
+  },
+  "source_sha256": "f8a57d61825a6c907414cf739ce0765ef227941d1638598deccc5598be66d3a4",
+  "unchanged_nonterrain_object_geometry": 54
+}

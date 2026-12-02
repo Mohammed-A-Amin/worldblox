@@ -1,0 +1,12 @@
+{
+ "archived_plan": "https://www.architecturalrecord.com/ext/resources/archives/backissues/1919-09.pdf",
+ "drawing": "Printed page 204, PDF page 10, architect John Galen Howard. Rasterized at 180 dpi, 1160 x 1711. Only exterior outline and column band from this page are measured.",
+ "published_report":"https://capitalstrategies.berkeley.edu/sites/default/files/1376_hilgard_hall_-_asce41-17_tier_1_12-27-18.pdf",
+ "report_controls":{"overall_longitudinal_ft":283,"overall_transverse_ft":110,"nominal_first_second_storey_ft":15,"above_grade_ft":54},
+ "registration":"Assistant associated eight major outer or reentrant plan corners with the pinned OSM outline using the plan's north arrow and wing shape. Withhold the two west wing shoulders and two inner east corners while fitting a 2D similarity. This is building-level assisted setup, not automatic registration or per-window labeling.",
+ "fit_plan_xy_to_osm_vertex":[[[417,287],0],[[407,221],1],[[218,253],2],[[242,376],3],[[1071,324],6],[[1054,207],7],[[870,243],8],[[878,287],9]],
+ "withheld_plan_xy_to_osm_vertex":[[[374,505],4],[[944,514],5],[[846,331],10],[[455,324],12]],
+ "pier_band":{"x_range":[437,883],"start_y":514,"slope":0.018,"ink_threshold":110,"scan_depth_px":13,"column_peak_distance_px":23,"prominence_px":4},
+ "relative_height":"Take a camera from EXIF focal length and x/y focal-plane resolution, assume centered principal point and no additional radial correction. Calibrate horizontal world station from the plan; recover vertical separation of two nearly horizontal opening-center rows from orthogonal metric axes in the pixel homography. The two 2012 photographs are fitted independently and support relative geometry. The engineering report's 15-foot storey is an approximate check, not an exact difference between window centers. Absolute height and glazing setback require independent physical control.",
+ "excluded":"Do not use the reserved 2009 photo, generated building mesh, floor-to-floor measurement to fit image geometry, current flight elevation as a window reference or an east-side stair to locate the west colonnade."
+}

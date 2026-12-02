@@ -1,0 +1,1681 @@
+{
+  "conditionally_measurable_buildings": 0,
+  "cross_year_pairs_at_least_15_inliers": 25,
+  "cross_year_pairs_tested": 75,
+  "downloaded_image_bytes": 20362758,
+  "fit_2018_images": 15,
+  "localization": "Neither frozen construction model had a sparse component. No reserved pose could be solved against 3D points. The independent whole-frame two-view diagnostic does not identify target wall patches.",
+  "modifications_to_frozen_campus": 0,
+  "per_site": [
+    {
+      "all_pairs": [
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130135",
+            "332130129"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 55
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130135",
+            "332130131"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 122
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130135",
+            "332130133"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 374
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130135",
+            "332130137"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 305
+        },
+        {
+          "configuration": "PLANAR_OR_PANORAMIC",
+          "cross_year": true,
+          "ids": [
+            "332130135",
+            "521244713"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 68
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130135",
+            "521244721"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 66
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130135",
+            "521244693"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 40
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130135",
+            "521244681"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 22
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130135",
+            "521244705"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 61
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130129",
+            "332130131"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 184
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130129",
+            "332130133"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 91
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130129",
+            "332130137"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 36
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130129",
+            "521244713"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 37
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130129",
+            "521244721"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 29
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130129",
+            "521244693"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 46
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130129",
+            "521244681"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 30
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130129",
+            "521244705"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 59
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130131",
+            "332130133"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 265
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130131",
+            "332130137"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 68
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130131",
+            "521244713"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 56
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130131",
+            "521244721"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 37
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130131",
+            "521244693"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 42
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130131",
+            "521244681"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 32
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130131",
+            "521244705"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 47
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332130133",
+            "332130137"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 214
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130133",
+            "521244713"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 87
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130133",
+            "521244721"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 80
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130133",
+            "521244693"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 62
+        },
+        {
+          "configuration": "PLANAR_OR_PANORAMIC",
+          "cross_year": true,
+          "ids": [
+            "332130133",
+            "521244681"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 23
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130133",
+            "521244705"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 73
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130137",
+            "521244713"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 48
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130137",
+            "521244721"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 64
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130137",
+            "521244693"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 30
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130137",
+            "521244681"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 16
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": true,
+          "ids": [
+            "332130137",
+            "521244705"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 32
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244713",
+            "521244721"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 349
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244713",
+            "521244693"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 111
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244713",
+            "521244681"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 36
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244713",
+            "521244705"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 286
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244721",
+            "521244693"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 62
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244721",
+            "521244681"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 25
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244721",
+            "521244705"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 156
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244693",
+            "521244681"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 262
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244693",
+            "521244705"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 286
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "521244681",
+            "521244705"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 78
+        }
+      ],
+      "construction_fit": {
+        "campus_geometry_promoted": false,
+        "components": [],
+        "construction_images": 5,
+        "feature_id": "w24026114",
+        "method": "COLMAP CPU SIFT, exhaustive geometrically filtered matching, incremental mapping",
+        "metric_alignment": "unregistered",
+        "pycolmap_version": "4.2.1",
+        "reserved_images_read": 0,
+        "sources": {
+          "058b4eb3cb24ed6525ef5dc697c6faf2154773ee.jpg": "332130135.jpg",
+          "0a03e0d687aa8b255c2f910f2d520a81015c1a51.jpg": "332130133.jpg",
+          "30c4c91dd905022f893c73cca1917d4ac52c535b.jpg": "332130131.jpg",
+          "3e2fc9f47aa5ae7ed4bd20809fbd0778fd23b95f.jpg": "332130137.jpg",
+          "939be65277d76e106a8e2e1a1e16ffc3c0239dd1.jpg": "332130129.jpg"
+        },
+        "split_sha256": "43f6d61c390eb8d0454680e4328159c99d446856660e661a4cb5c147f9f609be"
+      },
+      "cross_year": {
+        "max_geometrically_verified_inliers": 87,
+        "pairs_tested": 25,
+        "pairs_with_15_geometrically_verified_inliers": 25
+      },
+      "different_construction_sequences": {
+        "max_geometrically_verified_inliers": 0,
+        "pairs_tested": 0,
+        "pairs_with_15_geometrically_verified_inliers": 0
+      },
+      "feature": "w24026114",
+      "per_sequence": [
+        {
+          "anchor": "332130133",
+          "max_GPS_distance_within_snippet_m": 38.154870867451834,
+          "reported_GPS_accuracy_range_m": [
+            12.2,
+            18.2
+          ],
+          "role": "construction_2018",
+          "sequence": "1309465"
+        },
+        {
+          "anchor": "521244705",
+          "max_GPS_distance_within_snippet_m": 35.48996554193148,
+          "reported_GPS_accuracy_range_m": [
+            9.1,
+            9.1
+          ],
+          "role": "reserved_2019",
+          "sequence": "2032801"
+        }
+      ],
+      "site": "Donner Laboratory",
+      "within_sequence": {
+        "max_geometrically_verified_inliers": 374,
+        "pairs_tested": 20,
+        "pairs_with_15_geometrically_verified_inliers": 20
+      }
+    },
+    {
+      "all_pairs": [
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332134471"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 522
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332134477"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 450
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332129533"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332134483"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 122
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332129537"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332129539"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332129531"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332134467"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 219
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134473",
+            "332129535"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134473",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134473",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134473",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134473",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134473",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332134477"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 146
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332129533"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332134483"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 77
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332129537"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332129539"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332129531"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332134467"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 673
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134471",
+            "332129535"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134471",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134471",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134471",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134471",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134471",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332129533"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332134483"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 342
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332129537"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332129539"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332129531"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332134467"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 101
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134477",
+            "332129535"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134477",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134477",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134477",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134477",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134477",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332134483"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332129537"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1900
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332129539"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1215
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332129531"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 2292
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332134467"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129533",
+            "332129535"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 2933
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129533",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129533",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129533",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129533",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129533",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134483",
+            "332129537"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134483",
+            "332129539"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134483",
+            "332129531"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332134483",
+            "332134467"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 59
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134483",
+            "332129535"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134483",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134483",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134483",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134483",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134483",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129537",
+            "332129539"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 2454
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129537",
+            "332129531"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1175
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332129537",
+            "332134467"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129537",
+            "332129535"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 3036
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129537",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129537",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129537",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129537",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129537",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129539",
+            "332129531"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 843
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332129539",
+            "332134467"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129539",
+            "332129535"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1690
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129539",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129539",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129539",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129539",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129539",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332129531",
+            "332134467"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "332129531",
+            "332129535"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1602
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129531",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129531",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129531",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129531",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129531",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": false,
+          "ids": [
+            "332134467",
+            "332129535"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134467",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134467",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134467",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134467",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332134467",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129535",
+            "556857590"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129535",
+            "556857582"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129535",
+            "556857574"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129535",
+            "556857578"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "DEGENERATE",
+          "cross_year": true,
+          "ids": [
+            "332129535",
+            "556857586"
+          ],
+          "same_sequence": false,
+          "verified_inliers": 0
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857590",
+            "556857582"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 911
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857590",
+            "556857574"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 117
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857590",
+            "556857578"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 389
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857590",
+            "556857586"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 2825
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857582",
+            "556857574"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 240
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857582",
+            "556857578"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1072
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857582",
+            "556857586"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 1860
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857574",
+            "556857578"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 529
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857574",
+            "556857586"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 150
+        },
+        {
+          "configuration": "UNCALIBRATED",
+          "cross_year": false,
+          "ids": [
+            "556857578",
+            "556857586"
+          ],
+          "same_sequence": true,
+          "verified_inliers": 576
+        }
+      ],
+      "construction_fit": {
+        "campus_geometry_promoted": false,
+        "components": [],
+        "construction_images": 10,
+        "feature_id": "w312181848",
+        "method": "COLMAP CPU SIFT, exhaustive geometrically filtered matching, incremental mapping",
+        "metric_alignment": "unregistered",
+        "pycolmap_version": "4.2.1",
+        "reserved_images_read": 0,
+        "sources": {
+          "022e9feebecc9e1b8476e0d4f622f63aae196cdf.jpg": "332134473.jpg",
+          "1749f08312165f02c22a5d589633cd3301c7898e.jpg": "332134471.jpg",
+          "21fc6313dd2567a81998488a7901b3b1b09bf70c.jpg": "332134477.jpg",
+          "450151430263dcfca6fde8b2bf72038e2dae3bbf.jpg": "332129533.jpg",
+          "8c6f3c033f40aa9028db373875e2d8e50e01d823.jpg": "332134483.jpg",
+          "baef1c64a0d53e56ef6a9b22d710f6005e3c859e.jpg": "332129537.jpg",
+          "e31368f8235dc556b7bcae5ddb32912689462274.jpg": "332129539.jpg",
+          "e509dedbeb2dbccbb0d75a9d41318fbf5e4392a8.jpg": "332129531.jpg",
+          "eb11f14e1dde87e819407c2420ed4415fd624115.jpg": "332134467.jpg",
+          "fe6e8ede17e327f0e37cafa1a4df5298719b5230.jpg": "332129535.jpg"
+        },
+        "split_sha256": "d598e9290d03709e7728259be6751e83af109e1c9d2d4898badae77b54114346"
+      },
+      "cross_year": {
+        "max_geometrically_verified_inliers": 0,
+        "pairs_tested": 50,
+        "pairs_with_15_geometrically_verified_inliers": 0
+      },
+      "different_construction_sequences": {
+        "max_geometrically_verified_inliers": 0,
+        "pairs_tested": 25,
+        "pairs_with_15_geometrically_verified_inliers": 0
+      },
+      "feature": "w312181848",
+      "per_sequence": [
+        {
+          "anchor": "332129535",
+          "max_GPS_distance_within_snippet_m": 6.7985910870032304,
+          "reported_GPS_accuracy_range_m": [
+            9.5,
+            9.7
+          ],
+          "role": "construction_2018",
+          "sequence": "1309457"
+        },
+        {
+          "anchor": "332134473",
+          "max_GPS_distance_within_snippet_m": 28.53902730926732,
+          "reported_GPS_accuracy_range_m": [
+            12.3,
+            13.0
+          ],
+          "role": "construction_2018",
+          "sequence": "1309465"
+        },
+        {
+          "anchor": "556857582",
+          "max_GPS_distance_within_snippet_m": 18.21237145887916,
+          "reported_GPS_accuracy_range_m": [
+            11.0,
+            11.6
+          ],
+          "role": "reserved_2019",
+          "sequence": "2057506"
+        }
+      ],
+      "site": "Delta Kappa Epsilon",
+      "within_sequence": {
+        "max_geometrically_verified_inliers": 3036,
+        "pairs_tested": 30,
+        "pairs_with_15_geometrically_verified_inliers": 30
+      }
+    }
+  ],
+  "promoted_geometry": [],
+  "reserved_2019_images": 10,
+  "retrieval_sha256": "f10215612a4469119db0e28910e11bc9526233f43ff9a284ff73f8a612f641c0",
+  "retrieved_images": 25,
+  "selected_images": 25,
+  "sequence_metadata": [
+    {
+      "credited_account_id": "11989",
+      "reported_device": "waylens",
+      "sequence": "1309457",
+      "source": "https://api.kartaview.org/2.0/sequence/1309457"
+    },
+    {
+      "credited_account_id": "11989",
+      "reported_device": "waylens",
+      "sequence": "1309465",
+      "source": "https://api.kartaview.org/2.0/sequence/1309465"
+    },
+    {
+      "credited_account_id": "11989",
+      "reported_device": "waylens",
+      "sequence": "2032801",
+      "source": "https://api.kartaview.org/2.0/sequence/2032801"
+    },
+    {
+      "credited_account_id": "11989",
+      "reported_device": "waylens",
+      "sequence": "2057506",
+      "source": "https://api.kartaview.org/2.0/sequence/2057506"
+    }
+  ],
+  "source_split_sha256": "b0d1ac808fae2087b1c13cbc0c8cd64b6a8a4467df5965d0d8ca61b166c96fe7",
+  "trial": "F24"
+}

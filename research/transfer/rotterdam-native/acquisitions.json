@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "AHN4": {
+      "metadata_url": "https://geotiles.citg.tudelft.nl/AHN4_T/37HN1_06.txt",
+      "summary_sha256": "bbed36bcc48ae3d3708c558ca45a4f34cc003433505144f541ac61c758075016",
+      "gps_time_range": [
+        268427919.982038,
+        268436390.656456
+      ]
+    },
+    "AHN5": {
+      "metadata_url": "https://geotiles.citg.tudelft.nl/AHN5_T/37HN1_06.txt",
+      "summary_sha256": "f95be32086a8f9b820fa71195ef1b5d2862565dcd3e35f99ab7f34600d1cfa46",
+      "gps_time_range": [
+        355402009.951154,
+        360328029.722556
+      ]
+    }
+  },
+  "measured_fit_cloud_range": [
+    355404866.8851563,
+    355404877.2552246
+  ],
+  "construction_crop_lies_in_AHN5_interval": true,
+  "AHN4_subtile_interval_strictly_earlier": true,
+  "source_cityjson_parent_b3_pw_datum_2022": 17,
+  "reference_product": "AHN4 R_37HN1 0.5m DSM; earlier family independently surveyed, 3DBAG can inspect historic sources for acquisition choice."
+}

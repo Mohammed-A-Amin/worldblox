@@ -1,0 +1,107 @@
+{
+  "anchor307": {
+    "accepted_geometry": 0,
+    "camera_names": [
+      "DSC_0307.JPG",
+      "DSC_0309.JPG",
+      "DSC_0311.JPG"
+    ],
+    "detector_passes": 3,
+    "elapsed_geometry_seconds": 1.7063162919948809,
+    "geometry_sha256": null,
+    "graded_views": [
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0308.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 0,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 0,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 8,
+        "mode": "whole",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 8,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "anchor307",
+        "total_labeled_solid_px2": 110635.5,
+        "unmatched_inside_audit": 0
+      }
+    ],
+    "source_box_counts": [
+      14,
+      6,
+      21
+    ]
+  },
+  "anchor308": {
+    "accepted_geometry": 0,
+    "camera_names": [
+      "DSC_0308.JPG",
+      "DSC_0309.JPG",
+      "DSC_0311.JPG"
+    ],
+    "detector_passes": 3,
+    "elapsed_geometry_seconds": 2.1347360410145484,
+    "geometry_sha256": null,
+    "graded_views": [
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0307.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 0,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 0,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 8,
+        "mode": "whole",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 8,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "anchor308",
+        "total_labeled_solid_px2": 39796.0,
+        "unmatched_inside_audit": 0
+      }
+    ],
+    "source_box_counts": [
+      7,
+      6,
+      21
+    ]
+  }
+}

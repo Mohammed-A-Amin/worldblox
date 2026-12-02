@@ -1,0 +1,672 @@
+{
+  "after": {
+    "assembly": "build/berkeley-groundcover-canopy/with-south-hall.glb",
+    "assembly_sha256": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+    "base_assembly_sha256": "552ba5152ca121b1c9feaf901978468949a06569c354f6f6aff70c92deaccd10",
+    "geometry": {
+      "grass_cross_section_symmetric_difference_m2": 0.11215715654530561,
+      "grass_cross_section_union_m2": 655.2159085782733,
+      "grass_triangles": 115484,
+      "max_per_grass_mesh": 4876,
+      "shared_edges_checked": 115,
+      "shared_edges_with_grass": 74,
+      "worst_shared_edge": [
+        0.009324545979487254,
+        "r00_c08",
+        "r00_c09"
+      ]
+    },
+    "groundcover": {
+      "at_or_above_ground": 17961,
+      "by_mapped_use": {
+        "grass": {
+          "at_or_above_ground": 5082,
+          "clipped_mapped_area_m2": 80489.88715801066,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 5082,
+          "material_hits": 5082,
+          "median_texture_rgb_mae_0_255": 1.0,
+          "p90_texture_rgb_mae_0_255": 7.666666666666667,
+          "texture_samples_compared": 5082
+        },
+        "other_mapped_grass_material": {
+          "at_or_above_ground": 10737,
+          "clipped_mapped_area_m2": 171709.7818504612,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 10737,
+          "material_hits": 10737,
+          "median_texture_rgb_mae_0_255": 1.3333333333333333,
+          "p90_texture_rgb_mae_0_255": 10.666666666666666,
+          "texture_samples_compared": 10737
+        },
+        "pitch": {
+          "at_or_above_ground": 2142,
+          "clipped_mapped_area_m2": 34070.9953603223,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 2142,
+          "material_hits": 2142,
+          "median_texture_rgb_mae_0_255": 0.6666666666666666,
+          "p90_texture_rgb_mae_0_255": 6.666666666666667,
+          "texture_samples_compared": 2142
+        }
+      },
+      "clipped_mapped_area_m2": 286270.6643687942,
+      "coverage_of_mapped_positions": 1.0,
+      "grass_material_horizontal_extent": {
+        "exported_grass_positions": 17935,
+        "exported_outside_mapped_grass": 0,
+        "lattice_positions": 79576,
+        "mapped_grass_positions": 17935,
+        "mapped_grass_without_export": 0
+      },
+      "mapped_positions": 17961,
+      "material_hits": 17961,
+      "median_texture_rgb_mae_0_255": 1.0,
+      "p90_texture_rgb_mae_0_255": 9.666666666666666,
+      "texture_samples_compared": 17961
+    }
+  },
+  "before": {
+    "assembly": "build/berkeley-canopy-candidate/with-south-hall.glb",
+    "assembly_sha256": "a468a48ca775e0ef6ac667c5cfa2b21d100a0e7a7b87d38f0b1271bb6d597f21",
+    "base_assembly_sha256": "cca18f21e4c9f94e0f1156823289244a58e860ec51fdb81d01619eb6d1ae5ff4",
+    "geometry": {
+      "grass_cross_section_symmetric_difference_m2": 0.11972600570765234,
+      "grass_cross_section_union_m2": 655.1999137528542,
+      "grass_triangles": 30732,
+      "max_per_grass_mesh": 1428,
+      "shared_edges_checked": 115,
+      "shared_edges_with_grass": 74,
+      "worst_shared_edge": [
+        0.010798479736054127,
+        "r03_c05",
+        "r03_c06"
+      ]
+    },
+    "groundcover": {
+      "at_or_above_ground": 11836,
+      "by_mapped_use": {
+        "grass": {
+          "at_or_above_ground": 3500,
+          "clipped_mapped_area_m2": 80489.88715801066,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 5082,
+          "material_hits": 5082,
+          "median_texture_rgb_mae_0_255": 1.0,
+          "p90_texture_rgb_mae_0_255": 7.666666666666667,
+          "texture_samples_compared": 5082
+        },
+        "other_mapped_grass_material": {
+          "at_or_above_ground": 6320,
+          "clipped_mapped_area_m2": 171709.7818504612,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 10737,
+          "material_hits": 10737,
+          "median_texture_rgb_mae_0_255": 1.3333333333333333,
+          "p90_texture_rgb_mae_0_255": 10.666666666666666,
+          "texture_samples_compared": 10737
+        },
+        "pitch": {
+          "at_or_above_ground": 2016,
+          "clipped_mapped_area_m2": 34070.9953603223,
+          "coverage_of_mapped_positions": 1.0,
+          "mapped_positions": 2142,
+          "material_hits": 2142,
+          "median_texture_rgb_mae_0_255": 0.6666666666666666,
+          "p90_texture_rgb_mae_0_255": 6.666666666666667,
+          "texture_samples_compared": 2142
+        }
+      },
+      "clipped_mapped_area_m2": 286270.6643687942,
+      "coverage_of_mapped_positions": 1.0,
+      "grass_material_horizontal_extent": {
+        "exported_grass_positions": 17935,
+        "exported_outside_mapped_grass": 0,
+        "lattice_positions": 79576,
+        "mapped_grass_positions": 17935,
+        "mapped_grass_without_export": 0
+      },
+      "mapped_positions": 17961,
+      "material_hits": 17961,
+      "median_texture_rgb_mae_0_255": 1.0,
+      "p90_texture_rgb_mae_0_255": 9.666666666666666,
+      "texture_samples_compared": 17961
+    }
+  },
+  "comparison": "Regression replay on the same identified footprints, primary RGB, ray sites, survey and detailed landmark + canopy assemblies. The baseline findings informed this correction.",
+  "method": "Use the existing terrain facet boundaries and piecewise-plane height, retaining the 0.04 m intended clearance for grass. Campus P90 and median RGB MAE use the same primary aerial image; texture measurements include repeated land-use samples. Groundcover has no species or blade measurements. Grade tests grass against terrain, not against unrelated overlapping objects.",
+  "seam_method": "Tile-local vertical cap triangles at shared borders (0.05 mm positional tolerance) compared by union and symmetric-difference areas on a 1 mm grid, using worldblox.seams profiles and compare with grass as the material.",
+  "tile_count": 66,
+  "tiles": [
+    {
+      "after_above": 1,
+      "before_above": 1,
+      "mapped_positions": 1,
+      "tile": "r00_c00",
+      "triangles_after": 44,
+      "triangles_before": 28
+    },
+    {
+      "after_above": 18,
+      "before_above": 12,
+      "mapped_positions": 18,
+      "tile": "r00_c01",
+      "triangles_after": 188,
+      "triangles_before": 40
+    },
+    {
+      "after_above": 5,
+      "before_above": 5,
+      "mapped_positions": 5,
+      "tile": "r00_c02",
+      "triangles_after": 92,
+      "triangles_before": 36
+    },
+    {
+      "after_above": 243,
+      "before_above": 166,
+      "mapped_positions": 243,
+      "tile": "r00_c03",
+      "triangles_after": 1608,
+      "triangles_before": 392
+    },
+    {
+      "after_above": 37,
+      "before_above": 21,
+      "mapped_positions": 37,
+      "tile": "r00_c04",
+      "triangles_after": 636,
+      "triangles_before": 240
+    },
+    {
+      "after_above": 36,
+      "before_above": 28,
+      "mapped_positions": 36,
+      "tile": "r00_c05",
+      "triangles_after": 880,
+      "triangles_before": 272
+    },
+    {
+      "after_above": 87,
+      "before_above": 27,
+      "mapped_positions": 87,
+      "tile": "r00_c06",
+      "triangles_after": 968,
+      "triangles_before": 304
+    },
+    {
+      "after_above": 49,
+      "before_above": 33,
+      "mapped_positions": 49,
+      "tile": "r00_c07",
+      "triangles_after": 444,
+      "triangles_before": 132
+    },
+    {
+      "after_above": 893,
+      "before_above": 495,
+      "mapped_positions": 893,
+      "tile": "r00_c08",
+      "triangles_after": 4636,
+      "triangles_before": 904
+    },
+    {
+      "after_above": 1249,
+      "before_above": 597,
+      "mapped_positions": 1249,
+      "tile": "r00_c09",
+      "triangles_after": 4688,
+      "triangles_before": 848
+    },
+    {
+      "after_above": 935,
+      "before_above": 522,
+      "mapped_positions": 935,
+      "tile": "r00_c10",
+      "triangles_after": 3848,
+      "triangles_before": 732
+    },
+    {
+      "after_above": 74,
+      "before_above": 56,
+      "mapped_positions": 74,
+      "tile": "r01_c00",
+      "triangles_after": 1504,
+      "triangles_before": 512
+    },
+    {
+      "after_above": 104,
+      "before_above": 99,
+      "mapped_positions": 104,
+      "tile": "r01_c01",
+      "triangles_after": 1172,
+      "triangles_before": 336
+    },
+    {
+      "after_above": 167,
+      "before_above": 97,
+      "mapped_positions": 167,
+      "tile": "r01_c02",
+      "triangles_after": 2428,
+      "triangles_before": 832
+    },
+    {
+      "after_above": 406,
+      "before_above": 267,
+      "mapped_positions": 406,
+      "tile": "r01_c03",
+      "triangles_after": 2728,
+      "triangles_before": 736
+    },
+    {
+      "after_above": 425,
+      "before_above": 331,
+      "mapped_positions": 425,
+      "tile": "r01_c04",
+      "triangles_after": 3200,
+      "triangles_before": 984
+    },
+    {
+      "after_above": 249,
+      "before_above": 191,
+      "mapped_positions": 249,
+      "tile": "r01_c05",
+      "triangles_after": 2544,
+      "triangles_before": 800
+    },
+    {
+      "after_above": 164,
+      "before_above": 133,
+      "mapped_positions": 164,
+      "tile": "r01_c06",
+      "triangles_after": 1248,
+      "triangles_before": 404
+    },
+    {
+      "after_above": 28,
+      "before_above": 18,
+      "mapped_positions": 28,
+      "tile": "r01_c07",
+      "triangles_after": 244,
+      "triangles_before": 72
+    },
+    {
+      "after_above": 399,
+      "before_above": 237,
+      "mapped_positions": 399,
+      "tile": "r01_c08",
+      "triangles_after": 2572,
+      "triangles_before": 672
+    },
+    {
+      "after_above": 1145,
+      "before_above": 580,
+      "mapped_positions": 1145,
+      "tile": "r01_c09",
+      "triangles_after": 4548,
+      "triangles_before": 900
+    },
+    {
+      "after_above": 1188,
+      "before_above": 599,
+      "mapped_positions": 1188,
+      "tile": "r01_c10",
+      "triangles_after": 4132,
+      "triangles_before": 768
+    },
+    {
+      "after_above": 183,
+      "before_above": 163,
+      "mapped_positions": 183,
+      "tile": "r02_c00",
+      "triangles_after": 1836,
+      "triangles_before": 508
+    },
+    {
+      "after_above": 472,
+      "before_above": 342,
+      "mapped_positions": 472,
+      "tile": "r02_c01",
+      "triangles_after": 3632,
+      "triangles_before": 984
+    },
+    {
+      "after_above": 690,
+      "before_above": 491,
+      "mapped_positions": 690,
+      "tile": "r02_c02",
+      "triangles_after": 4876,
+      "triangles_before": 1428
+    },
+    {
+      "after_above": 262,
+      "before_above": 179,
+      "mapped_positions": 262,
+      "tile": "r02_c03",
+      "triangles_after": 2948,
+      "triangles_before": 1056
+    },
+    {
+      "after_above": 98,
+      "before_above": 69,
+      "mapped_positions": 98,
+      "tile": "r02_c04",
+      "triangles_after": 1548,
+      "triangles_before": 676
+    },
+    {
+      "after_above": 196,
+      "before_above": 158,
+      "mapped_positions": 196,
+      "tile": "r02_c05",
+      "triangles_after": 2672,
+      "triangles_before": 768
+    },
+    {
+      "after_above": 395,
+      "before_above": 249,
+      "mapped_positions": 395,
+      "tile": "r02_c06",
+      "triangles_after": 2776,
+      "triangles_before": 792
+    },
+    {
+      "after_above": 371,
+      "before_above": 216,
+      "mapped_positions": 371,
+      "tile": "r02_c07",
+      "triangles_after": 2648,
+      "triangles_before": 728
+    },
+    {
+      "after_above": 460,
+      "before_above": 376,
+      "mapped_positions": 460,
+      "tile": "r02_c08",
+      "triangles_after": 2412,
+      "triangles_before": 500
+    },
+    {
+      "after_above": 728,
+      "before_above": 448,
+      "mapped_positions": 728,
+      "tile": "r02_c09",
+      "triangles_after": 3072,
+      "triangles_before": 656
+    },
+    {
+      "after_above": 988,
+      "before_above": 601,
+      "mapped_positions": 988,
+      "tile": "r02_c10",
+      "triangles_after": 3744,
+      "triangles_before": 716
+    },
+    {
+      "after_above": 141,
+      "before_above": 116,
+      "mapped_positions": 141,
+      "tile": "r03_c00",
+      "triangles_after": 904,
+      "triangles_before": 248
+    },
+    {
+      "after_above": 764,
+      "before_above": 556,
+      "mapped_positions": 764,
+      "tile": "r03_c01",
+      "triangles_after": 4344,
+      "triangles_before": 1160
+    },
+    {
+      "after_above": 474,
+      "before_above": 324,
+      "mapped_positions": 474,
+      "tile": "r03_c02",
+      "triangles_after": 2768,
+      "triangles_before": 684
+    },
+    {
+      "after_above": 160,
+      "before_above": 105,
+      "mapped_positions": 160,
+      "tile": "r03_c03",
+      "triangles_after": 1464,
+      "triangles_before": 544
+    },
+    {
+      "after_above": 211,
+      "before_above": 126,
+      "mapped_positions": 211,
+      "tile": "r03_c04",
+      "triangles_after": 1852,
+      "triangles_before": 540
+    },
+    {
+      "after_above": 291,
+      "before_above": 208,
+      "mapped_positions": 291,
+      "tile": "r03_c05",
+      "triangles_after": 3200,
+      "triangles_before": 1028
+    },
+    {
+      "after_above": 321,
+      "before_above": 189,
+      "mapped_positions": 321,
+      "tile": "r03_c06",
+      "triangles_after": 2508,
+      "triangles_before": 816
+    },
+    {
+      "after_above": 210,
+      "before_above": 149,
+      "mapped_positions": 210,
+      "tile": "r03_c07",
+      "triangles_after": 2452,
+      "triangles_before": 892
+    },
+    {
+      "after_above": 172,
+      "before_above": 116,
+      "mapped_positions": 172,
+      "tile": "r03_c08",
+      "triangles_after": 1468,
+      "triangles_before": 364
+    },
+    {
+      "after_above": 251,
+      "before_above": 216,
+      "mapped_positions": 251,
+      "tile": "r03_c09",
+      "triangles_after": 1900,
+      "triangles_before": 456
+    },
+    {
+      "after_above": 281,
+      "before_above": 272,
+      "mapped_positions": 281,
+      "tile": "r03_c10",
+      "triangles_after": 1848,
+      "triangles_before": 460
+    },
+    {
+      "after_above": 17,
+      "before_above": 17,
+      "mapped_positions": 17,
+      "tile": "r04_c00",
+      "triangles_after": 248,
+      "triangles_before": 60
+    },
+    {
+      "after_above": 488,
+      "before_above": 476,
+      "mapped_positions": 488,
+      "tile": "r04_c01",
+      "triangles_after": 3016,
+      "triangles_before": 640
+    },
+    {
+      "after_above": 596,
+      "before_above": 557,
+      "mapped_positions": 596,
+      "tile": "r04_c02",
+      "triangles_after": 2516,
+      "triangles_before": 508
+    },
+    {
+      "after_above": 190,
+      "before_above": 117,
+      "mapped_positions": 190,
+      "tile": "r04_c03",
+      "triangles_after": 1404,
+      "triangles_before": 340
+    },
+    {
+      "after_above": 149,
+      "before_above": 81,
+      "mapped_positions": 149,
+      "tile": "r04_c04",
+      "triangles_after": 1404,
+      "triangles_before": 404
+    },
+    {
+      "after_above": 67,
+      "before_above": 63,
+      "mapped_positions": 67,
+      "tile": "r04_c05",
+      "triangles_after": 732,
+      "triangles_before": 216
+    },
+    {
+      "after_above": 6,
+      "before_above": 4,
+      "mapped_positions": 6,
+      "tile": "r04_c06",
+      "triangles_after": 128,
+      "triangles_before": 36
+    },
+    {
+      "after_above": 129,
+      "before_above": 70,
+      "mapped_positions": 129,
+      "tile": "r04_c07",
+      "triangles_after": 1516,
+      "triangles_before": 524
+    },
+    {
+      "after_above": 18,
+      "before_above": 11,
+      "mapped_positions": 18,
+      "tile": "r04_c08",
+      "triangles_after": 556,
+      "triangles_before": 208
+    },
+    {
+      "after_above": 36,
+      "before_above": 19,
+      "mapped_positions": 36,
+      "tile": "r04_c09",
+      "triangles_after": 596,
+      "triangles_before": 212
+    },
+    {
+      "after_above": 0,
+      "before_above": 0,
+      "mapped_positions": 0,
+      "tile": "r04_c10",
+      "triangles_after": 0,
+      "triangles_before": 0
+    },
+    {
+      "after_above": 0,
+      "before_above": 0,
+      "mapped_positions": 0,
+      "tile": "r05_c00",
+      "triangles_after": 0,
+      "triangles_before": 0
+    },
+    {
+      "after_above": 195,
+      "before_above": 195,
+      "mapped_positions": 195,
+      "tile": "r05_c01",
+      "triangles_after": 1024,
+      "triangles_before": 216
+    },
+    {
+      "after_above": 2,
+      "before_above": 2,
+      "mapped_positions": 2,
+      "tile": "r05_c02",
+      "triangles_after": 144,
+      "triangles_before": 68
+    },
+    {
+      "after_above": 1,
+      "before_above": 1,
+      "mapped_positions": 1,
+      "tile": "r05_c03",
+      "triangles_after": 32,
+      "triangles_before": 12
+    },
+    {
+      "after_above": 1,
+      "before_above": 1,
+      "mapped_positions": 1,
+      "tile": "r05_c04",
+      "triangles_after": 28,
+      "triangles_before": 24
+    },
+    {
+      "after_above": 1,
+      "before_above": 1,
+      "mapped_positions": 1,
+      "tile": "r05_c05",
+      "triangles_after": 52,
+      "triangles_before": 44
+    },
+    {
+      "after_above": 0,
+      "before_above": 0,
+      "mapped_positions": 0,
+      "tile": "r05_c06",
+      "triangles_after": 0,
+      "triangles_before": 0
+    },
+    {
+      "after_above": 12,
+      "before_above": 8,
+      "mapped_positions": 12,
+      "tile": "r05_c07",
+      "triangles_after": 292,
+      "triangles_before": 96
+    },
+    {
+      "after_above": 0,
+      "before_above": 0,
+      "mapped_positions": 0,
+      "tile": "r05_c08",
+      "triangles_after": 0,
+      "triangles_before": 0
+    },
+    {
+      "after_above": 32,
+      "before_above": 29,
+      "mapped_positions": 32,
+      "tile": "r05_c09",
+      "triangles_after": 572,
+      "triangles_before": 176
+    },
+    {
+      "after_above": 0,
+      "before_above": 0,
+      "mapped_positions": 0,
+      "tile": "r05_c10",
+      "triangles_after": 0,
+      "triangles_before": 0
+    }
+  ],
+  "tiles_improved": 53,
+  "tiles_regressed": 0
+}

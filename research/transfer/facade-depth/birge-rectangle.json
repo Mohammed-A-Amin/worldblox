@@ -1,0 +1,68 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": []
+  },
+  "2": {
+    "projections": [
+      {
+        "depth_m": 3.17,
+        "area_m2": 204.0,
+        "measured_cells": 577,
+        "bounds": [
+          9.25,
+          98.75,
+          29.25,
+          116.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.6935714285714286,
+          "conflicting_fraction": 0.027857142857142858,
+          "accepted": true
+        },
+        "modeled_area_m2": 350.0
+      }
+    ],
+    "evaluations": {
+      "0": {
+        "common": 35534,
+        "changed": 2623,
+        "changes_by_strip": {
+          "603": 1266,
+          "611": 1357
+        },
+        "changed_mae_m": [
+          0.9721987274396592,
+          0.9114953008164034
+        ]
+      },
+      "1": {
+        "common": 891,
+        "changed": 148,
+        "changes_by_strip": {
+          "3731": 148
+        },
+        "changed_mae_m": [
+          0.9728494102377873,
+          0.8970380948981158
+        ]
+      }
+    },
+    "faces": [
+      1948,
+      1648
+    ]
+  },
+  "3": {
+    "projections": []
+  },
+  "4": {
+    "projections": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "pier_reference_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "way": "w1345304265",
+  "building": "Recreational Sports Facility",
+  "piers": 11,
+  "bays": 10,
+  "ref": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "max_roof_change_m": 0.0,
+  "comparisons": {
+    "berkeley-column-capitals": {
+      "older_ground_lip_points": 258,
+      "projected_floor_mae_m": 2.335744983761721,
+      "end_floor_elevations_m": [
+        70.18006896972656,
+        70.18006896972656
+      ],
+      "walking_probes": 408,
+      "occupied": 408,
+      "solid_piers": 11,
+      "between_pier_open": 0,
+      "shaft_reference": null,
+      "floor_band_reference": {
+        "count": 1,
+        "mean_m": 0.6703130683062679,
+        "p90_m": 0.6703130683062679
+      },
+      "floor_ceiling": [
+        {
+          "hits": 136,
+          "median_y": 70.18006896972656
+        },
+        {
+          "hits": 136,
+          "median_y": 91.91212710208691
+        }
+      ],
+      "approach_minus_gallery_floor_m": [
+        2.681906704902545,
+        0.19771358010022766
+      ]
+    },
+    "berkeley-gallery": {
+      "older_ground_lip_points": 258,
+      "projected_floor_mae_m": 0.0865863368308584,
+      "end_floor_elevations_m": [
+        72.58999633789062,
+        72.58999633789062
+      ],
+      "walking_probes": 408,
+      "occupied": 0,
+      "solid_piers": 11,
+      "between_pier_open": 10,
+      "shaft_reference": null,
+      "floor_band_reference": {
+        "count": 1,
+        "mean_m": 0.14940660490493626,
+        "p90_m": 0.14940660490493626
+      },
+      "floor_ceiling": [
+        {
+          "hits": 136,
+          "median_y": 72.58999633789062
+        },
+        {
+          "hits": 136,
+          "median_y": 78.98626708984375
+        }
+      ],
+      "approach_minus_gallery_floor_m": [
+        0.2719793367384824,
+        -2.212213788063835
+      ]
+    }
+  }
+}

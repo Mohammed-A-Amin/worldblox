@@ -1,0 +1,216 @@
+{
+ "image": "DSC_0301.JPG",
+ "size": [
+  1000,
+  666
+ ],
+ "scope": "All ten visible glass envelopes on front gray wall before overlays. Six upper openings clipped by image boundary; vent partly hides second lower opening. Exclude all adjoining elevations and dark gateway.",
+ "audit_polygons": [
+  [
+   [
+    229,
+    0
+   ],
+   [
+    998,
+    0
+   ],
+   [
+    990,
+    142
+   ],
+   [
+    230,
+    145
+   ]
+  ],
+  [
+   [
+    485,
+    180
+   ],
+   [
+    985,
+    180
+   ],
+   [
+    983,
+    310
+   ],
+   [
+    486,
+    310
+   ]
+  ]
+ ],
+ "boxes": [
+  {
+   "box": [
+    238,
+    0,
+    344,
+    129
+   ],
+   "clipped": true,
+   "center_probe": [
+    291,
+    64
+   ]
+  },
+  {
+   "box": [
+    368,
+    0,
+    471,
+    129
+   ],
+   "clipped": true,
+   "center_probe": [
+    419,
+    64
+   ]
+  },
+  {
+   "box": [
+    498,
+    0,
+    600,
+    127
+   ],
+   "clipped": true,
+   "center_probe": [
+    549,
+    63
+   ]
+  },
+  {
+   "box": [
+    626,
+    0,
+    728,
+    128
+   ],
+   "clipped": true,
+   "center_probe": [
+    677,
+    64
+   ]
+  },
+  {
+   "box": [
+    754,
+    0,
+    856,
+    128
+   ],
+   "clipped": true,
+   "center_probe": [
+    805,
+    64
+   ]
+  },
+  {
+   "box": [
+    880,
+    0,
+    984,
+    127
+   ],
+   "clipped": true,
+   "center_probe": [
+    932,
+    63
+   ]
+  },
+  {
+   "box": [
+    499,
+    192,
+    596,
+    300
+   ],
+   "clipped": false,
+   "center_probe": [
+    547,
+    246
+   ]
+  },
+  {
+   "box": [
+    625,
+    191,
+    723,
+    299
+   ],
+   "clipped": false,
+   "center_probe": [
+    674,
+    245
+   ]
+  },
+  {
+   "box": [
+    749,
+    190,
+    849,
+    299
+   ],
+   "clipped": false,
+   "center_probe": [
+    799,
+    244
+   ]
+  },
+  {
+   "box": [
+    871,
+    190,
+    976,
+    297
+   ],
+   "clipped": false,
+   "center_probe": [
+    923,
+    243
+   ]
+  }
+ ],
+ "solid_probes": [
+  [
+   355,
+   68
+  ],
+  [
+   484,
+   61
+  ],
+  [
+   611,
+   75
+  ],
+  [
+   738,
+   70
+  ],
+  [
+   868,
+   79
+  ],
+  [
+   736,
+   248
+  ],
+  [
+   859,
+   250
+  ],
+  [
+   485,
+   265
+  ],
+  [
+   963,
+   158
+  ]
+ ]
+}

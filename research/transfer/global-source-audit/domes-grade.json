@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w1013176579",
+    "name": "International House",
+    "apex_change_m": 3.9661407470703125,
+    "reference_sites": 0,
+    "shape_by_flight": {
+      "2018": {
+        "sites": 50,
+        "median_absolute_shape_error_m": [
+          0.6150054931640625,
+          0.5538241443536194
+        ]
+      },
+      "2021": {
+        "sites": 50,
+        "median_absolute_shape_error_m": [
+          0.5200042724609375,
+          0.478164348525695
+        ]
+      }
+    },
+    "median_error_m": [
+      null,
+      null
+    ],
+    "clear_building_sightlines": 6
+  },
+  {
+    "id": "w903602692",
+    "name": "Campbell Hall",
+    "apex_change_m": 2.2186431884765625,
+    "reference_sites": 0,
+    "shape_by_flight": {
+      "2018": {
+        "sites": 16,
+        "median_absolute_shape_error_m": [
+          0.8849983215332031,
+          0.8734297977797496
+        ]
+      },
+      "2021": {
+        "sites": 16,
+        "median_absolute_shape_error_m": [
+          0.4600028991699219,
+          0.37136720283357505
+        ]
+      }
+    },
+    "median_error_m": [
+      null,
+      null
+    ],
+    "clear_building_sightlines": 36
+  }
+]

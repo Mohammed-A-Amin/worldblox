@@ -1,0 +1,76 @@
+{
+  "level_C": {
+    "south": {
+      "reference": 10,
+      "detected": 10,
+      "within_20cm": 10,
+      "max_center_disagreement_m": 0.07183962287847478
+    },
+    "north": {
+      "reference": 5,
+      "detected": 5,
+      "within_20cm": 5,
+      "max_center_disagreement_m": 0.05712305224760783
+    },
+    "east": {
+      "reference": 9,
+      "detected": 9,
+      "within_20cm": 9,
+      "max_center_disagreement_m": 0.10357795217745558
+    },
+    "west": {
+      "reference": 10,
+      "detected": 10,
+      "within_20cm": 10,
+      "max_center_disagreement_m": 0.03695279040962074
+    }
+  },
+  "resampling": {
+    "C_0.75": {
+      "south": 10,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    },
+    "C_1.25": {
+      "south": 10,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    },
+    "D_0.75": {
+      "south": 10,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    },
+    "D_1.25": {
+      "south": 10,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    },
+    "E_0.75": {
+      "south": 9,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    },
+    "E_1.25": {
+      "south": 10,
+      "north": 5,
+      "east": 9,
+      "west": 10
+    }
+  },
+  "schematic_counts": {
+    "south": 0,
+    "north": 0,
+    "east": 0,
+    "west": 0
+  },
+  "blank": {
+    "court_xywh_px": null,
+    "walls": {}
+  }
+}

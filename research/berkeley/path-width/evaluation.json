@@ -1,0 +1,7190 @@
+{
+ "cases": [
+  {
+   "base": 1.7,
+   "blind_sheet_number": 0,
+   "center_brightness": 151.95677185058594,
+   "center_ndvi": -0.010628299787640572,
+   "context": "canopy",
+   "id": "943750924",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 1,
+   "center_brightness": 157.660888671875,
+   "center_ndvi": -0.040013279765844345,
+   "context": "open",
+   "id": "1377087127",
+   "left": -0.9,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 0.55,
+   "stratum": "random",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 2,
+   "center_brightness": 73.25973510742188,
+   "center_ndvi": 0.08194398880004883,
+   "context": "roof_occlusion",
+   "id": "1364196431",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -1.3000000000000256,
+      3.899999999999956
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 4,
+   "center_brightness": 128.90553283691406,
+   "center_ndvi": 0.12852756679058075,
+   "context": "steps_or_occlusion",
+   "id": "1013176546",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 5,
+   "center_brightness": 155.265380859375,
+   "center_ndvi": -0.04807555675506592,
+   "context": "open",
+   "id": "1375717939",
+   "left": -1.45,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.7000000000000277,
+      1.099999999999966
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 5,
+     "low_height_samples": 14,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.1000000000000263,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 6
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -0.7000000000000277,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 6
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 5,
+     "low_height_samples": 14,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 0.6,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 6,
+   "center_brightness": 126.6579818725586,
+   "center_ndvi": 0.12105051428079605,
+   "context": "roof_occlusion",
+   "id": "25928003",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -0.6000000000000281,
+      0.8999999999999666
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 7,
+   "center_brightness": 168.6232452392578,
+   "center_ndvi": -0.041581545025110245,
+   "context": "roof_occlusion",
+   "id": "1033736260",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -2.300000000000022,
+      1.899999999999963
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 8,
+   "center_brightness": 174.83087158203125,
+   "center_ndvi": -0.03054017387330532,
+   "context": "open_near_junction",
+   "id": "128463207",
+   "left": -1.85,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.3000000000000256,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "dispersion_m": 2.199999999999992,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": -0.15,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 10,
+   "center_brightness": 164.27565002441406,
+   "center_ndvi": -0.07553310692310333,
+   "context": "shadow_obscured",
+   "id": "1366091163",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -2.300000000000022,
+      2.0999999999999623
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -2.199999999999992,
+      2.199999999999992
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 17,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -2.7000000000000206,
+      2.2999999999999616
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -2.300000000000022,
+      2.0999999999999623
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -2.199999999999992,
+      2.199999999999992
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 17,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 11,
+   "center_brightness": 157.83973693847656,
+   "center_ndvi": -0.07245190441608429,
+   "context": "open",
+   "id": "263159509",
+   "left": -2.1,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -1.5000000000000249,
+      1.6999999999999638
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -1.5999999999999943,
+      1.5999999999999943
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.9000000000000234,
+      1.899999999999963
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.5000000000000249,
+      1.6999999999999638
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -1.5999999999999943,
+      1.5999999999999943
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    }
+   },
+   "region": "campus",
+   "right": 1.05,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 12,
+   "center_brightness": 154.0870819091797,
+   "center_ndvi": -0.051917340606451035,
+   "context": "plaza",
+   "id": "1318022269",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 13,
+   "center_brightness": 91.4001693725586,
+   "center_ndvi": 0.3632958233356476,
+   "context": "canopy",
+   "id": "234529357",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 15,
+   "center_brightness": 174.60113525390625,
+   "center_ndvi": -0.035546112805604935,
+   "context": "open",
+   "id": "1033362963",
+   "left": -0.7,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.900000000000027,
+      0.499999999999968
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -0.6999999999999975,
+      0.6999999999999975
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -1.1000000000000263,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.900000000000027,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -0.6999999999999975,
+      0.6999999999999975
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "dispersion_m": 1.1999999999999957,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 5
+    }
+   },
+   "region": "campus",
+   "right": 1.25,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 16,
+   "center_brightness": 80.85564422607422,
+   "center_ndvi": -0.13200730085372925,
+   "context": "roof_occlusion",
+   "id": "109190448",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -3.9000000000000163,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 17,
+   "center_brightness": 108.23202514648438,
+   "center_ndvi": 0.17696845531463623,
+   "context": "plaza_or_canopy",
+   "id": "312023655",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 18,
+   "center_brightness": 89.9950180053711,
+   "center_ndvi": -0.1240604966878891,
+   "context": "roof_occlusion",
+   "id": "1382160069",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      1.899999999999963
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 19,
+   "center_brightness": 152.6793670654297,
+   "center_ndvi": -0.056390129029750824,
+   "context": "ambiguous_road_boundary",
+   "id": "25947080",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.4999999999999982,
+     "edges": [
+      -1.8000000000000238,
+      3.7999999999999563
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -1.6000000000000245,
+      4.899999999999952
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": [
+      -3.2499999999999885,
+      3.2499999999999885
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 18,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 21,
+   "center_brightness": 180.30250549316406,
+   "center_ndvi": -0.02724175527691841,
+   "context": "open",
+   "id": "1365831324",
+   "left": 0.75,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.7000000000000277,
+      0.6999999999999673
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -0.6999999999999975,
+      0.6999999999999975
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.900000000000027,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.7000000000000277,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative_laser": {
+     "edges": [
+      -0.6999999999999975,
+      0.6999999999999975
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 2.05,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 22,
+   "center_brightness": 96.47765350341797,
+   "center_ndvi": 0.2962014675140381,
+   "context": "canopy",
+   "id": "311861383",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.399999999999995,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.4,
+   "blind_sheet_number": 23,
+   "center_brightness": 109.85954284667969,
+   "center_ndvi": 0.23321084678173065,
+   "context": "canopy",
+   "id": "1377092855",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 24,
+   "center_brightness": 157.80596923828125,
+   "center_ndvi": -0.05652070790529251,
+   "context": "open",
+   "id": "319201337",
+   "left": -1.2,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -1.5000000000000249,
+      0.6999999999999673
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -1.099999999999996,
+      1.099999999999996
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -1.9000000000000234,
+      1.2999999999999652
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -1.5000000000000249,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -1.099999999999996,
+      1.099999999999996
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.8,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 25,
+   "center_brightness": 102.84200286865234,
+   "center_ndvi": 0.16247913241386414,
+   "context": "canopy_possible_adjacent_path",
+   "id": "1377094838",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.099999999999996,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 26,
+   "center_brightness": 130.50743103027344,
+   "center_ndvi": 0.16037319600582123,
+   "context": "canopy",
+   "id": "1032757235",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.7999999999999972,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 28,
+   "center_brightness": 147.64208984375,
+   "center_ndvi": -0.10280927270650864,
+   "context": "junction_or_stairs",
+   "id": "38939476",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -5.500000000000011,
+      2.0999999999999623
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 9,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -4.900000000000013,
+      2.69999999999996
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -5.500000000000011,
+      2.0999999999999623
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 9,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.9,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 30,
+   "center_brightness": 174.43350219726562,
+   "center_ndvi": -0.06048375368118286,
+   "context": "open",
+   "id": "1234807512",
+   "left": -0.95,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.7000000000000277,
+      1.099999999999966
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -0.8999999999999968,
+      0.8999999999999968
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.1000000000000263,
+      1.4999999999999645
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -0.7000000000000277,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -0.8999999999999968,
+      0.8999999999999968
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 21,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.6,
+   "stratum": "agreement_enrichment",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 31,
+   "center_brightness": 91.96731567382812,
+   "center_ndvi": 0.3391321003437042,
+   "context": "canopy",
+   "id": "1373511399",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 32,
+   "center_brightness": 124.28740692138672,
+   "center_ndvi": 0.1853596270084381,
+   "context": "canopy_possible_adjacent_path",
+   "id": "1318022266",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.5999999999999943,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 33,
+   "center_brightness": 88.74744415283203,
+   "center_ndvi": -0.13406655192375183,
+   "context": "roof_occlusion",
+   "id": "1367997060",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -1.1000000000000263,
+      4.099999999999955
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 34,
+   "center_brightness": 148.2119903564453,
+   "center_ndvi": -0.03827650099992752,
+   "context": "open",
+   "id": "258412107",
+   "left": -0.35,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -2.1000000000000227,
+      1.099999999999966
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 10,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -2.300000000000022,
+      1.4999999999999645
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -2.1000000000000227,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 10,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.35,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 35,
+   "center_brightness": 119.63713836669922,
+   "center_ndvi": 0.13745802640914917,
+   "context": "shadow_visible",
+   "id": "1033362965",
+   "left": -0.2,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.7999999999999936,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 6
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.35,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 36,
+   "center_brightness": 197.1203155517578,
+   "center_ndvi": -0.06273960322141647,
+   "context": "open",
+   "id": "1013182114",
+   "left": -0.65,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -1.1000000000000263,
+      1.4999999999999645
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 14,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -1.1000000000000263,
+      1.4999999999999645
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -1.1000000000000263,
+      1.4999999999999645
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 14,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.55,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 4,
+   "blind_sheet_number": 40,
+   "center_brightness": 166.6631317138672,
+   "center_ndvi": -0.07372049242258072,
+   "context": "open",
+   "id": "6347096",
+   "left": -4.0,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -2.7000000000000206,
+      3.6999999999999567
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 5,
+     "low_height_samples": 13,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -2.300000000000022,
+      3.6999999999999567
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -2.7000000000000206,
+      3.6999999999999567
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 5,
+     "low_height_samples": 13,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 2.1,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 41,
+   "center_brightness": 164.0983123779297,
+   "center_ndvi": -0.04800751060247421,
+   "context": "open",
+   "id": "31146013",
+   "left": -1.2,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -2.000000000000023,
+      0.6999999999999673
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.1,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.4,
+   "blind_sheet_number": 42,
+   "center_brightness": 122.4907455444336,
+   "center_ndvi": 0.15336333215236664,
+   "context": "canopy",
+   "id": "1364161874",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 43,
+   "center_brightness": 89.32096099853516,
+   "center_ndvi": 0.18774619698524475,
+   "context": "canopy",
+   "id": "1031891204",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 44,
+   "center_brightness": 105.09532928466797,
+   "center_ndvi": 0.3008371591567993,
+   "context": "canopy",
+   "id": "25932425",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 45,
+   "center_brightness": 154.3097686767578,
+   "center_ndvi": -0.0695687085390091,
+   "context": "merging_plaza",
+   "id": "1460053150",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 5
+    },
+    "relative": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 6
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 0.7,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 46,
+   "center_brightness": 114.73856353759766,
+   "center_ndvi": -0.03529168665409088,
+   "context": "roof_occlusion",
+   "id": "1377094038",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.399999999999995,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 47,
+   "center_brightness": 125.64763641357422,
+   "center_ndvi": -0.10827348381280899,
+   "context": "roof_occlusion",
+   "id": "1362759264",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 48,
+   "center_brightness": 165.79617309570312,
+   "center_ndvi": -0.07124124467372894,
+   "context": "plaza",
+   "id": "1365856725",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 49,
+   "center_brightness": 127.08650207519531,
+   "center_ndvi": 0.05652685835957527,
+   "context": "canopy",
+   "id": "1377094035",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -4.300000000000015,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 50,
+   "center_brightness": 153.39869689941406,
+   "center_ndvi": 0.06554123014211655,
+   "context": "open",
+   "id": "1578389934",
+   "left": -0.8,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.29999999999999893,
+     "edges": [
+      -2.4000000000000217,
+      4.699999999999953
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 0.65,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 51,
+   "center_brightness": 184.52810668945312,
+   "center_ndvi": -0.02835475094616413,
+   "context": "partly_canopied",
+   "id": "1082022432",
+   "left": -2.55,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.5000000000000284,
+      1.099999999999966
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 3,
+     "low_height_samples": 8,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -0.5000000000000284,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      1.099999999999966
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 3,
+     "low_height_samples": 8,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "dispersion_m": 0.4999999999999982,
+     "edges": [
+      -4.500000000000014,
+      5.49999999999995
+     ],
+     "status": "accepted",
+     "support": 6
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "vegetated_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 52,
+   "center_brightness": 167.97976684570312,
+   "center_ndvi": -0.05662595108151436,
+   "context": "partly_canopied",
+   "id": "234529348",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -0.8000000000000274,
+      2.499999999999961
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 0,
+     "low_center_stations": 0,
+     "low_height_samples": 0,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -1.0000000000000266,
+      2.8999999999999595
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -0.8000000000000274,
+      2.499999999999961
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 0,
+     "low_center_stations": 0,
+     "low_height_samples": 0,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 1.45,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 53,
+   "center_brightness": 169.52304077148438,
+   "center_ndvi": -0.04442206025123596,
+   "context": "multiple_possible_paths",
+   "id": "908588733",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -0.5000000000000284,
+      1.3999999999999648
+     ],
+     "status": "accepted",
+     "support": 6
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 56,
+   "center_brightness": 153.09014892578125,
+   "center_ndvi": -0.04193044453859329,
+   "context": "partly_canopied",
+   "id": "1031891228",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": 2.1,
+   "stratum": "random",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 57,
+   "center_brightness": 82.20113372802734,
+   "center_ndvi": -0.07601020485162735,
+   "context": "merging_plaza",
+   "id": "35894456",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -3.5000000000000178,
+      1.5999999999999641
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -2.549999999999991,
+      2.549999999999991
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 19,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -4.100000000000016,
+      2.0999999999999623
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.29999999999999893,
+     "edges": [
+      -3.5000000000000178,
+      1.5999999999999641
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": [
+      -2.549999999999991,
+      2.549999999999991
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 19,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 58,
+   "center_brightness": 98.29029083251953,
+   "center_ndvi": 0.003255486721172929,
+   "context": "canopy_or_bare_soil",
+   "id": "430890037",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -2.600000000000021,
+      2.499999999999961
+     ],
+     "status": "accepted",
+     "support": 6
+    },
+    "relative": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -2.600000000000021,
+      5.49999999999995
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 3,
+     "low_height_samples": 5,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "contrast_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 59,
+   "center_brightness": 128.506591796875,
+   "center_ndvi": 0.046700894832611084,
+   "context": "canopy",
+   "id": "146421361",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -3.100000000000019,
+      0.499999999999968
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 20,
+     "low_center_stations": 3,
+     "low_height_samples": 8,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -3.6000000000000174,
+      0.5999999999999677
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -3.100000000000019,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 20,
+     "low_center_stations": 3,
+     "low_height_samples": 8,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 62,
+   "center_brightness": 96.55046844482422,
+   "center_ndvi": 0.2923964262008667,
+   "context": "canopy",
+   "id": "1365849294",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 63,
+   "center_brightness": 98.29019927978516,
+   "center_ndvi": 0.3172854483127594,
+   "context": "canopy",
+   "id": "1037015075",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "campus",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 3,
+   "center_brightness": 154.59278869628906,
+   "center_ndvi": -0.06377075612545013,
+   "context": "canopy",
+   "id": "41871664",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 9,
+   "center_brightness": 155.4583282470703,
+   "center_ndvi": -0.063766710460186,
+   "context": "open",
+   "id": "1277787515",
+   "left": -2.25,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.0,
+     "edges": [
+      -0.5000000000000284,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": -0.4,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 14,
+   "center_brightness": 141.04412841796875,
+   "center_ndvi": 0.021706445142626762,
+   "context": "partly_canopied",
+   "id": "1277787516",
+   "left": -1.95,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -1.3000000000000256,
+      0.499999999999968
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 1,
+     "low_height_samples": 3,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 20,
+   "center_brightness": 126.42488861083984,
+   "center_ndvi": -0.0038147212471812963,
+   "context": "canopy",
+   "id": "183450091",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -2.5000000000000213,
+      5.49999999999995
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 27,
+   "center_brightness": 115.87037658691406,
+   "center_ndvi": 0.20283204317092896,
+   "context": "canopy",
+   "id": "7841703",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 29,
+   "center_brightness": 125.41277313232422,
+   "center_ndvi": 0.12476544827222824,
+   "context": "partly_canopied",
+   "id": "1383472080",
+   "left": -2.4,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "dispersion_m": 1.2999999999999954,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 37,
+   "center_brightness": 144.29537963867188,
+   "center_ndvi": 0.04876762256026268,
+   "context": "canopy_near_crossing",
+   "id": "1118147753",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.6999999999999975,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 4
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": "sidewalk"
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 38,
+   "center_brightness": 153.41305541992188,
+   "center_ndvi": -0.036968789994716644,
+   "context": "partly_canopied",
+   "id": "41871662",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -0.7000000000000277,
+      1.4999999999999645
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": 0.0,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 39,
+   "center_brightness": 100.59812927246094,
+   "center_ndvi": 0.31298574805259705,
+   "context": "canopy",
+   "id": "1155220420",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.4,
+   "blind_sheet_number": 54,
+   "center_brightness": 116.55359649658203,
+   "center_ndvi": 0.17550602555274963,
+   "context": "partly_canopied",
+   "id": "41871663",
+   "left": -1.25,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 55,
+   "center_brightness": 140.43600463867188,
+   "center_ndvi": 0.025220287963747978,
+   "context": "partly_canopied",
+   "id": "7840630",
+   "left": -0.5,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 60,
+   "center_brightness": 122.00518035888672,
+   "center_ndvi": 0.25678789615631104,
+   "context": "open",
+   "id": "41871659",
+   "left": -0.55,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "ohlone",
+   "right": 0.7,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 61,
+   "center_brightness": 166.74102783203125,
+   "center_ndvi": -0.049675967544317245,
+   "context": "open",
+   "id": "22370941",
+   "left": -0.55,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 0.7999999999999972,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -0.900000000000027,
+      2.8999999999999595
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 4,
+     "low_height_samples": 15,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    }
+   },
+   "region": "ohlone",
+   "right": 2.55,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 0,
+   "center_brightness": 171.37423706054688,
+   "center_ndvi": -0.005049342755228281,
+   "context": "open_bare_trail",
+   "id": "10320614",
+   "left": 0.25,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.75,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 1,
+   "center_brightness": 151.0804901123047,
+   "center_ndvi": 0.02258099801838398,
+   "context": "canopy",
+   "id": "10320970",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -1.7000000000000242,
+      1.6999999999999638
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": [
+      -1.699999999999994,
+      1.699999999999994
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 15,
+     "status": "accepted"
+    },
+    "contrast": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -2.1000000000000227,
+      1.2999999999999652
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -1.7000000000000242,
+      1.6999999999999638
+     ],
+     "status": "accepted",
+     "support": 7
+    },
+    "relative_laser": {
+     "edges": [
+      -1.699999999999994,
+      1.699999999999994
+     ],
+     "finite_height_samples": 21,
+     "low_center_stations": 7,
+     "low_height_samples": 15,
+     "status": "accepted"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 2,
+   "center_brightness": 171.28500366210938,
+   "center_ndvi": -0.03236088901758194,
+   "context": "open_bare_trail",
+   "id": "10320479",
+   "left": -0.95,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 0.7,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 3,
+   "center_brightness": 154.14942932128906,
+   "center_ndvi": 0.011782662943005562,
+   "context": "indistinct_grass",
+   "id": "10321152",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 4,
+   "center_brightness": 177.38539123535156,
+   "center_ndvi": -0.02465599961578846,
+   "context": "partly_canopied",
+   "id": "476005550",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 2
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.35,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 5,
+   "center_brightness": 153.787841796875,
+   "center_ndvi": -0.019952520728111267,
+   "context": "open_bare_trail",
+   "id": "10320612",
+   "left": 1.0,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.4,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 6,
+   "center_brightness": 138.31002807617188,
+   "center_ndvi": 0.04571063444018364,
+   "context": "obscured_or_multiple",
+   "id": "10320972",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 7,
+   "center_brightness": 157.61155700683594,
+   "center_ndvi": 0.005387979093939066,
+   "context": "indistinct_grass",
+   "id": "1445237535",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 8,
+   "center_brightness": 172.4545440673828,
+   "center_ndvi": -0.008478051982820034,
+   "context": "ambiguous_rut_extent",
+   "id": "1445237533",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 9,
+   "center_brightness": 177.73316955566406,
+   "center_ndvi": -0.031159330159425735,
+   "context": "indistinct_shore",
+   "id": "1445237534",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 10,
+   "center_brightness": 168.67298889160156,
+   "center_ndvi": -0.020625857636332512,
+   "context": "indistinct_left_edge",
+   "id": "10320470",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": -0.7,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 11,
+   "center_brightness": 159.42532348632812,
+   "center_ndvi": 0.007697852328419685,
+   "context": "open_bare_trail",
+   "id": "10320872",
+   "left": 0.1,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 1.2,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 12,
+   "center_brightness": 170.81295776367188,
+   "center_ndvi": -0.02216293103992939,
+   "context": "plaza",
+   "id": "1072769533",
+   "left": -0.85,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 13,
+   "center_brightness": 174.002685546875,
+   "center_ndvi": -0.04160034656524658,
+   "context": "open_bare_trail",
+   "id": "10320858",
+   "left": -4.3,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 0.95,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 14,
+   "center_brightness": 162.44091796875,
+   "center_ndvi": 0.019961638376116753,
+   "context": "open_bare_trail",
+   "id": "10320610",
+   "left": -0.35,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.75,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 15,
+   "center_brightness": 169.3499298095703,
+   "center_ndvi": 0.001403572503477335,
+   "context": "open_bare_trail",
+   "id": "10320860",
+   "left": -3.8,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 1.55,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 16,
+   "center_brightness": 173.24037170410156,
+   "center_ndvi": -0.06064233183860779,
+   "context": "open_bare_trail",
+   "id": "10320472",
+   "left": -1.05,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 0.45,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 17,
+   "center_brightness": 170.6298370361328,
+   "center_ndvi": -0.009102756157517433,
+   "context": "open_bare_trail",
+   "id": "10320616",
+   "left": -2.7,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "dispersion_m": 1.099999999999996,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 6
+    },
+    "relative": {
+     "dispersion_m": 1.399999999999995,
+     "edges": null,
+     "status": "inconsistent_or_out_of_range",
+     "support": 5
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 0.3,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 18,
+   "center_brightness": 173.3344268798828,
+   "center_ndvi": -0.05200433358550072,
+   "context": "plaza",
+   "id": "10320611",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 19,
+   "center_brightness": 159.01976013183594,
+   "center_ndvi": -0.01338428258895874,
+   "context": "partly_canopied",
+   "id": "10320480",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 1
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 0.45,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 20,
+   "center_brightness": 154.52590942382812,
+   "center_ndvi": 0.031149491667747498,
+   "context": "indistinct_scrub",
+   "id": "117767450",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -2.2000000000000224,
+      3.899999999999956
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 10,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.5999999999999979,
+     "edges": [
+      -2.300000000000022,
+      3.299999999999958
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "dispersion_m": 0.3999999999999986,
+     "edges": [
+      -2.2000000000000224,
+      3.899999999999956
+     ],
+     "status": "accepted",
+     "support": 6
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 6,
+     "low_height_samples": 10,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 21,
+   "center_brightness": 169.5751495361328,
+   "center_ndvi": -0.04490642622113228,
+   "context": "indistinct_left_edge",
+   "id": "10321009",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": -0.4,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 22,
+   "center_brightness": 173.50665283203125,
+   "center_ndvi": -0.07792861759662628,
+   "context": "open_bare_trail",
+   "id": "10320613",
+   "left": -0.85,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.9,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 23,
+   "center_brightness": 158.3053741455078,
+   "center_ndvi": -0.02845137007534504,
+   "context": "plaza",
+   "id": "1157813822",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 3
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 24,
+   "center_brightness": 158.55628967285156,
+   "center_ndvi": -0.0038143806159496307,
+   "context": "open_bare_trail",
+   "id": "476005552",
+   "left": -0.55,
+   "predictions": {
+    "agreement": {
+     "edges": null,
+     "status": "no_common_boundaries"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "contrast": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    },
+    "relative_laser": {
+     "edges": null,
+     "status": "no_optical_proposal"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": 2.15,
+   "stratum": "random",
+   "subtype": ""
+  },
+  {
+   "base": 1.7,
+   "blind_sheet_number": 25,
+   "center_brightness": 108.16478729248047,
+   "center_ndvi": 0.16005192697048187,
+   "context": "canopy",
+   "id": "10320974",
+   "left": null,
+   "predictions": {
+    "agreement": {
+     "edges": [
+      -1.0000000000000266,
+      0.5999999999999677
+     ],
+     "status": "accepted"
+    },
+    "agreement_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 0,
+     "low_height_samples": 3,
+     "status": "missing_or_elevated_surface"
+    },
+    "contrast": {
+     "dispersion_m": 0.1999999999999993,
+     "edges": [
+      -0.5000000000000284,
+      0.8999999999999666
+     ],
+     "status": "accepted",
+     "support": 5
+    },
+    "relative": {
+     "dispersion_m": 0.09999999999999964,
+     "edges": [
+      -1.0000000000000266,
+      0.5999999999999677
+     ],
+     "status": "accepted",
+     "support": 4
+    },
+    "relative_laser": {
+     "edges": null,
+     "finite_height_samples": 21,
+     "low_center_stations": 0,
+     "low_height_samples": 3,
+     "status": "missing_or_elevated_surface"
+    },
+    "vegetation": {
+     "edges": null,
+     "status": "insufficient_pairs",
+     "support": 0
+    }
+   },
+   "region": "marina",
+   "right": null,
+   "stratum": "agreement_enrichment",
+   "subtype": ""
+  }
+ ],
+ "grade": "Width evaluated on two visible annotated boundaries; horizontal side differences also include single-edge cases. Mean per known side weights two-edge routes twice. Coverage conditioned on evaluation visibility. A class default remains whenever the source gate abstains.",
+ "groups": {
+  "campus-agreement_enrichment": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.782,
+      "median_m": 0.625,
+      "n": 7,
+      "p90_m": 1.42
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.65,
+      "n": 15,
+      "p90_m": 1.54
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.663,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.31
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.75,
+      "median_m": 0.525,
+      "n": 3,
+      "p90_m": 1.225
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.767,
+      "median_m": 0.625,
+      "n": 6,
+      "p90_m": 1.4
+     },
+     "observed_width_error": {
+      "mean_m": 0.3,
+      "median_m": 0.1,
+      "n": 3,
+      "p90_m": 0.62
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      2,
+      1,
+      0
+     ],
+     "source_gate_accepted": 4,
+     "stations": 10,
+     "width_error_within_060m": 2
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.768,
+      "median_m": 0.525,
+      "n": 7,
+      "p90_m": 1.56
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.5,
+      "n": 15,
+      "p90_m": 1.68
+     },
+     "observed_width_error": {
+      "mean_m": 0.536,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.23
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.782,
+      "median_m": 0.625,
+      "n": 7,
+      "p90_m": 1.42
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.65,
+      "n": 15,
+      "p90_m": 1.54
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.663,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.31
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.75,
+      "median_m": 0.525,
+      "n": 3,
+      "p90_m": 1.225
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.767,
+      "median_m": 0.625,
+      "n": 6,
+      "p90_m": 1.4
+     },
+     "observed_width_error": {
+      "mean_m": 0.3,
+      "median_m": 0.1,
+      "n": 3,
+      "p90_m": 0.62
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      2,
+      1,
+      0
+     ],
+     "source_gate_accepted": 4,
+     "stations": 10,
+     "width_error_within_060m": 2
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 10,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.782,
+      "median_m": 0.625,
+      "n": 7,
+      "p90_m": 1.42
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.65,
+      "n": 15,
+      "p90_m": 1.54
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.663,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.31
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.67,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.41
+     },
+     "observed_width_error": {
+      "mean_m": 0.55,
+      "median_m": 0.35,
+      "n": 7,
+      "p90_m": 1.29
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      2,
+      5,
+      0
+     ],
+     "source_gate_accepted": 4,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.768,
+      "median_m": 0.525,
+      "n": 7,
+      "p90_m": 1.56
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.5,
+      "n": 15,
+      "p90_m": 1.68
+     },
+     "observed_width_error": {
+      "mean_m": 0.536,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.23
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.703,
+      "median_m": 0.6,
+      "n": 15,
+      "p90_m": 1.46
+     },
+     "observed_width_error": {
+      "mean_m": 0.807,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.71
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      7,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 4
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.782,
+      "median_m": 0.625,
+      "n": 7,
+      "p90_m": 1.42
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.833,
+      "median_m": 0.65,
+      "n": 15,
+      "p90_m": 1.54
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.663,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.31
+     },
+     "observed_width_error": {
+      "mean_m": 0.479,
+      "median_m": 0.3,
+      "n": 7,
+      "p90_m": 1.05
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      3,
+      3,
+      1
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.67,
+      "median_m": 0.55,
+      "n": 15,
+      "p90_m": 1.41
+     },
+     "observed_width_error": {
+      "mean_m": 0.55,
+      "median_m": 0.35,
+      "n": 7,
+      "p90_m": 1.29
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      2,
+      5,
+      0
+     ],
+     "source_gate_accepted": 4,
+     "stations": 10,
+     "width_error_within_060m": 5
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.654,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.13
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.703,
+      "median_m": 0.6,
+      "n": 15,
+      "p90_m": 1.46
+     },
+     "observed_width_error": {
+      "mean_m": 0.807,
+      "median_m": 0.5,
+      "n": 7,
+      "p90_m": 1.71
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      7,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 4
+    }
+   },
+   "visibility": {
+    "canopy": 1,
+    "open": 7,
+    "partly_canopied": 1,
+    "shadow_obscured": 1
+   }
+  },
+  "campus-contrast_enrichment": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.2,
+      "median_m": 0.2,
+      "n": 1,
+      "p90_m": 0.2
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.9,
+      "median_m": 1.9,
+      "n": 1,
+      "p90_m": 1.9
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.8,
+      "median_m": 0.8,
+      "n": 1,
+      "p90_m": 0.8
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.2,
+      "median_m": 0.2,
+      "n": 1,
+      "p90_m": 0.2
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 3,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.9,
+      "median_m": 1.9,
+      "n": 1,
+      "p90_m": 1.9
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 3,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 10,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.2,
+      "median_m": 0.2,
+      "n": 1,
+      "p90_m": 0.2
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.9,
+      "median_m": 1.9,
+      "n": 1,
+      "p90_m": 1.9
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.05,
+      "median_m": 1.05,
+      "n": 1,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.8,
+      "median_m": 0.8,
+      "n": 1,
+      "p90_m": 0.8
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 10,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.05,
+      "median_m": 1.05,
+      "n": 1,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.2,
+      "median_m": 0.2,
+      "n": 1,
+      "p90_m": 0.2
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 3,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.9,
+      "median_m": 1.9,
+      "n": 1,
+      "p90_m": 1.9
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 3,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.05,
+      "median_m": 1.05,
+      "n": 1,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 10,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.05,
+      "median_m": 1.05,
+      "n": 1,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 10,
+     "width_error_within_060m": 0
+    }
+   },
+   "visibility": {
+    "ambiguous_road_boundary": 1,
+    "canopy_or_bare_soil": 1,
+    "junction_or_stairs": 1,
+    "roof_occlusion": 6,
+    "steps_or_occlusion": 1
+   }
+  },
+  "campus-random": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.588,
+      "median_m": 0.588,
+      "n": 2,
+      "p90_m": 0.678
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.588,
+      "median_m": 0.525,
+      "n": 4,
+      "p90_m": 0.995
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.288,
+      "median_m": 0.288,
+      "n": 2,
+      "p90_m": 0.298
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.338,
+      "median_m": 0.325,
+      "n": 4,
+      "p90_m": 0.655
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.288,
+      "median_m": 0.288,
+      "n": 2,
+      "p90_m": 0.298
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.338,
+      "median_m": 0.325,
+      "n": 4,
+      "p90_m": 0.655
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.72,
+      "median_m": 0.6,
+      "n": 5,
+      "p90_m": 1.015
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.04,
+      "median_m": 0.625,
+      "n": 10,
+      "p90_m": 1.845
+     },
+     "observed_width_error": {
+      "mean_m": 1.34,
+      "median_m": 0.3,
+      "n": 5,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      2,
+      2
+     ],
+     "source_gate_accepted": 10,
+     "stations": 30,
+     "width_error_within_060m": 4
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.588,
+      "median_m": 0.588,
+      "n": 2,
+      "p90_m": 0.678
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.588,
+      "median_m": 0.525,
+      "n": 4,
+      "p90_m": 0.995
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.288,
+      "median_m": 0.288,
+      "n": 2,
+      "p90_m": 0.298
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.338,
+      "median_m": 0.325,
+      "n": 4,
+      "p90_m": 0.655
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.288,
+      "median_m": 0.288,
+      "n": 2,
+      "p90_m": 0.298
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.338,
+      "median_m": 0.325,
+      "n": 4,
+      "p90_m": 0.655
+     },
+     "observed_width_error": {
+      "mean_m": 0.675,
+      "median_m": 0.675,
+      "n": 2,
+      "p90_m": 0.775
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 1
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 30,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 30,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.436,
+      "median_m": 0.475,
+      "n": 7,
+      "p90_m": 0.82
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.506,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.444,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.444,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.621,
+      "median_m": 0.6,
+      "n": 7,
+      "p90_m": 0.91
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.831,
+      "median_m": 0.55,
+      "n": 16,
+      "p90_m": 1.425
+     },
+     "observed_width_error": {
+      "mean_m": 1.014,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 2.5
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      4,
+      2
+     ],
+     "source_gate_accepted": 10,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.475,
+      "median_m": 0.35,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.4,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.88
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      7,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.436,
+      "median_m": 0.475,
+      "n": 7,
+      "p90_m": 0.82
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.506,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.05
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.444,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.444,
+      "median_m": 0.325,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.371,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.68
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      5,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 30,
+     "width_error_within_060m": 6
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.35,
+      "median_m": 0.275,
+      "n": 7,
+      "p90_m": 0.745
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.475,
+      "median_m": 0.35,
+      "n": 16,
+      "p90_m": 1.0
+     },
+     "observed_width_error": {
+      "mean_m": 0.4,
+      "median_m": 0.25,
+      "n": 7,
+      "p90_m": 0.88
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      7,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 30,
+     "width_error_within_060m": 6
+    }
+   },
+   "visibility": {
+    "canopy": 12,
+    "canopy_possible_adjacent_path": 2,
+    "merging_plaza": 2,
+    "multiple_possible_paths": 1,
+    "open": 5,
+    "open_near_junction": 1,
+    "partly_canopied": 1,
+    "plaza": 2,
+    "plaza_or_canopy": 1,
+    "roof_occlusion": 2,
+    "shadow_visible": 1
+   }
+  },
+  "campus-vegetated_enrichment": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.75,
+      "median_m": 1.75,
+      "n": 1,
+      "p90_m": 1.75
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.75,
+      "median_m": 1.75,
+      "n": 1,
+      "p90_m": 1.75
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.95,
+      "median_m": 1.95,
+      "n": 1,
+      "p90_m": 1.95
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 1,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.75,
+      "median_m": 1.75,
+      "n": 1,
+      "p90_m": 1.75
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.7,
+      "median_m": 1.7,
+      "n": 1,
+      "p90_m": 1.7
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.7,
+      "median_m": 1.7,
+      "n": 1,
+      "p90_m": 1.7
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 2.05,
+      "median_m": 2.05,
+      "n": 1,
+      "p90_m": 2.05
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.75,
+      "median_m": 1.75,
+      "n": 1,
+      "p90_m": 1.75
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.7,
+      "median_m": 1.7,
+      "n": 1,
+      "p90_m": 1.7
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 1,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.95,
+      "median_m": 1.95,
+      "n": 1,
+      "p90_m": 1.95
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 1,
+     "width_error_within_060m": 0
+    }
+   },
+   "visibility": {
+    "partly_canopied": 1
+   }
+  },
+  "marina-agreement_enrichment": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 2,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 2,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 2,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 2,
+     "width_error_within_060m": 0
+    }
+   },
+   "visibility": {
+    "canopy": 2
+   }
+  },
+  "marina-random": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 24,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 1,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 4
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.027,
+      "median_m": 1.125,
+      "n": 11,
+      "p90_m": 1.675
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.07,
+      "median_m": 0.95,
+      "n": 27,
+      "p90_m": 1.96
+     },
+     "observed_width_error": {
+      "mean_m": 1.355,
+      "median_m": 1.0,
+      "n": 11,
+      "p90_m": 3.55
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      11,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 24,
+     "width_error_within_060m": 4
+    }
+   },
+   "visibility": {
+    "ambiguous_rut_extent": 1,
+    "indistinct_grass": 2,
+    "indistinct_left_edge": 2,
+    "indistinct_scrub": 1,
+    "indistinct_shore": 1,
+    "obscured_or_multiple": 1,
+    "open_bare_trail": 11,
+    "partly_canopied": 2,
+    "plaza": 3
+   }
+  },
+  "ohlone-random": {
+   "changed_only": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.325,
+      "median_m": 1.325,
+      "n": 1,
+      "p90_m": 1.325
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.383,
+      "median_m": 1.5,
+      "n": 3,
+      "p90_m": 1.7
+     },
+     "observed_width_error": {
+      "mean_m": 0.85,
+      "median_m": 0.85,
+      "n": 1,
+      "p90_m": 0.85
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.0,
+      "median_m": 0.0,
+      "n": 1,
+      "p90_m": 0.0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.45,
+      "median_m": 0.35,
+      "n": 3,
+      "p90_m": 0.59
+     },
+     "observed_width_error": {
+      "mean_m": 0.7,
+      "median_m": 0.7,
+      "n": 1,
+      "p90_m": 0.7
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 1.0,
+      "median_m": 1.0,
+      "n": 1,
+      "p90_m": 1.0
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 1.017,
+      "median_m": 1.05,
+      "n": 3,
+      "p90_m": 1.29
+     },
+     "observed_width_error": {
+      "mean_m": 0.7,
+      "median_m": 0.7,
+      "n": 1,
+      "p90_m": 0.7
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      0,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 0
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "n": 0
+     },
+     "observed_signed_normal_edge_error": {
+      "n": 0
+     },
+     "observed_width_error": {
+      "n": 0
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      0,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 0
+    }
+   },
+   "evaluated": 13,
+   "modes_w_fallback": {
+    "agreement": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "agreement_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "agreement_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "contrast": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.923,
+      "median_m": 0.9,
+      "n": 11,
+      "p90_m": 1.7
+     },
+     "observed_width_error": {
+      "mean_m": 0.9,
+      "median_m": 0.85,
+      "n": 3,
+      "p90_m": 1.29
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      2,
+      1
+     ],
+     "source_gate_accepted": 3,
+     "stations": 13,
+     "width_error_within_060m": 1
+    },
+    "default": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "relative": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.467,
+      "median_m": 0.075,
+      "n": 3,
+      "p90_m": 1.075
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.705,
+      "median_m": 0.55,
+      "n": 11,
+      "p90_m": 1.4
+     },
+     "observed_width_error": {
+      "mean_m": 0.433,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 0.65
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      2,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "relative_centered": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.859,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.4
+     },
+     "observed_width_error": {
+      "mean_m": 0.433,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 0.65
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      1,
+      2,
+      0
+     ],
+     "source_gate_accepted": 2,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "relative_laser": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    },
+    "vegetation": {
+     "observed_center_displacement_error": {
+      "mean_m": 0.8,
+      "median_m": 1.0,
+      "n": 3,
+      "p90_m": 1.26
+     },
+     "observed_signed_normal_edge_error": {
+      "mean_m": 0.864,
+      "median_m": 0.85,
+      "n": 11,
+      "p90_m": 1.55
+     },
+     "observed_width_error": {
+      "mean_m": 0.667,
+      "median_m": 0.45,
+      "n": 3,
+      "p90_m": 1.21
+     },
+     "paired_width_better_tie_worse_at_025m": [
+      0,
+      3,
+      0
+     ],
+     "source_gate_accepted": 0,
+     "stations": 13,
+     "width_error_within_060m": 2
+    }
+   },
+   "visibility": {
+    "canopy": 4,
+    "canopy_near_crossing": 1,
+    "open": 3,
+    "partly_canopied": 5
+   }
+  }
+ }
+}

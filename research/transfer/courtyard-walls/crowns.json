@@ -1,0 +1,211 @@
+[
+  {
+    "feature": "r1734951",
+    "name": "Hearst Memorial Gymnasium",
+    "ring": 0,
+    "sites": 367,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r1734951",
+    "name": "Hearst Memorial Gymnasium",
+    "ring": 1,
+    "sites": 67,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r1734951",
+    "name": "Hearst Memorial Gymnasium",
+    "ring": 2,
+    "sites": 72,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r1734952.0",
+    "name": "Spieker Aquatics Complex",
+    "ring": 0,
+    "sites": 1012,
+    "green": 36,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r1734952.0",
+    "name": "Spieker Aquatics Complex",
+    "ring": 1,
+    "sites": 80,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r1734979.0",
+    "name": null,
+    "ring": 0,
+    "sites": 9383,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r18934",
+    "name": "Dwinelle Hall",
+    "ring": 0,
+    "sites": 796,
+    "green": 1,
+    "elevated_green": 1,
+    "older_observed": 1,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r18935",
+    "name": "Cory Hall",
+    "ring": 0,
+    "sites": 231,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r4202073",
+    "name": "\u03a3\u0391\u0395",
+    "ring": 0,
+    "sites": 73,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r6411209",
+    "name": "Evans Hall",
+    "ring": 0,
+    "sites": 152,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r6963702",
+    "name": "The Wright Institute",
+    "ring": 0,
+    "sites": 6,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r7981332",
+    "name": "Wheeler Hall",
+    "ring": 0,
+    "sites": 719,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r94099",
+    "name": "Valley Life Sciences Building",
+    "ring": 0,
+    "sites": 565,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r945393.0",
+    "name": "International House",
+    "ring": 0,
+    "sites": 235,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "r945393.0",
+    "name": "International House",
+    "ring": 1,
+    "sites": 27,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "w24024499.0",
+    "name": "Campbell Hall",
+    "ring": 0,
+    "sites": 6,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "w24024507.0",
+    "name": "The Campanile (Sather Tower)",
+    "ring": 0,
+    "sites": 22,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "w27293995.0",
+    "name": "The Law Building",
+    "ring": 0,
+    "sites": 43,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  },
+  {
+    "feature": "w27293997.0",
+    "name": "Simon Hall",
+    "ring": 0,
+    "sites": 228,
+    "green": 0,
+    "elevated_green": 0,
+    "older_observed": 0,
+    "older_also_elevated": 0,
+    "crowns": []
+  }
+]

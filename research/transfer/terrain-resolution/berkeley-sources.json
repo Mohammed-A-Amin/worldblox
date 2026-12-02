@@ -1,0 +1,95 @@
+{
+  "bounds": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "ground": {
+    "bounds": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ],
+    "catalog": "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Digital+Elevation+Model+%28DEM%29+1+meter&bbox=-122.267%2C37.8681%2C-122.2492%2C37.8754&max=100",
+    "margin_m": 96,
+    "published": "2022-08-10",
+    "sha256": "62da9970ad1051ca7e82ee87d7e4efba6ee5df38d1a978d698c1b32a6e753965",
+    "source_id": "62f5ded8d34eacf53973ab76",
+    "spacing_m": 1,
+    "title": "USGS 1 Meter 10 x56y420 CA_AlamedaCounty_2021_B21",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_AlamedaCounty_2021_B21/TIFF/USGS_1M_10_x56y420_CA_AlamedaCounty_2021_B21.tif",
+    "vertical_datum": "NAVD88"
+  },
+  "landcover_source": {
+    "bounds": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ],
+    "color_role": "land-cover palette, no facade or aerial RGB observations",
+    "credits": [
+      "Copernicus DEM: DLR e.V. 2010\u20132014 and Airbus Defence and Space GmbH 2014\u20132018, provided under COPERNICUS by the European Union and ESA.",
+      "ESA WorldCover project 2021, CC BY 4.0.",
+      "NOAA National Centers for Environmental Information, ETOPO 2022, https://doi.org/10.25921/fd45-gt74."
+    ],
+    "elevation_posts_by_nominal_resolution_m": {
+      "30": 24035
+    },
+    "grid_post_spacing_m": 8.0,
+    "halo_m": 48.0,
+    "ocean_bathymetry_supported_posts": 0,
+    "snapshot_sha256": "2fdd0da24cd19c90b9e325419ad934b3f64a8fa7b2d27b33179bbc88f1cfa5a1",
+    "sources": [
+      {
+        "available": true,
+        "layer": "dem30",
+        "source_version": "\"6283cf0e490d2ac5d9f849eb3b9cffa9\"",
+        "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_W123_00_DEM/Copernicus_DSM_COG_10_N37_00_W123_00_DEM.tif"
+      },
+      {
+        "available": true,
+        "layer": "cover",
+        "source_version": "\"03bae261ff9ee76a719e982cb46dd1f6-11\"",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif"
+      }
+    ],
+    "sources_metadata": [
+      "https://registry.opendata.aws/copernicus-dem/",
+      "https://esa-worldcover.org/en/data-access",
+      "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+    ],
+    "surface_role": "coarse DSM terrain proxy, no measured individual roofs",
+    "vertical_datum": "EGM2008",
+    "worldcover_class_counts": {
+      "10": 7391,
+      "30": 1222,
+      "50": 15272,
+      "60": 141,
+      "80": 9
+    }
+  },
+  "surface": {
+    "cells_with_ground_fraction": 0.6659028655917321,
+    "cells_with_surface_fraction": 0.9956800124642263,
+    "classes_with_halo": {
+      "1": 189970489,
+      "17": 49864,
+      "2": 10256745
+    },
+    "dataset": "CA_AlamedaCo_3_2021",
+    "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_AlamedaCo_3_2021/ept.json",
+    "ground_estimator": "mean of LAS class 2 within 1 m cells",
+    "horizontal": "EPSG:3857 (reprojected to build frame)",
+    "nodes": 5052,
+    "points_with_halo": 200277098,
+    "raster_sha256": "8c60f411c56f72a54b9b2a25ef6aa36f5776740c439b324de2b3de2357db8a46",
+    "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+    "surface_estimator": "second highest nonnoise first return per 1 m cell; highest if single",
+    "vertical": "NAVD88 metres"
+  },
+  "surface_role": "measured above-ground surface, roof height observations",
+  "vertical_datum": "NAVD88"
+}

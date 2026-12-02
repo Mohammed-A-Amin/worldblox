@@ -1,0 +1,10 @@
+{
+  "supported_centers": 6896,
+  "changed_over_2cm": 350,
+  "formerly_exposed_now_buried": 35,
+  "formerly_buried_now_exposed": 0,
+  "changed_center_clearance_range_m": [
+    -0.24753264367516437,
+    0.6441849422664419
+  ]
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "n10863138155",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n11357399404",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n11374955294",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12091490557",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12167143807",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12198049639",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12198049640",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12198278634",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12233615953",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12313159443",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12697659236",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12717371073",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12732378200",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12737847173",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12737847184",
+    "material_tag": "plastic",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n12737847186",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n1990639313",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n1990639328",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n2327822486",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n234653448",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n234653471",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n2637690089",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n282388075",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n282388078",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n282388092",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n3176146700",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n3206232454",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n361369840",
+    "material_tag": "steel",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n4301522666",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n4301522673",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n4622849758",
+    "material_tag": "steel",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n8436435811",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n8451378114",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n8451378205",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n8467880872",
+    "material_tag": "steel",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n9523597732",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n9889464685",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n9906770639",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n9906770640",
+    "material_tag": "metal",
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  },
+  {
+    "id": "n9906770643",
+    "material_tag": null,
+    "height_tag": null,
+    "before": null,
+    "after": 1.0
+  }
+]

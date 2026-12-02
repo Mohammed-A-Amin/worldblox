@@ -1,0 +1,130 @@
+[
+  {
+    "way": 188434943,
+    "withheld_source": 603,
+    "train_points": 2372,
+    "status": "scored",
+    "profile": {
+      "count": 146,
+      "mean_m": 0.04854208819829452,
+      "p90_m": 0.10524387782538211
+    },
+    "prism": {
+      "count": 146,
+      "mean_m": 0.748010489456913,
+      "p90_m": 0.8495373236246428
+    }
+  },
+  {
+    "way": 188434943,
+    "withheld_source": 604,
+    "train_points": 2289,
+    "status": "scored",
+    "profile": {
+      "count": 255,
+      "mean_m": 0.06631656713117653,
+      "p90_m": 0.17265620229402762
+    },
+    "prism": {
+      "count": 255,
+      "mean_m": 0.4202503152444375,
+      "p90_m": 0.469147405750864
+    }
+  },
+  {
+    "way": 188434943,
+    "withheld_source": 611,
+    "train_points": 2378,
+    "status": "scored",
+    "profile": {
+      "count": 141,
+      "mean_m": 0.08803876888938611,
+      "p90_m": 0.142935637652609
+    },
+    "prism": {
+      "count": 141,
+      "mean_m": 0.77409458765889,
+      "p90_m": 0.8554869300904808
+    }
+  },
+  {
+    "way": 188434943,
+    "withheld_source": 612,
+    "train_points": 2285,
+    "status": "scored",
+    "profile": {
+      "count": 267,
+      "mean_m": 0.15546716977404068,
+      "p90_m": 0.27207009673434995
+    },
+    "prism": {
+      "count": 267,
+      "mean_m": 0.4891104322626264,
+      "p90_m": 0.5365743050309173
+    }
+  },
+  {
+    "way": 188434945,
+    "withheld_source": 603,
+    "train_points": 2287,
+    "status": "scored",
+    "profile": {
+      "count": 155,
+      "mean_m": 0.03642019247132799,
+      "p90_m": 0.0839871191920114
+    },
+    "prism": {
+      "count": 155,
+      "mean_m": 0.7191546991980525,
+      "p90_m": 0.8136998765287629
+    }
+  },
+  {
+    "way": 188434945,
+    "withheld_source": 604,
+    "train_points": 2182,
+    "status": "scored",
+    "profile": {
+      "count": 267,
+      "mean_m": 0.05297667401278341,
+      "p90_m": 0.12304421251679028
+    },
+    "prism": {
+      "count": 267,
+      "mean_m": 0.295270853310339,
+      "p90_m": 0.3540613852243258
+    }
+  },
+  {
+    "way": 188434945,
+    "withheld_source": 611,
+    "train_points": 2280,
+    "status": "scored",
+    "profile": {
+      "count": 141,
+      "mean_m": 0.0688744399212686,
+      "p90_m": 0.10778926460811934
+    },
+    "prism": {
+      "count": 141,
+      "mean_m": 0.7417019297751779,
+      "p90_m": 0.8359585355757886
+    }
+  },
+  {
+    "way": 188434945,
+    "withheld_source": 612,
+    "train_points": 2233,
+    "status": "scored",
+    "profile": {
+      "count": 253,
+      "mean_m": 0.12810994631348732,
+      "p90_m": 0.20047549907441858
+    },
+    "prism": {
+      "count": 253,
+      "mean_m": 0.3526254944349488,
+      "p90_m": 0.40098508501085695
+    }
+  }
+]

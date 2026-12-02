@@ -1,0 +1,81 @@
+{
+  "start": {
+    "building": "Haviland Hall",
+    "door_node": 2334715048,
+    "modeled_threshold_minus_paving_m": null,
+    "adjacent_probe_distance_m": 0.246,
+    "threshold_minus_adjacent_paving_m": -0.0
+  },
+  "end": {
+    "building": "Wheeler Hall",
+    "door_node": 12632518271,
+    "modeled_threshold_minus_paving_m": -0.021,
+    "adjacent_probe_distance_m": 0.242,
+    "threshold_minus_adjacent_paving_m": 0.042
+  },
+  "selection": "Longest shortest route up to 500 m between connected doors on distinct exported buildings",
+  "lateral_offsets_m": {
+    "0.0": {
+      "samples": 2008,
+      "exposed": 2006
+    },
+    "-0.5": {
+      "samples": 2008,
+      "exposed": 2003
+    },
+    "0.5": {
+      "samples": 2008,
+      "exposed": 2003
+    }
+  },
+  "all_three_exposed": 1999,
+  "eligible_pairs": 55,
+  "length_m": 496.22,
+  "tiles": 4,
+  "ways": 17,
+  "probes": 2008,
+  "visible_surface": 2006,
+  "no_material_hit": 2,
+  "buried": 0,
+  "suspect_height_steps": [],
+  "failed_runs": [
+    {
+      "first": {
+        "station_m": 0.0,
+        "way": "w1411037931",
+        "east_south_m": [
+          510.24,
+          188.31
+        ]
+      },
+      "last": {
+        "station_m": 0.0,
+        "way": "w1411037931",
+        "east_south_m": [
+          510.24,
+          188.31
+        ]
+      },
+      "probes": 1
+    },
+    {
+      "first": {
+        "station_m": 2.46,
+        "way": "w224673580",
+        "east_south_m": [
+          507.88,
+          188.99
+        ]
+      },
+      "last": {
+        "station_m": 2.46,
+        "way": "w224673580",
+        "east_south_m": [
+          507.88,
+          188.99
+        ]
+      },
+      "probes": 1
+    }
+  ]
+}

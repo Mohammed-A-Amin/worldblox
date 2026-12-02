@@ -1,0 +1,585 @@
+{
+  "native_packages": {
+    "decimated": {
+      "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+      "inputs": {
+        "class_2_observed_ground_cells": 868565,
+        "class_6_inferred_roof_cells": 3407615,
+        "laz_nodes": 5052,
+        "raw_eligible_returns": 31454574,
+        "spacing_m": 0.3
+      },
+      "native_wall_seconds": 60.791376125009265,
+      "state_counts": {
+        "exported": 337,
+        "no_lod22_solid": 19,
+        "partial_native_multipart": 1,
+        "unassembled_native_multipart": 2,
+        "unusable_solid": 41
+      },
+      "total_wall_seconds": 220.07473158300854,
+      "validated_exports": 337,
+      "validation_sha256": "d98ce8d2cea38583822effe4a0c3d9ee09bd6ebbc47e63488fc93fb41afe3f5d"
+    },
+    "full-density": {
+      "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+      "inputs": {},
+      "native_wall_seconds": 267.97080033115344,
+      "state_counts": {
+        "exported": 327,
+        "native_failed": 3,
+        "no_lod22_solid": 10,
+        "unusable_solid": 60
+      },
+      "total_wall_seconds": 581.5838335420121,
+      "validated_exports": 327,
+      "validation_sha256": "682d0842c438879e4ccbc2a0368e731c21181f6dc9db400e638906deff9d04ed"
+    },
+    "raw": {
+      "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+      "inputs": {},
+      "native_wall_seconds": 21.72679558407981,
+      "state_counts": {
+        "exported": 23,
+        "unusable_solid": 5
+      },
+      "total_wall_seconds": 48.15556675003609,
+      "validated_exports": 23,
+      "validation_sha256": "5a52e38d5282324ff7854afd2724472e51a83c2cca5d0db0fb9bac8e6e93fb9c"
+    },
+    "reduced": {
+      "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+      "inputs": {
+        "class_2_observed_ground_cells": 868565,
+        "class_6_inferred_roof_cells": 318122
+      },
+      "native_wall_seconds": 2.6135286670178175,
+      "state_counts": {
+        "exported": 337,
+        "no_lod22_solid": 33,
+        "partial_native_multipart": 3,
+        "unusable_solid": 27
+      },
+      "total_wall_seconds": 6.422159917012323,
+      "validated_exports": 337,
+      "validation_sha256": "9154d7941f528468631633f51d3a35c6336ae396f431d6d73abb7846a0b2291c"
+    }
+  },
+  "scenes": {
+    "combined": {
+      "assembly_sha256": "bfc720020875441725bed2aab8dbd4a93b1edd48ee8ffc8af0701708b2b5629b",
+      "gltf_validator": {
+        "errors": 0,
+        "infos": 1073,
+        "warnings": 0
+      },
+      "groups": {
+        "all": {
+          "improved_over_5cm": 183,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.475443931212707
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            39
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679",
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 31
+        },
+        "buffer": {
+          "improved_over_5cm": 27,
+          "mean_p90_m": [
+            1.8672928713614718,
+            1.7721702248248306
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            9,
+            7
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508"
+          ],
+          "scored": 43,
+          "worsened_over_5cm": 3
+        },
+        "development": {
+          "improved_over_5cm": 77,
+          "mean_p90_m": [
+            1.5414619128292246,
+            1.406498825484415
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            19,
+            17
+          ],
+          "resolved_over_2m": [
+            "w24024679",
+            "w482840642"
+          ],
+          "scored": 116,
+          "worsened_over_5cm": 11
+        },
+        "evaluation": {
+          "improved_over_5cm": 79,
+          "mean_p90_m": [
+            1.5458115158735009,
+            1.4343956694813322
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            13,
+            15
+          ],
+          "resolved_over_2m": [],
+          "scored": 116,
+          "worsened_over_5cm": 17
+        }
+      },
+      "independent_reference_hits": 43477,
+      "scale": {
+        "all_tile_bounds_pass": true,
+        "basis": "Actual transformed GLB vertices, projected grid control and WGS84 midlines. Studio sizes are expected import dimensions.",
+        "expected_horizontal_studio_studs": [
+          5593.344966343471,
+          2893.7735312325613
+        ],
+        "exported_ground_span_east_south_m": [
+          1566.136590576172,
+          810.2565887451173
+        ],
+        "max_tile_bbox_error_m": 2.9907226689829258e-05,
+        "meters_per_stud": 0.28,
+        "tile_tolerance_m": 0.002,
+        "wgs84_midline_span_east_south_m": [
+          1566.1366101411454,
+          810.2565733038538
+        ]
+      },
+      "tiles": 66,
+      "work_items": 466
+    },
+    "conservative": {
+      "assembly_sha256": "e0bfae03b8174dd365825ef256c2f9ec1586fbb3f637ed4bdce7127afa3c0266",
+      "gltf_validator": {
+        "errors": 0,
+        "infos": 1253,
+        "warnings": 0
+      },
+      "groups": {
+        "all": {
+          "improved_over_5cm": 182,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.4987188186312523
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            41,
+            38
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 30
+        },
+        "buffer": {
+          "improved_over_5cm": 27,
+          "mean_p90_m": [
+            1.8672928713614718,
+            1.782248760703395
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            9,
+            7
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508"
+          ],
+          "scored": 43,
+          "worsened_over_5cm": 3
+        },
+        "development": {
+          "improved_over_5cm": 77,
+          "mean_p90_m": [
+            1.5414619128292246,
+            1.4414946274499145
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            19,
+            18
+          ],
+          "resolved_over_2m": [
+            "w24024679"
+          ],
+          "scored": 116,
+          "worsened_over_5cm": 11
+        },
+        "evaluation": {
+          "improved_over_5cm": 78,
+          "mean_p90_m": [
+            1.5458115158735009,
+            1.4508413933548132
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            13,
+            13
+          ],
+          "resolved_over_2m": [],
+          "scored": 116,
+          "worsened_over_5cm": 16
+        }
+      },
+      "independent_reference_hits": 43477,
+      "scale": {
+        "all_tile_bounds_pass": true,
+        "basis": "Actual transformed GLB vertices, projected grid control and WGS84 midlines. Studio sizes are expected import dimensions.",
+        "expected_horizontal_studio_studs": [
+          5593.344966343471,
+          2893.7735312325613
+        ],
+        "exported_ground_span_east_south_m": [
+          1566.136590576172,
+          810.2565887451173
+        ],
+        "max_tile_bbox_error_m": 2.9907226689829258e-05,
+        "meters_per_stud": 0.28,
+        "tile_tolerance_m": 0.002,
+        "wgs84_midline_span_east_south_m": [
+          1566.1366101411454,
+          810.2565733038538
+        ]
+      },
+      "tiles": 66,
+      "work_items": 466
+    },
+    "foundation_checked": {
+      "assembly_sha256": "782c19af87768370006d2333a933b51b6253c92d18925ee98e81b460e87cac76",
+      "gltf_validator": {
+        "errors": 0,
+        "infos": 455,
+        "warnings": 0
+      },
+      "groups": {
+        "all": {
+          "improved_over_5cm": 27,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.5519762423342987
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            42
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 2
+        },
+        "buffer": {
+          "improved_over_5cm": 3,
+          "mean_p90_m": [
+            1.8672928713614718,
+            1.841961791724267
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            9,
+            9
+          ],
+          "resolved_over_2m": [],
+          "scored": 43,
+          "worsened_over_5cm": 0
+        },
+        "development": {
+          "improved_over_5cm": 10,
+          "mean_p90_m": [
+            1.5414619128292246,
+            1.490200955030716
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            19,
+            18
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 116,
+          "worsened_over_5cm": 0
+        },
+        "evaluation": {
+          "improved_over_5cm": 14,
+          "mean_p90_m": [
+            1.5458115158735009,
+            1.5062568863295307
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            13,
+            15
+          ],
+          "resolved_over_2m": [],
+          "scored": 116,
+          "worsened_over_5cm": 2
+        }
+      },
+      "independent_reference_hits": 43477,
+      "scale": {
+        "all_tile_bounds_pass": true,
+        "basis": "Actual transformed GLB vertices, projected grid control and WGS84 midlines. Studio sizes are expected import dimensions.",
+        "expected_horizontal_studio_studs": [
+          5593.344966343471,
+          2893.7735312325613
+        ],
+        "exported_ground_span_east_south_m": [
+          1566.136590576172,
+          810.2565887451173
+        ],
+        "max_tile_bbox_error_m": 2.9907226689829258e-05,
+        "meters_per_stud": 0.28,
+        "tile_tolerance_m": 0.002,
+        "wgs84_midline_span_east_south_m": [
+          1566.1366101411454,
+          810.2565733038538
+        ]
+      },
+      "tiles": 66,
+      "work_items": 466
+    },
+    "native_textured": {
+      "assembly_sha256": "9d39ac6e755379bd6f0cf4969ecf3cfb3351a4fd944e5a840fdd04a1ada40601",
+      "gltf_validator": {
+        "errors": 0,
+        "infos": 487,
+        "warnings": 0
+      },
+      "groups": {
+        "all": {
+          "improved_over_5cm": 33,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.5444579490965746
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            42
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 2
+        },
+        "buffer": {
+          "improved_over_5cm": 3,
+          "mean_p90_m": [
+            1.8672928713614718,
+            1.841961791724267
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            9,
+            9
+          ],
+          "resolved_over_2m": [],
+          "scored": 43,
+          "worsened_over_5cm": 0
+        },
+        "development": {
+          "improved_over_5cm": 14,
+          "mean_p90_m": [
+            1.5414619128292246,
+            1.4790489816859345
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            19,
+            18
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 116,
+          "worsened_over_5cm": 0
+        },
+        "evaluation": {
+          "improved_over_5cm": 16,
+          "mean_p90_m": [
+            1.5458115158735009,
+            1.4995853196710873
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            13,
+            15
+          ],
+          "resolved_over_2m": [],
+          "scored": 116,
+          "worsened_over_5cm": 2
+        }
+      },
+      "independent_reference_hits": 43477,
+      "scale": {
+        "all_tile_bounds_pass": true,
+        "basis": "Actual transformed GLB vertices, projected grid control and WGS84 midlines. Studio sizes are expected import dimensions.",
+        "expected_horizontal_studio_studs": [
+          5593.344966343471,
+          2893.7735312325613
+        ],
+        "exported_ground_span_east_south_m": [
+          1566.136590576172,
+          810.2565887451173
+        ],
+        "max_tile_bbox_error_m": 2.9907226689829258e-05,
+        "meters_per_stud": 0.28,
+        "tile_tolerance_m": 0.002,
+        "wgs84_midline_span_east_south_m": [
+          1566.1366101411454,
+          810.2565733038538
+        ]
+      },
+      "tiles": 66,
+      "work_items": 466
+    },
+    "normal_compiler": {
+      "assembly_sha256": "466d0f60d4f1616759942ed02560190bba9bae268b3b704dedb7254ea31af462",
+      "gltf_validator": {
+        "errors": 0,
+        "infos": 131,
+        "warnings": 0
+      },
+      "groups": {
+        "all": {
+          "improved_over_5cm": 182,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.499180103445696
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            41,
+            38
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 30
+        },
+        "buffer": {
+          "improved_over_5cm": 27,
+          "mean_p90_m": [
+            1.8672928713614718,
+            1.7851989592892863
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            9,
+            7
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508"
+          ],
+          "scored": 43,
+          "worsened_over_5cm": 3
+        },
+        "development": {
+          "improved_over_5cm": 77,
+          "mean_p90_m": [
+            1.5414619128292246,
+            1.441494651227863
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            19,
+            18
+          ],
+          "resolved_over_2m": [
+            "w24024679"
+          ],
+          "scored": 116,
+          "worsened_over_5cm": 11
+        },
+        "evaluation": {
+          "improved_over_5cm": 78,
+          "mean_p90_m": [
+            1.5458115158735009,
+            1.4508413246180603
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            13,
+            13
+          ],
+          "resolved_over_2m": [],
+          "scored": 116,
+          "worsened_over_5cm": 16
+        }
+      },
+      "independent_reference_hits": 43477,
+      "scale": {
+        "all_tile_bounds_pass": true,
+        "basis": "Actual transformed GLB vertices, projected grid control and WGS84 midlines. Studio sizes are expected import dimensions.",
+        "expected_horizontal_studio_studs": [
+          5593.345020839146,
+          2893.773476736886
+        ],
+        "exported_ground_span_east_south_m": [
+          1566.136605834961,
+          810.2565734863282
+        ],
+        "max_tile_bbox_error_m": 6.679758371319622e-06,
+        "meters_per_stud": 0.28,
+        "tile_tolerance_m": 0.002,
+        "wgs84_midline_span_east_south_m": [
+          1566.1366101411454,
+          810.2565733038538
+        ]
+      },
+      "tiles": 66,
+      "work_items": 466
+    }
+  }
+}

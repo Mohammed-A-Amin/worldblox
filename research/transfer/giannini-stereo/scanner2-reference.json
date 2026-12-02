@@ -1,0 +1,34 @@
+{
+  "frame_sha256": "1ef258b5a46f8c89f561e398ff20b90ab4ff20e449b533fe12d4776aa9d59a3f",
+  "protocol_sha256": "e5ce7209fdfc044cb9d700f0eb1d2d10a44e5e3eb98e1c1dcc5f434a01a3b22e",
+  "station_file": "build/eth3d-facade/facade/dslr_scan_eval/scan2.ply",
+  "station_sha256": "ea7dc3efd49cb72ae7cb9eac2e0c8075356a216daf9d258af3104b07c754d5a5",
+  "alignment_sha256": "7e0470f51658e0355ef6dbe15e0ff288f121070771d7be3228724b43c12d6692",
+  "station_returns": 11853490,
+  "local_returns": 74007,
+  "depth_cells": {
+    "all": 60000,
+    "no_return": 45841,
+    "one_or_two": 6763,
+    "rejected_depth_spread": 595,
+    "accepted": 6801
+  },
+  "through_beams": {
+    "grid_cells": 60000,
+    "all_accepted_direction_assignments": 16498,
+    "raw_positive_ray_assignments": 7175,
+    "directions_rejected_for_grazing": 84599,
+    "cells_without_directions": 56158,
+    "observed_cells_no_positive": 2294,
+    "cells_only_one_or_two_positive": 119,
+    "cells_with_mixed_evidence_rejected": 42,
+    "positive_cells": 1387,
+    "patch_rejected_scanner_side": 0
+  },
+  "scanner_origin_relative_to_lower_left_m": [
+    -13.007845023573882,
+    -1.442154569779935,
+    -8.775891801285411
+  ],
+  "reference_arrays_sha256": "4b2325d051221c338a3245eed275e89a9adff79143d61f15ee09701de771be61"
+}

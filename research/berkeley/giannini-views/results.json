@@ -1,0 +1,190 @@
+{
+  "earlier_laser_role": "independent acquisition",
+  "grades": {
+    "evaluation_only_lidar": {
+      "common": {
+        "map-flat": {
+          "covered": 8,
+          "mae_covered_m": 1.4641445221698932,
+          "missing": 0,
+          "p90_covered_m": 1.8423200346611108,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 8,
+          "mae_covered_m": 0.7411260899664908,
+          "missing": 0,
+          "p90_covered_m": 1.2112794675824938,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 8,
+          "mae_covered_m": 1.3719192680255108,
+          "missing": 0,
+          "p90_covered_m": 1.7500944502096847,
+          "total": 8,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "map-flat": {
+        "ambiguous_sites": 0,
+        "covered": 16,
+        "mae_covered_m": 1.553637479401038,
+        "missing": 0,
+        "p90_covered_m": 2.0379274138896326,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "native-relief": {
+        "ambiguous_sites": 0,
+        "covered": 8,
+        "mae_covered_m": 0.7411260899664908,
+        "missing": 8,
+        "p90_covered_m": 1.2112794675824938,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "support-flat": {
+        "ambiguous_sites": 0,
+        "covered": 8,
+        "mae_covered_m": 1.3719192680255108,
+        "missing": 8,
+        "p90_covered_m": 1.7500944502096847,
+        "total": 16,
+        "within_25cm": 0,
+        "within_5cm": 0
+      }
+    },
+    "primary_lidar": {
+      "common": {
+        "map-flat": {
+          "covered": 229,
+          "mae_covered_m": 2.268925011807894,
+          "missing": 0,
+          "p90_covered_m": 2.840468799717023,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "covered": 229,
+          "mae_covered_m": 2.0564037379293754,
+          "missing": 0,
+          "p90_covered_m": 2.687779028985551,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "support-flat": {
+          "covered": 229,
+          "mae_covered_m": 2.1766993720899137,
+          "missing": 0,
+          "p90_covered_m": 2.748250786123021,
+          "total": 229,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "map-flat": {
+        "ambiguous_sites": 0,
+        "covered": 648,
+        "mae_covered_m": 2.357936511563579,
+        "missing": 0,
+        "p90_covered_m": 2.892921206968758,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "native-relief": {
+        "ambiguous_sites": 0,
+        "covered": 229,
+        "mae_covered_m": 2.0564037379293754,
+        "missing": 419,
+        "p90_covered_m": 2.687779028985551,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      },
+      "support-flat": {
+        "ambiguous_sites": 0,
+        "covered": 229,
+        "mae_covered_m": 2.1766993720899137,
+        "missing": 419,
+        "p90_covered_m": 2.748250786123021,
+        "total": 648,
+        "within_25cm": 0,
+        "within_5cm": 0
+      }
+    },
+    "withheld_same_capture_tracks": {
+      "common": {
+        "map-flat": {
+          "covered": 2004,
+          "mae_covered_m": 0.8002667322224155,
+          "missing": 0,
+          "p90_covered_m": 1.5062587074922433,
+          "total": 2004,
+          "within_25cm": 429,
+          "within_5cm": 97
+        },
+        "native-relief": {
+          "covered": 2004,
+          "mae_covered_m": 0.0905546669462478,
+          "missing": 0,
+          "p90_covered_m": 0.20686408243648208,
+          "total": 2004,
+          "within_25cm": 1851,
+          "within_5cm": 1219
+        },
+        "support-flat": {
+          "covered": 2004,
+          "mae_covered_m": 0.7926115570197677,
+          "missing": 0,
+          "p90_covered_m": 1.595436788184899,
+          "total": 2004,
+          "within_25cm": 476,
+          "within_5cm": 127
+        }
+      },
+      "map-flat": {
+        "ambiguous_sites": 0,
+        "covered": 3102,
+        "mae_covered_m": 0.8366176519846992,
+        "missing": 0,
+        "p90_covered_m": 1.7900279869923776,
+        "total": 3102,
+        "within_25cm": 657,
+        "within_5cm": 152
+      },
+      "native-relief": {
+        "ambiguous_sites": 0,
+        "covered": 2004,
+        "mae_covered_m": 0.0905546669462478,
+        "missing": 1098,
+        "p90_covered_m": 0.20686408243648208,
+        "total": 3102,
+        "within_25cm": 1851,
+        "within_5cm": 1219
+      },
+      "support-flat": {
+        "ambiguous_sites": 0,
+        "covered": 2004,
+        "mae_covered_m": 0.7926115570197677,
+        "missing": 1098,
+        "p90_covered_m": 1.595436788184899,
+        "total": 3102,
+        "within_25cm": 476,
+        "within_5cm": 127
+      }
+    }
+  },
+  "input_sha256": "f02c455c0609c74117f2dbda1941bbee270cdce460c5d8d86f7cb666d0240ef5",
+  "source_and_scoring_share_sfm_calibration": true
+}

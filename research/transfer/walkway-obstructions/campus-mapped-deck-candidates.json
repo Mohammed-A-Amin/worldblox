@@ -1,0 +1,44 @@
+[
+  {
+    "way": "w1090888149",
+    "building": "w1090888146",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 2.34
+  },
+  {
+    "way": "w1090888159",
+    "building": "r14526854.0",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 10.02
+  },
+  {
+    "way": "w1090888160",
+    "building": "w1090888144",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 22.88
+  },
+  {
+    "way": "w1090888161",
+    "building": "w1090888146",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 29.97
+  },
+  {
+    "way": "w1090888162",
+    "building": "w1090888145",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 55.9
+  },
+  {
+    "way": "w1090888163",
+    "building": "w1090888144",
+    "name": "Minor Hall Addition",
+    "level": 2.0,
+    "length_inside_m": 26.93
+  }
+]

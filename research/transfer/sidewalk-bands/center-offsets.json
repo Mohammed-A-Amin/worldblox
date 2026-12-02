@@ -1,0 +1,2085 @@
+{
+  "summary": {
+    "fitted_gap_m": 3.6959177282412887,
+    "training_road_sides": 86,
+    "groups": {
+      "berkeley_held_out_streets": {
+        "road_sides": 94,
+        "stations": 2375,
+        "median_abs_center_error_m": [
+          3.3445586268773617,
+          1.9175933641737652,
+          1.0762598250745163
+        ]
+      },
+      "oakland": {
+        "road_sides": 112,
+        "stations": 2904,
+        "median_abs_center_error_m": [
+          3.4528928682349838,
+          1.9528928682349838,
+          1.1511093493676083
+        ]
+      },
+      "cambridge": {
+        "road_sides": 0
+      }
+    },
+    "oakland_to_berkeley": {
+      "fitted_gap_m": 3.4528928682349838,
+      "road_sides": 94,
+      "median_abs_center_error_m": 1.1980917408220222
+    }
+  },
+  "records": {
+    "berkeley": [
+      {
+        "way": "w1035238645",
+        "side": "left",
+        "street": "w1035238645",
+        "stations": 45,
+        "gap": 4.0128969615002354
+      },
+      {
+        "way": "w1047075838",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 4,
+        "gap": -0.4556224839728441
+      },
+      {
+        "way": "w1078778152",
+        "side": "left",
+        "street": "Telegraph Avenue",
+        "stations": 22,
+        "gap": 3.0334252837704154
+      },
+      {
+        "way": "w1078778152",
+        "side": "right",
+        "street": "Telegraph Avenue",
+        "stations": 22,
+        "gap": 2.9904512330912976
+      },
+      {
+        "way": "w1080852438",
+        "side": "left",
+        "street": "Bowditch Street",
+        "stations": 28,
+        "gap": 2.973827239559435
+      },
+      {
+        "way": "w1080852438",
+        "side": "right",
+        "street": "Bowditch Street",
+        "stations": 28,
+        "gap": 3.4165155436841568
+      },
+      {
+        "way": "w1082022433",
+        "side": "left",
+        "street": "w1082022433",
+        "stations": 10,
+        "gap": 4.1492447120738145
+      },
+      {
+        "way": "w1082022433",
+        "side": "right",
+        "street": "w1082022433",
+        "stations": 10,
+        "gap": 3.5357289849040985
+      },
+      {
+        "way": "w1087818838",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 10,
+        "gap": 4.272699507422351
+      },
+      {
+        "way": "w1087818838",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 12,
+        "gap": 4.716506951630709
+      },
+      {
+        "way": "w1090908686",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 3,
+        "gap": 4.27653538051172
+      },
+      {
+        "way": "w1090908686",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 4,
+        "gap": 4.867420799290404
+      },
+      {
+        "way": "w109187425",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 3,
+        "gap": 0.9318953081952629
+      },
+      {
+        "way": "w1151395247",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 4,
+        "gap": 5.285232595833127
+      },
+      {
+        "way": "w1151395247",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 4,
+        "gap": 8.589354521459846
+      },
+      {
+        "way": "w1151395262",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 17,
+        "gap": 1.5501917476293596
+      },
+      {
+        "way": "w1151395264",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 3,
+        "gap": 5.211414383444806
+      },
+      {
+        "way": "w1151395264",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 3,
+        "gap": 9.15382909872964
+      },
+      {
+        "way": "w1177443169",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 4,
+        "gap": 5.725253287430806
+      },
+      {
+        "way": "w1177443169",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 4,
+        "gap": 9.726553890713884
+      },
+      {
+        "way": "w1234807525",
+        "side": "left",
+        "street": "South Drive",
+        "stations": 12,
+        "gap": 3.23780601038181
+      },
+      {
+        "way": "w1234807525",
+        "side": "right",
+        "street": "South Drive",
+        "stations": 13,
+        "gap": 2.031599230914217
+      },
+      {
+        "way": "w1234807526",
+        "side": "right",
+        "street": "w1234807526",
+        "stations": 20,
+        "gap": 4.2367952650220735
+      },
+      {
+        "way": "w1234807527",
+        "side": "left",
+        "street": "University Drive",
+        "stations": 16,
+        "gap": 3.4113954602573098
+      },
+      {
+        "way": "w1234807527",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 17,
+        "gap": 3.1493313121726545
+      },
+      {
+        "way": "w1234807528",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 7,
+        "gap": 5.799579508412587
+      },
+      {
+        "way": "w1273590366",
+        "side": "right",
+        "street": "Fulton Street",
+        "stations": 7,
+        "gap": 3.606161662405461
+      },
+      {
+        "way": "w1310995734",
+        "side": "right",
+        "street": "Fulton Street",
+        "stations": 7,
+        "gap": 10.43280818912251
+      },
+      {
+        "way": "w1321995795",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 21,
+        "gap": 1.0852639463643485
+      },
+      {
+        "way": "w1321995807",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 11,
+        "gap": 0.45247442426984097
+      },
+      {
+        "way": "w1377735978",
+        "side": "left",
+        "street": "Durant Avenue",
+        "stations": 48,
+        "gap": 4.4133981393833555
+      },
+      {
+        "way": "w1377735978",
+        "side": "right",
+        "street": "Durant Avenue",
+        "stations": 48,
+        "gap": 4.242497919091229
+      },
+      {
+        "way": "w1436648117",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 4,
+        "gap": -0.4804003339388955
+      },
+      {
+        "way": "w1448178661",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 17,
+        "gap": 3.8007523625659414
+      },
+      {
+        "way": "w1448178662",
+        "side": "left",
+        "street": "Oxford Street",
+        "stations": 29,
+        "gap": 3.1115575053140057
+      },
+      {
+        "way": "w1448178662",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 29,
+        "gap": 6.036033811916884
+      },
+      {
+        "way": "w1496870491",
+        "side": "left",
+        "street": "w1496870491",
+        "stations": 4,
+        "gap": 1.9113385169636348
+      },
+      {
+        "way": "w1496870491",
+        "side": "right",
+        "street": "w1496870491",
+        "stations": 5,
+        "gap": 1.130976176481599
+      },
+      {
+        "way": "w1501256138",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 5,
+        "gap": 3.841419527715702
+      },
+      {
+        "way": "w1546880688",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 11,
+        "gap": 5.808000255412935
+      },
+      {
+        "way": "w1547400249",
+        "side": "left",
+        "street": "Arch Street",
+        "stations": 26,
+        "gap": 4.451080038054615
+      },
+      {
+        "way": "w1547400249",
+        "side": "right",
+        "street": "Arch Street",
+        "stations": 28,
+        "gap": 3.9613900017154324
+      },
+      {
+        "way": "w1574024653",
+        "side": "left",
+        "street": "Le Conte Avenue",
+        "stations": 32,
+        "gap": 3.494183984673717
+      },
+      {
+        "way": "w1574024653",
+        "side": "right",
+        "street": "Le Conte Avenue",
+        "stations": 33,
+        "gap": 3.0221989836010925
+      },
+      {
+        "way": "w168627978",
+        "side": "left",
+        "street": "Spruce Street",
+        "stations": 39,
+        "gap": 3.4247818603029594
+      },
+      {
+        "way": "w168627978",
+        "side": "right",
+        "street": "Spruce Street",
+        "stations": 39,
+        "gap": 4.720551675800207
+      },
+      {
+        "way": "w184876631",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 66,
+        "gap": 3.5105251101615464
+      },
+      {
+        "way": "w184876631",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 71,
+        "gap": 3.0413689579868053
+      },
+      {
+        "way": "w193256682",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 29,
+        "gap": 3.889073746079593
+      },
+      {
+        "way": "w193256687",
+        "side": "right",
+        "street": "University Avenue",
+        "stations": 3,
+        "gap": 4.346642191691593
+      },
+      {
+        "way": "w194859188",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 19,
+        "gap": 3.5291354213861177
+      },
+      {
+        "way": "w195433863",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 28,
+        "gap": 2.6705526526024346
+      },
+      {
+        "way": "w195433863",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 29,
+        "gap": 6.162675170573721
+      },
+      {
+        "way": "w195433864",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 55,
+        "gap": 4.823072302751467
+      },
+      {
+        "way": "w195433864",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 55,
+        "gap": 5.374145503795998
+      },
+      {
+        "way": "w195433870",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 3,
+        "gap": 2.8499828978730277
+      },
+      {
+        "way": "w195433872",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 9,
+        "gap": 6.354987251861379
+      },
+      {
+        "way": "w195433872",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 8,
+        "gap": 7.541659683134151
+      },
+      {
+        "way": "w195433876",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 29,
+        "gap": 4.911147717496861
+      },
+      {
+        "way": "w196739946",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 15,
+        "gap": 3.8274839894001667
+      },
+      {
+        "way": "w196779231",
+        "side": "right",
+        "street": "Fulton Street",
+        "stations": 8,
+        "gap": 3.7005231402773346
+      },
+      {
+        "way": "w196779232",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 4,
+        "gap": 1.5395492998904836
+      },
+      {
+        "way": "w201989368",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 20,
+        "gap": 4.940437536805895
+      },
+      {
+        "way": "w201989371",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 84,
+        "gap": 5.428766120757633
+      },
+      {
+        "way": "w202177316",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 11,
+        "gap": 4.147452996815602
+      },
+      {
+        "way": "w21452694",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 29,
+        "gap": 3.6642765478822787
+      },
+      {
+        "way": "w21456366",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 103,
+        "gap": 3.448185664545799
+      },
+      {
+        "way": "w21456366",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 108,
+        "gap": 4.3257174461648145
+      },
+      {
+        "way": "w21768450",
+        "side": "left",
+        "street": "w21768450",
+        "stations": 12,
+        "gap": 1.2927602105046108
+      },
+      {
+        "way": "w22016917",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 32,
+        "gap": 1.4313957787817322
+      },
+      {
+        "way": "w22016920",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 33,
+        "gap": 1.3163384433922265
+      },
+      {
+        "way": "w22016934",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 72,
+        "gap": 3.000283951560975
+      },
+      {
+        "way": "w22016936",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 11,
+        "gap": 3.2486514338741457
+      },
+      {
+        "way": "w22016936",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 11,
+        "gap": 7.350723757680681
+      },
+      {
+        "way": "w22016938",
+        "side": "right",
+        "street": "w22016938",
+        "stations": 24,
+        "gap": 0.8394069847882032
+      },
+      {
+        "way": "w22016965",
+        "side": "right",
+        "street": "West Circle",
+        "stations": 21,
+        "gap": 3.584359475263287
+      },
+      {
+        "way": "w22016986",
+        "side": "left",
+        "street": "South Drive",
+        "stations": 22,
+        "gap": 3.4186711846633737
+      },
+      {
+        "way": "w22016986",
+        "side": "right",
+        "street": "South Drive",
+        "stations": 26,
+        "gap": 1.2951633315399986
+      },
+      {
+        "way": "w22278222",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 29,
+        "gap": 4.532279711020286
+      },
+      {
+        "way": "w22372598",
+        "side": "right",
+        "street": "University Avenue",
+        "stations": 18,
+        "gap": 4.954430509044066
+      },
+      {
+        "way": "w234529334",
+        "side": "right",
+        "street": "Wickson Road",
+        "stations": 30,
+        "gap": 1.0645661040543701
+      },
+      {
+        "way": "w234529347",
+        "side": "left",
+        "street": "University Drive",
+        "stations": 5,
+        "gap": 0.8971602580657593
+      },
+      {
+        "way": "w234529347",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 5,
+        "gap": 0.9941394348844098
+      },
+      {
+        "way": "w234529352",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 19,
+        "gap": 0.36319328852304833
+      },
+      {
+        "way": "w24054266",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 11,
+        "gap": 1.430558601775524
+      },
+      {
+        "way": "w24054267",
+        "side": "left",
+        "street": "University Drive",
+        "stations": 16,
+        "gap": 2.6873716375128147
+      },
+      {
+        "way": "w24054267",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 16,
+        "gap": 1.4579280822737561
+      },
+      {
+        "way": "w24054268",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 8,
+        "gap": 1.8544142270945465
+      },
+      {
+        "way": "w24054421",
+        "side": "left",
+        "street": "w24054421",
+        "stations": 25,
+        "gap": 0.5988277808744275
+      },
+      {
+        "way": "w24054421",
+        "side": "right",
+        "street": "w24054421",
+        "stations": 24,
+        "gap": 4.247241839624037
+      },
+      {
+        "way": "w24620173",
+        "side": "left",
+        "street": "w24620173",
+        "stations": 36,
+        "gap": 0.25494439217139864
+      },
+      {
+        "way": "w24620173",
+        "side": "right",
+        "street": "w24620173",
+        "stations": 42,
+        "gap": 0.8964723476805284
+      },
+      {
+        "way": "w24620174",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 16,
+        "gap": 3.8787993877797473
+      },
+      {
+        "way": "w24620193",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 12,
+        "gap": 9.371443363938337
+      },
+      {
+        "way": "w24620193",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 74,
+        "gap": 6.1107158624175995
+      },
+      {
+        "way": "w25905217",
+        "side": "right",
+        "street": "w25905217",
+        "stations": 22,
+        "gap": 0.49410304608122935
+      },
+      {
+        "way": "w279321232",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 14,
+        "gap": 1.9847314419409314
+      },
+      {
+        "way": "w279321232",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 15,
+        "gap": 3.2658597699882113
+      },
+      {
+        "way": "w292218770",
+        "side": "right",
+        "street": "University Avenue",
+        "stations": 18,
+        "gap": 4.503303717211289
+      },
+      {
+        "way": "w415876790",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 10,
+        "gap": 5.1079534134117965
+      },
+      {
+        "way": "w415876790",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 10,
+        "gap": 2.363762887388224
+      },
+      {
+        "way": "w415876791",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 3,
+        "gap": 4.2663137798547375
+      },
+      {
+        "way": "w415876791",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 3,
+        "gap": 7.476095323716978
+      },
+      {
+        "way": "w415878126",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 15,
+        "gap": 3.167376629877133
+      },
+      {
+        "way": "w415878127",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 5,
+        "gap": 2.0500160794672584
+      },
+      {
+        "way": "w415878128",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 13,
+        "gap": 1.4701591022119787
+      },
+      {
+        "way": "w415878130",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 10,
+        "gap": 0.49106031950207674
+      },
+      {
+        "way": "w415878131",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 15,
+        "gap": 3.3544113419615784
+      },
+      {
+        "way": "w415878132",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 7,
+        "gap": 1.86973218068553
+      },
+      {
+        "way": "w415878133",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 14,
+        "gap": 4.45571829262825
+      },
+      {
+        "way": "w415878134",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 8,
+        "gap": 1.8840178281720852
+      },
+      {
+        "way": "w415878135",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 10,
+        "gap": 2.6948547963891225
+      },
+      {
+        "way": "w415878137",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 17,
+        "gap": 2.476889877806413
+      },
+      {
+        "way": "w415878138",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 16,
+        "gap": 3.4241268941601413
+      },
+      {
+        "way": "w416115414",
+        "side": "left",
+        "street": "Durant Avenue",
+        "stations": 13,
+        "gap": 5.106499493189671
+      },
+      {
+        "way": "w416115414",
+        "side": "right",
+        "street": "Durant Avenue",
+        "stations": 14,
+        "gap": 3.691312316205243
+      },
+      {
+        "way": "w417694700",
+        "side": "left",
+        "street": "Oxford Street",
+        "stations": 11,
+        "gap": 2.6790382364939895
+      },
+      {
+        "way": "w417694700",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 13,
+        "gap": 3.8983518066260445
+      },
+      {
+        "way": "w512366671",
+        "side": "left",
+        "street": "Barrow Lane",
+        "stations": 50,
+        "gap": 2.3973165302951167
+      },
+      {
+        "way": "w512366671",
+        "side": "right",
+        "street": "Barrow Lane",
+        "stations": 49,
+        "gap": 3.8548229196578228
+      },
+      {
+        "way": "w517583963",
+        "side": "left",
+        "street": "Gayley Road",
+        "stations": 54,
+        "gap": 1.0825844586561297
+      },
+      {
+        "way": "w517583963",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 55,
+        "gap": 1.1390897271477454
+      },
+      {
+        "way": "w517593872",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 16,
+        "gap": 4.279809444178688
+      },
+      {
+        "way": "w517593872",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 16,
+        "gap": 5.440134701193543
+      },
+      {
+        "way": "w517593873",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 14,
+        "gap": 4.287216285191119
+      },
+      {
+        "way": "w517593873",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 23,
+        "gap": 5.6877204229958505
+      },
+      {
+        "way": "w520143472",
+        "side": "left",
+        "street": "Allston Way",
+        "stations": 27,
+        "gap": 2.9317034390250853
+      },
+      {
+        "way": "w520143472",
+        "side": "right",
+        "street": "Allston Way",
+        "stations": 31,
+        "gap": 3.0790351393301183
+      },
+      {
+        "way": "w559523722",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 20,
+        "gap": 4.27285145092035
+      },
+      {
+        "way": "w559523722",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 20,
+        "gap": 5.19381306806483
+      },
+      {
+        "way": "w559724188",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 7,
+        "gap": 2.9062785695393925
+      },
+      {
+        "way": "w574895215",
+        "side": "left",
+        "street": "University Drive",
+        "stations": 5,
+        "gap": 2.3955170455954202
+      },
+      {
+        "way": "w574895215",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 11,
+        "gap": 3.8024702860908364
+      },
+      {
+        "way": "w574895216",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 4,
+        "gap": 3.4362032359285797
+      },
+      {
+        "way": "w618175146",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 23,
+        "gap": 3.334705911793145
+      },
+      {
+        "way": "w631884713",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 3,
+        "gap": 3.1811277440293364
+      },
+      {
+        "way": "w6326276",
+        "side": "left",
+        "street": "University House Way",
+        "stations": 30,
+        "gap": 1.6936825274208127
+      },
+      {
+        "way": "w6326281",
+        "side": "left",
+        "street": "Hearst Mining Circle",
+        "stations": 7,
+        "gap": 1.2616486400077966
+      },
+      {
+        "way": "w6326281",
+        "side": "right",
+        "street": "Hearst Mining Circle",
+        "stations": 29,
+        "gap": 2.7368315038886646
+      },
+      {
+        "way": "w6336139",
+        "side": "left",
+        "street": "South Hall Road",
+        "stations": 51,
+        "gap": 0.44946711365085956
+      },
+      {
+        "way": "w6336139",
+        "side": "right",
+        "street": "South Hall Road",
+        "stations": 53,
+        "gap": 1.060831100249497
+      },
+      {
+        "way": "w6338294",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 35,
+        "gap": 1.2146650455035597
+      },
+      {
+        "way": "w6338294",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 36,
+        "gap": 1.623017368415843
+      },
+      {
+        "way": "w6351839",
+        "side": "left",
+        "street": "Wickson Road",
+        "stations": 19,
+        "gap": 0.9264551558604225
+      },
+      {
+        "way": "w6351839",
+        "side": "right",
+        "street": "Wickson Road",
+        "stations": 21,
+        "gap": 3.2908654422576675
+      },
+      {
+        "way": "w6352335",
+        "side": "left",
+        "street": "College Avenue",
+        "stations": 28,
+        "gap": 4.384798266010262
+      },
+      {
+        "way": "w6352335",
+        "side": "right",
+        "street": "College Avenue",
+        "stations": 32,
+        "gap": 2.911099191775293
+      },
+      {
+        "way": "w6376261",
+        "side": "left",
+        "street": "The Crescent",
+        "stations": 46,
+        "gap": 5.300825175630911
+      },
+      {
+        "way": "w6376261",
+        "side": "right",
+        "street": "The Crescent",
+        "stations": 46,
+        "gap": 6.8749405546903395
+      },
+      {
+        "way": "w6377274",
+        "side": "left",
+        "street": "Gayley Road",
+        "stations": 51,
+        "gap": 1.1370241510688062
+      },
+      {
+        "way": "w6377274",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 44,
+        "gap": 1.4670274862410122
+      },
+      {
+        "way": "w6406085",
+        "side": "left",
+        "street": "Dana Street",
+        "stations": 9,
+        "gap": 4.294052290287081
+      },
+      {
+        "way": "w6406085",
+        "side": "right",
+        "street": "Dana Street",
+        "stations": 9,
+        "gap": 4.799370814922089
+      },
+      {
+        "way": "w659099712",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 13,
+        "gap": 4.158661459786119
+      },
+      {
+        "way": "w669491506",
+        "side": "right",
+        "street": "South Drive",
+        "stations": 31,
+        "gap": 2.728538694133683
+      },
+      {
+        "way": "w675763061",
+        "side": "right",
+        "street": "Centennial Drive",
+        "stations": 13,
+        "gap": 1.5248793515225518
+      },
+      {
+        "way": "w679682614",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 19,
+        "gap": 3.0389734969847773
+      },
+      {
+        "way": "w679682614",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 18,
+        "gap": 6.143608795139761
+      },
+      {
+        "way": "w682209186",
+        "side": "right",
+        "street": "Oxford Street",
+        "stations": 6,
+        "gap": 1.632361865169027
+      },
+      {
+        "way": "w682621821",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 6,
+        "gap": 4.862998597024006
+      },
+      {
+        "way": "w682621821",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 6,
+        "gap": 5.7457367001044375
+      },
+      {
+        "way": "w698797142",
+        "side": "left",
+        "street": "The Crescent",
+        "stations": 31,
+        "gap": 5.173149937579654
+      },
+      {
+        "way": "w698797142",
+        "side": "right",
+        "street": "The Crescent",
+        "stations": 34,
+        "gap": 6.526845419908537
+      },
+      {
+        "way": "w698797143",
+        "side": "right",
+        "street": "West Circle",
+        "stations": 8,
+        "gap": 4.35907220273072
+      },
+      {
+        "way": "w698805190",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 5,
+        "gap": 0.8886418623333819
+      },
+      {
+        "way": "w698805191",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 7,
+        "gap": 1.0064128796722613
+      },
+      {
+        "way": "w698805192",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 5,
+        "gap": 4.244972594979835
+      },
+      {
+        "way": "w698805193",
+        "side": "right",
+        "street": "Gayley Road",
+        "stations": 6,
+        "gap": 4.585462266483303
+      },
+      {
+        "way": "w698805194",
+        "side": "right",
+        "street": "Hearst Mining Circle",
+        "stations": 12,
+        "gap": 3.0276026320099874
+      },
+      {
+        "way": "w698999081",
+        "side": "right",
+        "street": "University Drive",
+        "stations": 6,
+        "gap": 1.2109577548890527
+      },
+      {
+        "way": "w749905614",
+        "side": "left",
+        "street": "Bancroft Way",
+        "stations": 23,
+        "gap": 2.909115450794882
+      },
+      {
+        "way": "w749905614",
+        "side": "right",
+        "street": "Bancroft Way",
+        "stations": 22,
+        "gap": 8.35742944769411
+      },
+      {
+        "way": "w756453993",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 5,
+        "gap": 7.888465928371865
+      },
+      {
+        "way": "w756453993",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 5,
+        "gap": 5.511466836293968
+      },
+      {
+        "way": "w766144280",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 63,
+        "gap": 1.561654223269703
+      },
+      {
+        "way": "w768786457",
+        "side": "right",
+        "street": "The Crescent",
+        "stations": 7,
+        "gap": 6.920186479673601
+      },
+      {
+        "way": "w903957347",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 9,
+        "gap": 6.662502657184696
+      },
+      {
+        "way": "w903957347",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 9,
+        "gap": 6.369816954692483
+      },
+      {
+        "way": "w958717203",
+        "side": "left",
+        "street": "Hearst Avenue",
+        "stations": 11,
+        "gap": 11.299111967184787
+      },
+      {
+        "way": "w958717203",
+        "side": "right",
+        "street": "Hearst Avenue",
+        "stations": 8,
+        "gap": 5.459140824256379
+      }
+    ],
+    "oakland": [
+      {
+        "way": "w1000406716",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 6,
+        "gap": 4.939956246677925
+      },
+      {
+        "way": "w1000406716",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 7,
+        "gap": 4.9760777901093025
+      },
+      {
+        "way": "w1001845156",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 16,
+        "gap": 2.447809442177015
+      },
+      {
+        "way": "w1001845756",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 5,
+        "gap": 5.140120218238179
+      },
+      {
+        "way": "w1006615926",
+        "side": "right",
+        "street": "w1006615926",
+        "stations": 27,
+        "gap": 0.8761253632262583
+      },
+      {
+        "way": "w1037113835",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 3,
+        "gap": 0.4683974258324687
+      },
+      {
+        "way": "w105127150",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 49,
+        "gap": 5.219311255462335
+      },
+      {
+        "way": "w105127150",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 42,
+        "gap": 4.3998218726447895
+      },
+      {
+        "way": "w10622579",
+        "side": "left",
+        "street": "Ruby Street",
+        "stations": 6,
+        "gap": 3.595785216569407
+      },
+      {
+        "way": "w10622579",
+        "side": "right",
+        "street": "Ruby Street",
+        "stations": 5,
+        "gap": 3.2275676892083305
+      },
+      {
+        "way": "w1232127020",
+        "side": "left",
+        "street": "38th Street",
+        "stations": 168,
+        "gap": 5.582831185253991
+      },
+      {
+        "way": "w1232127020",
+        "side": "right",
+        "street": "38th Street",
+        "stations": 157,
+        "gap": 5.187680257150487
+      },
+      {
+        "way": "w1232127021",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 26,
+        "gap": 5.528516975632283
+      },
+      {
+        "way": "w1247055019",
+        "side": "left",
+        "street": "Shafter Avenue",
+        "stations": 63,
+        "gap": 3.6204599417205494
+      },
+      {
+        "way": "w1247055019",
+        "side": "right",
+        "street": "Shafter Avenue",
+        "stations": 65,
+        "gap": 2.8716679472173077
+      },
+      {
+        "way": "w1247056418",
+        "side": "left",
+        "street": "Webster Street",
+        "stations": 53,
+        "gap": 3.191192879654577
+      },
+      {
+        "way": "w1247056418",
+        "side": "right",
+        "street": "Webster Street",
+        "stations": 55,
+        "gap": 3.2805271079975333
+      },
+      {
+        "way": "w1247075237",
+        "side": "left",
+        "street": "Howe Street",
+        "stations": 4,
+        "gap": 5.65670102169191
+      },
+      {
+        "way": "w1372469352",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 28,
+        "gap": 4.680134238121829
+      },
+      {
+        "way": "w1443055763",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 21,
+        "gap": 2.896867618453078
+      },
+      {
+        "way": "w202024193",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 25,
+        "gap": 2.6282282381986355
+      },
+      {
+        "way": "w202024194",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 10,
+        "gap": 4.487070370774342
+      },
+      {
+        "way": "w202024195",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 12,
+        "gap": 1.1293532180721408
+      },
+      {
+        "way": "w202024217",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 5,
+        "gap": 4.153268583219327
+      },
+      {
+        "way": "w202024218",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 47,
+        "gap": 4.722144872608376
+      },
+      {
+        "way": "w230064106",
+        "side": "right",
+        "street": "40th Street",
+        "stations": 32,
+        "gap": 2.521467097789742
+      },
+      {
+        "way": "w250656492",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 70,
+        "gap": 5.336336969664761
+      },
+      {
+        "way": "w250670624",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 4.542214995990175
+      },
+      {
+        "way": "w25967674",
+        "side": "left",
+        "street": "Santa Clara Avenue",
+        "stations": 13,
+        "gap": 4.455943879444929
+      },
+      {
+        "way": "w25967674",
+        "side": "right",
+        "street": "Santa Clara Avenue",
+        "stations": 14,
+        "gap": 3.992061217527604
+      },
+      {
+        "way": "w307501648",
+        "side": "left",
+        "street": "Manila Avenue",
+        "stations": 56,
+        "gap": 3.39406226324707
+      },
+      {
+        "way": "w307501648",
+        "side": "right",
+        "street": "Manila Avenue",
+        "stations": 57,
+        "gap": 3.536605785969098
+      },
+      {
+        "way": "w315440195",
+        "side": "left",
+        "street": "Manila Avenue",
+        "stations": 24,
+        "gap": 3.6657742765160792
+      },
+      {
+        "way": "w315440195",
+        "side": "right",
+        "street": "Manila Avenue",
+        "stations": 21,
+        "gap": 2.9463627370530463
+      },
+      {
+        "way": "w393890393",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 5,
+        "gap": 4.075591257804311
+      },
+      {
+        "way": "w393890395",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 23,
+        "gap": 5.729407498570433
+      },
+      {
+        "way": "w416141198",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 3.740264840502706
+      },
+      {
+        "way": "w416141869",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 5,
+        "gap": 2.1834464315638153
+      },
+      {
+        "way": "w416141877",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 13,
+        "gap": 3.661500044877108
+      },
+      {
+        "way": "w416143543",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 4,
+        "gap": 2.583123619622366
+      },
+      {
+        "way": "w416168750",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 3.773053804255168
+      },
+      {
+        "way": "w416168754",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 1.5757734378880093
+      },
+      {
+        "way": "w416168756",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 5,
+        "gap": 4.1264129826089135
+      },
+      {
+        "way": "w416168757",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 7,
+        "gap": 2.9676624205496087
+      },
+      {
+        "way": "w416168758",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 4,
+        "gap": 4.52053708577951
+      },
+      {
+        "way": "w416168759",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 30,
+        "gap": 3.2707431890618683
+      },
+      {
+        "way": "w416168760",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 13,
+        "gap": 2.608189647304562
+      },
+      {
+        "way": "w416168761",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 12,
+        "gap": -0.03172030586663166
+      },
+      {
+        "way": "w416168762",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 15,
+        "gap": 1.5871624649830776
+      },
+      {
+        "way": "w416168763",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 11,
+        "gap": 2.925922549136972
+      },
+      {
+        "way": "w416168764",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 17,
+        "gap": 2.2274008958284255
+      },
+      {
+        "way": "w416168765",
+        "side": "left",
+        "street": "Howe Street",
+        "stations": 9,
+        "gap": 5.561961979831882
+      },
+      {
+        "way": "w416168774",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 102,
+        "gap": 5.218379188991671
+      },
+      {
+        "way": "w416168774",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 94,
+        "gap": 4.168779892696249
+      },
+      {
+        "way": "w416168776",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 17,
+        "gap": 5.856195141001754
+      },
+      {
+        "way": "w416168776",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 18,
+        "gap": 4.814024352256935
+      },
+      {
+        "way": "w416170413",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 11,
+        "gap": -0.24200886050574388
+      },
+      {
+        "way": "w416170415",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 15,
+        "gap": 4.675063533745217
+      },
+      {
+        "way": "w416170422",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 12,
+        "gap": 3.5748183644986047
+      },
+      {
+        "way": "w416170426",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 9,
+        "gap": 0.8777829544493588
+      },
+      {
+        "way": "w416170433",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 9,
+        "gap": 0.5596106307914498
+      },
+      {
+        "way": "w416170435",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 12,
+        "gap": 5.448789156702528
+      },
+      {
+        "way": "w416170439",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 22,
+        "gap": 4.998517601382397
+      },
+      {
+        "way": "w416170441",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 22,
+        "gap": 1.251528203554153
+      },
+      {
+        "way": "w417725283",
+        "side": "left",
+        "street": "Howe Street",
+        "stations": 6,
+        "gap": 5.6404352333465955
+      },
+      {
+        "way": "w417728688",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 2.568149659957619
+      },
+      {
+        "way": "w417728692",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 7,
+        "gap": 4.3582158071737735
+      },
+      {
+        "way": "w417728696",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 3,
+        "gap": 2.6087057837000063
+      },
+      {
+        "way": "w417728708",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 26,
+        "gap": 2.7584252829934575
+      },
+      {
+        "way": "w424471625",
+        "side": "left",
+        "street": "Fairmount Avenue",
+        "stations": 21,
+        "gap": 3.5175361070039153
+      },
+      {
+        "way": "w424471625",
+        "side": "right",
+        "street": "Fairmount Avenue",
+        "stations": 15,
+        "gap": 2.7389663540091727
+      },
+      {
+        "way": "w424471633",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 8,
+        "gap": 1.9448963764291225
+      },
+      {
+        "way": "w424471634",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 25,
+        "gap": 3.3833221936862024
+      },
+      {
+        "way": "w449677565",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 13,
+        "gap": 5.977534921413195
+      },
+      {
+        "way": "w519762822",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 6,
+        "gap": 2.4910300869587085
+      },
+      {
+        "way": "w519767362",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 24,
+        "gap": 3.185355823063953
+      },
+      {
+        "way": "w520299218",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 21,
+        "gap": 6.279939080123107
+      },
+      {
+        "way": "w549026323",
+        "side": "left",
+        "street": "Piedmont Avenue",
+        "stations": 11,
+        "gap": 4.326434616852133
+      },
+      {
+        "way": "w549026323",
+        "side": "right",
+        "street": "Piedmont Avenue",
+        "stations": 10,
+        "gap": 3.221568657357587
+      },
+      {
+        "way": "w575427969",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 20,
+        "gap": 4.0588050557827335
+      },
+      {
+        "way": "w575427970",
+        "side": "left",
+        "street": "Leighton Street",
+        "stations": 11,
+        "gap": 2.6793208218382643
+      },
+      {
+        "way": "w575427970",
+        "side": "right",
+        "street": "Leighton Street",
+        "stations": 7,
+        "gap": 1.4621221103963262
+      },
+      {
+        "way": "w575462240",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 18,
+        "gap": 1.7510686831771802
+      },
+      {
+        "way": "w6329100",
+        "side": "left",
+        "street": "Cerrito Avenue",
+        "stations": 50,
+        "gap": 2.8225323329275938
+      },
+      {
+        "way": "w6329100",
+        "side": "right",
+        "street": "Cerrito Avenue",
+        "stations": 52,
+        "gap": 2.0896354837969513
+      },
+      {
+        "way": "w6340582",
+        "side": "left",
+        "street": "Ruby Street",
+        "stations": 40,
+        "gap": 1.6684786908269875
+      },
+      {
+        "way": "w6340582",
+        "side": "right",
+        "street": "Ruby Street",
+        "stations": 40,
+        "gap": 2.382249070739338
+      },
+      {
+        "way": "w6340868",
+        "side": "left",
+        "street": "Yosemite Avenue",
+        "stations": 26,
+        "gap": 3.2638958430871248
+      },
+      {
+        "way": "w6340868",
+        "side": "right",
+        "street": "Yosemite Avenue",
+        "stations": 27,
+        "gap": 3.4260202552784533
+      },
+      {
+        "way": "w6346820",
+        "side": "left",
+        "street": "Latimer Place",
+        "stations": 35,
+        "gap": 0.8606271490215774
+      },
+      {
+        "way": "w6346820",
+        "side": "right",
+        "street": "Latimer Place",
+        "stations": 35,
+        "gap": 1.207789715504982
+      },
+      {
+        "way": "w6354319",
+        "side": "left",
+        "street": "Kempton Way",
+        "stations": 65,
+        "gap": 1.366314580699067
+      },
+      {
+        "way": "w6354319",
+        "side": "right",
+        "street": "Kempton Way",
+        "stations": 64,
+        "gap": 1.3890289409571768
+      },
+      {
+        "way": "w6358697",
+        "side": "left",
+        "street": "Moss Way",
+        "stations": 26,
+        "gap": 0.001420682212310287
+      },
+      {
+        "way": "w6374327",
+        "side": "left",
+        "street": "38th Street",
+        "stations": 39,
+        "gap": 2.1232041590062725
+      },
+      {
+        "way": "w6374327",
+        "side": "right",
+        "street": "38th Street",
+        "stations": 37,
+        "gap": 4.26973462125647
+      },
+      {
+        "way": "w6388341",
+        "side": "left",
+        "street": "Howe Street",
+        "stations": 18,
+        "gap": 5.677529512992855
+      },
+      {
+        "way": "w6388341",
+        "side": "right",
+        "street": "Howe Street",
+        "stations": 18,
+        "gap": 5.400835893341733
+      },
+      {
+        "way": "w6406011",
+        "side": "left",
+        "street": "40th Street Way",
+        "stations": 7,
+        "gap": 2.2043475978151736
+      },
+      {
+        "way": "w6406011",
+        "side": "right",
+        "street": "40th Street Way",
+        "stations": 7,
+        "gap": 3.539261284397569
+      },
+      {
+        "way": "w675771229",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 17,
+        "gap": 4.675267898988487
+      },
+      {
+        "way": "w675771231",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 12,
+        "gap": 5.3273933129152455
+      },
+      {
+        "way": "w675771237",
+        "side": "left",
+        "street": "Opal Street",
+        "stations": 18,
+        "gap": 3.479765481191514
+      },
+      {
+        "way": "w675771237",
+        "side": "right",
+        "street": "Opal Street",
+        "stations": 18,
+        "gap": 2.922415542678102
+      },
+      {
+        "way": "w700007775",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 63,
+        "gap": 5.622242817856826
+      },
+      {
+        "way": "w761313022",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 10,
+        "gap": 1.9862377998933747
+      },
+      {
+        "way": "w761342254",
+        "side": "left",
+        "street": "Howe Street",
+        "stations": 53,
+        "gap": 5.074282825893556
+      },
+      {
+        "way": "w761342254",
+        "side": "right",
+        "street": "Howe Street",
+        "stations": 53,
+        "gap": 5.611008066283729
+      },
+      {
+        "way": "w770021169",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 16,
+        "gap": 3.0537327230114344
+      },
+      {
+        "way": "w778606597",
+        "side": "right",
+        "street": "West MacArthur Boulevard",
+        "stations": 54,
+        "gap": 5.060207422501848
+      },
+      {
+        "way": "w778606598",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 9,
+        "gap": 5.408073976782033
+      },
+      {
+        "way": "w86360871",
+        "side": "right",
+        "street": "Broadway",
+        "stations": 20,
+        "gap": -0.11750767412558638
+      }
+    ],
+    "cambridge": []
+  }
+}

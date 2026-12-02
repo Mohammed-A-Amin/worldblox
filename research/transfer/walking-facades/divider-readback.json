@@ -1,0 +1,23 @@
+{
+  "campus-transferred-wall-ledges": {
+    "stations_m": [
+      9.516881384987245,
+      10.71688138498722
+    ],
+    "cross_ratio": 1.3336629242722
+  },
+  "campus-transferred-observed-panes": {
+    "stations_m": [
+      9.166881384987253,
+      11.006881384987214
+    ],
+    "cross_ratio": 1.1169429973615004
+  },
+  "photo_reference": {
+    "measured": 1.1387942583732058,
+    "two_pixel_range": [
+      1.0692183288409702,
+      1.2452459016393442
+    ]
+  }
+}

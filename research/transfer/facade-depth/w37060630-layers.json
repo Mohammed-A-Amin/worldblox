@@ -1,0 +1,165 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": [
+      {
+        "depth_m": 3.479,
+        "area_m2": 12.5,
+        "measured_cells": 29,
+        "bounds": [
+          11.75,
+          66.75,
+          18.75,
+          69.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7142857142857143,
+          "conflicting_fraction": 0.14285714285714285,
+          "accepted": false
+        },
+        "modeled_area_m2": 12.5
+      },
+      {
+        "depth_m": 3.799,
+        "area_m2": 125.5,
+        "measured_cells": 381,
+        "bounds": [
+          0.75,
+          60.75,
+          18.75,
+          73.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7066666666666667,
+          "conflicting_fraction": 0.06444444444444444,
+          "accepted": true
+        },
+        "modeled_area_m2": 225.0
+      }
+    ],
+    "layered_regions": [
+      {
+        "depth_m": 3.479,
+        "area_m2": 12.5,
+        "measured_cells": 29,
+        "bounds": [
+          11.75,
+          66.75,
+          18.75,
+          69.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7142857142857143,
+          "conflicting_fraction": 0.14285714285714285,
+          "accepted": false
+        },
+        "modeled_area_m2": 12.5
+      },
+      {
+        "depth_m": 3.799,
+        "area_m2": 125.5,
+        "measured_cells": 381,
+        "bounds": [
+          0.75,
+          60.75,
+          18.75,
+          73.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7066666666666667,
+          "conflicting_fraction": 0.06444444444444444,
+          "accepted": true
+        },
+        "modeled_area_m2": 225.0
+      }
+    ],
+    "primary_consensus": false,
+    "evaluations": {
+      "0": {
+        "spatial_votes": {
+          "602": {
+            "blocks": 3,
+            "median_gain_m": -0.7988355504788593,
+            "fraction_improved": 0.3333333333333333
+          },
+          "603": {
+            "blocks": 59,
+            "median_gain_m": 0.4495629823235425,
+            "fraction_improved": 0.7966101694915254
+          },
+          "608": {
+            "blocks": 3,
+            "median_gain_m": -0.7988350552798817,
+            "fraction_improved": 0.3333333333333333
+          },
+          "611": {
+            "blocks": 58,
+            "median_gain_m": 0.29816265238577366,
+            "fraction_improved": 0.7586206896551724
+          }
+        },
+        "common": 20816,
+        "changed": 3220,
+        "changes_by_strip": {
+          "602": 40,
+          "603": 1546,
+          "608": 39,
+          "611": 1595
+        },
+        "changed_mae_m": [
+          0.727495535679397,
+          0.5088022114092783,
+          0.5088022114092783
+        ]
+      },
+      "1": {
+        "spatial_votes": {
+          "3731": {
+            "blocks": 22,
+            "median_gain_m": 0.7631798087004508,
+            "fraction_improved": 0.8181818181818182
+          }
+        },
+        "common": 608,
+        "changed": 64,
+        "changes_by_strip": {
+          "3731": 64
+        },
+        "changed_mae_m": [
+          1.1485347514080075,
+          0.5950218890854916,
+          0.5950218890854916
+        ]
+      }
+    },
+    "faces": [
+      1254,
+      852,
+      852
+    ]
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  }
+}

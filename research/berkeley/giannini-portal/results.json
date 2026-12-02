@@ -1,0 +1,422 @@
+{
+  "blind_marks_sha256": "5e59ecb50ecc931571a08c26da5b737ee90be9fb74c3f0f2ff65d32fb4302a49",
+  "construction_sha256": "e0c7c544bb6677b99c93103f857d806cf8d8512528e0e9e44e070fed6f8bd11c",
+  "corner_totals": {
+    "mouth": {
+      "max_px": 13.159559133527543,
+      "mean_px": 3.9432407216951417,
+      "median_px": 3.366989503244939,
+      "visible_corners": 12,
+      "within_10px": 10,
+      "within_5px": 10
+    },
+    "rear": {
+      "max_px": 4.301155089780789,
+      "mean_px": 1.6439095217002702,
+      "median_px": 1.1756465027892182,
+      "visible_corners": 6,
+      "within_10px": 6,
+      "within_5px": 6
+    }
+  },
+  "held_camera": "frame_00225.jpeg",
+  "initial_footprint_m2": 103.62751259258881,
+  "outer_wall_marks_sha256": "6590270516e56988cc5a1661243aa964b9893b0f23dd2da2f6837a76d2346f5d",
+  "per_opening": {
+    "door": {
+      "mouth": {
+        "eligible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "grade_error_px": [
+          1.4965594341056279,
+          10.34398752623803,
+          3.8616734791567913,
+          0.15598792433368855
+        ],
+        "quad_iou": 0.9461693825162721,
+        "source_px": [
+          [
+            768.7696265497484,
+            328.85198081711184
+          ],
+          [
+            912.6576699573336,
+            317.81483188306794
+          ],
+          [
+            908.6164177392417,
+            582.8611537132393
+          ],
+          [
+            748.9185867049488,
+            573.1330567845953
+          ]
+        ]
+      },
+      "rear": {
+        "eligible": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "grade_error_px": [
+          0.4999732558997297,
+          4.301155089780789,
+          0.45498603115527103
+        ],
+        "quad_iou": null,
+        "source_px": [
+          [
+            807.8962563045736,
+            364.48909150705595
+          ],
+          [
+            921.29816133729,
+            358.8395499299707
+          ],
+          [
+            917.1977337944801,
+            580.5000212357313
+          ],
+          [
+            794.3340874356472,
+            573.6911345375587
+          ]
+        ]
+      }
+    },
+    "left_window": {
+      "mouth": {
+        "eligible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "grade_error_px": [
+          3.1954577216974576,
+          0.8747665931011475,
+          4.085730395162901,
+          3.53852128479242
+        ],
+        "quad_iou": 0.9513108699391009,
+        "source_px": [
+          [
+            633.9614216641343,
+            347.02197039883356
+          ],
+          [
+            717.7326869257392,
+            335.83292275316205
+          ],
+          [
+            700.5616570867357,
+            497.062148243522
+          ],
+          [
+            612.6925406868053,
+            495.68267858695
+          ]
+        ]
+      },
+      "rear": {
+        "eligible": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "grade_error_px": [
+          1.7132115507747083,
+          0.6380814548037282
+        ],
+        "quad_iou": null,
+        "source_px": [
+          [
+            648.6098360907374,
+            356.6009977389559
+          ],
+          [
+            729.1818718386236,
+            347.0731828234963
+          ],
+          [
+            714.7290094973554,
+            491.591478441551
+          ],
+          [
+            630.4267238197856,
+            490.71981726647914
+          ]
+        ]
+      }
+    },
+    "right_window": {
+      "mouth": {
+        "eligible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "grade_error_px": [
+          1.8380814680417112,
+          3.6312544653828067,
+          13.159559133527543,
+          1.1373092348015714
+        ],
+        "quad_iou": 0.9133313495537407,
+        "source_px": [
+          [
+            984.8110337830507,
+            316.17165778585894
+          ],
+          [
+            1099.7013353279474,
+            315.573315752236
+          ],
+          [
+            1117.8280961335784,
+            505.9349524998678
+          ],
+          [
+            991.8889954105209,
+            503.7093373355729
+          ]
+        ]
+      },
+      "rear": {
+        "eligible": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "grade_error_px": [
+          2.256049747787395
+        ],
+        "quad_iou": null,
+        "source_px": [
+          [
+            984.1595738605527,
+            333.04688306619397
+          ],
+          [
+            1090.337586383986,
+            332.5251693131528
+          ],
+          [
+            1104.6857738620067,
+            499.19777656890534
+          ],
+          [
+            989.7680617210418,
+            497.25150707987916
+          ]
+        ]
+      }
+    },
+    "wall_extrema": {
+      "error_px": [
+        9.616798848410356,
+        4.412967147772909,
+        2.928174395217791,
+        12.810073133016957
+      ],
+      "projected": [
+        [
+          597.3850913305228,
+          276.8093396517415
+        ],
+        [
+          1133.6026179603946,
+          223.6294460294658
+        ],
+        [
+          1178.4680146630776,
+          611.5757883460805
+        ],
+        [
+          549.5094324409519,
+          570.8431840823445
+        ]
+      ]
+    }
+  },
+  "relative_held_camera_line_of_sight": {
+    "guarded-stereo": {
+      "actual_within_25cm": 127,
+      "all": 170,
+      "late_over_25cm": 1,
+      "premature_over_25cm": 2,
+      "rays_hit": 130
+    },
+    "map-flat": {
+      "actual_within_25cm": 28,
+      "all": 170,
+      "late_over_25cm": 69,
+      "premature_over_25cm": 73,
+      "rays_hit": 170
+    },
+    "native-relief": {
+      "actual_within_25cm": 123,
+      "all": 170,
+      "late_over_25cm": 1,
+      "premature_over_25cm": 1,
+      "rays_hit": 125
+    },
+    "portal": {
+      "actual_within_25cm": 159,
+      "all": 170,
+      "late_over_25cm": 4,
+      "premature_over_25cm": 7,
+      "rays_hit": 170
+    }
+  },
+  "relative_held_track_sites": {
+    "all_envelope_sites": 3102,
+    "grade": {
+      "guarded-stereo": {
+        "ambiguous_over_2mm": 3,
+        "covered": 1489,
+        "mae_covered_m": 0.11521986945579682,
+        "missing": 355,
+        "p90_covered_m": 0.2401794235564686,
+        "total": 1844,
+        "within_25cm": 1347,
+        "within_5cm": 910
+      },
+      "map-flat": {
+        "ambiguous_over_2mm": 0,
+        "covered": 1844,
+        "mae_covered_m": 0.7747356611287424,
+        "missing": 0,
+        "p90_covered_m": 1.4403012737831922,
+        "total": 1844,
+        "within_25cm": 315,
+        "within_5cm": 89
+      },
+      "native-relief": {
+        "ambiguous_over_2mm": 0,
+        "covered": 1280,
+        "mae_covered_m": 0.07178474186706088,
+        "missing": 564,
+        "p90_covered_m": 0.15955375404734495,
+        "total": 1844,
+        "within_25cm": 1212,
+        "within_5cm": 849
+      },
+      "portal": {
+        "ambiguous_over_2mm": 26,
+        "covered": 1844,
+        "mae_covered_m": 0.20398904841646442,
+        "missing": 0,
+        "p90_covered_m": 0.5114062217661687,
+        "total": 1844,
+        "within_25cm": 1465,
+        "within_5cm": 533
+      }
+    },
+    "inside_portal": 1844
+  },
+  "toe_fit_fixed_airborne": {
+    "evaluation_only_lidar": {
+      "all_envelope_sites": 16,
+      "grade": {
+        "guarded-stereo": {
+          "ambiguous_over_2mm": 0,
+          "covered": 7,
+          "mae_covered_m": 0.977104543938785,
+          "missing": 4,
+          "p90_covered_m": 1.215622982913663,
+          "total": 11,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "map-flat": {
+          "ambiguous_over_2mm": 0,
+          "covered": 11,
+          "mae_covered_m": 0.4886197428336223,
+          "missing": 0,
+          "p90_covered_m": 0.9160243178448098,
+          "total": 11,
+          "within_25cm": 4,
+          "within_5cm": 0
+        },
+        "native-relief": {
+          "ambiguous_over_2mm": 0,
+          "covered": 7,
+          "mae_covered_m": 0.977104543938785,
+          "missing": 4,
+          "p90_covered_m": 1.215622982913663,
+          "total": 11,
+          "within_25cm": 0,
+          "within_5cm": 0
+        },
+        "portal": {
+          "ambiguous_over_2mm": 0,
+          "covered": 11,
+          "mae_covered_m": 0.9093974351506501,
+          "missing": 0,
+          "p90_covered_m": 1.1080608439955881,
+          "total": 11,
+          "within_25cm": 0,
+          "within_5cm": 0
+        }
+      },
+      "inside_portal": 11
+    },
+    "primary_lidar": {
+      "all_envelope_sites": 648,
+      "grade": {
+        "guarded-stereo": {
+          "ambiguous_over_2mm": 1,
+          "covered": 109,
+          "mae_covered_m": 0.33390882261886684,
+          "missing": 156,
+          "p90_covered_m": 0.6629458547353888,
+          "total": 265,
+          "within_25cm": 46,
+          "within_5cm": 11
+        },
+        "map-flat": {
+          "ambiguous_over_2mm": 0,
+          "covered": 215,
+          "mae_covered_m": 0.9622252745613741,
+          "missing": 50,
+          "p90_covered_m": 1.6152373949224657,
+          "total": 265,
+          "within_25cm": 30,
+          "within_5cm": 4
+        },
+        "native-relief": {
+          "ambiguous_over_2mm": 0,
+          "covered": 106,
+          "mae_covered_m": 0.3354334677400253,
+          "missing": 159,
+          "p90_covered_m": 0.6662348611216138,
+          "total": 265,
+          "within_25cm": 45,
+          "within_5cm": 11
+        },
+        "portal": {
+          "ambiguous_over_2mm": 0,
+          "covered": 265,
+          "mae_covered_m": 0.29943197650415976,
+          "missing": 0,
+          "p90_covered_m": 0.547257942180114,
+          "total": 265,
+          "within_25cm": 124,
+          "within_5cm": 29
+        }
+      },
+      "inside_portal": 265
+    }
+  },
+  "toe_scale": 1.019507745033449
+}

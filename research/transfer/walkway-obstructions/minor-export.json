@@ -1,0 +1,26 @@
+{
+  "export": {
+    "node": "r03_c07_w1090888147_0_0_0_building",
+    "collapsed_triangles": 6,
+    "prior_faces": 236,
+    "gallery_faces": 2198,
+    "max_retained_roof_uv_fit_error": 4.565349409624275e-08,
+    "method": "sloped_covered_path"
+  },
+  "model": {
+    "endpoint_m": [
+      105.00999999999999,
+      105.05999999999995
+    ],
+    "station_m": [
+      8.25,
+      21.25
+    ],
+    "support": [
+      7,
+      0,
+      6
+    ],
+    "mean_truncated_loss_m": 0.18534722222221942
+  }
+}

@@ -1,0 +1,5250 @@
+[
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 4,
+  "mode": "blank",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 4,
+  "mode": "blank",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 4,
+  "mode": "blank",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8460071201700506,
+   0.854802195217947
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8916577096336546,
+   0.9132225216381361
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.925820685212982,
+   0.9275804357891698
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 625.9249776543484,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9068036689779471,
+   0.9669299982027092
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "single-b",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   625.9249776543485,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 402.8057444887384,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9337956640505786,
+   0.9404214537725973
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "single-b",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   402.80574448873847,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9182657136164012,
+   0.9296402636864165
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "single-b",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8776162101257169,
+   0.9113715387956924
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single-c",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 15.184896714665635,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.844849743402267,
+   0.8663776673847181
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single-c",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   15.184896714665637,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.825654995109258,
+   0.8337788885878594
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single-c",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8460071201700506,
+   0.854802195217947
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8916577096336546,
+   0.9132225216381361
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.925820685212982,
+   0.9275804357891698
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8458563072609238,
+   0.8547720326361217
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.891542344887178,
+   0.9131994486888408
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9257016224307824,
+   0.9273661227812106
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8458563072609238,
+   0.8547720326361217
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.891542344887178,
+   0.9131994486888408
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9257016224307824,
+   0.9273661227812106
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 1,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 1,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.6629536059211869,
+   0.6629536059211869
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 3,
+  "mode": "core",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 1,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 1,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.6802375871441493,
+   0.6802375871441493
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 3,
+  "mode": "core",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 1,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 1,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.7136887988024861,
+   0.7136887988024861
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 3,
+  "mode": "core",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8458563072609238,
+   0.8547720326361217
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.891542344887178,
+   0.9131994486888408
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 2,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 2,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9257016224307824,
+   0.9273661227812106
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0293.JPG",
+  "covered_labeled_solid_px2": 512.9785326380753,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8347116505419265,
+   0.8525431012923221
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   512.9785326380753,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 59247.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0291.JPG",
+  "covered_labeled_solid_px2": 375.2846463286191,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9186137246392565,
+   0.9354784200805044
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   375.28464632861903,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 64967.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   6
+  ],
+  "camera": "DSC_0289.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 3,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 3,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9236209969927471,
+   0.9269499976936035
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "first",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 6,
+  "mode": "blank",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "blank",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 4,
+  "mode": "blank",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 10,
+  "mode": "blank",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 16,
+  "mode": "blank",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 0,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 11,
+  "mode": "blank",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 92.55659834900425,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.6473098603904582,
+   0.6588282476954859
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    10,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   2.181378510535069,
+   0.0,
+   83.72778104716917,
+   6.647438791299999,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "single",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 16,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 336.9922092135008,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9377570142237404,
+   0.946290509439512
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   267.4406128318469,
+   1.5128543423636909,
+   0.0,
+   68.0387420392902
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 12,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 1584.8390843899874,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 5,
+    "matched_real_opening": 3,
+    "projected_probe_inside_distance_px": 0.5979597321630923
+   }
+  ],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.7971284958427112,
+   0.9069130263735419
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    11,
+    7
+   ],
+   [
+    12,
+    8
+   ]
+  ],
+  "per_area_spill_px2": [
+   878.0691336612357,
+   0.0,
+   0.0,
+   0.0,
+   706.7699507287518
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 257.1378126877861,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 9,
+    "matched_real_opening": 10,
+    "probe_distance_to_marked_glazing_px": 14.444255258776153,
+    "projected_probe_inside_distance_px": 1.456730900465621
+   }
+  ],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [
+   11.304325126443775,
+   25.029582452287414
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8887833639387286,
+   0.9127009142044754
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    11,
+    13
+   ],
+   [
+    12,
+    14
+   ],
+   [
+    15,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   242.56632101295475,
+   0.0,
+   14.571491674831325,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 2,
+  "scan_backed_corner_error_med_p90_m": [
+   0.37691950299662724,
+   0.690483399059856
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 16,
+  "image_corner_error_med_p90_px": [
+   19.719353752655856,
+   31.113702371338235
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7459464986220012,
+   0.7843063112500565
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "single",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    9
+   ],
+   [
+    15,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [
+   0.5165040786861842,
+   0.7545940014040524
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 5,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.5989265279771742,
+   0.6356510722568288
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "single-b",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 850.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "single-b",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   850.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 19,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 93.19650588516464,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9375510636310331,
+   0.9446791286474352
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single-b",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    1,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    13,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   93.19650588516464,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 16,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 781.745816874746,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 10,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8647327182253159,
+   0.9298258743797418
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single-b",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 3,
+  "pairs": [
+   [
+    1,
+    6
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    8,
+    7
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    12,
+    9
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   232.84764045287443,
+   254.20900767397774,
+   0.0,
+   0.0,
+   294.68916874789386
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 9,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 73.68262553801232,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [
+   5.293119969626676,
+   20.27992183247223
+  ],
+  "matched_boxes": 16,
+  "matched_image_corners": 61,
+  "matched_iou_median_p90": [
+   0.9322175907691708,
+   0.9605987474655144
+  ],
+  "matched_scan_backed_corners": 56,
+  "missed_boxes": 0,
+  "mode": "single-b",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    12
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    14
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    8,
+    13
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    13,
+    6
+   ],
+   [
+    14,
+    11
+   ],
+   [
+    15,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   73.68262553801232,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.20439901631956092,
+   0.6417568454189697
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [
+   8.46826051803348,
+   22.557222347799158
+  ],
+  "matched_boxes": 11,
+  "matched_image_corners": 38,
+  "matched_iou_median_p90": [
+   0.7724560743645559,
+   0.8009149243216247
+  ],
+  "matched_scan_backed_corners": 35,
+  "missed_boxes": 0,
+  "mode": "single-b",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    14,
+    7
+   ],
+   [
+    15,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [
+   0.2336809833792784,
+   0.7050757272365816
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.604182416150981,
+   0.6379349229941007
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single-c",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    2
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    15,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 850.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 1,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.641961694774833,
+   0.641961694774833
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 7,
+  "mode": "single-c",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    19,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   850.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 18,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 501.586063936364,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9259173377677659,
+   0.9380894083403294
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single-c",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    15,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   359.86057802297125,
+   141.72548591339267,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 16,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 720.2043211253862,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 10,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8731572754718546,
+   0.9301699379728249
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "single-c",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 3,
+  "pairs": [
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    10,
+    9
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    12,
+    5
+   ],
+   [
+    15,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   66.19181810612297,
+   490.4468219978481,
+   0.0,
+   0.0,
+   163.56568102141514
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 28.990506890159086,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [
+   4.704043095036865,
+   18.48963626813621
+  ],
+  "matched_boxes": 16,
+  "matched_image_corners": 61,
+  "matched_iou_median_p90": [
+   0.9008907340534074,
+   0.919746954905599
+  ],
+  "matched_scan_backed_corners": 56,
+  "missed_boxes": 0,
+  "mode": "single-c",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    12
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    14
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    7,
+    13
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    10,
+    15
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    12,
+    11
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    15,
+    6
+   ]
+  ],
+  "per_area_spill_px2": [
+   28.990506890159086,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.20325006116806626,
+   0.5904003328130784
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 20,
+  "image_corner_error_med_p90_px": [
+   6.066676527051493,
+   18.552962173877784
+  ],
+  "matched_boxes": 11,
+  "matched_image_corners": 38,
+  "matched_iou_median_p90": [
+   0.7755526962707198,
+   0.8145667859021716
+  ],
+  "matched_scan_backed_corners": 35,
+  "missed_boxes": 0,
+  "mode": "single-c",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    6
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    14,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [
+   0.20321193973687227,
+   0.5874178433154834
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 92.55659834900425,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.6473098603904582,
+   0.6588282476954859
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "consensus",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    10,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   2.181378510535069,
+   0.0,
+   83.72778104716917,
+   6.647438791299999,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 9,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "consensus",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 15,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 336.9922092135008,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9377570142237404,
+   0.946290509439512
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "consensus",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   267.4406128318469,
+   1.5128543423636909,
+   0.0,
+   68.0387420392902
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 11,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 1584.8390843899874,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 5,
+    "matched_real_opening": 3,
+    "projected_probe_inside_distance_px": 0.5979597321630923
+   }
+  ],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.7971284958427112,
+   0.9069130263735419
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    11,
+    7
+   ],
+   [
+    12,
+    8
+   ]
+  ],
+  "per_area_spill_px2": [
+   878.0691336612357,
+   0.0,
+   0.0,
+   0.0,
+   706.7699507287518
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 7,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 257.1378126877861,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 9,
+    "matched_real_opening": 10,
+    "probe_distance_to_marked_glazing_px": 14.444255258776153,
+    "projected_probe_inside_distance_px": 1.456730900465621
+   }
+  ],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [
+   11.304325126443775,
+   25.029582452287414
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8887833639387286,
+   0.9127009142044754
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    11,
+    13
+   ],
+   [
+    12,
+    14
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   242.56632101295475,
+   0.0,
+   14.571491674831325,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 1,
+  "scan_backed_corner_error_med_p90_m": [
+   0.37691950299662724,
+   0.690483399059856
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 15,
+  "image_corner_error_med_p90_px": [
+   19.719353752655856,
+   31.113702371338235
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7459464986220012,
+   0.7843063112500565
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "consensus",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    9
+   ],
+   [
+    14,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 5,
+  "scan_backed_corner_error_med_p90_m": [
+   0.5165040786861842,
+   0.7545940014040524
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 290.20063255162677,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.6462608101879304,
+   0.6734112022005189
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "noedit",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   15.61491131590816,
+   274.5857212357186,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "noedit",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 325.415862059611,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9384952209810449,
+   0.9488980323686812
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "noedit",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   253.78766403071717,
+   1.5128543423636909,
+   0.0,
+   70.11534368653014
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 1585.06310999975,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 5,
+    "matched_real_opening": 3,
+    "projected_probe_inside_distance_px": 0.617027321379069
+   }
+  ],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.7965239687559453,
+   0.9067614137096884
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   877.6375276304918,
+   0.0,
+   0.0,
+   0.0,
+   707.4255823692583
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 257.820244789212,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 9,
+    "matched_real_opening": 10,
+    "probe_distance_to_marked_glazing_px": 14.444255258776153,
+    "projected_probe_inside_distance_px": 1.5688404093018127
+   }
+  ],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   11.340392925547743,
+   24.966034268985922
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8897963111718716,
+   0.9139693652115057
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   243.2498326868654,
+   0.0,
+   14.570412102346575,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [
+   0.41712005522146367,
+   0.69829690684124
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   19.881463368854924,
+   31.10326366055853
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7443946202926411,
+   0.7832756547717711
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "noedit",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    9
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.5303966488823336,
+   0.7207478311008488
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 290.20063255162677,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.5554790339473599,
+   0.6399646471726643
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "fixed",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   15.61491131590816,
+   274.5857212357186,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "fixed",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9043710088780172,
+   0.9385437272649065
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "fixed",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 1398.503849706884,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 5,
+    "matched_real_opening": 3,
+    "projected_probe_inside_distance_px": 14.926084269434538
+   }
+  ],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9224027649720749,
+   0.9620971035163557
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   900.0,
+   0.0,
+   0.0,
+   0.0,
+   498.50384970688395
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 249.5,
+  "disputed_coverage": [
+   {
+    "generator_source_index": 5,
+    "matched_real_opening": 9,
+    "probe_distance_to_marked_glazing_px": 10.8260223772796,
+    "projected_probe_inside_distance_px": 11.92721189751569
+   },
+   {
+    "generator_source_index": 9,
+    "matched_real_opening": 10,
+    "probe_distance_to_marked_glazing_px": 14.444255258776153,
+    "projected_probe_inside_distance_px": 1.5688404093018127
+   }
+  ],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   3.2740499352910506,
+   24.980538592527616
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8851144317126638,
+   0.912358513586866
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   249.5,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [
+   0.17004022792878792,
+   0.69829690684124
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   10.482651424354586,
+   30.72665169264169
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7309593195628763,
+   0.7506611737031824
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "fixed",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    9
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.3692776422307997,
+   0.7163082255011586
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 8.772352720153066,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 5,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.5338295326296868,
+   0.5817631578717348
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "core",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   8.77235272015307,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "core",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.8714345615803938,
+   0.8966854098718806
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "core",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 43.754726301269145,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9342697297815034,
+   0.9650380231718312
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "core",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.03666843795860468,
+   0.0,
+   0.0,
+   0.0,
+   43.71805786331054
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   3.2446979811563503,
+   16.306915233644045
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8016485834757607,
+   0.8897826813578846
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "core",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [
+   0.152067116716578,
+   0.4974953821362155
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   7.622391121689461,
+   17.612076964973895
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7125582390508748,
+   0.7410321725476431
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "core",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    9
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.2915102136928867,
+   0.5294827155155781
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 290.20063255162677,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.5554790339473599,
+   0.6399646471726643
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "conflict",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   15.61491131590816,
+   274.5857212357186,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "conflict",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 14,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9043710088780172,
+   0.9385437272649065
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "conflict",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 10,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 498.5405181448425,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 8,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9361411155297199,
+   0.9650380231718312
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.03666843795860468,
+   0.0,
+   0.0,
+   0.0,
+   498.50384970688395
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   3.1693597046351094,
+   20.790808357386076
+  ],
+  "matched_boxes": 14,
+  "matched_image_corners": 54,
+  "matched_iou_median_p90": [
+   0.8683686875468639,
+   0.912358513586866
+  ],
+  "matched_scan_backed_corners": 50,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 0,
+  "scan_backed_corner_error_med_p90_m": [
+   0.15512178496543094,
+   0.6933658189653399
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 14,
+  "image_corner_error_med_p90_px": [
+   7.95479193535067,
+   22.19835889271555
+  ],
+  "matched_boxes": 9,
+  "matched_image_corners": 30,
+  "matched_iou_median_p90": [
+   0.7257011689328291,
+   0.7557159792924166
+  ],
+  "matched_scan_backed_corners": 27,
+  "missed_boxes": 2,
+  "mode": "conflict",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    9
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 4,
+  "scan_backed_corner_error_med_p90_m": [
+   0.34087023092027297,
+   0.6613296112281962
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0321.JPG",
+  "covered_labeled_solid_px2": 290.20063255162677,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 6,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.5554790339473599,
+   0.6399646471726643
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "anyview",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 2,
+  "pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   15.61491131590816,
+   274.5857212357186,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 6,
+  "projected_outside_audit": 11,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 5378.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0307.JPG",
+  "covered_labeled_solid_px2": 850.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 0,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 8,
+  "mode": "anyview",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   850.0
+  ],
+  "positive_boxes": 8,
+  "projected_outside_audit": 16,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 39796.0,
+  "unmatched_inside_audit": 1
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   0
+  ],
+  "camera": "DSC_0300.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 4,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9043710088780172,
+   0.9385437272649065
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 0,
+  "mode": "anyview",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 4,
+  "projected_outside_audit": 13,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 25604.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   1,
+   9
+  ],
+  "camera": "DSC_0301.JPG",
+  "covered_labeled_solid_px2": 498.5405181448425,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   738,
+   70
+  ],
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [],
+  "matched_boxes": 9,
+  "matched_image_corners": 0,
+  "matched_iou_median_p90": [
+   0.9317150785292271,
+   0.965016117714571
+  ],
+  "matched_scan_backed_corners": 0,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 5,
+  "negative_polygons_hit_gt4px2": 1,
+  "pairs": [
+   [
+    0,
+    6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.03666843795860468,
+   0.0,
+   0.0,
+   0.0,
+   498.50384970688395
+  ],
+  "positive_boxes": 10,
+  "projected_outside_audit": 8,
+  "scan_backed_corner_error_med_p90_m": [],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 14984.5,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   10
+  ],
+  "camera": "DSC_0303.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": [
+   715,
+   338
+  ],
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [
+   3.2740499352910506,
+   23.843973835064556
+  ],
+  "matched_boxes": 15,
+  "matched_image_corners": 58,
+  "matched_iou_median_p90": [
+   0.8780138716270561,
+   0.9177146354628274
+  ],
+  "matched_scan_backed_corners": 54,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 6,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    14,
+    11
+   ]
+  ],
+  "per_area_spill_px2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "positive_boxes": 16,
+  "projected_outside_audit": 2,
+  "scan_backed_corner_error_med_p90_m": [
+   0.16379327590112353,
+   0.6965545942096923
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 9638.0,
+  "unmatched_inside_audit": 0
+ },
+ {
+  "all_old_solid_probe_hits": [
+   0,
+   8
+  ],
+  "camera": "DSC_0306.JPG",
+  "covered_labeled_solid_px2": 0.0,
+  "disputed_coverage": [],
+  "disputed_probe": null,
+  "emitted_quads": 17,
+  "image_corner_error_med_p90_px": [
+   7.95479193535067,
+   23.409414169308395
+  ],
+  "matched_boxes": 10,
+  "matched_image_corners": 34,
+  "matched_iou_median_p90": [
+   0.7278502337143676,
+   0.7547544516585811
+  ],
+  "matched_scan_backed_corners": 31,
+  "missed_boxes": 1,
+  "mode": "anyview",
+  "negative_polygons": 0,
+  "negative_polygons_hit_gt4px2": 0,
+  "pairs": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    9
+   ],
+   [
+    13,
+    3
+   ],
+   [
+    14,
+    7
+   ]
+  ],
+  "per_area_spill_px2": [],
+  "positive_boxes": 11,
+  "projected_outside_audit": 6,
+  "scan_backed_corner_error_med_p90_m": [
+   0.34087023092027297,
+   0.6682904416980401
+  ],
+  "surface": "opposite",
+  "total_labeled_solid_px2": 0.0,
+  "unmatched_inside_audit": 1
+ }
+]

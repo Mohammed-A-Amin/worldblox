@@ -1,0 +1,697 @@
+{
+  "calibration": "uncalibrated SfM similarity frame; no source metric pose or measured tripod baseline",
+  "components": [
+    {
+      "component": 0,
+      "distinct_training_vantages": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "eligible_cross_vantage_points": 4713,
+      "fitted_focal_range_px": [
+        255.81365204723173,
+        612.3146900578123
+      ],
+      "mean_track_length": 4.925854095181262,
+      "mean_training_reproj_px": 0.8812306373081145,
+      "registered_images": 56,
+      "registered_names": [
+        "BMW/california/00/0000.jpg",
+        "BMW/california/00/0002.jpg",
+        "BMW/california/00/0004.jpg",
+        "BMW/california/00/0005.jpg",
+        "BMW/california/00/0006.jpg",
+        "BMW/california/00/0008.jpg",
+        "BMW/california/00/0009.jpg",
+        "BMW/california/00/0010.jpg",
+        "BMW/california/00/0012.jpg",
+        "BMW/california/00/0013.jpg",
+        "BMW/california/00/0014.jpg",
+        "BMW/california/01/0000.jpg",
+        "BMW/california/01/0001.jpg",
+        "BMW/california/01/0002.jpg",
+        "BMW/california/01/0004.jpg",
+        "BMW/california/01/0005.jpg",
+        "BMW/california/01/0006.jpg",
+        "BMW/california/01/0008.jpg",
+        "BMW/california/01/0009.jpg",
+        "BMW/california/01/0010.jpg",
+        "BMW/california/01/0012.jpg",
+        "BMW/california/01/0013.jpg",
+        "BMW/california/01/0014.jpg",
+        "BMW/california/02/0000.jpg",
+        "BMW/california/02/0002.jpg",
+        "BMW/california/02/0004.jpg",
+        "BMW/california/02/0005.jpg",
+        "BMW/california/02/0006.jpg",
+        "BMW/california/02/0008.jpg",
+        "BMW/california/02/0009.jpg",
+        "BMW/california/02/0010.jpg",
+        "BMW/california/02/0012.jpg",
+        "BMW/california/02/0013.jpg",
+        "BMW/california/02/0014.jpg",
+        "BMW/california/03/0000.jpg",
+        "BMW/california/03/0002.jpg",
+        "BMW/california/03/0004.jpg",
+        "BMW/california/03/0005.jpg",
+        "BMW/california/03/0006.jpg",
+        "BMW/california/03/0008.jpg",
+        "BMW/california/03/0009.jpg",
+        "BMW/california/03/0010.jpg",
+        "BMW/california/03/0012.jpg",
+        "BMW/california/03/0013.jpg",
+        "BMW/california/03/0014.jpg",
+        "BMW/california/04/0000.jpg",
+        "BMW/california/04/0002.jpg",
+        "BMW/california/04/0004.jpg",
+        "BMW/california/04/0005.jpg",
+        "BMW/california/04/0006.jpg",
+        "BMW/california/04/0008.jpg",
+        "BMW/california/04/0009.jpg",
+        "BMW/california/04/0010.jpg",
+        "BMW/california/04/0012.jpg",
+        "BMW/california/04/0013.jpg",
+        "BMW/california/04/0014.jpg"
+      ],
+      "registered_sensors": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reserved_accepted": 15,
+      "reserved_results": {
+        "BMW/california/00/0003.jpg": {
+          "accepted": false,
+          "focal_px": 6218.794960287607,
+          "inliers": 6,
+          "median_reproj_px": 0.08832415421264253,
+          "span_px": [
+            262.6141357421875,
+            390.9208984375
+          ],
+          "unique_correspondences": 392
+        },
+        "BMW/california/00/0007.jpg": {
+          "accepted": true,
+          "focal_px": 536.0790683637541,
+          "inliers": 201,
+          "median_reproj_px": 1.2174505201112877,
+          "span_px": [
+            461.3094024658203,
+            300.92919158935547
+          ],
+          "unique_correspondences": 865
+        },
+        "BMW/california/00/0011.jpg": {
+          "accepted": true,
+          "focal_px": 445.0381244821682,
+          "inliers": 110,
+          "median_reproj_px": 2.161287285033622,
+          "span_px": [
+            503.0588150024414,
+            320.0533447265625
+          ],
+          "unique_correspondences": 854
+        },
+        "BMW/california/00/0015.jpg": {
+          "accepted": true,
+          "focal_px": 487.7285481965687,
+          "inliers": 291,
+          "median_reproj_px": 1.627465294967781,
+          "span_px": [
+            446.1091766357422,
+            362.03999519348145
+          ],
+          "unique_correspondences": 939
+        },
+        "BMW/california/01/0003.jpg": {
+          "accepted": false,
+          "focal_px": 2005.671881259069,
+          "inliers": 6,
+          "median_reproj_px": 0.6108188662597929,
+          "span_px": [
+            113.1793212890625,
+            290.6094207763672
+          ],
+          "unique_correspondences": 427
+        },
+        "BMW/california/01/0007.jpg": {
+          "accepted": true,
+          "focal_px": 454.0905607550584,
+          "inliers": 183,
+          "median_reproj_px": 1.5110520111865382,
+          "span_px": [
+            426.236385345459,
+            327.7120895385742
+          ],
+          "unique_correspondences": 860
+        },
+        "BMW/california/01/0011.jpg": {
+          "accepted": true,
+          "focal_px": 510.97870067798,
+          "inliers": 156,
+          "median_reproj_px": 2.0544423363218813,
+          "span_px": [
+            472.6535415649414,
+            353.7727737426758
+          ],
+          "unique_correspondences": 893
+        },
+        "BMW/california/01/0015.jpg": {
+          "accepted": true,
+          "focal_px": 615.900290263157,
+          "inliers": 333,
+          "median_reproj_px": 1.4315269197469904,
+          "span_px": [
+            408.2176284790039,
+            339.06592559814453
+          ],
+          "unique_correspondences": 937
+        },
+        "BMW/california/02/0003.jpg": {
+          "accepted": false,
+          "focal_px": 10985.644820346222,
+          "inliers": 5,
+          "median_reproj_px": 0.047833030210404776,
+          "span_px": [
+            106.18009948730469,
+            160.44723510742188
+          ],
+          "unique_correspondences": 419
+        },
+        "BMW/california/02/0007.jpg": {
+          "accepted": true,
+          "focal_px": 448.2245769758437,
+          "inliers": 153,
+          "median_reproj_px": 1.4421372917978235,
+          "span_px": [
+            399.2213821411133,
+            342.14679431915283
+          ],
+          "unique_correspondences": 860
+        },
+        "BMW/california/02/0011.jpg": {
+          "accepted": true,
+          "focal_px": 554.2708722077484,
+          "inliers": 178,
+          "median_reproj_px": 1.667635283414115,
+          "span_px": [
+            452.2700729370117,
+            304.3107376098633
+          ],
+          "unique_correspondences": 886
+        },
+        "BMW/california/02/0015.jpg": {
+          "accepted": true,
+          "focal_px": 545.1764441602776,
+          "inliers": 289,
+          "median_reproj_px": 1.4995532495020631,
+          "span_px": [
+            460.55699157714844,
+            306.627872467041
+          ],
+          "unique_correspondences": 907
+        },
+        "BMW/california/03/0003.jpg": {
+          "accepted": false,
+          "focal_px": 453.2093626461684,
+          "inliers": 6,
+          "median_reproj_px": 0.6801516586079768,
+          "span_px": [
+            240.74752807617188,
+            229.78347778320312
+          ],
+          "unique_correspondences": 397
+        },
+        "BMW/california/03/0007.jpg": {
+          "accepted": true,
+          "focal_px": 384.073379623612,
+          "inliers": 151,
+          "median_reproj_px": 1.384585970785887,
+          "span_px": [
+            335.657790184021,
+            241.23177337646484
+          ],
+          "unique_correspondences": 870
+        },
+        "BMW/california/03/0011.jpg": {
+          "accepted": true,
+          "focal_px": 455.16731719926736,
+          "inliers": 209,
+          "median_reproj_px": 1.7330976586070244,
+          "span_px": [
+            516.5098495483398,
+            349.17171478271484
+          ],
+          "unique_correspondences": 925
+        },
+        "BMW/california/03/0015.jpg": {
+          "accepted": true,
+          "focal_px": 542.6973638671583,
+          "inliers": 270,
+          "median_reproj_px": 1.9584267952884247,
+          "span_px": [
+            493.33597564697266,
+            310.54801177978516
+          ],
+          "unique_correspondences": 927
+        },
+        "BMW/california/04/0003.jpg": {
+          "accepted": false,
+          "focal_px": 1294.0872638271624,
+          "inliers": 5,
+          "median_reproj_px": 0.3151319001924354,
+          "span_px": [
+            202.48162841796875,
+            277.3902702331543
+          ],
+          "unique_correspondences": 323
+        },
+        "BMW/california/04/0007.jpg": {
+          "accepted": true,
+          "focal_px": 459.341530279616,
+          "inliers": 136,
+          "median_reproj_px": 1.5464832243646525,
+          "span_px": [
+            402.2573890686035,
+            312.0291576385498
+          ],
+          "unique_correspondences": 631
+        },
+        "BMW/california/04/0011.jpg": {
+          "accepted": true,
+          "focal_px": 496.40240306710615,
+          "inliers": 156,
+          "median_reproj_px": 1.7377571207642182,
+          "span_px": [
+            418.5588607788086,
+            278.80108642578125
+          ],
+          "unique_correspondences": 776
+        },
+        "BMW/california/04/0015.jpg": {
+          "accepted": true,
+          "focal_px": 526.5061006068527,
+          "inliers": 236,
+          "median_reproj_px": 1.7486606369057585,
+          "span_px": [
+            432.26529693603516,
+            325.1188278198242
+          ],
+          "unique_correspondences": 707
+        }
+      },
+      "reserved_vantages_accepted": [
+        7,
+        11,
+        15
+      ],
+      "training_point_count": 6703,
+      "training_track_vantage_hist": {
+        "1": 1990,
+        "2": 3479,
+        "3": 772,
+        "4": 267,
+        "5": 131,
+        "6": 43,
+        "7": 10,
+        "8": 11
+      }
+    },
+    {
+      "component": 1,
+      "distinct_training_vantages": [
+        1,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "eligible_cross_vantage_points": 934,
+      "fitted_focal_range_px": [
+        191.7146403822747,
+        857.860545228868
+      ],
+      "mean_track_length": 4.912584053794428,
+      "mean_training_reproj_px": 1.012284617412141,
+      "registered_images": 24,
+      "registered_names": [
+        "BMW/california/00/0001.jpg",
+        "BMW/california/00/0009.jpg",
+        "BMW/california/00/0012.jpg",
+        "BMW/california/00/0013.jpg",
+        "BMW/california/00/0014.jpg",
+        "BMW/california/01/0001.jpg",
+        "BMW/california/01/0009.jpg",
+        "BMW/california/01/0012.jpg",
+        "BMW/california/01/0013.jpg",
+        "BMW/california/01/0014.jpg",
+        "BMW/california/02/0001.jpg",
+        "BMW/california/02/0009.jpg",
+        "BMW/california/02/0012.jpg",
+        "BMW/california/02/0013.jpg",
+        "BMW/california/03/0001.jpg",
+        "BMW/california/03/0009.jpg",
+        "BMW/california/03/0010.jpg",
+        "BMW/california/03/0012.jpg",
+        "BMW/california/03/0013.jpg",
+        "BMW/california/03/0014.jpg",
+        "BMW/california/04/0001.jpg",
+        "BMW/california/04/0009.jpg",
+        "BMW/california/04/0012.jpg",
+        "BMW/california/04/0014.jpg"
+      ],
+      "registered_sensors": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reserved_accepted": 12,
+      "reserved_results": {
+        "BMW/california/00/0003.jpg": {
+          "accepted": false,
+          "focal_px": 1731.5484612791304,
+          "inliers": 11,
+          "median_reproj_px": 2.0255826996353323,
+          "span_px": [
+            134.6910400390625,
+            166.0721788406372
+          ],
+          "unique_correspondences": 141
+        },
+        "BMW/california/00/0007.jpg": {
+          "accepted": true,
+          "focal_px": 778.5998990110864,
+          "inliers": 21,
+          "median_reproj_px": 1.286748542386395,
+          "span_px": [
+            216.11709594726562,
+            179.23125457763672
+          ],
+          "unique_correspondences": 284
+        },
+        "BMW/california/00/0011.jpg": {
+          "accepted": true,
+          "focal_px": 932.0183387905083,
+          "inliers": 18,
+          "median_reproj_px": 1.2062225151370591,
+          "span_px": [
+            405.4530334472656,
+            277.39256286621094
+          ],
+          "unique_correspondences": 349
+        },
+        "BMW/california/00/0015.jpg": {
+          "accepted": true,
+          "focal_px": 695.1886530520401,
+          "inliers": 74,
+          "median_reproj_px": 1.7288084198833862,
+          "span_px": [
+            422.6134338378906,
+            273.09136390686035
+          ],
+          "unique_correspondences": 383
+        },
+        "BMW/california/01/0003.jpg": {
+          "accepted": false,
+          "focal_px": 1046.3396671525886,
+          "inliers": 9,
+          "median_reproj_px": 0.7653212755615658,
+          "span_px": [
+            267.86546325683594,
+            214.75542449951172
+          ],
+          "unique_correspondences": 150
+        },
+        "BMW/california/01/0007.jpg": {
+          "accepted": false,
+          "focal_px": 329.1344628578257,
+          "inliers": 11,
+          "median_reproj_px": 0.8747891221303792,
+          "span_px": [
+            466.1562194824219,
+            95.57371520996094
+          ],
+          "unique_correspondences": 279
+        },
+        "BMW/california/01/0011.jpg": {
+          "accepted": true,
+          "focal_px": 799.6324864803491,
+          "inliers": 36,
+          "median_reproj_px": 1.2275887058486403,
+          "span_px": [
+            421.6409378051758,
+            348.42891693115234
+          ],
+          "unique_correspondences": 370
+        },
+        "BMW/california/01/0015.jpg": {
+          "accepted": true,
+          "focal_px": 685.0821519401451,
+          "inliers": 90,
+          "median_reproj_px": 2.1056004601123273,
+          "span_px": [
+            455.99602699279785,
+            303.3731002807617
+          ],
+          "unique_correspondences": 403
+        },
+        "BMW/california/02/0003.jpg": {
+          "accepted": false,
+          "focal_px": 1556.2934714015153,
+          "inliers": 8,
+          "median_reproj_px": 0.6107907575871927,
+          "span_px": [
+            287.5503845214844,
+            131.1583480834961
+          ],
+          "unique_correspondences": 151
+        },
+        "BMW/california/02/0007.jpg": {
+          "accepted": true,
+          "focal_px": 745.8591518169707,
+          "inliers": 12,
+          "median_reproj_px": 0.5429070687838503,
+          "span_px": [
+            317.3096923828125,
+            182.57520294189453
+          ],
+          "unique_correspondences": 292
+        },
+        "BMW/california/02/0011.jpg": {
+          "accepted": true,
+          "focal_px": 518.5145445303144,
+          "inliers": 21,
+          "median_reproj_px": 1.1352211449780045,
+          "span_px": [
+            365.80738830566406,
+            240.072998046875
+          ],
+          "unique_correspondences": 371
+        },
+        "BMW/california/02/0015.jpg": {
+          "accepted": true,
+          "focal_px": 665.1282403299488,
+          "inliers": 72,
+          "median_reproj_px": 1.7874574278975883,
+          "span_px": [
+            396.0607280731201,
+            262.5023384094238
+          ],
+          "unique_correspondences": 395
+        },
+        "BMW/california/03/0003.jpg": {
+          "accepted": false,
+          "focal_px": 461.05317218662356,
+          "inliers": 10,
+          "median_reproj_px": 0.8165027444524071,
+          "span_px": [
+            223.98228454589844,
+            129.67064666748047
+          ],
+          "unique_correspondences": 151
+        },
+        "BMW/california/03/0007.jpg": {
+          "accepted": false,
+          "focal_px": 660.460428293031,
+          "inliers": 11,
+          "median_reproj_px": 0.8741582963270176,
+          "span_px": [
+            136.14138793945312,
+            107.47237014770508
+          ],
+          "unique_correspondences": 254
+        },
+        "BMW/california/03/0011.jpg": {
+          "accepted": true,
+          "focal_px": 718.3872860605694,
+          "inliers": 35,
+          "median_reproj_px": 1.4029006931776127,
+          "span_px": [
+            394.81324768066406,
+            263.9611358642578
+          ],
+          "unique_correspondences": 381
+        },
+        "BMW/california/03/0015.jpg": {
+          "accepted": true,
+          "focal_px": 636.5214357291645,
+          "inliers": 61,
+          "median_reproj_px": 1.7895053952762097,
+          "span_px": [
+            380.6702346801758,
+            304.3566074371338
+          ],
+          "unique_correspondences": 384
+        },
+        "BMW/california/04/0003.jpg": {
+          "accepted": false,
+          "focal_px": 1294.3295455297732,
+          "inliers": 8,
+          "median_reproj_px": 0.5755882751173375,
+          "span_px": [
+            281.77581787109375,
+            95.07606506347656
+          ],
+          "unique_correspondences": 129
+        },
+        "BMW/california/04/0007.jpg": {
+          "accepted": false,
+          "focal_px": 564.3742245333079,
+          "inliers": 11,
+          "median_reproj_px": 1.034700469512625,
+          "span_px": [
+            206.77938842773438,
+            124.94123840332031
+          ],
+          "unique_correspondences": 198
+        },
+        "BMW/california/04/0011.jpg": {
+          "accepted": true,
+          "focal_px": 671.8640674464879,
+          "inliers": 23,
+          "median_reproj_px": 1.131648839877166,
+          "span_px": [
+            387.78460693359375,
+            259.56304931640625
+          ],
+          "unique_correspondences": 340
+        },
+        "BMW/california/04/0015.jpg": {
+          "accepted": true,
+          "focal_px": 623.1114298174808,
+          "inliers": 54,
+          "median_reproj_px": 1.8227378939675325,
+          "span_px": [
+            388.9354705810547,
+            303.83706283569336
+          ],
+          "unique_correspondences": 310
+        }
+      },
+      "reserved_vantages_accepted": [
+        7,
+        11,
+        15
+      ],
+      "training_point_count": 1041,
+      "training_track_vantage_hist": {
+        "1": 107,
+        "2": 683,
+        "3": 236,
+        "4": 15
+      }
+    }
+  ],
+  "construction_images": 60,
+  "construction_sha256": "de2dccd038f84cda23edac4d0239fa1a043d6bd09b9f57636d31a71b991fecd6",
+  "maximum_inliers_by_vantage_pair": {
+    "0-0": 767,
+    "0-10": 24,
+    "0-12": 19,
+    "0-13": 18,
+    "0-14": 19,
+    "0-2": 45,
+    "0-4": 50,
+    "0-5": 28,
+    "0-6": 17,
+    "0-8": 17,
+    "0-9": 20,
+    "1-1": 618,
+    "1-10": 19,
+    "1-13": 35,
+    "1-14": 18,
+    "1-5": 34,
+    "1-6": 20,
+    "1-8": 17,
+    "1-9": 26,
+    "10-10": 724,
+    "10-12": 154,
+    "10-13": 173,
+    "10-14": 82,
+    "12-12": 786,
+    "12-13": 333,
+    "12-14": 292,
+    "13-13": 619,
+    "13-14": 230,
+    "14-14": 618,
+    "2-10": 16,
+    "2-12": 15,
+    "2-2": 620,
+    "2-4": 498,
+    "2-5": 19,
+    "2-6": 20,
+    "2-9": 17,
+    "4-10": 16,
+    "4-12": 17,
+    "4-4": 812,
+    "4-6": 15,
+    "5-10": 50,
+    "5-12": 33,
+    "5-13": 57,
+    "5-14": 43,
+    "5-5": 553,
+    "5-6": 22,
+    "5-8": 24,
+    "5-9": 206,
+    "6-10": 54,
+    "6-12": 56,
+    "6-13": 46,
+    "6-14": 45,
+    "6-6": 633,
+    "6-8": 116,
+    "6-9": 39,
+    "8-10": 154,
+    "8-12": 73,
+    "8-13": 88,
+    "8-14": 97,
+    "8-8": 577,
+    "8-9": 41,
+    "9-10": 43,
+    "9-12": 39,
+    "9-13": 66,
+    "9-14": 70,
+    "9-9": 482
+  },
+  "possible_training_vantages": 12,
+  "reserve_images": 20,
+  "verified_pairs_at_least_15_inliers": {
+    "across_vantage": 948,
+    "within_vantage": 120
+  }
+}

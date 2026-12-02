@@ -1,0 +1,20 @@
+{
+  "berkeley-low-paving-cli": {
+    "held_points": 25,
+    "held_mae_m": 0.049081670490162425,
+    "frame_sill_m": 89.71261978149414,
+    "sill_pavement_max_gap_m": 0.10287081892064975,
+    "profile_max_adjacent_change_m": 0.003967323564182834
+  },
+  "wheeler-compact-landing": {
+    "held_points": 25,
+    "held_mae_m": 0.009096929296264876,
+    "frame_sill_m": 89.80081939697266,
+    "sill_pavement_max_gap_m": 0.002094511320166248,
+    "profile_max_adjacent_change_m": 0.004893962598401913
+  },
+  "outside_transition": {
+    "paired": 87,
+    "max_delta_m": 1.4947965439660038e-05
+  }
+}

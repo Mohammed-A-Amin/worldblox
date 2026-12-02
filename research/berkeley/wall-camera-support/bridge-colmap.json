@@ -1,0 +1,23 @@
+{
+ "campus_geometry_promoted": false,
+ "components": [],
+ "construction_images": 10,
+ "feature_id": "r945393",
+ "method": "COLMAP CPU SIFT, exhaustive geometrically filtered matching, incremental mapping",
+ "metric_alignment": "unregistered",
+ "pycolmap_version": "4.2.1",
+ "reserved_images_read": 0,
+ "sources": {
+  "238196a1e40b2002d244d99b091941287d83ec3a.jpg": "332134431.jpg",
+  "298271f3aaba377832cd176e01063927d20c1a50.jpg": "332134439.jpg",
+  "47337351fa1c07180805b0e789ec9d618a841f2f.jpg": "332129547.jpg",
+  "597b7f3f1551c6a5a0b4e4876e75ae71fee39aa0.jpg": "332129541.jpg",
+  "79fe28180b0b10de0468c5fd9e498dc000b37db2.jpg": "332134429.jpg",
+  "7e78e7fd62705bb421aafcb69ff657fb548befe6.jpg": "332134435.jpg",
+  "accfa2aef953f042b2328dec6207482695f0b4f2.jpg": "332129543.jpg",
+  "b9812b8398372ba981f4d06fa38f0705a1d3c61a.jpg": "332129551.jpg",
+  "baef1c64a0d53e56ef6a9b22d710f6005e3c859e.jpg": "332129537.jpg",
+  "c067013bf1987b32e43c3430bdf5248d1604c3ec.jpg": "332134443.jpg"
+ },
+ "split_sha256": "f68f6feb5b3b0bcc5373c136f23d325837d42e1e938206a50d00da47b8d99184"
+}

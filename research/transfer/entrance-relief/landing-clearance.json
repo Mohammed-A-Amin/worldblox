@@ -1,0 +1,46 @@
+[
+  {
+    "node": 12752956755,
+    "name": "Haviland Hall",
+    "hold": 603,
+    "fit": {
+      "returns": 69,
+      "sill_m": 85.67836013371621,
+      "side_slope": 0.020868044095466207,
+      "out_slope": -0.01036659055771996,
+      "p90_residual_m": 0.02602426087100299
+    },
+    "material": "concrete",
+    "grade": 85.60211300768277,
+    "probes": 58,
+    "buried": 0,
+    "clearance_range_m": [
+      0.05100477595084385,
+      0.13599582071869065
+    ],
+    "mae_before_m": 0.06765051552494558,
+    "mae_plane_m": 0.027199720037337727
+  },
+  {
+    "node": 12865714328,
+    "name": "Magnes Collection of Jewish Art and Life",
+    "hold": 603,
+    "fit": {
+      "returns": 69,
+      "sill_m": 59.20049662262955,
+      "side_slope": 0.006162969182483527,
+      "out_slope": -0.03489103438260102,
+      "p90_residual_m": 0.03229646600000109
+    },
+    "material": "concrete",
+    "grade": 59.1328924335796,
+    "probes": 6,
+    "buried": 0,
+    "clearance_range_m": [
+      0.04397659909289331,
+      0.0938477196844687
+    ],
+    "mae_before_m": 0.05478051443125528,
+    "mae_plane_m": 0.01619097660985247
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584": {
+    "1011972752": {
+      "pairs": 32,
+      "mean_abs_m": 3.3795723551190817,
+      "median_abs_m": 3.4363443406558503,
+      "glass_visible": 0
+    },
+    "1011972753": {
+      "pairs": 31,
+      "mean_abs_m": 2.8750117601508087,
+      "median_abs_m": 2.9845616562903956,
+      "glass_visible": 0
+    },
+    "1011972754": {
+      "pairs": 31,
+      "mean_abs_m": 2.739171688624693,
+      "median_abs_m": 2.806872097170711,
+      "glass_visible": 0
+    },
+    "1011972755": {
+      "pairs": 28,
+      "mean_abs_m": 1.9171985093326553,
+      "median_abs_m": 1.9644460837761883,
+      "glass_visible": 0
+    },
+    "1011972762": {
+      "pairs": 37,
+      "mean_abs_m": 0.2850599375715323,
+      "median_abs_m": 0.24856915387663037,
+      "glass_visible": 0
+    },
+    "1033362950": {
+      "pairs": 7,
+      "mean_abs_m": 0.7682087549950519,
+      "median_abs_m": 0.5471451756537249,
+      "glass_visible": 0
+    },
+    "eligible": {
+      "pairs": 103,
+      "mean_abs_m": 1.5001996076096302,
+      "median_abs_m": 1.736381840784702,
+      "glass_visible": 0
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-plane": {
+    "1011972752": {
+      "pairs": 32,
+      "mean_abs_m": 3.3795723551190817,
+      "median_abs_m": 3.4363443406558503,
+      "glass_visible": 0
+    },
+    "1011972753": {
+      "pairs": 31,
+      "mean_abs_m": 2.8750117601508087,
+      "median_abs_m": 2.9845616562903956,
+      "glass_visible": 0
+    },
+    "1011972754": {
+      "pairs": 31,
+      "mean_abs_m": 0.3151499824774192,
+      "median_abs_m": 0.2959351178554783,
+      "glass_visible": 31
+    },
+    "1011972755": {
+      "pairs": 28,
+      "mean_abs_m": 0.40708109940210846,
+      "median_abs_m": 0.4059536176913241,
+      "glass_visible": 28
+    },
+    "1011972762": {
+      "pairs": 37,
+      "mean_abs_m": 0.51649111978321,
+      "median_abs_m": 0.3428330017813437,
+      "glass_visible": 24
+    },
+    "1033362950": {
+      "pairs": 7,
+      "mean_abs_m": 0.9012535768981829,
+      "median_abs_m": 1.0704188081938355,
+      "glass_visible": 7
+    },
+    "eligible": {
+      "pairs": 103,
+      "mean_abs_m": 0.45229967679927263,
+      "median_abs_m": 0.37210261974541936,
+      "glass_visible": 90
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights": {
+    "1011972752": {
+      "pairs": 32,
+      "mean_abs_m": 3.3795723551190817,
+      "median_abs_m": 3.4363443406558503,
+      "glass_visible": 0
+    },
+    "1011972753": {
+      "pairs": 31,
+      "mean_abs_m": 2.8750117601508087,
+      "median_abs_m": 2.9845616562903956,
+      "glass_visible": 0
+    },
+    "1011972754": {
+      "pairs": 31,
+      "mean_abs_m": 0.30859632596395115,
+      "median_abs_m": 0.3030676306463249,
+      "glass_visible": 31
+    },
+    "1011972755": {
+      "pairs": 28,
+      "mean_abs_m": 0.4021023407852807,
+      "median_abs_m": 0.3814900105645904,
+      "glass_visible": 28
+    },
+    "1011972762": {
+      "pairs": 37,
+      "mean_abs_m": 0.4935883074172809,
+      "median_abs_m": 0.34656000467953163,
+      "glass_visible": 31
+    },
+    "1033362950": {
+      "pairs": 7,
+      "mean_abs_m": 0.9012535768981829,
+      "median_abs_m": 1.0704188081938355,
+      "glass_visible": 7
+    },
+    "eligible": {
+      "pairs": 103,
+      "mean_abs_m": 0.4407465442679322,
+      "median_abs_m": 0.3537459505371885,
+      "glass_visible": 97
+    }
+  }
+}

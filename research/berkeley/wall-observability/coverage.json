@@ -1,0 +1,303 @@
+{
+ "G01_selection_overlap": {
+  "current_runs_matching_historical": 280,
+  "historical_linked_to_new_run": 283,
+  "historical_selected": 284,
+  "matching_rule": "Same mapped parent, <=5-degree axial difference and at least 75% of shorter boundary within 0.35 m."
+ },
+ "bound": "Each accepted record is an aligned upright scattering surface at 1.5\u20138.5m AGL, in a narrow strip around a mapped envelope. First/only returns, neighboring geometry, vegetation and changes between years remain possible. No window instances, sill corners, facade glass offsets, or co-registered facade cameras are measured. An eligible plane can support image registration in its directly sampled span only. 2018 is coarser and independent in acquisition, not ground truth for every material. Unmeasurable, short and contested edges keep the map prior. No historical 3D geometry was used.",
+ "by_family": {
+  "landmark": {
+   "cross_flight": {
+    "both_fitted_edges": 0,
+    "comparable_same_patch_edges": 0,
+    "confirmed_1m_along_bins_sum": 0,
+    "confirmed_distinct_1m_cells_sum": 0,
+    "confirmed_edges": 0,
+    "confirmed_groundplan_edges_total_length_m": 0,
+    "confirmed_ids": [],
+    "confirmed_parents": 0,
+    "confirmed_sampled_along_range_sum_m": 0,
+    "mapped_vs_all_independent_edges": {
+     "n": 0
+    },
+    "mapped_vs_comparable_same_patch": {
+     "n": 0
+    },
+    "outcomes": {
+     "no_independent_plane": 11
+    },
+    "primary_vs_comparable_same_patch": {
+     "n": 0
+    },
+    "primary_with_zero_fallback_vs_all_independent_edges": {
+     "n": 0
+    }
+   },
+   "edges": 11,
+   "evaluation_only_lidar": {
+    "accepted_edges": 0,
+    "accepted_fraction_of_eligible_edges": 0.0,
+    "accepted_parents": 0,
+    "edges_with_ground_and_roof": 11,
+    "edges_with_raw": 11,
+    "edges_with_window_band_sample": 6,
+    "internal_normal_p90_m_distribution": {
+     "n": 0
+    },
+    "outcomes": {
+     "few_observed_cells": 4,
+     "no_dominant_plane": 1,
+     "no_window_band_returns": 5,
+     "weak_or_oblique": 1
+    },
+    "raw_edge_assignments": 5001,
+    "support_spans_are": "Envelopes between outermost inliers; occluded gaps can remain inside them.",
+    "supported_along_range_sum_m": 0,
+    "window_height_raw_assignments": 77
+   },
+   "parents": 2,
+   "primary_lidar": {
+    "accepted_edges": 5,
+    "accepted_fraction_of_eligible_edges": 0.45454545454545453,
+    "accepted_parents": 2,
+    "edges_with_ground_and_roof": 11,
+    "edges_with_raw": 11,
+    "edges_with_window_band_sample": 10,
+    "internal_normal_p90_m_distribution": {
+     "mean_m": 0.15515284327593248,
+     "median_m": 0.15296903805365195,
+     "n": 5,
+     "p90_m": 0.18488121988130085
+    },
+    "outcomes": {
+     "few_observed_cells": 1,
+     "insufficient_spread": 1,
+     "measured": 5,
+     "no_dominant_plane": 1,
+     "no_window_band_returns": 1,
+     "single_strip_or_diagonal": 1,
+     "weak_or_oblique": 1
+    },
+    "raw_edge_assignments": 160806,
+    "support_spans_are": "Envelopes between outermost inliers; occluded gaps can remain inside them.",
+    "supported_along_range_sum_m": 119.66336143016815,
+    "window_height_raw_assignments": 13337
+   },
+   "selected_length_m": 298.0393641372337
+  },
+  "ordinary": {
+   "cross_flight": {
+    "both_fitted_edges": 103,
+    "comparable_same_patch_edges": 102,
+    "confirmed_1m_along_bins_sum": 1042,
+    "confirmed_distinct_1m_cells_sum": 2231,
+    "confirmed_edges": 75,
+    "confirmed_groundplan_edges_total_length_m": 1895.5534021853343,
+    "confirmed_ids": [
+     "r11307389-e0006",
+     "r1734951-e0002",
+     "r1734979-e0008",
+     "r1734979-e0009",
+     "r1734979-e0010",
+     "r1734979-e0011",
+     "r1734979-e0012",
+     "r1734979-e0013",
+     "r18935-e0003",
+     "r18935-e0008",
+     "r21101411-e0002",
+     "r21101411-e0012",
+     "r4202073-e0011",
+     "r6415953-e0002",
+     "r6415953-e0006",
+     "r6415953-e0012",
+     "r6415953-e0018",
+     "r945393-e0003",
+     "r945393-e0017",
+     "r945393-e0018",
+     "r945393-e0036",
+     "w109187426-e0001",
+     "w109191426-e0004",
+     "w1410826203-e0010",
+     "w1410826283-e0003",
+     "w185769348-e0001",
+     "w185769363-e0003",
+     "w24024350-e0014",
+     "w24024500-e0003",
+     "w24024500-e0007",
+     "w24024501-e0003",
+     "w24024672-e0001",
+     "w24024672-e0005",
+     "w24025034-e0003",
+     "w24025043-e0001",
+     "w24025043-e0009",
+     "w24025043-e0013",
+     "w24025047-e0001",
+     "w24025052-e0044",
+     "w24025052-e0045",
+     "w24025052-e0046",
+     "w24025424-e0006",
+     "w24026114-e0008",
+     "w246491108-e0006",
+     "w270523632-e0001",
+     "w270523632-e0003",
+     "w27293995-e0016",
+     "w278068100-e0006",
+     "w278589028-e0002",
+     "w28997626-e0003",
+     "w313188630-e0008",
+     "w31780609-e0003",
+     "w37060577-e0011",
+     "w37060630-e0001",
+     "w396383943-e0011",
+     "w40413745-e0003",
+     "w410353241-e0005",
+     "w410353255-e0002",
+     "w42638919-e0009",
+     "w431329214-e0009",
+     "w431329214-e0010",
+     "w431330064-e0007",
+     "w431330068-e0003",
+     "w431330570-e0001",
+     "w431330570-e0002",
+     "w473598447-e0001",
+     "w473598462-e0001",
+     "w473598462-e0007",
+     "w473598491-e0015",
+     "w473598541-e0001",
+     "w473598566-e0002",
+     "w473598568-e0002",
+     "w473598583-e0006",
+     "w473599691-e0001",
+     "w473599691-e0036"
+    ],
+    "confirmed_parents": 51,
+    "confirmed_sampled_along_range_sum_m": 1351.6973977125224,
+    "mapped_vs_all_independent_edges": {
+     "mean_m": 1.0253202867334765,
+     "median_m": 0.9974582054194472,
+     "n": 171,
+     "p90_m": 1.9707102027901713
+    },
+    "mapped_vs_comparable_same_patch": {
+     "mean_m": 1.0025244079344466,
+     "median_m": 0.9215670259215991,
+     "n": 102,
+     "p90_m": 1.8754936309883732
+    },
+    "outcomes": {
+     "different_or_insufficient_sampled_patch": 1,
+     "dual_confirmed": 75,
+     "interflight_disagreement": 27,
+     "no_independent_plane": 858,
+     "no_primary_plane": 68
+    },
+    "primary_vs_comparable_same_patch": {
+     "mean_m": 0.5334727572613163,
+     "median_m": 0.12477497805524365,
+     "n": 102,
+     "p90_m": 2.130974172254176
+    },
+    "primary_with_zero_fallback_vs_all_independent_edges": {
+     "mean_m": 0.7587364920151365,
+     "median_m": 0.2566049160770154,
+     "n": 171,
+     "p90_m": 2.03543855446398
+    }
+   },
+   "edges": 1029,
+   "evaluation_only_lidar": {
+    "accepted_edges": 171,
+    "accepted_fraction_of_eligible_edges": 0.1661807580174927,
+    "accepted_parents": 86,
+    "edges_with_ground_and_roof": 952,
+    "edges_with_raw": 1029,
+    "edges_with_window_band_sample": 783,
+    "internal_normal_p90_m_distribution": {
+     "mean_m": 0.14156246416916823,
+     "median_m": 0.14756626368594047,
+     "n": 171,
+     "p90_m": 0.18511034151298833
+    },
+    "outcomes": {
+     "competing_surface": 2,
+     "few_observed_cells": 294,
+     "insufficient_spread": 37,
+     "measured": 171,
+     "no_dominant_plane": 153,
+     "no_window_band_returns": 246,
+     "single_strip_or_diagonal": 13,
+     "thick_plane": 8,
+     "weak_or_oblique": 105
+    },
+    "raw_edge_assignments": 537511,
+    "support_spans_are": "Envelopes between outermost inliers; occluded gaps can remain inside them.",
+    "supported_along_range_sum_m": 3300.6150816679,
+    "window_height_raw_assignments": 35358
+   },
+   "parents": 261,
+   "primary_lidar": {
+    "accepted_edges": 466,
+    "accepted_fraction_of_eligible_edges": 0.45286686103012636,
+    "accepted_parents": 191,
+    "edges_with_ground_and_roof": 944,
+    "edges_with_raw": 1029,
+    "edges_with_window_band_sample": 885,
+    "internal_normal_p90_m_distribution": {
+     "mean_m": 0.11989598222021164,
+     "median_m": 0.1250648244471267,
+     "n": 466,
+     "p90_m": 0.17916058236747037
+    },
+    "outcomes": {
+     "competing_surface": 35,
+     "few_observed_cells": 93,
+     "insufficient_spread": 134,
+     "measured": 466,
+     "no_dominant_plane": 26,
+     "no_window_band_returns": 144,
+     "single_strip_or_diagonal": 9,
+     "thick_plane": 6,
+     "weak_or_oblique": 116
+    },
+    "raw_edge_assignments": 13794259,
+    "support_spans_are": "Envelopes between outermost inliers; occluded gaps can remain inside them.",
+    "supported_along_range_sum_m": 9787.299694636502,
+    "window_height_raw_assignments": 1296887
+   },
+   "selected_length_m": 26052.629771717402
+  }
+ },
+ "coverage": {
+  "all_exposed_ordinary_length_m": 40785.74323759055,
+  "all_exposed_ordinary_runs": 3513,
+  "dual_confirmed_share_all_mapped_runs": 0.02134927412467976,
+  "dual_confirmed_share_eligible_runs": 0.0728862973760933,
+  "mapped_ordinary_parent_envelopes": 349,
+  "ordinary_parents_with_a_confirmed_patch_fraction": 0.14613180515759314,
+  "qualifying_ordinary_runs": 1029
+ },
+ "map": {
+  "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+  "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+ },
+ "region": "Full Berkeley grid; 400 emitted mapped features, dissolved per OSM parent. Ordinary and hand-studied landmark cohorts are separate.",
+ "source_flights": {
+  "evaluation_only_lidar": {
+   "cropped_sha256": "461d78d9b7624d90abcfc11c4e6193742676f2836c1ffd8273a1358a75d30ee7",
+   "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+   "edge_point_assignments": 542512,
+   "raw_nodes_read": 176,
+   "seconds": 3.9919542919960804,
+   "snapshot_manifest_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481"
+  },
+  "primary_lidar": {
+   "cropped_sha256": "0a896d6cc37d3fec4b6e282f25fca93f105984cabd98acae1a6fb8da15f196b9",
+   "dataset": "CA_AlamedaCo_3_2021",
+   "edge_point_assignments": 13955065,
+   "raw_nodes_read": 2441,
+   "seconds": 45.18430000002263,
+   "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  }
+ }
+}

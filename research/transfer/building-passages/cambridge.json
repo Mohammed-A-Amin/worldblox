@@ -1,0 +1,255 @@
+{
+  "bounds": [
+    0.1145,
+    52.2033,
+    0.1199,
+    52.2075
+  ],
+  "building_meshes": 265,
+  "carved": [
+    [
+      "w151179441",
+      [
+        {
+          "covered_length_m": 6.38,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w779386753"
+        }
+      ]
+    ],
+    [
+      "w148880396",
+      [
+        {
+          "covered_length_m": 7.94,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w1546268694"
+        }
+      ]
+    ],
+    [
+      "w148880402",
+      [
+        {
+          "covered_length_m": 6.84,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w1546268693"
+        },
+        {
+          "covered_length_m": 4.08,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w1546268704"
+        }
+      ]
+    ],
+    [
+      "w157588871",
+      [
+        {
+          "covered_length_m": 7.37,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w225253273"
+        }
+      ]
+    ],
+    [
+      "w157588872",
+      [
+        {
+          "covered_length_m": 28.0,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w148215553"
+        },
+        {
+          "covered_length_m": 9.44,
+          "estimated_ceiling_above_ground_m": 2.8,
+          "way": "w1546274777"
+        }
+      ]
+    ]
+  ],
+  "changed_shells": [
+    "r00_c01_w151179441_0_0_0_building",
+    "r03_c01_w148880396_0_0_0_building",
+    "r03_c01_w148880402_0_0_0_building",
+    "r03_c01_w157588871_0_0_0_building",
+    "r03_c01_w157588872_0_0_0_building"
+  ],
+  "routes": [
+    {
+      "exposed_approach_material": 56,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 56,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 56,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 56,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 56,
+      "way": "w148215553"
+    },
+    {
+      "exposed_approach_material": 14,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 14,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 14,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 14,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 14,
+      "way": "w1546268693"
+    },
+    {
+      "exposed_approach_material": 16,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 16,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 16,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 16,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 16,
+      "way": "w1546268694"
+    },
+    {
+      "exposed_approach_material": 8,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 8,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 8,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 8,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 8,
+      "way": "w1546268704"
+    },
+    {
+      "exposed_approach_material": 19,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 19,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 19,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 19,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 1,
+      "roof_hits_lost": 0,
+      "stations": 19,
+      "way": "w1546274777"
+    },
+    {
+      "exposed_approach_material": 15,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 15,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 15,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 15,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 15,
+      "way": "w225253273"
+    },
+    {
+      "exposed_approach_material": 13,
+      "height_checks": {
+        "0.6": {
+          "after_inside": 0,
+          "before_inside": 13,
+          "newly_blocked": 0
+        },
+        "1.6": {
+          "after_inside": 0,
+          "before_inside": 13,
+          "newly_blocked": 0
+        },
+        "2.2": {
+          "after_inside": 0,
+          "before_inside": 13,
+          "newly_blocked": 0
+        }
+      },
+      "max_graded_roof_change_m": 0.0,
+      "outside_terrain": 0,
+      "roof_hits_lost": 0,
+      "stations": 13,
+      "way": "w779386753"
+    }
+  ]
+}

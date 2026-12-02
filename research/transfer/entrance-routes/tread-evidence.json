@@ -1,0 +1,85 @@
+{
+  "way": "w407995244",
+  "tags": {
+    "access": "permissive",
+    "covered": "no",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "indoor": "no",
+    "lit": "yes",
+    "step_count": "5",
+    "surface": "concrete"
+  },
+  "treads": 5,
+  "construction_supported": 3,
+  "older_supported": 0,
+  "paired": 0,
+  "baseline_mae_m": null,
+  "measured_mae_m": null,
+  "baseline_m": [
+    68.86873626708984,
+    68.62737274169922,
+    68.51591491699219,
+    68.43635559082031,
+    68.35680389404297
+  ],
+  "profiles": {
+    "construction": [
+      {
+        "count": 46,
+        "height": null
+      },
+      {
+        "count": 46,
+        "height": null
+      },
+      {
+        "count": 48,
+        "height": 68.31999999999994
+      },
+      {
+        "count": 49,
+        "height": 68.30999999999995
+      },
+      {
+        "count": 50,
+        "height": 68.29999999999995
+      }
+    ],
+    "older": [
+      {
+        "count": 2,
+        "height": null
+      },
+      {
+        "count": 1,
+        "height": null
+      },
+      {
+        "count": 2,
+        "height": null
+      },
+      {
+        "count": 1,
+        "height": null
+      },
+      {
+        "count": 2,
+        "height": null
+      }
+    ]
+  },
+  "short_flight": {
+    "way_length_m": 6.209224664018735,
+    "first_drop_m": 0.45,
+    "tread_run_m": 0.375,
+    "rise_m": -0.16034832953682926,
+    "upper_landing_height_m": 69.11850132877748,
+    "construction_bins": 62,
+    "construction_mae_m": 0.014573474661379357,
+    "older_points": 15,
+    "centerline_mesh_mae_m": 0.20737869169114068,
+    "fitted_profile_mae_m": 0.08439490002545161
+  }
+}

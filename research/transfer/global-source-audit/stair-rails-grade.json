@@ -1,0 +1,1324 @@
+{
+  "flights": 118,
+  "probes": 1584,
+  "multi_level_probes": 77,
+  "no_pavement_hit": 0,
+  "no_metal_above_known_pavement": 77,
+  "finite_outside_height_band": 4,
+  "before_after_hits": [
+    0,
+    1503
+  ],
+  "after_median_above_pavement_m": 0.9317268801467407,
+  "rows": [
+    {
+      "way": "w1013176531",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 5,
+      "within_0_65_to_1_2_m": [
+        0,
+        5
+      ]
+    },
+    {
+      "way": "w1013176532",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 21,
+      "within_0_65_to_1_2_m": [
+        0,
+        21
+      ]
+    },
+    {
+      "way": "w1013176591",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 49,
+      "within_0_65_to_1_2_m": [
+        0,
+        49
+      ]
+    },
+    {
+      "way": "w1023479351",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    },
+    {
+      "way": "w1033736261",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w1034706056",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1034706080",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 24,
+      "within_0_65_to_1_2_m": [
+        0,
+        24
+      ]
+    },
+    {
+      "way": "w1034707651",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        9
+      ]
+    },
+    {
+      "way": "w1034707655",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1037276016",
+      "side": "right",
+      "tagged_side": true,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1037276016",
+      "side": "left",
+      "tagged_side": true,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w109190452",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 58,
+      "within_0_65_to_1_2_m": [
+        0,
+        58
+      ]
+    },
+    {
+      "way": "w1099694531",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 13,
+      "within_0_65_to_1_2_m": [
+        0,
+        13
+      ]
+    },
+    {
+      "way": "w1153344624",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 28,
+      "within_0_65_to_1_2_m": [
+        0,
+        28
+      ]
+    },
+    {
+      "way": "w1168068594",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 4,
+      "within_0_65_to_1_2_m": [
+        0,
+        4
+      ]
+    },
+    {
+      "way": "w1168068601",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1168068618",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        9
+      ]
+    },
+    {
+      "way": "w128463519",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 25,
+      "within_0_65_to_1_2_m": [
+        0,
+        25
+      ]
+    },
+    {
+      "way": "w128463535",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 27,
+      "within_0_65_to_1_2_m": [
+        0,
+        27
+      ]
+    },
+    {
+      "way": "w128479439",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 33,
+      "within_0_65_to_1_2_m": [
+        0,
+        33
+      ]
+    },
+    {
+      "way": "w1304745479",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 19,
+      "within_0_65_to_1_2_m": [
+        0,
+        19
+      ]
+    },
+    {
+      "way": "w1309152856",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1309152863",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1309152864",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w1309152870",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1309152872",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 11,
+      "within_0_65_to_1_2_m": [
+        0,
+        11
+      ]
+    },
+    {
+      "way": "w1309152874",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1309152878",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 5,
+      "within_0_65_to_1_2_m": [
+        0,
+        5
+      ]
+    },
+    {
+      "way": "w1309152879",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 14,
+      "within_0_65_to_1_2_m": [
+        0,
+        14
+      ]
+    },
+    {
+      "way": "w1316040014",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w1316040016",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        5
+      ]
+    },
+    {
+      "way": "w1316040017",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 19,
+      "within_0_65_to_1_2_m": [
+        0,
+        19
+      ]
+    },
+    {
+      "way": "w1317495204",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w1317495207",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 4,
+      "within_0_65_to_1_2_m": [
+        0,
+        4
+      ]
+    },
+    {
+      "way": "w1318022253",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 38,
+      "within_0_65_to_1_2_m": [
+        0,
+        38
+      ]
+    },
+    {
+      "way": "w1321995809",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w1323978024",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1323978025",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1323985717",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1333100138",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1333103008",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1341427597",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w1341427602",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 1,
+      "within_0_65_to_1_2_m": [
+        0,
+        1
+      ]
+    },
+    {
+      "way": "w1341433073",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 33,
+      "within_0_65_to_1_2_m": [
+        0,
+        33
+      ]
+    },
+    {
+      "way": "w1341433078",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 16,
+      "within_0_65_to_1_2_m": [
+        0,
+        15
+      ]
+    },
+    {
+      "way": "w1341433085",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1341433086",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 13,
+      "within_0_65_to_1_2_m": [
+        0,
+        13
+      ]
+    },
+    {
+      "way": "w1345304262",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 4,
+      "within_0_65_to_1_2_m": [
+        0,
+        4
+      ]
+    },
+    {
+      "way": "w1358876285",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 26,
+      "within_0_65_to_1_2_m": [
+        0,
+        26
+      ]
+    },
+    {
+      "way": "w1358876291",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    },
+    {
+      "way": "w1360767595",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 12,
+      "within_0_65_to_1_2_m": [
+        0,
+        12
+      ]
+    },
+    {
+      "way": "w1363267893",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0;1",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "way": "w1363968735",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w1363968755",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 22,
+      "within_0_65_to_1_2_m": [
+        0,
+        22
+      ]
+    },
+    {
+      "way": "w1363971181",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    },
+    {
+      "way": "w1363971188",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1363971190",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 1,
+      "within_0_65_to_1_2_m": [
+        0,
+        1
+      ]
+    },
+    {
+      "way": "w1364194341",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 11,
+      "within_0_65_to_1_2_m": [
+        0,
+        11
+      ]
+    },
+    {
+      "way": "w1364196430",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 5,
+      "within_0_65_to_1_2_m": [
+        0,
+        5
+      ]
+    },
+    {
+      "way": "w1364196434",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    },
+    {
+      "way": "w1364392284",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 14,
+      "within_0_65_to_1_2_m": [
+        0,
+        14
+      ]
+    },
+    {
+      "way": "w1365647720",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1365650767",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 4,
+      "within_0_65_to_1_2_m": [
+        0,
+        4
+      ]
+    },
+    {
+      "way": "w1365650773",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 12,
+      "within_0_65_to_1_2_m": [
+        0,
+        12
+      ]
+    },
+    {
+      "way": "w1365662134",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1365662917",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w1365834913",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 12,
+      "within_0_65_to_1_2_m": [
+        0,
+        12
+      ]
+    },
+    {
+      "way": "w1365852210",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 4,
+      "within_0_65_to_1_2_m": [
+        0,
+        4
+      ]
+    },
+    {
+      "way": "w1367993893",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    },
+    {
+      "way": "w1367998733",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 11,
+      "within_0_65_to_1_2_m": [
+        0,
+        11
+      ]
+    },
+    {
+      "way": "w1368012857",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w1368012860",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w1371002797",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 2,
+      "within_0_65_to_1_2_m": [
+        0,
+        2
+      ]
+    },
+    {
+      "way": "w1375765766",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 1,
+      "within_0_65_to_1_2_m": [
+        0,
+        1
+      ]
+    },
+    {
+      "way": "w1377310834",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w1377317325",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 30,
+      "within_0_65_to_1_2_m": [
+        0,
+        30
+      ]
+    },
+    {
+      "way": "w1389946255",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0;1",
+      "probes": 20,
+      "within_0_65_to_1_2_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "way": "w1466825682",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w184900408",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 24,
+      "within_0_65_to_1_2_m": [
+        0,
+        24
+      ]
+    },
+    {
+      "way": "w184900410",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        9
+      ]
+    },
+    {
+      "way": "w22017005",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w224038047",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 23,
+      "within_0_65_to_1_2_m": [
+        0,
+        23
+      ]
+    },
+    {
+      "way": "w224673580",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 28,
+      "within_0_65_to_1_2_m": [
+        0,
+        28
+      ]
+    },
+    {
+      "way": "w234529338",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 11,
+      "within_0_65_to_1_2_m": [
+        0,
+        11
+      ]
+    },
+    {
+      "way": "w24026041",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 20,
+      "within_0_65_to_1_2_m": [
+        0,
+        20
+      ]
+    },
+    {
+      "way": "w258412103",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w26174780",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w262146499",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "1;3",
+      "probes": 39,
+      "within_0_65_to_1_2_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "way": "w299781167",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 19,
+      "within_0_65_to_1_2_m": [
+        0,
+        19
+      ]
+    },
+    {
+      "way": "w311059206",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w311861378",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w312179404",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 39,
+      "within_0_65_to_1_2_m": [
+        0,
+        39
+      ]
+    },
+    {
+      "way": "w314580830",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w314580832",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w314733753",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 25,
+      "within_0_65_to_1_2_m": [
+        0,
+        25
+      ]
+    },
+    {
+      "way": "w35089974",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 10,
+      "within_0_65_to_1_2_m": [
+        0,
+        10
+      ]
+    },
+    {
+      "way": "w360161661",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w360161662",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w360161664",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w360161667",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 12,
+      "within_0_65_to_1_2_m": [
+        0,
+        12
+      ]
+    },
+    {
+      "way": "w360161672",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        9
+      ]
+    },
+    {
+      "way": "w360161673",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 8,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w38939546",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 23,
+      "within_0_65_to_1_2_m": [
+        0,
+        23
+      ]
+    },
+    {
+      "way": "w38939547",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        9
+      ]
+    },
+    {
+      "way": "w407995244",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 12,
+      "within_0_65_to_1_2_m": [
+        0,
+        12
+      ]
+    },
+    {
+      "way": "w407995245",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 19,
+      "within_0_65_to_1_2_m": [
+        0,
+        19
+      ]
+    },
+    {
+      "way": "w407995253",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 7,
+      "within_0_65_to_1_2_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "way": "w407995263",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w431109562",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 30,
+      "within_0_65_to_1_2_m": [
+        0,
+        30
+      ]
+    },
+    {
+      "way": "w431122968",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 9,
+      "within_0_65_to_1_2_m": [
+        0,
+        8
+      ]
+    },
+    {
+      "way": "w44075184",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 39,
+      "within_0_65_to_1_2_m": [
+        0,
+        39
+      ]
+    },
+    {
+      "way": "w467678463",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 11,
+      "within_0_65_to_1_2_m": [
+        0,
+        11
+      ]
+    },
+    {
+      "way": "w908588729",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 6,
+      "within_0_65_to_1_2_m": [
+        0,
+        6
+      ]
+    },
+    {
+      "way": "w908588745",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 35,
+      "within_0_65_to_1_2_m": [
+        0,
+        35
+      ]
+    },
+    {
+      "way": "w908588748",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 18,
+      "within_0_65_to_1_2_m": [
+        0,
+        18
+      ]
+    },
+    {
+      "way": "w908588759",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 23,
+      "within_0_65_to_1_2_m": [
+        0,
+        23
+      ]
+    },
+    {
+      "way": "w910274556",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 15,
+      "within_0_65_to_1_2_m": [
+        0,
+        15
+      ]
+    },
+    {
+      "way": "w910274557",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 14,
+      "within_0_65_to_1_2_m": [
+        0,
+        14
+      ]
+    },
+    {
+      "way": "w911879071",
+      "side": "right",
+      "tagged_side": false,
+      "mapped_level": "0",
+      "probes": 3,
+      "within_0_65_to_1_2_m": [
+        0,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "datasets": {
+    "evaluation_only_lidar": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+    "primary_lidar": "CA_AlamedaCo_3_2021"
+  },
+  "feature_id": "w24024509",
+  "ground_difference_mad_m": 0.022808074951171875,
+  "ground_pair_count": 130,
+  "name": "South Hall",
+  "older_minus_newer_ground_m": -0.05055999755859375,
+  "paired_coverage": 0.9917355371900827,
+  "paired_points": 120,
+  "protocol": "Fixed 2.5 m footprint-interior lattice. Older first-return surface adjusted by the median local ground offset. Excludes points less than 1.4 m above modeled terrain. Common ray hits for paired comparisons. First airborne surfaces can contain foliage, attachments or differences between dates.",
+  "reference_target_count": 121,
+  "roofer_glb": "south-hall-roofer.glb",
+  "roofer_glb_sha256": "5497b06b652ea423fe8f1e36abd204123462faa05ae8d783be210600643dfed2",
+  "roofer_origin_east_up_south_m": [
+    783.0683062573597,
+    57.0,
+    405.1282866519269
+  ],
+  "roofer_paired": {
+    "mean_absolute_error_m": 0.6000293086240764,
+    "median_absolute_error_m": 0.13289126057691192,
+    "median_signed_error_m": 0.008634156779905311,
+    "p90_absolute_error_m": 1.7323222587475398,
+    "points": 120
+  },
+  "roofer_points_hit": 120,
+  "roofer_triangles": 434,
+  "roofer_upward_triangles": 200,
+  "status": "paired",
+  "survey_snapshot_hashes": {
+    "evaluation_only_lidar": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+    "primary_lidar": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "worldblox_geometry_names": [
+    "r03_c05_w24024509_0_0_0_building"
+  ],
+  "worldblox_grade_all_own_hits": {
+    "mean_absolute_error_m": 0.8340709726218648,
+    "median_absolute_error_m": 0.4394890726915719,
+    "median_signed_error_m": 0.4126837139090611,
+    "p90_absolute_error_m": 1.3875649336693527,
+    "points": 121
+  },
+  "worldblox_paired": {
+    "mean_absolute_error_m": 0.7532441445826448,
+    "median_absolute_error_m": 0.4360844573074161,
+    "median_signed_error_m": 0.4122277320633856,
+    "p90_absolute_error_m": 1.3750048901779992,
+    "points": 120
+  },
+  "worldblox_points_hit": 121,
+  "worldblox_source_tile": "tiles/r03_c05.glb",
+  "worldblox_tile_sha256": "d7cf9d68eb09b8d6b90b05b3130bb052f2b76a8fd0e45235786af7e3c4b03378",
+  "worldblox_triangles": 972,
+  "worldblox_upward_triangles": 430
+}

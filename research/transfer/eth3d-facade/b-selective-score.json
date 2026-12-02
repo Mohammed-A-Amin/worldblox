@@ -1,0 +1,460 @@
+{
+  "entries": [
+    {
+      "best_heldout_box_index": 9,
+      "center_error_px_on_visible_bbox": 2.16917786635204,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.012416805001410002,
+        "p90_m": 0.10727188299258172,
+        "within_0_1m_fraction": 0.8333333333333334
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8785158439544851,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.5028627149707741,
+        "p90_m": 0.5053407076786258,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.30333952729741626,
+        "p90_m": 0.49335575491781636,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.068630895909945,
+        "p90_m": 0.26612736351836586,
+        "within_0_1m_fraction": 0.625
+      },
+      "perimeter_samples": 192,
+      "projected_xy": [
+        [
+          449.33409503817745,
+          248.19779254962884
+        ],
+        [
+          513.7492250455699,
+          236.28541778110412
+        ],
+        [
+          518.1228587073003,
+          353.64888667258924
+        ],
+        [
+          447.64094671740787,
+          362.47216175161344
+        ]
+      ],
+      "projection_iou": 0.8785158439544851,
+      "visible_projected_area_px2": 7825.710194726681,
+      "within_annotated_region": true
+    },
+    {
+      "best_heldout_box_index": 8,
+      "center_error_px_on_visible_bbox": 2.3689859478446262,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.07833591904852816,
+        "p90_m": 0.10242426287937362,
+        "within_0_1m_fraction": 0.8210526315789474
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8537905337516215,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.5146304972489628,
+        "p90_m": 0.5355892927868747,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.3101560015122205,
+        "p90_m": 0.4878445794535559,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.04891339477003124,
+        "p90_m": 0.25410106010862854,
+        "within_0_1m_fraction": 0.6736842105263158
+      },
+      "perimeter_samples": 190,
+      "projected_xy": [
+        [
+          342.5505948562681,
+          269.52931873760554
+        ],
+        [
+          396.2139496860168,
+          259.69095662800254
+        ],
+        [
+          390.0630720030996,
+          369.6265996169084
+        ],
+        [
+          332.04731799882654,
+          376.86491040445503
+        ]
+      ],
+      "projection_iou": 0.8537905337516215,
+      "visible_projected_area_px2": 5995.065078039523,
+      "within_annotated_region": true
+    },
+    {
+      "best_heldout_box_index": 10,
+      "center_error_px_on_visible_bbox": 4.235814199568244,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.04684589633201854,
+        "p90_m": 0.13020627590668368,
+        "within_0_1m_fraction": 0.8393782383419689
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8546797581160015,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.44471226364535804,
+        "p90_m": 0.4712968737007796,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.3338066064431074,
+        "p90_m": 0.48860323884095924,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.06047334118495266,
+        "p90_m": 0.24885913243189922,
+        "within_0_1m_fraction": 0.6217616580310881
+      },
+      "perimeter_samples": 193,
+      "projected_xy": [
+        [
+          574.8001704928582,
+          223.3265460104608
+        ],
+        [
+          650.7764888339906,
+          209.2688911193159
+        ],
+        [
+          669.202857686021,
+          334.60288780896855
+        ],
+        [
+          584.8919182349339,
+          345.12546137932713
+        ]
+      ],
+      "projection_iou": 0.8546797581160015,
+      "visible_projected_area_px2": 10078.309651310168,
+      "within_annotated_region": true
+    },
+    {
+      "best_heldout_box_index": 7,
+      "center_error_px_on_visible_bbox": 3.9838530840928663,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.0811334079932952,
+        "p90_m": 0.20818190750417193,
+        "within_0_1m_fraction": 0.6161616161616161
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7743182551157427,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.32661061123734275,
+        "p90_m": 0.5461529917634369,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.46338022508528975,
+        "p90_m": 0.5153361265768471,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.1992497309640125,
+        "p90_m": 0.2684977393274087,
+        "within_0_1m_fraction": 0.23232323232323232
+      },
+      "perimeter_samples": 198,
+      "projected_xy": [
+        [
+          252.53035754081736,
+          287.6174760995625
+        ],
+        [
+          294.50157086513417,
+          278.90577884339774
+        ],
+        [
+          281.08657663554794,
+          383.3498482215353
+        ],
+        [
+          236.19296632257638,
+          389.6632549693888
+        ]
+      ],
+      "projection_iou": 0.7743182551157427,
+      "visible_projected_area_px2": 4372.417891307143,
+      "within_annotated_region": true
+    },
+    {
+      "best_heldout_box_index": 6,
+      "center_error_px_on_visible_bbox": 1.404878670242658,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.06815063826457468,
+        "p90_m": 0.14239423750827124,
+        "within_0_1m_fraction": 0.6875
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7020246435090903,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.4868192072268818,
+        "p90_m": 0.5544500592678366,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.377673677918799,
+        "p90_m": 0.45882812937087364,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.10319253125561842,
+        "p90_m": 0.26142692864643136,
+        "within_0_1m_fraction": 0.4791666666666667
+      },
+      "perimeter_samples": 192,
+      "projected_xy": [
+        [
+          168.95958896230616,
+          303.3673322617203
+        ],
+        [
+          206.674524806706,
+          296.1789365151339
+        ],
+        [
+          185.98113062234162,
+          394.66124529735833
+        ],
+        [
+          145.98036053308286,
+          399.8804222722714
+        ]
+      ],
+      "projection_iou": 0.7020246435090903,
+      "visible_projected_area_px2": 3653.083457494784,
+      "within_annotated_region": true
+    },
+    {
+      "best_heldout_box_index": 16,
+      "center_error_px_on_visible_bbox": 5.316934662324796,
+      "covers_reference_center": true,
+      "distance_to_nearest_laser": {
+        "median_m": 0.02234118913936014,
+        "p90_m": 0.0716626063320358,
+        "within_0_1m_fraction": 1.0
+      },
+      "iou_all_visible_boxes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7710232194589869
+      ],
+      "normal_minus_0_5m_control": {
+        "median_m": 0.2901552120894265,
+        "p90_m": 0.4520204392473057,
+        "within_0_1m_fraction": 0.0
+      },
+      "normal_plus_0_5m_control": {
+        "median_m": 0.4789530616261177,
+        "p90_m": 0.4929772090212882,
+        "within_0_1m_fraction": 0.0
+      },
+      "one_m_tangential_control": {
+        "median_m": 0.10935530575908589,
+        "p90_m": 0.28058696937137323,
+        "within_0_1m_fraction": 0.47701149425287354
+      },
+      "perimeter_samples": 174,
+      "projected_xy": [
+        [
+          762.6831278529016,
+          414.98975602347565
+        ],
+        [
+          866.4357132773713,
+          406.3027362842386
+        ],
+        [
+          913.2553622477066,
+          570.960515193235
+        ],
+        [
+          795.6172467220124,
+          572.4630842643916
+        ]
+      ],
+      "projection_iou": 0.7710232194589869,
+      "visible_projected_area_px2": 18032.37242753374,
+      "within_annotated_region": true
+    }
+  ],
+  "exported_quads": 6,
+  "heldout_matched_boxes_at_iou_0_5": 6,
+  "heldout_photo_sha256": "ba6230b1c2a2980cac18c0493e9007525ffae5771949de95aabc6a7760be03e7",
+  "heldout_reference_boxes": 17,
+  "heldout_reference_boxes_clipped_by_photo": 0,
+  "heldout_source": "DSC_0328.JPG",
+  "labels_sha256": "bcbf7e134c23e100bd92a84b068a632098329e5cd1faa78f78afd3b17db0e0a7",
+  "one_to_one_pairs_at_iou_0_5": [
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      16
+    ]
+  ],
+  "projections_outside_annotated_region": 0,
+  "reconstruction_sha256": "3df06c428ad7597e3f8aded9bb32c737ba27eafbbc1692a5a6efa6ef061ead61",
+  "scan": {
+    "files": [
+      {
+        "name": "scan1.ply",
+        "sha256": "14a8c4ecd82f5d0bac1af4a2e3e280454095ee39ea9c42c7b97d50b30ab50950",
+        "vertices": 12122569
+      },
+      {
+        "name": "scan2.ply",
+        "sha256": "ea7dc3efd49cb72ae7cb9eac2e0c8075356a216daf9d258af3104b07c754d5a5",
+        "vertices": 11853490
+      },
+      {
+        "name": "scan3.ply",
+        "sha256": "8ff1af767082ca3a7f56c2c2859bd9df627a59fc2eb403937447194bad47ead0",
+        "vertices": 8477617
+      }
+    ],
+    "neighborhood_points": 1913346,
+    "registered_scan_points": 32453676
+  },
+  "solid_control_hits": 0,
+  "solid_control_total": 10,
+  "unmatched_reference_boxes": 11,
+  "unmatched_visible_projected_quads": 0
+}

@@ -1,0 +1,38 @@
+{
+  "frames": {
+    "rear_left": 165,
+    "rear_right": 322
+  },
+  "pixels_full": {
+    "rear_left": [
+      534,
+      1738
+    ],
+    "rear_right": [
+      252,
+      1299
+    ]
+  },
+  "native_crop_translations": {
+    "right_322": {
+      "top_left": [
+        205,
+        1227
+      ],
+      "observed_in_crop": [
+        47,
+        72
+      ]
+    },
+    "left_165": {
+      "top_left": [
+        477,
+        1691
+      ],
+      "observed_in_crop": [
+        57,
+        47
+      ]
+    }
+  }
+}

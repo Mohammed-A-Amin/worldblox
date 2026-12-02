@@ -1,0 +1,70 @@
+{
+  "feature_height": {
+    "count": 80,
+    "scores": {
+      "base": {
+        "mae_m": 0.5265874113799033,
+        "within10cm": 5
+      },
+      "added": {
+        "mae_m": 0.0878580767644947,
+        "within10cm": 53
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.4640091077364589,
+        "within10cm": 13
+      }
+    }
+  },
+  "three_metre_neighborhood": {
+    "count": 137,
+    "scores": {
+      "base": {
+        "mae_m": 0.39730070339184215,
+        "within10cm": 6
+      },
+      "added": {
+        "mae_m": 0.13621411606079836,
+        "within10cm": 55
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.35843282190845405,
+        "within10cm": 15
+      }
+    }
+  },
+  "rail_height_outward": {
+    "count": 1,
+    "scores": {
+      "base": {
+        "mae_m": 0.5402639016284883,
+        "within10cm": 0
+      },
+      "added": {
+        "mae_m": 0.17238667870900315,
+        "within10cm": 0
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.4382498122001533,
+        "within10cm": 0
+      }
+    }
+  },
+  "rail_height_outward_first_echo": {
+    "count": 7,
+    "scores": {
+      "base": {
+        "mae_m": 1.213683494065236,
+        "within10cm": 0
+      },
+      "added": {
+        "mae_m": 0.07458495409098763,
+        "within10cm": 5
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.955957264993721,
+        "within10cm": 0
+      }
+    }
+  }
+}

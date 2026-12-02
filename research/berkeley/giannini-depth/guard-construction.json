@@ -1,0 +1,37 @@
+{
+  "added_faces_after": 25040,
+  "added_faces_before": 25863,
+  "all_registered_cameras": 458,
+  "construction_rays": 1064080,
+  "guarded_sha256": "0d04fb2de3db65578463a62d674bafee715b9e4a98ef86d16d975d83389360f7",
+  "iterations": [
+    {
+      "faces_removed": 715,
+      "obstructed_rays": 1473
+    },
+    {
+      "faces_removed": 86,
+      "obstructed_rays": 118
+    },
+    {
+      "faces_removed": 19,
+      "obstructed_rays": 27
+    },
+    {
+      "faces_removed": 2,
+      "obstructed_rays": 2
+    },
+    {
+      "faces_removed": 1,
+      "obstructed_rays": 1
+    }
+  ],
+  "new_premature_reopened": 0,
+  "original_clear_rays": 1057144,
+  "original_premature": 6936,
+  "protocol_sha256": "b6b88dca233fefd34b9c5ccc454908f06da841a9ba53996b2d0aedd47f5a84db",
+  "seconds": 4.8882940410403535,
+  "sparse_identical": true,
+  "surviving_triangles_identical": true,
+  "w09_sha256": "45dc1adee85150ca55a14becd8ece3d333292959aec6a9deb38fb433d5f14fca"
+}

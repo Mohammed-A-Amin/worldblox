@@ -1,0 +1,28 @@
+[
+ {
+  "index": 0,
+  "title": "File:Sign at Pro-Palestinian Protest.jpg",
+  "sha1": "f6bd21332b83c49a272fc2a41c0dcd571ec72ab5",
+  "sha256": "6e2797a3abca50d08a89638208f4524509063279b6665c6f0ec7e520289605b2",
+  "page": "https://commons.wikimedia.org/wiki/File:Sign_at_Pro-Palestinian_Protest.jpg",
+  "license": "CC0",
+  "source_role": "construction",
+  "actual_dims": [
+   6000,
+   4000
+  ]
+ },
+ {
+  "index": 1,
+  "title": "File:Signs at Pro-Palestine Protest.jpg",
+  "sha1": "1e611924c786e77e232b4f31783770e0f24e562b",
+  "sha256": "03e0f0de7dcd7d66e4c1fcc9a44d41a9af2330fa965c888b5d9be717dc336573",
+  "page": "https://commons.wikimedia.org/wiki/File:Signs_at_Pro-Palestine_Protest.jpg",
+  "license": "CC0",
+  "source_role": "construction",
+  "actual_dims": [
+   6000,
+   4000
+  ]
+ }
+]

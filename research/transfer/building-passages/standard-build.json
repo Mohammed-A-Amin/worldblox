@@ -1,0 +1,14 @@
+{
+  "berkeley": {
+    "tiles": 66,
+    "byte_identical_tile_glbs": 66,
+    "assembled_sha256": "f0b3da80c99780bf35d957194826d6880a1c9faecfd1b4e62c14714961f4058a",
+    "mesh_defects": []
+  },
+  "cambridge": {
+    "tiles": 12,
+    "byte_identical_tile_glbs": 12,
+    "assembled_sha256": "f937733e2dd2a93102a96e13d0c06662baab943c5ef1831837cd05645411c1eb",
+    "mesh_defects": []
+  }
+}

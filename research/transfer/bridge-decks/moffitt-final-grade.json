@@ -1,0 +1,66 @@
+[
+  {
+    "package": "campus-surveyed-crossing-rails",
+    "triangles": 4884,
+    "all": {
+      "sites": 2741,
+      "mean_m": 0.9878910713588511,
+      "p90_m": 2.6126575324446577,
+      "within50cm": 1932
+    },
+    "perimeter": {
+      "sites": 300,
+      "mean_m": 2.821651909863114,
+      "p90_m": 9.892966507431973,
+      "within50cm": 130
+    }
+  },
+  {
+    "package": "campus-crossings-guided",
+    "triangles": 4884,
+    "all": {
+      "sites": 2741,
+      "mean_m": 0.9627946594933715,
+      "p90_m": 2.622262108818319,
+      "within50cm": 1984
+    },
+    "perimeter": {
+      "sites": 300,
+      "mean_m": 2.8014406052677674,
+      "p90_m": 9.689274730939218,
+      "within50cm": 130
+    }
+  },
+  {
+    "package": "campus-wickson-planar-library",
+    "triangles": 274,
+    "all": {
+      "sites": 2741,
+      "mean_m": 0.33015183990462627,
+      "p90_m": 0.18762034172009123,
+      "within50cm": 2575
+    },
+    "perimeter": {
+      "sites": 300,
+      "mean_m": 1.1096925769223664,
+      "p90_m": 3.3510220230482477,
+      "within50cm": 244
+    }
+  },
+  {
+    "package": "roofer-campus-decimated",
+    "triangles": 274,
+    "all": {
+      "sites": 2741,
+      "mean_m": 0.33015184247222135,
+      "p90_m": 0.1876203708923896,
+      "within50cm": 2575
+    },
+    "perimeter": {
+      "sites": 300,
+      "mean_m": 1.1096925723215996,
+      "p90_m": 3.3510220227976353,
+      "within50cm": 244
+    }
+  }
+]

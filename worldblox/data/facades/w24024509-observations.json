@@ -1,4 +1,79 @@
 {
+  "portico": {
+    "points_m": {
+      "canopy_left": [
+        -2.624,
+        8.718,
+        3.131
+      ],
+      "canopy_right": [
+        3.145,
+        8.761,
+        3.115
+      ],
+      "pier_left_base": [
+        -1.661,
+        3.988,
+        2.815
+      ],
+      "pier_right_base": [
+        1.99,
+        3.945,
+        2.805
+      ],
+      "arch_left": [
+        -0.976,
+        7.586,
+        2.591
+      ],
+      "arch_crown": [
+        0.215,
+        8.186,
+        2.593
+      ],
+      "arch_right": [
+        1.465,
+        7.691,
+        2.657
+      ],
+      "landing_front_left": [
+        -1.61,
+        2.231,
+        6.534
+      ],
+      "landing_front_right": [
+        1.874,
+        2.251,
+        6.563
+      ],
+      "left_stair_end_post": [
+        -4.841,
+        2.368,
+        6.47
+      ],
+      "right_stair_end_post": [
+        4.992,
+        2.366,
+        6.85
+      ]
+    },
+    "check_points_m": {
+      "left_pier_upper_face": [
+        -1.535,
+        6.514,
+        2.993
+      ],
+      "right_pier_upper_face": [
+        1.9,
+        6.156,
+        3.001
+      ]
+    },
+    "reprojection_max_px": 4.334,
+    "check_reprojection_max_px": 0.515,
+    "camera_control_max_px": 4.784,
+    "basis": "Two same-session CC0 views, assisted pixel correspondences and approximate metric wall control. Check points excluded from geometry fit."
+  },
   "wall_texture": {
     "file": "w24024509-wall.jpg",
     "metric_bounds": [

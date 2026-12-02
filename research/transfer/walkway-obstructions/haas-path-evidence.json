@@ -1,0 +1,1814 @@
+{
+  "way": "w1367998729",
+  "tags": {
+    "highway": "footway"
+  },
+  "building": "w24025440",
+  "length_m": 77.96723744031469,
+  "stations_m": [
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5,
+    6.5,
+    7.5,
+    8.5,
+    9.5,
+    10.5,
+    11.5,
+    12.5,
+    13.5,
+    14.5,
+    15.5,
+    16.5,
+    17.5,
+    18.5,
+    19.5,
+    20.5,
+    21.5,
+    22.5,
+    23.5,
+    24.5,
+    25.5,
+    26.5,
+    27.5,
+    28.5,
+    29.5,
+    30.5,
+    31.5,
+    32.5,
+    33.5,
+    34.5,
+    35.5,
+    36.5,
+    37.5,
+    38.5,
+    39.5,
+    40.5,
+    41.5,
+    42.5,
+    43.5,
+    44.5,
+    45.5,
+    46.5,
+    47.5,
+    48.5,
+    49.5,
+    50.5,
+    51.5,
+    52.5,
+    53.5,
+    54.5,
+    55.5,
+    56.5,
+    57.5,
+    58.5,
+    59.5,
+    60.5,
+    61.5,
+    62.5,
+    63.5,
+    64.5,
+    65.5,
+    66.5,
+    67.5,
+    68.5,
+    69.5,
+    70.5,
+    71.5,
+    72.5,
+    73.5,
+    74.5,
+    75.5,
+    76.5,
+    77.5
+  ],
+  "model_ground_m": [
+    76.22,
+    76.23,
+    76.23,
+    76.23,
+    76.23,
+    76.22,
+    76.22,
+    76.22,
+    76.22,
+    76.21,
+    76.19,
+    76.17,
+    76.15,
+    76.13,
+    76.12,
+    76.11,
+    76.1,
+    76.09,
+    76.08,
+    76.07,
+    76.05,
+    76.04,
+    76.02,
+    76.01,
+    75.98,
+    75.95,
+    75.93,
+    75.92,
+    75.94,
+    75.96,
+    75.99,
+    75.99,
+    75.98,
+    75.97,
+    75.96,
+    75.95,
+    75.94,
+    75.94,
+    75.93,
+    75.92,
+    75.92,
+    75.91,
+    75.91,
+    75.9,
+    75.9,
+    75.9,
+    75.9,
+    75.9,
+    75.89,
+    75.87,
+    75.87,
+    75.85,
+    75.83,
+    75.81,
+    75.79,
+    75.77,
+    75.8,
+    75.83,
+    75.8,
+    75.77,
+    75.74,
+    75.69,
+    75.64,
+    75.6,
+    75.57,
+    75.53,
+    75.49,
+    75.45,
+    75.41,
+    75.37,
+    75.34,
+    75.32,
+    75.3,
+    75.28,
+    75.25,
+    75.23,
+    75.21,
+    75.19
+  ],
+  "model_top_m": [
+    88.14,
+    88.13,
+    88.09,
+    88.3,
+    90.41,
+    93.94,
+    97.55,
+    98.43,
+    98.61,
+    98.49,
+    98.44,
+    98.53,
+    98.58,
+    98.6,
+    98.54,
+    98.49,
+    98.52,
+    98.53,
+    98.56,
+    98.56,
+    98.55,
+    98.51,
+    98.45,
+    98.39,
+    98.46,
+    98.55,
+    98.41,
+    98.37,
+    98.52,
+    98.86,
+    99.26,
+    99.43,
+    99.46,
+    99.44,
+    99.43,
+    99.4,
+    99.37,
+    99.37,
+    99.43,
+    99.41,
+    99.39,
+    99.38,
+    99.37,
+    99.35,
+    99.3,
+    99.27,
+    99.31,
+    99.32,
+    99.25,
+    99.23,
+    99.18,
+    99.22,
+    99.23,
+    99.18,
+    99.14,
+    99.07,
+    98.78,
+    98.49,
+    98.51,
+    98.57,
+    98.5,
+    98.5,
+    98.53,
+    98.41,
+    98.45,
+    98.43,
+    98.47,
+    98.4,
+    98.36,
+    98.34,
+    98.4,
+    98.42,
+    98.38,
+    98.33,
+    98.33,
+    98.34,
+    98.54,
+    98.8
+  ],
+  "flights": {
+    "CA_AlamedaCo_3_2021": [
+      {
+        "count": 312,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          83.68,
+          84.31,
+          95.79
+        ]
+      },
+      {
+        "count": 316,
+        "near_ground": 0,
+        "near_top": 6,
+        "height_quantiles": [
+          84.32,
+          84.89,
+          95.8
+        ]
+      },
+      {
+        "count": 309,
+        "near_ground": 0,
+        "near_top": 5,
+        "height_quantiles": [
+          84.9,
+          85.52,
+          95.7
+        ]
+      },
+      {
+        "count": 303,
+        "near_ground": 0,
+        "near_top": 2,
+        "height_quantiles": [
+          85.55,
+          85.73,
+          95.61
+        ]
+      },
+      {
+        "count": 297,
+        "near_ground": 0,
+        "near_top": 13,
+        "height_quantiles": [
+          85.72,
+          85.73,
+          95.75
+        ]
+      },
+      {
+        "count": 295,
+        "near_ground": 0,
+        "near_top": 7,
+        "height_quantiles": [
+          85.71,
+          85.72,
+          95.92
+        ]
+      },
+      {
+        "count": 352,
+        "near_ground": 0,
+        "near_top": 3,
+        "height_quantiles": [
+          85.7,
+          90.77,
+          98.62
+        ]
+      },
+      {
+        "count": 280,
+        "near_ground": 0,
+        "near_top": 247,
+        "height_quantiles": [
+          86.43,
+          98.32,
+          98.58
+        ]
+      },
+      {
+        "count": 251,
+        "near_ground": 0,
+        "near_top": 229,
+        "height_quantiles": [
+          98.12,
+          98.33,
+          98.57
+        ]
+      },
+      {
+        "count": 249,
+        "near_ground": 0,
+        "near_top": 249,
+        "height_quantiles": [
+          98.1,
+          98.32,
+          98.57
+        ]
+      },
+      {
+        "count": 247,
+        "near_ground": 0,
+        "near_top": 247,
+        "height_quantiles": [
+          98.09,
+          98.31,
+          98.56
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 237,
+        "height_quantiles": [
+          98.09,
+          98.31,
+          98.55
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 213,
+        "height_quantiles": [
+          98.07,
+          98.3,
+          98.55
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 207,
+        "height_quantiles": [
+          98.06,
+          98.29,
+          98.53
+        ]
+      },
+      {
+        "count": 235,
+        "near_ground": 0,
+        "near_top": 222,
+        "height_quantiles": [
+          98.07,
+          98.29,
+          98.52
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 238,
+        "height_quantiles": [
+          98.06,
+          98.29,
+          98.5
+        ]
+      },
+      {
+        "count": 239,
+        "near_ground": 0,
+        "near_top": 221,
+        "height_quantiles": [
+          98.05,
+          98.26,
+          98.5
+        ]
+      },
+      {
+        "count": 249,
+        "near_ground": 0,
+        "near_top": 225,
+        "height_quantiles": [
+          98.04,
+          98.26,
+          98.49
+        ]
+      },
+      {
+        "count": 245,
+        "near_ground": 0,
+        "near_top": 207,
+        "height_quantiles": [
+          98.04,
+          98.25,
+          98.48
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 208,
+        "height_quantiles": [
+          98.04,
+          98.24,
+          98.47
+        ]
+      },
+      {
+        "count": 248,
+        "near_ground": 0,
+        "near_top": 216,
+        "height_quantiles": [
+          98.03,
+          98.24,
+          98.48
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 218,
+        "height_quantiles": [
+          98.0,
+          98.24,
+          98.48
+        ]
+      },
+      {
+        "count": 244,
+        "near_ground": 0,
+        "near_top": 231,
+        "height_quantiles": [
+          98.0,
+          98.21,
+          98.46
+        ]
+      },
+      {
+        "count": 244,
+        "near_ground": 0,
+        "near_top": 244,
+        "height_quantiles": [
+          98.0,
+          98.21,
+          98.44
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 233,
+        "height_quantiles": [
+          97.99,
+          98.22,
+          98.44
+        ]
+      },
+      {
+        "count": 247,
+        "near_ground": 0,
+        "near_top": 196,
+        "height_quantiles": [
+          97.99,
+          98.2,
+          98.45
+        ]
+      },
+      {
+        "count": 251,
+        "near_ground": 0,
+        "near_top": 240,
+        "height_quantiles": [
+          97.96,
+          98.19,
+          98.43
+        ]
+      },
+      {
+        "count": 251,
+        "near_ground": 0,
+        "near_top": 247,
+        "height_quantiles": [
+          97.94,
+          98.19,
+          98.42
+        ]
+      },
+      {
+        "count": 248,
+        "near_ground": 0,
+        "near_top": 248,
+        "height_quantiles": [
+          98.19,
+          98.43,
+          98.68
+        ]
+      },
+      {
+        "count": 246,
+        "near_ground": 0,
+        "near_top": 246,
+        "height_quantiles": [
+          98.54,
+          98.76,
+          99.01
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 243,
+        "height_quantiles": [
+          98.89,
+          99.12,
+          99.35
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 238,
+        "height_quantiles": [
+          99.02,
+          99.25,
+          99.48
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 231,
+        "height_quantiles": [
+          99.01,
+          99.24,
+          99.48
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 227,
+        "height_quantiles": [
+          99.0,
+          99.23,
+          99.46
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 225,
+        "height_quantiles": [
+          98.99,
+          99.21,
+          99.45
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 239,
+        "height_quantiles": [
+          98.97,
+          99.21,
+          99.45
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 242,
+        "height_quantiles": [
+          98.97,
+          99.2,
+          99.43
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 236,
+        "height_quantiles": [
+          98.97,
+          99.2,
+          99.41
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 230,
+        "height_quantiles": [
+          98.96,
+          99.2,
+          99.43
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 224,
+        "height_quantiles": [
+          98.95,
+          99.19,
+          99.41
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 234,
+        "height_quantiles": [
+          98.95,
+          99.18,
+          99.43
+        ]
+      },
+      {
+        "count": 240,
+        "near_ground": 0,
+        "near_top": 234,
+        "height_quantiles": [
+          98.93,
+          99.17,
+          99.41
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 231,
+        "height_quantiles": [
+          98.93,
+          99.17,
+          99.4
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 239,
+        "height_quantiles": [
+          98.93,
+          99.16,
+          99.39
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 241,
+        "height_quantiles": [
+          98.91,
+          99.15,
+          99.4
+        ]
+      },
+      {
+        "count": 252,
+        "near_ground": 0,
+        "near_top": 252,
+        "height_quantiles": [
+          98.89,
+          99.14,
+          99.38
+        ]
+      },
+      {
+        "count": 253,
+        "near_ground": 0,
+        "near_top": 249,
+        "height_quantiles": [
+          98.88,
+          99.14,
+          99.38
+        ]
+      },
+      {
+        "count": 239,
+        "near_ground": 0,
+        "near_top": 230,
+        "height_quantiles": [
+          98.88,
+          99.14,
+          99.37
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 238,
+        "height_quantiles": [
+          98.88,
+          99.12,
+          99.35
+        ]
+      },
+      {
+        "count": 232,
+        "near_ground": 0,
+        "near_top": 232,
+        "height_quantiles": [
+          98.88,
+          99.11,
+          99.34
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 241,
+        "height_quantiles": [
+          98.87,
+          99.11,
+          99.35
+        ]
+      },
+      {
+        "count": 239,
+        "near_ground": 0,
+        "near_top": 239,
+        "height_quantiles": [
+          98.86,
+          99.09,
+          99.33
+        ]
+      },
+      {
+        "count": 244,
+        "near_ground": 0,
+        "near_top": 244,
+        "height_quantiles": [
+          98.85,
+          99.08,
+          99.33
+        ]
+      },
+      {
+        "count": 245,
+        "near_ground": 0,
+        "near_top": 245,
+        "height_quantiles": [
+          98.84,
+          99.08,
+          99.32
+        ]
+      },
+      {
+        "count": 233,
+        "near_ground": 0,
+        "near_top": 233,
+        "height_quantiles": [
+          98.84,
+          99.08,
+          99.31
+        ]
+      },
+      {
+        "count": 235,
+        "near_ground": 0,
+        "near_top": 235,
+        "height_quantiles": [
+          98.74,
+          98.97,
+          99.21
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 238,
+        "height_quantiles": [
+          98.39,
+          98.64,
+          98.85
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 228,
+        "height_quantiles": [
+          98.05,
+          98.27,
+          98.52
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 233,
+        "height_quantiles": [
+          98.06,
+          98.28,
+          98.52
+        ]
+      },
+      {
+        "count": 232,
+        "near_ground": 0,
+        "near_top": 205,
+        "height_quantiles": [
+          98.06,
+          98.28,
+          98.52
+        ]
+      },
+      {
+        "count": 232,
+        "near_ground": 0,
+        "near_top": 226,
+        "height_quantiles": [
+          98.06,
+          98.28,
+          98.52
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 230,
+        "height_quantiles": [
+          98.06,
+          98.28,
+          98.53
+        ]
+      },
+      {
+        "count": 239,
+        "near_ground": 0,
+        "near_top": 221,
+        "height_quantiles": [
+          98.06,
+          98.29,
+          98.53
+        ]
+      },
+      {
+        "count": 235,
+        "near_ground": 0,
+        "near_top": 235,
+        "height_quantiles": [
+          98.05,
+          98.28,
+          98.53
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 236,
+        "height_quantiles": [
+          98.05,
+          98.28,
+          98.52
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 236,
+        "height_quantiles": [
+          98.05,
+          98.28,
+          98.53
+        ]
+      },
+      {
+        "count": 243,
+        "near_ground": 0,
+        "near_top": 239,
+        "height_quantiles": [
+          98.05,
+          98.29,
+          98.53
+        ]
+      },
+      {
+        "count": 238,
+        "near_ground": 0,
+        "near_top": 238,
+        "height_quantiles": [
+          98.06,
+          98.29,
+          98.54
+        ]
+      },
+      {
+        "count": 240,
+        "near_ground": 0,
+        "near_top": 240,
+        "height_quantiles": [
+          98.06,
+          98.28,
+          98.52
+        ]
+      },
+      {
+        "count": 242,
+        "near_ground": 0,
+        "near_top": 242,
+        "height_quantiles": [
+          98.07,
+          98.29,
+          98.52
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 241,
+        "height_quantiles": [
+          98.07,
+          98.29,
+          98.53
+        ]
+      },
+      {
+        "count": 239,
+        "near_ground": 0,
+        "near_top": 239,
+        "height_quantiles": [
+          98.06,
+          98.3,
+          98.53
+        ]
+      },
+      {
+        "count": 241,
+        "near_ground": 0,
+        "near_top": 241,
+        "height_quantiles": [
+          98.07,
+          98.3,
+          98.52
+        ]
+      },
+      {
+        "count": 244,
+        "near_ground": 0,
+        "near_top": 244,
+        "height_quantiles": [
+          98.07,
+          98.3,
+          98.54
+        ]
+      },
+      {
+        "count": 237,
+        "near_ground": 0,
+        "near_top": 237,
+        "height_quantiles": [
+          98.07,
+          98.3,
+          98.53
+        ]
+      },
+      {
+        "count": 236,
+        "near_ground": 0,
+        "near_top": 236,
+        "height_quantiles": [
+          98.07,
+          98.31,
+          98.54
+        ]
+      },
+      {
+        "count": 231,
+        "near_ground": 0,
+        "near_top": 220,
+        "height_quantiles": [
+          98.09,
+          98.33,
+          98.56
+        ]
+      },
+      {
+        "count": 214,
+        "near_ground": 0,
+        "near_top": 107,
+        "height_quantiles": [
+          85.7,
+          98.29,
+          98.7
+        ]
+      }
+    ],
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+      {
+        "count": 15,
+        "near_ground": 0,
+        "near_top": 0,
+        "height_quantiles": [
+          83.67,
+          84.39,
+          95.73
+        ]
+      },
+      {
+        "count": 14,
+        "near_ground": 0,
+        "near_top": 0,
+        "height_quantiles": [
+          84.35,
+          84.86,
+          93.89
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 0,
+        "height_quantiles": [
+          85.02,
+          85.54,
+          95.83
+        ]
+      },
+      {
+        "count": 15,
+        "near_ground": 0,
+        "near_top": 0,
+        "height_quantiles": [
+          85.56,
+          85.65,
+          96.61
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 0,
+        "height_quantiles": [
+          85.65,
+          85.66,
+          96.86
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 1,
+        "height_quantiles": [
+          85.64,
+          85.66,
+          96.88
+        ]
+      },
+      {
+        "count": 15,
+        "near_ground": 0,
+        "near_top": 1,
+        "height_quantiles": [
+          85.64,
+          98.14,
+          98.55
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 13,
+        "height_quantiles": [
+          98.07,
+          98.28,
+          98.49
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.13,
+          98.33,
+          98.49
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.07,
+          98.3,
+          98.49
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 12,
+        "height_quantiles": [
+          98.08,
+          98.28,
+          98.47
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.07,
+          98.22,
+          98.42
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.08,
+          98.27,
+          98.53
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 7,
+        "height_quantiles": [
+          98.12,
+          98.21,
+          98.4
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.14,
+          98.24,
+          98.38
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          97.97,
+          98.18,
+          98.39
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.1,
+          98.23,
+          98.45
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          97.99,
+          98.23,
+          98.45
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.05,
+          98.28,
+          98.42
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 6,
+        "height_quantiles": [
+          98.01,
+          98.24,
+          98.49
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 6,
+        "height_quantiles": [
+          98.01,
+          98.2,
+          98.28
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          97.98,
+          98.2,
+          98.42
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          97.9,
+          98.12,
+          98.35
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          97.89,
+          98.12,
+          98.26
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          97.96,
+          98.19,
+          98.43
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.01,
+          98.17,
+          98.38
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          97.9,
+          98.13,
+          98.39
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          97.91,
+          98.16,
+          98.32
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.19,
+          98.35,
+          98.54
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.51,
+          98.76,
+          99.0
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.79,
+          99.07,
+          99.3
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.98,
+          99.16,
+          99.37
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.99,
+          99.19,
+          99.42
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.98,
+          99.16,
+          99.34
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          99.02,
+          99.18,
+          99.34
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          98.96,
+          99.21,
+          99.43
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.96,
+          99.14,
+          99.32
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.96,
+          99.18,
+          99.4
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.87,
+          99.1,
+          99.31
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.88,
+          99.13,
+          99.36
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.91,
+          99.11,
+          99.26
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.95,
+          99.19,
+          99.4
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.95,
+          99.15,
+          99.33
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          98.94,
+          99.15,
+          99.4
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.91,
+          99.15,
+          99.31
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.9,
+          99.13,
+          99.37
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 12,
+        "height_quantiles": [
+          98.84,
+          99.09,
+          99.35
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.84,
+          99.08,
+          99.33
+        ]
+      },
+      {
+        "count": 7,
+        "near_ground": 0,
+        "near_top": 7,
+        "height_quantiles": [
+          98.89,
+          99.13,
+          99.26
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.92,
+          99.13,
+          99.18
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.91,
+          99.15,
+          99.21
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.88,
+          99.08,
+          99.25
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.74,
+          98.99,
+          99.23
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.84,
+          99.04,
+          99.22
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.8,
+          99.03,
+          99.25
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          98.71,
+          98.96,
+          99.2
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.43,
+          98.62,
+          98.75
+        ]
+      },
+      {
+        "count": 7,
+        "near_ground": 0,
+        "near_top": 7,
+        "height_quantiles": [
+          98.05,
+          98.24,
+          98.46
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.02,
+          98.24,
+          98.48
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.02,
+          98.25,
+          98.41
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.01,
+          98.24,
+          98.39
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          97.97,
+          98.23,
+          98.45
+        ]
+      },
+      {
+        "count": 10,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.09,
+          98.2,
+          98.43
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.0,
+          98.25,
+          98.41
+        ]
+      },
+      {
+        "count": 8,
+        "near_ground": 0,
+        "near_top": 8,
+        "height_quantiles": [
+          98.06,
+          98.24,
+          98.44
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          98.01,
+          98.23,
+          98.48
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.08,
+          98.25,
+          98.42
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.04,
+          98.26,
+          98.45
+        ]
+      },
+      {
+        "count": 15,
+        "near_ground": 0,
+        "near_top": 15,
+        "height_quantiles": [
+          98.01,
+          98.22,
+          98.53
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 12,
+        "height_quantiles": [
+          97.99,
+          98.2,
+          98.48
+        ]
+      },
+      {
+        "count": 7,
+        "near_ground": 0,
+        "near_top": 7,
+        "height_quantiles": [
+          98.07,
+          98.29,
+          98.54
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 12,
+        "height_quantiles": [
+          98.03,
+          98.26,
+          98.53
+        ]
+      },
+      {
+        "count": 11,
+        "near_ground": 0,
+        "near_top": 11,
+        "height_quantiles": [
+          98.04,
+          98.24,
+          98.49
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          97.94,
+          98.24,
+          98.43
+        ]
+      },
+      {
+        "count": 9,
+        "near_ground": 0,
+        "near_top": 9,
+        "height_quantiles": [
+          98.09,
+          98.18,
+          98.42
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 12,
+        "height_quantiles": [
+          98.08,
+          98.27,
+          98.47
+        ]
+      },
+      {
+        "count": 12,
+        "near_ground": 0,
+        "near_top": 10,
+        "height_quantiles": [
+          98.02,
+          98.27,
+          98.47
+        ]
+      },
+      {
+        "count": 13,
+        "near_ground": 0,
+        "near_top": 6,
+        "height_quantiles": [
+          85.62,
+          85.64,
+          98.61
+        ]
+      }
+    ]
+  }
+}

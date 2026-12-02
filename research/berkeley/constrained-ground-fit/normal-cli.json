@@ -1,0 +1,15 @@
+{
+  "assembly": 1,
+  "canopies": 1,
+  "changed_manifest_keys": [
+    "terrain_fit_route_constraint"
+  ],
+  "detailed_assembly": 1,
+  "final_sha256": "dde9651ed693a7df837ea9f8e165b9bdc3fceb8cea98fad1673130023f88b022",
+  "height_arrays": 66,
+  "quality": 1,
+  "source_receipt": 1,
+  "stage1_sha256": "a96804c284c811a1220a90df30ea845ddb5c30cbcdee054bed9c82cf7a99ea04",
+  "stage2_identical_glbs": 1,
+  "tile_glbs": 66
+}

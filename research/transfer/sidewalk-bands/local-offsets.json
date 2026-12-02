@@ -1,0 +1,98 @@
+{
+  "berkeley_missing_way": {
+    "sides": 94,
+    "fixed": {
+      "median_m": 1.0762598250745163,
+      "p90_m": 2.790450538106792,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "street": {
+      "median_m": 1.0384397455693117,
+      "p90_m": 2.8612989387575767,
+      "better": 44,
+      "worse": 31,
+      "local_sides": 75
+    },
+    "class": {
+      "median_m": 1.0068397374341393,
+      "p90_m": 2.8441793298898794,
+      "better": 49,
+      "worse": 37,
+      "local_sides": 87
+    }
+  },
+  "berkeley_unseen_street": {
+    "sides": 94,
+    "fixed": {
+      "median_m": 1.0762598250745163,
+      "p90_m": 2.790450538106792,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "street": {
+      "median_m": 1.0762598250745163,
+      "p90_m": 2.790450538106792,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "class": {
+      "median_m": 0.9673343562106831,
+      "p90_m": 3.1132931799578274,
+      "better": 38,
+      "worse": 34,
+      "local_sides": 77
+    }
+  },
+  "oakland_missing_way": {
+    "sides": 112,
+    "fixed": {
+      "median_m": 1.1511093493676083,
+      "p90_m": 2.48375416393139,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "street": {
+      "median_m": 0.8734173140162378,
+      "p90_m": 2.2872021327404726,
+      "better": 52,
+      "worse": 30,
+      "local_sides": 83
+    },
+    "class": {
+      "median_m": 1.2259272723461112,
+      "p90_m": 3.0361854224940004,
+      "better": 48,
+      "worse": 63,
+      "local_sides": 111
+    }
+  },
+  "oakland_unseen_street": {
+    "sides": 112,
+    "fixed": {
+      "median_m": 1.1511093493676083,
+      "p90_m": 2.48375416393139,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "street": {
+      "median_m": 1.1511093493676083,
+      "p90_m": 2.48375416393139,
+      "better": 0,
+      "worse": 0,
+      "local_sides": 0
+    },
+    "class": {
+      "median_m": 1.2080369174607597,
+      "p90_m": 2.441837229817323,
+      "better": 27,
+      "worse": 22,
+      "local_sides": 49
+    }
+  }
+}

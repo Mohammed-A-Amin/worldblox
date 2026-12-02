@@ -1,0 +1,183 @@
+{
+  "before_oracle_request_sha256": "95550fc490be6d7c839297feeda78403ae021861f1eb4b077038f92bb4c4efa1",
+  "before_oracle_one_sha256": "48d6f4e0067e77515aef4f7c5aadee99215695dc70731e877bde7dd298522aa5",
+  "scale_bar": {
+    "endpoints_px": [
+      [
+        1339.5,
+        550
+      ],
+      [
+        1464.5,
+        550
+      ]
+    ],
+    "length_ft": 10,
+    "metres_per_px": 0.024384,
+    "digitization": "Two independently readable end ticks of the south sheet foot scale. Width uncertainty ~0.05 m for \u00b11 px at each casing edge, without drawing/as-built uncertainty."
+  },
+  "visible_assemblies": [
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        707.5,
+        209.5,
+        830.0,
+        288.0
+      ],
+      "id": "s_upper_west"
+    },
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        908,
+        209,
+        974,
+        269
+      ],
+      "id": "s_upper_middle"
+    },
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        1046,
+        209.5,
+        1226,
+        288.5
+      ],
+      "id": "s_upper_east"
+    },
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        737.5,
+        345,
+        860.5,
+        404.5
+      ],
+      "id": "s_lower_west"
+    },
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        874,
+        346,
+        1036,
+        423.5
+      ],
+      "id": "s_added_water_heater_window_bank"
+    },
+    {
+      "panel": "south",
+      "class": "window",
+      "box": [
+        1036,
+        345,
+        1214.5,
+        423.5
+      ],
+      "id": "s_plate_replacement"
+    },
+    {
+      "panel": "south",
+      "class": "door",
+      "box": [
+        576.5,
+        424,
+        603,
+        503
+      ],
+      "id": "s_left_slab"
+    },
+    {
+      "panel": "east",
+      "class": "window",
+      "box": [
+        825,
+        748.5,
+        889,
+        805.5
+      ],
+      "id": "e_upper_window_detail_2"
+    },
+    {
+      "panel": "east",
+      "class": "window",
+      "box": [
+        803,
+        878,
+        886,
+        954
+      ],
+      "id": "e_lower_fernery_detail_3"
+    }
+  ],
+  "ambiguities": [
+    {
+      "panel": "south",
+      "class": "enclosure",
+      "box": [
+        630,
+        398,
+        728,
+        504
+      ],
+      "id": "former_service_porch",
+      "reason": "Labeled enclosure, panel material unclear."
+    },
+    {
+      "panel": "south",
+      "class": "enclosure",
+      "box": [
+        1243,
+        202,
+        1434,
+        456
+      ],
+      "id": "former_screen_porch",
+      "reason": "Two-story enclosure, stile divisions alone do not establish distinct wall openings."
+    },
+    {
+      "panel": "south",
+      "class": "door",
+      "box": [
+        1303.5,
+        362.5,
+        1370.5,
+        454.5
+      ],
+      "id": "s_screen_french_like",
+      "reason": "Full-height two-leaf glazed opening in enclosure; a casement versus door is unclear on this elevation."
+    },
+    {
+      "panel": "east",
+      "class": "enclosure",
+      "box": [
+        382,
+        739,
+        571,
+        998
+      ],
+      "id": "e_porch",
+      "reason": "Two-story originally screened porch enclosure."
+    },
+    {
+      "panel": "east",
+      "class": "door",
+      "box": [
+        456,
+        878,
+        510,
+        997
+      ],
+      "id": "e_porch_center",
+      "reason": "Opening-like central lower rectangle; wall stipple and lack of door swing/details make the class uncertain."
+    }
+  ],
+  "annotation_scope": "One exterior opening per full architectural glazing assembly or unambiguous door. Window casement leaves and glazing bars are not separate openings. The 1990s addition and the neighboring fixed replacement plate window are separately called out in different physical planes. Exclude the roof fan housing. Unclassifiable enclosed-porch panels are flagged. No present-day as-built geometry assumed."
+}

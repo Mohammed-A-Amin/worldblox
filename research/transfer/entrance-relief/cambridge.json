@@ -1,0 +1,34 @@
+{
+  "recess_records": 52,
+  "buildings": 38,
+  "variants": {
+    "cambridge-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dsm-dem1-post3.584": {
+      "inside_probes": 156,
+      "inside_back_at_16cm": 0,
+      "flank_probes": 156,
+      "flank_at_original_wall": 155,
+      "all_six_pass": 0
+    },
+    "cambridge-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584": {
+      "inside_probes": 156,
+      "inside_back_at_16cm": 156,
+      "flank_probes": 156,
+      "flank_at_original_wall": 155,
+      "all_six_pass": 51
+    }
+  },
+  "camera": {
+    "name": "Bodley's",
+    "osm_node": 1764446220,
+    "eye": [
+      -144.61914860113131,
+      5.187788014428994,
+      179.77275247238882
+    ],
+    "target": [
+      -145.05997365617014,
+      4.737788014428993,
+      183.63094807018453
+    ]
+  }
+}

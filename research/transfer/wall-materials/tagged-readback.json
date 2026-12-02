@@ -1,0 +1,46 @@
+{
+  "r01_c03_w1099761195_0_0_0_building": {
+    "changed_triangles": 22,
+    "total": 56
+  },
+  "r03_c02_r94099_0_0_0_building": {
+    "changed_triangles": 510,
+    "total": 8528
+  },
+  "r02_c04_upper_door_9438441527": {
+    "changed_triangles": 48,
+    "total": 48,
+    "colors": [
+      [
+        20,
+        20,
+        18,
+        255
+      ],
+      [
+        32,
+        29,
+        22,
+        255
+      ]
+    ]
+  },
+  "r03_c06_upper_door_12646721259": {
+    "changed_triangles": 48,
+    "total": 48,
+    "colors": [
+      [
+        20,
+        20,
+        18,
+        255
+      ],
+      [
+        32,
+        29,
+        22,
+        255
+      ]
+    ]
+  }
+}

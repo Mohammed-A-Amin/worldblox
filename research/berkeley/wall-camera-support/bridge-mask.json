@@ -1,0 +1,11 @@
+{
+ "role": "Conservative masks for visible permanent International House entrance/adjacent masonry, including neighboring faces, drawn from the six original downsampled photos before inspecting the ten-frame COLMAP model. These are independent diagnostics of architectural tie coverage, not assignments to the ground-plan wall or camera controls. Each mask is intentionally partial. Coordinates refer to original display size 1000 x 563.",
+ "polygons": [
+  [],
+  [[[603,355],[654,343],[654,392],[603,403]]],
+  [[[623,344],[681,328],[733,336],[729,399],[674,405],[623,408]],[[675,247],[713,207],[786,222],[783,238],[732,232],[730,266],[681,285]],[[740,238],[786,247],[780,260],[752,266]]],
+  [[[207,288],[269,301],[267,348],[206,341]],[[276,300],[354,278],[361,343],[278,346]]],
+  [[[127,257],[201,279],[200,325],[124,309]],[[202,237],[268,228],[271,262],[202,272]],[[205,281],[272,273],[279,322],[208,313]],[[288,281],[312,273],[313,332],[288,328]],[[133,200],[156,200],[179,239],[176,256],[133,248]]],
+  [[[28,233],[124,261],[122,326],[27,301]],[[140,233],[216,223],[218,258],[139,267]],[[146,274],[212,261],[219,322],[144,318]],[[5,182],[74,171],[86,226],[63,236],[3,223]]]
+ ]
+}

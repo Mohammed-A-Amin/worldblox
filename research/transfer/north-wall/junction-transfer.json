@@ -1,0 +1,62 @@
+[
+  {
+    "service": "w1082022438",
+    "material": "concrete",
+    "overlap_m2": 14.002957398974441,
+    "probes": 79,
+    "before_through_material_hits": 79,
+    "before_service_material_hits": 79,
+    "after_through_material_hits": 79,
+    "after_service_material_hits": 18
+  },
+  {
+    "service": "w1415747883",
+    "material": "asphalt",
+    "overlap_m2": 10.85056683208569,
+    "probes": 64,
+    "before_through_material_hits": 64,
+    "before_service_material_hits": 64,
+    "after_through_material_hits": 64,
+    "after_service_material_hits": 0
+  },
+  {
+    "service": "w235820796",
+    "material": "concrete",
+    "overlap_m2": 17.483458465416724,
+    "probes": 101,
+    "before_through_material_hits": 101,
+    "before_service_material_hits": 101,
+    "after_through_material_hits": 101,
+    "after_service_material_hits": 0
+  },
+  {
+    "service": "w302178897",
+    "material": "concrete",
+    "overlap_m2": 10.508224555994213,
+    "probes": 63,
+    "before_through_material_hits": 63,
+    "before_service_material_hits": 63,
+    "after_through_material_hits": 63,
+    "after_service_material_hits": 0
+  },
+  {
+    "service": "w309025798",
+    "material": "asphalt",
+    "overlap_m2": 6.015006124345895,
+    "probes": 34,
+    "before_through_material_hits": 34,
+    "before_service_material_hits": 34,
+    "after_through_material_hits": 34,
+    "after_service_material_hits": 0
+  },
+  {
+    "service": "w312023657",
+    "material": "concrete",
+    "overlap_m2": 10.852115474486935,
+    "probes": 64,
+    "before_through_material_hits": 64,
+    "before_service_material_hits": 64,
+    "after_through_material_hits": 64,
+    "after_service_material_hits": 0
+  }
+]

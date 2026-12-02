@@ -1,0 +1,13 @@
+{
+  "outside_mapped_area_m2": 5.321854894788659,
+  "held_returns": 21,
+  "assumed_thickness_m": 0.16,
+  "before": {
+    "covered": 0,
+    "within_25cm": 0
+  },
+  "after": {
+    "covered": 21,
+    "within_25cm": 21
+  }
+}

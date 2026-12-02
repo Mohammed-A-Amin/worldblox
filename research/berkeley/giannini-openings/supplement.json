@@ -1,0 +1,30 @@
+[
+ {
+  "angle_deg": 10.222958436687822,
+  "i": 223,
+  "range_ratio": 1.0399007275516123,
+  "sha256": "0553b07a57142319b19c1a83f7268b4d7e3dcdef08920be6ff99020790d8dd63",
+  "visible_fraction": 1.0
+ },
+ {
+  "angle_deg": 10.03983863459117,
+  "i": 236,
+  "range_ratio": 0.9252475596900415,
+  "sha256": "60863b9a1830496afb0b7061fead028ca36d6fdd63b19328656e208b7ad41fe9",
+  "visible_fraction": 1.0
+ },
+ {
+  "angle_deg": 24.836493990753606,
+  "i": 194,
+  "range_ratio": 0.9637316408113191,
+  "sha256": "7aa273de52c3489255e68c5e23df6f9a376328f48d2c3fc12fd3a0a66d7eee0d",
+  "visible_fraction": 1.0
+ },
+ {
+  "angle_deg": 20.130844067321405,
+  "i": 315,
+  "range_ratio": 0.9799278672611138,
+  "sha256": "6a351082652c7e74bf1f48e4bac14f903f704924be5c49f1c8ad2e955f5198c3",
+  "visible_fraction": 1.0
+ }
+]

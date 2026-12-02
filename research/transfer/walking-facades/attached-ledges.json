@@ -1,0 +1,2177 @@
+[
+  {
+    "edge": "r21101411-e0008",
+    "features": [
+      {
+        "edge": "r21101411-e0008",
+        "host": "r21101411",
+        "start_m": 2.25,
+        "end_m": 12.25,
+        "outward_m": 0.8013957738876343,
+        "height_m": 105.68000030517578,
+        "stations": 21,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 12
+        }
+      }
+    ]
+  },
+  {
+    "edge": "r4202073-e0011",
+    "features": [
+      {
+        "edge": "r4202073-e0011",
+        "host": "r4202073",
+        "start_m": 6.25,
+        "end_m": 11.25,
+        "outward_m": 0.5254476070404053,
+        "height_m": 108.13999938964844,
+        "stations": 11,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      },
+      {
+        "edge": "r4202073-e0011",
+        "host": "r4202073",
+        "start_m": 15.25,
+        "end_m": 21.25,
+        "outward_m": 0.4769350290298462,
+        "height_m": 108.13500213623047,
+        "stations": 13,
+        "older": {
+          "on": 13,
+          "below": 1,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w1013176600-e0006",
+    "features": [
+      {
+        "edge": "w1013176600-e0006",
+        "host": "w1013176600",
+        "start_m": 4.75,
+        "end_m": 25.75,
+        "outward_m": 0.7636525630950928,
+        "height_m": 124.09500122070312,
+        "stations": 43,
+        "older": {
+          "on": 33,
+          "below": 0,
+          "above": 1,
+          "occupied_half_metre_bins": 26
+        }
+      },
+      {
+        "edge": "w1013176600-e0006",
+        "host": "w1013176600",
+        "start_m": 28.75,
+        "end_m": 40.75,
+        "outward_m": 0.4845278561115265,
+        "height_m": 124.11500549316406,
+        "stations": 25,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 11
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w1039496978-e0003",
+    "features": [
+      {
+        "edge": "w1039496978-e0003",
+        "host": "w1039496978",
+        "start_m": 2.25,
+        "end_m": 26.75,
+        "outward_m": 0.23148506879806519,
+        "height_m": 92.5999984741211,
+        "stations": 50,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w109187417-e0003",
+    "features": [
+      {
+        "edge": "w109187417-e0003",
+        "host": "w109187417",
+        "start_m": 2.25,
+        "end_m": 8.25,
+        "outward_m": 0.8469834923744202,
+        "height_m": 72.29000091552734,
+        "stations": 13,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 2,
+          "occupied_half_metre_bins": 6
+        }
+      },
+      {
+        "edge": "w109187417-e0003",
+        "host": "w109187417",
+        "start_m": 20.75,
+        "end_m": 27.25,
+        "outward_m": 0.8520868122577667,
+        "height_m": 72.29000091552734,
+        "stations": 14,
+        "older": {
+          "on": 13,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 11
+        }
+      },
+      {
+        "edge": "w109187417-e0003",
+        "host": "w109187417",
+        "start_m": 31.25,
+        "end_m": 34.25,
+        "outward_m": 0.8332818746566772,
+        "height_m": 72.30000305175781,
+        "stations": 7,
+        "older": {
+          "on": 4,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w109187426-e0001",
+    "features": [
+      {
+        "edge": "w109187426-e0001",
+        "host": "w109187426",
+        "start_m": 13.75,
+        "end_m": 19.75,
+        "outward_m": 0.6991665363311768,
+        "height_m": 75.20500183105469,
+        "stations": 13,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      },
+      {
+        "edge": "w109187426-e0001",
+        "host": "w109187426",
+        "start_m": 20.75,
+        "end_m": 26.25,
+        "outward_m": 0.7172864079475403,
+        "height_m": 75.20999908447266,
+        "stations": 12,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w109193724-e0003",
+    "features": [
+      {
+        "edge": "w109193724-e0003",
+        "host": "w109193724",
+        "start_m": 2.25,
+        "end_m": 5.75,
+        "outward_m": 0.39178431034088135,
+        "height_m": 107.7300033569336,
+        "stations": 8,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      },
+      {
+        "edge": "w109193724-e0003",
+        "host": "w109193724",
+        "start_m": 9.75,
+        "end_m": 15.75,
+        "outward_m": 0.3759715259075165,
+        "height_m": 107.7300033569336,
+        "stations": 13,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w1278116898-e0002",
+    "features": [
+      {
+        "edge": "w1278116898-e0002",
+        "host": "w1278116898",
+        "start_m": 15.25,
+        "end_m": 18.75,
+        "outward_m": 0.6930046379566193,
+        "height_m": 91.70750045776367,
+        "stations": 8,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      },
+      {
+        "edge": "w1278116898-e0002",
+        "host": "w1278116898",
+        "start_m": 27.25,
+        "end_m": 30.75,
+        "outward_m": 0.7588566243648529,
+        "height_m": 91.70999908447266,
+        "stations": 8,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w1371942534-e0020",
+    "features": [
+      {
+        "edge": "w1371942534-e0020",
+        "host": "w1371942534",
+        "start_m": 4.25,
+        "end_m": 11.25,
+        "outward_m": 0.30358609557151794,
+        "height_m": 120.43000030517578,
+        "stations": 15,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w1543112788-e0001",
+    "features": [
+      {
+        "edge": "w1543112788-e0001",
+        "host": "w1543112788",
+        "start_m": 3.25,
+        "end_m": 15.25,
+        "outward_m": 0.5280994176864624,
+        "height_m": 96.87999725341797,
+        "stations": 25,
+        "older": {
+          "on": 12,
+          "below": 1,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w185769353-e0009",
+    "features": [
+      {
+        "edge": "w185769353-e0009",
+        "host": "w185769353",
+        "start_m": 2.25,
+        "end_m": 12.25,
+        "outward_m": 0.9375788569450378,
+        "height_m": 134.4199981689453,
+        "stations": 21,
+        "older": {
+          "on": 34,
+          "below": 0,
+          "above": 2,
+          "occupied_half_metre_bins": 15
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w185769362-e0004",
+    "features": [
+      {
+        "edge": "w185769362-e0004",
+        "host": "w185769362",
+        "start_m": 2.25,
+        "end_m": 17.25,
+        "outward_m": 0.36004602909088135,
+        "height_m": 111.1500015258789,
+        "stations": 31,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 9
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w220721651-e0004",
+    "features": [
+      {
+        "edge": "w220721651-e0004",
+        "host": "w220721651",
+        "start_m": 2.25,
+        "end_m": 24.25,
+        "outward_m": 0.28436973690986633,
+        "height_m": 115.68000030517578,
+        "stations": 45,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24024349-e0001",
+    "features": [
+      {
+        "edge": "w24024349-e0001",
+        "host": "w24024349",
+        "start_m": 24.75,
+        "end_m": 56.75,
+        "outward_m": 0.5166148543357849,
+        "height_m": 104.19000244140625,
+        "stations": 65,
+        "older": {
+          "on": 27,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 23
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24024350-e0007",
+    "features": [
+      {
+        "edge": "w24024350-e0007",
+        "host": "w24024350",
+        "start_m": 11.25,
+        "end_m": 22.25,
+        "outward_m": 0.8503828048706055,
+        "height_m": 123.13999938964844,
+        "stations": 23,
+        "older": {
+          "on": 23,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 16
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24024672-e0001",
+    "features": [
+      {
+        "edge": "w24024672-e0001",
+        "host": "w24024672",
+        "start_m": 47.75,
+        "end_m": 59.75,
+        "outward_m": 0.3141425549983978,
+        "height_m": 119.44000244140625,
+        "stations": 25,
+        "older": {
+          "on": 11,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 11
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24024679-e0004",
+    "features": [
+      {
+        "edge": "w24024679-e0004",
+        "host": "w24024679",
+        "start_m": 2.25,
+        "end_m": 13.75,
+        "outward_m": 0.3571547865867615,
+        "height_m": 97.55000305175781,
+        "stations": 24,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24024685-e0005",
+    "features": [
+      {
+        "edge": "w24024685-e0005",
+        "host": "w24024685",
+        "start_m": 2.25,
+        "end_m": 29.25,
+        "outward_m": 0.3401896059513092,
+        "height_m": 84.33499908447266,
+        "stations": 55,
+        "older": {
+          "on": 7,
+          "below": 1,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025026-e0001",
+    "features": [
+      {
+        "edge": "w24025026-e0001",
+        "host": "w24025026",
+        "start_m": 2.25,
+        "end_m": 16.25,
+        "outward_m": 0.8001802563667297,
+        "height_m": 95.01000213623047,
+        "stations": 29,
+        "older": {
+          "on": 19,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 16
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025026-e0003",
+    "features": [
+      {
+        "edge": "w24025026-e0003",
+        "host": "w24025026",
+        "start_m": 2.25,
+        "end_m": 23.25,
+        "outward_m": 0.4778793752193451,
+        "height_m": 95.55999755859375,
+        "stations": 43,
+        "older": {
+          "on": 19,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 16
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025026-e0004",
+    "features": [
+      {
+        "edge": "w24025026-e0004",
+        "host": "w24025026",
+        "start_m": 2.25,
+        "end_m": 15.75,
+        "outward_m": 0.6988477110862732,
+        "height_m": 95.01250076293945,
+        "stations": 28,
+        "older": {
+          "on": 19,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 15
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025028-e0010",
+    "features": [
+      {
+        "edge": "w24025028-e0010",
+        "host": "w24025028",
+        "start_m": 2.25,
+        "end_m": 48.75,
+        "outward_m": 0.8137105703353882,
+        "height_m": 91.79000091552734,
+        "stations": 94,
+        "older": {
+          "on": 31,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 28
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025029-e0005",
+    "features": [
+      {
+        "edge": "w24025029-e0005",
+        "host": "w24025029",
+        "start_m": 9.75,
+        "end_m": 12.25,
+        "outward_m": 1.7236365675926208,
+        "height_m": 87.95499801635742,
+        "stations": 6,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025032-e0001",
+    "features": [
+      {
+        "edge": "w24025032-e0001",
+        "host": "w24025032",
+        "start_m": 2.25,
+        "end_m": 37.25,
+        "outward_m": 0.21750891208648682,
+        "height_m": 95.08000183105469,
+        "stations": 71,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 9
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025034-e0003",
+    "features": [
+      {
+        "edge": "w24025034-e0003",
+        "host": "w24025034",
+        "start_m": 2.25,
+        "end_m": 44.25,
+        "outward_m": 0.3666689097881317,
+        "height_m": 122.91999816894531,
+        "stations": 85,
+        "older": {
+          "on": 33,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 30
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025036-e0003",
+    "features": [
+      {
+        "edge": "w24025036-e0003",
+        "host": "w24025036",
+        "start_m": 2.25,
+        "end_m": 19.25,
+        "outward_m": 1.7685271501541138,
+        "height_m": 106.68000030517578,
+        "stations": 35,
+        "older": {
+          "on": 153,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 33
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025037-e0001",
+    "features": [
+      {
+        "edge": "w24025037-e0001",
+        "host": "w24025037",
+        "start_m": 12.25,
+        "end_m": 15.25,
+        "outward_m": 0.3069324493408203,
+        "height_m": 119.41000366210938,
+        "stations": 7,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025037-e0002",
+    "features": [
+      {
+        "edge": "w24025037-e0002",
+        "host": "w24025037",
+        "start_m": 2.25,
+        "end_m": 15.75,
+        "outward_m": 0.5165404379367828,
+        "height_m": 118.30999755859375,
+        "stations": 28,
+        "older": {
+          "on": 19,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 15
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025038-e0002",
+    "features": [
+      {
+        "edge": "w24025038-e0002",
+        "host": "w24025038",
+        "start_m": 44.25,
+        "end_m": 50.75,
+        "outward_m": 0.7240459024906158,
+        "height_m": 98.78500366210938,
+        "stations": 14,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025040-e0005",
+    "features": [
+      {
+        "edge": "w24025040-e0005",
+        "host": "w24025040",
+        "start_m": 2.25,
+        "end_m": 18.75,
+        "outward_m": 0.4121512174606323,
+        "height_m": 93.77499771118164,
+        "stations": 34,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025040-e0008",
+    "features": [
+      {
+        "edge": "w24025040-e0008",
+        "host": "w24025040",
+        "start_m": 5.25,
+        "end_m": 31.75,
+        "outward_m": 0.7032791972160339,
+        "height_m": 94.91000366210938,
+        "stations": 54,
+        "older": {
+          "on": 27,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 22
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025040-e0011",
+    "features": [
+      {
+        "edge": "w24025040-e0011",
+        "host": "w24025040",
+        "start_m": 2.25,
+        "end_m": 8.75,
+        "outward_m": 0.7344039678573608,
+        "height_m": 93.74500274658203,
+        "stations": 14,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025041-e0004",
+    "features": [
+      {
+        "edge": "w24025041-e0004",
+        "host": "w24025041",
+        "start_m": 2.25,
+        "end_m": 18.75,
+        "outward_m": 0.2808331400156021,
+        "height_m": 94.14250183105469,
+        "stations": 34,
+        "older": {
+          "on": 4,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025041-e0005",
+    "features": [
+      {
+        "edge": "w24025041-e0005",
+        "host": "w24025041",
+        "start_m": 2.25,
+        "end_m": 13.25,
+        "outward_m": 0.5413268804550171,
+        "height_m": 93.6300048828125,
+        "stations": 23,
+        "older": {
+          "on": 4,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025042-e0005",
+    "features": [
+      {
+        "edge": "w24025042-e0005",
+        "host": "w24025042",
+        "start_m": 15.75,
+        "end_m": 25.25,
+        "outward_m": 0.6714406311511993,
+        "height_m": 93.62000274658203,
+        "stations": 20,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 9
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025047-e0003",
+    "features": [
+      {
+        "edge": "w24025047-e0003",
+        "host": "w24025047",
+        "start_m": 2.25,
+        "end_m": 30.25,
+        "outward_m": 0.3220168352127075,
+        "height_m": 107.55000305175781,
+        "stations": 57,
+        "older": {
+          "on": 13,
+          "below": 0,
+          "above": 4,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025048-e0005",
+    "features": [
+      {
+        "edge": "w24025048-e0005",
+        "host": "w24025048",
+        "start_m": 2.25,
+        "end_m": 19.25,
+        "outward_m": 0.20919416844844818,
+        "height_m": 107.58999633789062,
+        "stations": 35,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025048-e0016",
+    "features": [
+      {
+        "edge": "w24025048-e0016",
+        "host": "w24025048",
+        "start_m": 2.25,
+        "end_m": 20.25,
+        "outward_m": 0.3017576336860657,
+        "height_m": 109.7300033569336,
+        "stations": 37,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025427-e0008",
+    "features": [
+      {
+        "edge": "w24025427-e0008",
+        "host": "w24025427",
+        "start_m": 3.25,
+        "end_m": 22.25,
+        "outward_m": 1.0985350608825684,
+        "height_m": 80.19999694824219,
+        "stations": 39,
+        "older": {
+          "on": 63,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 33
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025428-e0011",
+    "features": [
+      {
+        "edge": "w24025428-e0011",
+        "host": "w24025428",
+        "start_m": 8.75,
+        "end_m": 12.75,
+        "outward_m": 1.7414544820785522,
+        "height_m": 83.7300033569336,
+        "stations": 9,
+        "older": {
+          "on": 20,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025434-e0002",
+    "features": [
+      {
+        "edge": "w24025434-e0002",
+        "host": "w24025434",
+        "start_m": 2.25,
+        "end_m": 45.25,
+        "outward_m": 0.7114198207855225,
+        "height_m": 115.7699966430664,
+        "stations": 87,
+        "older": {
+          "on": 65,
+          "below": 0,
+          "above": 2,
+          "occupied_half_metre_bins": 53
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025435-e0004",
+    "features": [
+      {
+        "edge": "w24025435-e0004",
+        "host": "w24025435",
+        "start_m": 13.25,
+        "end_m": 45.25,
+        "outward_m": 0.5799357295036316,
+        "height_m": 115.25,
+        "stations": 65,
+        "older": {
+          "on": 45,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 39
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025440-e0002",
+    "features": [
+      {
+        "edge": "w24025440-e0002",
+        "host": "w24025440",
+        "start_m": 2.25,
+        "end_m": 11.75,
+        "outward_m": 0.3831343501806259,
+        "height_m": 83.71499633789062,
+        "stations": 20,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24025442-e0001",
+    "features": [
+      {
+        "edge": "w24025442-e0001",
+        "host": "w24025442",
+        "start_m": 2.25,
+        "end_m": 14.25,
+        "outward_m": 0.6875116229057312,
+        "height_m": 91.52999877929688,
+        "stations": 25,
+        "older": {
+          "on": 20,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 15
+        }
+      },
+      {
+        "edge": "w24025442-e0001",
+        "host": "w24025442",
+        "start_m": 24.75,
+        "end_m": 30.75,
+        "outward_m": 0.8971828818321228,
+        "height_m": 91.52999877929688,
+        "stations": 13,
+        "older": {
+          "on": 14,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w24026114-e0006",
+    "features": [
+      {
+        "edge": "w24026114-e0006",
+        "host": "w24026114",
+        "start_m": 2.25,
+        "end_m": 19.25,
+        "outward_m": 1.248769760131836,
+        "height_m": 126.97000122070312,
+        "stations": 35,
+        "older": {
+          "on": 94,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 33
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w246491108-e0012",
+    "features": [
+      {
+        "edge": "w246491108-e0012",
+        "host": "w246491108",
+        "start_m": 7.25,
+        "end_m": 9.75,
+        "outward_m": 1.1347327828407288,
+        "height_m": 101.375,
+        "stations": 6,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w25079275-e0003",
+    "features": [
+      {
+        "edge": "w25079275-e0003",
+        "host": "w25079275",
+        "start_m": 5.25,
+        "end_m": 21.75,
+        "outward_m": 0.46716685593128204,
+        "height_m": 106.58999633789062,
+        "stations": 34,
+        "older": {
+          "on": 22,
+          "below": 0,
+          "above": 1,
+          "occupied_half_metre_bins": 19
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w270518509-e0008",
+    "features": [
+      {
+        "edge": "w270518509-e0008",
+        "host": "w270518509",
+        "start_m": 2.25,
+        "end_m": 15.75,
+        "outward_m": 0.27287401258945465,
+        "height_m": 131.32501220703125,
+        "stations": 28,
+        "older": {
+          "on": 12,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w278589028-e0002",
+    "features": [
+      {
+        "edge": "w278589028-e0002",
+        "host": "w278589028",
+        "start_m": 2.75,
+        "end_m": 7.75,
+        "outward_m": 1.2049874067306519,
+        "height_m": 139.5,
+        "stations": 11,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      },
+      {
+        "edge": "w278589028-e0002",
+        "host": "w278589028",
+        "start_m": 7.75,
+        "end_m": 11.25,
+        "outward_m": 1.2179662585258484,
+        "height_m": 141.7100067138672,
+        "stations": 8,
+        "older": {
+          "on": 17,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997603-e0002",
+    "features": [
+      {
+        "edge": "w28997603-e0002",
+        "host": "w28997603",
+        "start_m": 2.25,
+        "end_m": 29.25,
+        "outward_m": 1.54578697681427,
+        "height_m": 104.0999984741211,
+        "stations": 55,
+        "older": {
+          "on": 116,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 49
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997603-e0003",
+    "features": [
+      {
+        "edge": "w28997603-e0003",
+        "host": "w28997603",
+        "start_m": 2.25,
+        "end_m": 103.75,
+        "outward_m": 0.22619841992855072,
+        "height_m": 104.1500015258789,
+        "stations": 204,
+        "older": {
+          "on": 42,
+          "below": 0,
+          "above": 1,
+          "occupied_half_metre_bins": 41
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997605-e0001",
+    "features": [
+      {
+        "edge": "w28997605-e0001",
+        "host": "w28997605",
+        "start_m": 3.75,
+        "end_m": 19.75,
+        "outward_m": 0.7513579726219177,
+        "height_m": 101.87999725341797,
+        "stations": 33,
+        "older": {
+          "on": 32,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 26
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997617-e0004",
+    "features": [
+      {
+        "edge": "w28997617-e0004",
+        "host": "w28997617",
+        "start_m": 2.25,
+        "end_m": 15.25,
+        "outward_m": 1.7422778606414795,
+        "height_m": 102.63999938964844,
+        "stations": 27,
+        "older": {
+          "on": 42,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 22
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997626-e0001",
+    "features": [
+      {
+        "edge": "w28997626-e0001",
+        "host": "w28997626",
+        "start_m": 13.75,
+        "end_m": 16.75,
+        "outward_m": 0.647396981716156,
+        "height_m": 63.959999084472656,
+        "stations": 7,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w28997627-e0001",
+    "features": [
+      {
+        "edge": "w28997627-e0001",
+        "host": "w28997627",
+        "start_m": 16.75,
+        "end_m": 25.75,
+        "outward_m": 1.5020256042480469,
+        "height_m": 62.619998931884766,
+        "stations": 19,
+        "older": {
+          "on": 16,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w308186254-e0001",
+    "features": [
+      {
+        "edge": "w308186254-e0001",
+        "host": "w308186254",
+        "start_m": 2.25,
+        "end_m": 9.75,
+        "outward_m": 1.2114111185073853,
+        "height_m": 100.26499938964844,
+        "stations": 16,
+        "older": {
+          "on": 27,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w313188875-e0002",
+    "features": [
+      {
+        "edge": "w313188875-e0002",
+        "host": "w313188875",
+        "start_m": 2.25,
+        "end_m": 4.75,
+        "outward_m": 1.835654616355896,
+        "height_m": 107.61750411987305,
+        "stations": 6,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 2,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w313188875-e0004",
+    "features": [
+      {
+        "edge": "w313188875-e0004",
+        "host": "w313188875",
+        "start_m": 2.25,
+        "end_m": 29.25,
+        "outward_m": 0.33334073424339294,
+        "height_m": 114.25,
+        "stations": 55,
+        "older": {
+          "on": 26,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 24
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w313188875-e0005",
+    "features": [
+      {
+        "edge": "w313188875-e0005",
+        "host": "w313188875",
+        "start_m": 4.25,
+        "end_m": 19.75,
+        "outward_m": 0.23333892226219177,
+        "height_m": 113.94000244140625,
+        "stations": 32,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w314522129-e0003",
+    "features": [
+      {
+        "edge": "w314522129-e0003",
+        "host": "w314522129",
+        "start_m": 22.75,
+        "end_m": 26.25,
+        "outward_m": 0.9496844708919525,
+        "height_m": 92.11250305175781,
+        "stations": 8,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w314522130-e0002",
+    "features": [
+      {
+        "edge": "w314522130-e0002",
+        "host": "w314522130",
+        "start_m": 2.25,
+        "end_m": 10.25,
+        "outward_m": 0.2911562919616699,
+        "height_m": 92.58999633789062,
+        "stations": 17,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      },
+      {
+        "edge": "w314522130-e0002",
+        "host": "w314522130",
+        "start_m": 16.75,
+        "end_m": 41.75,
+        "outward_m": 0.5322157144546509,
+        "height_m": 92.58999633789062,
+        "stations": 51,
+        "older": {
+          "on": 20,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 18
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w31871980-e0006",
+    "features": [
+      {
+        "edge": "w31871980-e0006",
+        "host": "w31871980",
+        "start_m": 3.75,
+        "end_m": 15.25,
+        "outward_m": 1.1898295283317566,
+        "height_m": 80.91000366210938,
+        "stations": 24,
+        "older": {
+          "on": 18,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w32224838-e0016",
+    "features": [
+      {
+        "edge": "w32224838-e0016",
+        "host": "w32224838",
+        "start_m": 2.25,
+        "end_m": 13.25,
+        "outward_m": 0.39931803941726685,
+        "height_m": 126.86000061035156,
+        "stations": 23,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 11
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w32224838-e0018",
+    "features": [
+      {
+        "edge": "w32224838-e0018",
+        "host": "w32224838",
+        "start_m": 5.75,
+        "end_m": 10.75,
+        "outward_m": 0.6012482047080994,
+        "height_m": 124.47000122070312,
+        "stations": 11,
+        "older": {
+          "on": 4,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      },
+      {
+        "edge": "w32224838-e0018",
+        "host": "w32224838",
+        "start_m": 11.75,
+        "end_m": 15.75,
+        "outward_m": 0.6443581581115723,
+        "height_m": 124.44999694824219,
+        "stations": 9,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w32224854-e0028",
+    "features": [
+      {
+        "edge": "w32224854-e0028",
+        "host": "w32224854",
+        "start_m": 11.75,
+        "end_m": 14.25,
+        "outward_m": 0.6747631132602692,
+        "height_m": 124.32500076293945,
+        "stations": 6,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w37060579-e0003",
+    "features": [
+      {
+        "edge": "w37060579-e0003",
+        "host": "w37060579",
+        "start_m": 5.25,
+        "end_m": 13.75,
+        "outward_m": 0.21322660893201828,
+        "height_m": 66.72000122070312,
+        "stations": 18,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w37060599-e0006",
+    "features": [
+      {
+        "edge": "w37060599-e0006",
+        "host": "w37060599",
+        "start_m": 2.25,
+        "end_m": 10.25,
+        "outward_m": 1.3423069715499878,
+        "height_m": 76.88999938964844,
+        "stations": 17,
+        "older": {
+          "on": 12,
+          "below": 0,
+          "above": 4,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w40413745-e0002",
+    "features": [
+      {
+        "edge": "w40413745-e0002",
+        "host": "w40413745",
+        "start_m": 4.25,
+        "end_m": 9.25,
+        "outward_m": 0.9503976106643677,
+        "height_m": 121.62999725341797,
+        "stations": 11,
+        "older": {
+          "on": 14,
+          "below": 0,
+          "above": 1,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w410353247-e0002",
+    "features": [
+      {
+        "edge": "w410353247-e0002",
+        "host": "w410353247",
+        "start_m": 3.75,
+        "end_m": 17.75,
+        "outward_m": 0.576084554195404,
+        "height_m": 99.04499816894531,
+        "stations": 29,
+        "older": {
+          "on": 24,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 17
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w42638919-e0009",
+    "features": [
+      {
+        "edge": "w42638919-e0009",
+        "host": "w42638919",
+        "start_m": 9.75,
+        "end_m": 17.25,
+        "outward_m": 0.3346721827983856,
+        "height_m": 82.73500061035156,
+        "stations": 16,
+        "older": {
+          "on": 8,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      },
+      {
+        "edge": "w42638919-e0009",
+        "host": "w42638919",
+        "start_m": 18.75,
+        "end_m": 25.75,
+        "outward_m": 0.37174591422080994,
+        "height_m": 82.75,
+        "stations": 15,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431329214-e0009",
+    "features": [
+      {
+        "edge": "w431329214-e0009",
+        "host": "w431329214",
+        "start_m": 2.25,
+        "end_m": 16.25,
+        "outward_m": 0.3803296387195587,
+        "height_m": 131.91000366210938,
+        "stations": 29,
+        "older": {
+          "on": 17,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431329214-e0010",
+    "features": [
+      {
+        "edge": "w431329214-e0010",
+        "host": "w431329214",
+        "start_m": 2.25,
+        "end_m": 24.25,
+        "outward_m": 0.5124157071113586,
+        "height_m": 126.95999908447266,
+        "stations": 45,
+        "older": {
+          "on": 13,
+          "below": 1,
+          "above": 0,
+          "occupied_half_metre_bins": 12
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431329214-e0011",
+    "features": [
+      {
+        "edge": "w431329214-e0011",
+        "host": "w431329214",
+        "start_m": 2.25,
+        "end_m": 8.75,
+        "outward_m": 0.7123802602291107,
+        "height_m": 131.88500213623047,
+        "stations": 14,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431330064-e0001",
+    "features": [
+      {
+        "edge": "w431330064-e0001",
+        "host": "w431330064",
+        "start_m": 2.25,
+        "end_m": 30.25,
+        "outward_m": 0.7806066870689392,
+        "height_m": 93.1500015258789,
+        "stations": 57,
+        "older": {
+          "on": 43,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 32
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431330064-e0008",
+    "features": [
+      {
+        "edge": "w431330064-e0008",
+        "host": "w431330064",
+        "start_m": 2.25,
+        "end_m": 12.75,
+        "outward_m": 0.807359129190445,
+        "height_m": 93.16999816894531,
+        "stations": 22,
+        "older": {
+          "on": 14,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431330065-e0004",
+    "features": [
+      {
+        "edge": "w431330065-e0004",
+        "host": "w431330065",
+        "start_m": 12.25,
+        "end_m": 19.75,
+        "outward_m": 0.3720206469297409,
+        "height_m": 95.35499954223633,
+        "stations": 16,
+        "older": {
+          "on": 6,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 5
+        }
+      },
+      {
+        "edge": "w431330065-e0004",
+        "host": "w431330065",
+        "start_m": 21.75,
+        "end_m": 26.75,
+        "outward_m": 0.44367241859436035,
+        "height_m": 95.37000274658203,
+        "stations": 11,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431330555-e0005",
+    "features": [
+      {
+        "edge": "w431330555-e0005",
+        "host": "w431330555",
+        "start_m": 3.75,
+        "end_m": 8.75,
+        "outward_m": 1.7850816249847412,
+        "height_m": 91.93000030517578,
+        "stations": 11,
+        "older": {
+          "on": 20,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w431330568-e0003",
+    "features": [
+      {
+        "edge": "w431330568-e0003",
+        "host": "w431330568",
+        "start_m": 2.75,
+        "end_m": 15.25,
+        "outward_m": 0.6605012714862823,
+        "height_m": 85.5199966430664,
+        "stations": 26,
+        "older": {
+          "on": 20,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 16
+        }
+      },
+      {
+        "edge": "w431330568-e0003",
+        "host": "w431330568",
+        "start_m": 18.75,
+        "end_m": 30.75,
+        "outward_m": 0.7426894903182983,
+        "height_m": 85.51000213623047,
+        "stations": 25,
+        "older": {
+          "on": 24,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 18
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598421-e0002",
+    "features": [
+      {
+        "edge": "w473598421-e0002",
+        "host": "w473598421",
+        "start_m": 2.25,
+        "end_m": 16.25,
+        "outward_m": 0.47544559836387634,
+        "height_m": 110.30000305175781,
+        "stations": 29,
+        "older": {
+          "on": 14,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 12
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598453-e0002",
+    "features": [
+      {
+        "edge": "w473598453-e0002",
+        "host": "w473598453",
+        "start_m": 2.25,
+        "end_m": 11.75,
+        "outward_m": 0.4653034955263138,
+        "height_m": 134.72000122070312,
+        "stations": 20,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598462-e0001",
+    "features": [
+      {
+        "edge": "w473598462-e0001",
+        "host": "w473598462",
+        "start_m": 15.25,
+        "end_m": 20.25,
+        "outward_m": 0.7457190752029419,
+        "height_m": 138.8800048828125,
+        "stations": 11,
+        "older": {
+          "on": 12,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598462-e0004",
+    "features": [
+      {
+        "edge": "w473598462-e0004",
+        "host": "w473598462",
+        "start_m": 2.25,
+        "end_m": 11.75,
+        "outward_m": 0.3358478546142578,
+        "height_m": 138.27499389648438,
+        "stations": 20,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598465-e0013",
+    "features": [
+      {
+        "edge": "w473598465-e0013",
+        "host": "w473598465",
+        "start_m": 2.75,
+        "end_m": 10.75,
+        "outward_m": 0.7571403980255127,
+        "height_m": 105.22000122070312,
+        "stations": 17,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598483-e0002",
+    "features": [
+      {
+        "edge": "w473598483-e0002",
+        "host": "w473598483",
+        "start_m": 2.75,
+        "end_m": 16.75,
+        "outward_m": 0.616323709487915,
+        "height_m": 107.98999786376953,
+        "stations": 29,
+        "older": {
+          "on": 17,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 13
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598508-e0006",
+    "features": [
+      {
+        "edge": "w473598508-e0006",
+        "host": "w473598508",
+        "start_m": 2.25,
+        "end_m": 11.25,
+        "outward_m": 0.560104250907898,
+        "height_m": 115.6500015258789,
+        "stations": 19,
+        "older": {
+          "on": 9,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 7
+        }
+      },
+      {
+        "edge": "w473598508-e0006",
+        "host": "w473598508",
+        "start_m": 12.25,
+        "end_m": 20.25,
+        "outward_m": 0.6093789935112,
+        "height_m": 115.63999938964844,
+        "stations": 17,
+        "older": {
+          "on": 15,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 9
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598532-e0002",
+    "features": [
+      {
+        "edge": "w473598532-e0002",
+        "host": "w473598532",
+        "start_m": 2.25,
+        "end_m": 12.25,
+        "outward_m": 0.5858009457588196,
+        "height_m": 111.5999984741211,
+        "stations": 21,
+        "older": {
+          "on": 19,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 14
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598541-e0001",
+    "features": [
+      {
+        "edge": "w473598541-e0001",
+        "host": "w473598541",
+        "start_m": 2.25,
+        "end_m": 8.25,
+        "outward_m": 0.44114482402801514,
+        "height_m": 126.61000061035156,
+        "stations": 13,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473598566-e0004",
+    "features": [
+      {
+        "edge": "w473598566-e0004",
+        "host": "w473598566",
+        "start_m": 2.25,
+        "end_m": 12.75,
+        "outward_m": 0.6818802654743195,
+        "height_m": 123.68000030517578,
+        "stations": 22,
+        "older": {
+          "on": 30,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 17
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473599691-e0034",
+    "features": [
+      {
+        "edge": "w473599691-e0034",
+        "host": "w473599691",
+        "start_m": 2.25,
+        "end_m": 9.75,
+        "outward_m": 0.4254898428916931,
+        "height_m": 150.0500030517578,
+        "stations": 16,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      },
+      {
+        "edge": "w473599691-e0034",
+        "host": "w473599691",
+        "start_m": 10.75,
+        "end_m": 26.75,
+        "outward_m": 0.25362345576286316,
+        "height_m": 150.0500030517578,
+        "stations": 33,
+        "older": {
+          "on": 10,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w473599694-e0018",
+    "features": [
+      {
+        "edge": "w473599694-e0018",
+        "host": "w473599694",
+        "start_m": 5.75,
+        "end_m": 22.75,
+        "outward_m": 0.8044506907463074,
+        "height_m": 138.33999633789062,
+        "stations": 35,
+        "older": {
+          "on": 59,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 31
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209199-e0001",
+    "features": [
+      {
+        "edge": "w826209199-e0001",
+        "host": "w826209199",
+        "start_m": 2.25,
+        "end_m": 12.25,
+        "outward_m": 1.1043959856033325,
+        "height_m": 108.69000244140625,
+        "stations": 21,
+        "older": {
+          "on": 21,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 14
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209254-e0002",
+    "features": [
+      {
+        "edge": "w826209254-e0002",
+        "host": "w826209254",
+        "start_m": 2.25,
+        "end_m": 5.75,
+        "outward_m": 1.2455691695213318,
+        "height_m": 82.05500030517578,
+        "stations": 8,
+        "older": {
+          "on": 13,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209257-e0001",
+    "features": [
+      {
+        "edge": "w826209257-e0001",
+        "host": "w826209257",
+        "start_m": 2.25,
+        "end_m": 10.25,
+        "outward_m": 0.5910531282424927,
+        "height_m": 103.69999694824219,
+        "stations": 17,
+        "older": {
+          "on": 7,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 6
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209257-e0002",
+    "features": [
+      {
+        "edge": "w826209257-e0002",
+        "host": "w826209257",
+        "start_m": 2.25,
+        "end_m": 5.25,
+        "outward_m": 0.5060712099075317,
+        "height_m": 104.17500305175781,
+        "stations": 7,
+        "older": {
+          "on": 5,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 4
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209263-e0016",
+    "features": [
+      {
+        "edge": "w826209263-e0016",
+        "host": "w826209263",
+        "start_m": 4.25,
+        "end_m": 9.75,
+        "outward_m": 1.821589708328247,
+        "height_m": 77.125,
+        "stations": 12,
+        "older": {
+          "on": 26,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 10
+        }
+      }
+    ]
+  },
+  {
+    "edge": "w826209320-e0001",
+    "features": [
+      {
+        "edge": "w826209320-e0001",
+        "host": "w826209320",
+        "start_m": 2.25,
+        "end_m": 10.25,
+        "outward_m": 1.3815947771072388,
+        "height_m": 99.1500015258789,
+        "stations": 17,
+        "older": {
+          "on": 23,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 14
+        }
+      },
+      {
+        "edge": "w826209320-e0001",
+        "host": "w826209320",
+        "start_m": 12.25,
+        "end_m": 18.75,
+        "outward_m": 1.3236644268035889,
+        "height_m": 99.1500015258789,
+        "stations": 14,
+        "older": {
+          "on": 11,
+          "below": 0,
+          "above": 0,
+          "occupied_half_metre_bins": 8
+        }
+      }
+    ]
+  }
+]

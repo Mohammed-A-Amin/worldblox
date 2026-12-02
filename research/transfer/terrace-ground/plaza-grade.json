@@ -1,0 +1,32 @@
+{
+  "berkeley-campus-terrace-survey": {
+    "mapped_probes": 2758,
+    "paired": 2758,
+    "spacing_range_m": [
+      0.015998643633537313,
+      0.01600071488617516
+    ],
+    "over_5cm": 0,
+    "buried": 0
+  },
+  "berkeley-campus-wall-terraces": {
+    "mapped_probes": 2758,
+    "paired": 2758,
+    "spacing_range_m": [
+      -0.5215797344686024,
+      0.7368950496173312
+    ],
+    "over_5cm": 522,
+    "buried": 1695
+  },
+  "berkeley-campus-plaza-grass": {
+    "mapped_probes": 2758,
+    "paired": 2758,
+    "spacing_range_m": [
+      0.015997182192506898,
+      0.016000935207472367
+    ],
+    "over_5cm": 0,
+    "buried": 0
+  }
+}

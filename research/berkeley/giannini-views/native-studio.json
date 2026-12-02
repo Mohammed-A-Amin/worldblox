@@ -1,0 +1,19 @@
+{
+  "asset_file": "build/giannini-views/giannini-entrance-studio.glb",
+  "engine": "0.748.0.7481526",
+  "local_place_input_sha256": "41fc641c0dce1ac0b6daf564977a0c9516acdf331e27245936634a4f737ed409",
+  "method": "Local edit-mode mesh reconstruction, positive per-face counts and world-axis bounding-box check within 0.05 studs of the GLB.",
+  "parts": 3,
+  "regenerated_local_place_byte_identical": true,
+  "scripts": {
+    "native_preview.luau": "a6c70b1fd340f4c20eb63707b4e92abfcd9e400023e5265978e79ad08e3c59f5",
+    "native_preview.py": "02781dbfb933ebf37b26cead5415cfcc3688fdaf456442d7395a107c1177bf85"
+  },
+  "size_studs": [
+    63.88140869140625,
+    48.20793914794922,
+    76.17815399169922
+  ],
+  "source": "2bfd5e8fc04a8c879ffd2ce69b4301b02c9e6ccd82c6b5736f626c45b9396a8f",
+  "triangles": 35014
+}

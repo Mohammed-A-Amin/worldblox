@@ -1,0 +1,34 @@
+{
+  "recess_records": 41,
+  "buildings": 31,
+  "variants": {
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dsm-dem1-post3.584": {
+      "inside_probes": 123,
+      "inside_back_at_16cm": 0,
+      "flank_probes": 123,
+      "flank_at_original_wall": 123,
+      "all_six_pass": 0
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584": {
+      "inside_probes": 123,
+      "inside_back_at_16cm": 123,
+      "flank_probes": 123,
+      "flank_at_original_wall": 123,
+      "all_six_pass": 41
+    }
+  },
+  "camera": {
+    "name": "Valley Life Sciences Building",
+    "osm_node": 9531601738,
+    "eye": [
+      -304.98588059110807,
+      18.37925345377063,
+      58.24926347948946
+    ],
+    "target": [
+      -305.2646616367907,
+      17.929253453770627,
+      54.375985652045586
+    ]
+  }
+}

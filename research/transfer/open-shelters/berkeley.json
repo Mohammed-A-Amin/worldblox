@@ -1,0 +1,20 @@
+[
+  {
+    "id": "w1037276017",
+    "interior_sites": 769,
+    "bench_ids": [
+      "n9555478762",
+      "n9555478763"
+    ],
+    "before": {
+      "occupied_interior": 769,
+      "occupied_at_benches": 2
+    },
+    "after": {
+      "occupied_interior": 1,
+      "occupied_at_benches": 0
+    },
+    "overhead_sites": 771,
+    "max_roof_change_m": 0.0
+  }
+]

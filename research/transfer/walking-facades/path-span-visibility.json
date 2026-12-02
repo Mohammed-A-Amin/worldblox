@@ -1,0 +1,302 @@
+[
+  {
+    "changed_face_probes": 649,
+    "mesh": "r00_c00_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 504,
+    "mesh": "r00_c01_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 1014,
+    "mesh": "r00_c02_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 245,
+    "mesh": "r00_c03_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 181,
+    "mesh": "r00_c04_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 477,
+    "mesh": "r00_c06_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 123,
+    "mesh": "r00_c07_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 464,
+    "mesh": "r00_c07_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 536,
+    "mesh": "r01_c00_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 68,
+    "mesh": "r01_c01_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 108,
+    "mesh": "r01_c01_brick_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 94,
+    "mesh": "r01_c01_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 210,
+    "mesh": "r01_c02_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 103,
+    "mesh": "r01_c03_concrete_3",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 94,
+    "mesh": "r01_c04_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 78,
+    "mesh": "r01_c05_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 523,
+    "mesh": "r01_c06_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 597,
+    "mesh": "r01_c07_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 106,
+    "mesh": "r01_c08_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 262,
+    "mesh": "r01_c09_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 284,
+    "mesh": "r01_c10_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 634,
+    "mesh": "r02_c00_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 102,
+    "mesh": "r02_c01_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 142,
+    "mesh": "r02_c01_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 210,
+    "mesh": "r02_c02_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 184,
+    "mesh": "r02_c02_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 126,
+    "mesh": "r02_c03_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 124,
+    "mesh": "r02_c04_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 287,
+    "mesh": "r02_c04_concrete_3",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 234,
+    "mesh": "r02_c05_concrete_3",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 92,
+    "mesh": "r02_c06_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 112,
+    "mesh": "r02_c07_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 562,
+    "mesh": "r02_c08_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 225,
+    "mesh": "r02_c09_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 242,
+    "mesh": "r02_c10_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 668,
+    "mesh": "r03_c00_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 178,
+    "mesh": "r03_c01_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 667,
+    "mesh": "r03_c01_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 94,
+    "mesh": "r03_c02_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 248,
+    "mesh": "r03_c02_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 110,
+    "mesh": "r03_c02_pavers_8",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 120,
+    "mesh": "r03_c04_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 197,
+    "mesh": "r03_c05_concrete_3",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 183,
+    "mesh": "r03_c08_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 246,
+    "mesh": "r03_c09_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 322,
+    "mesh": "r04_c00_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 166,
+    "mesh": "r04_c01_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 179,
+    "mesh": "r04_c05_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 254,
+    "mesh": "r04_c06_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 80,
+    "mesh": "r04_c06_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 91,
+    "mesh": "r04_c07_asphalt_0",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 82,
+    "mesh": "r04_c07_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 194,
+    "mesh": "r04_c08_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 109,
+    "mesh": "r04_c09_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 108,
+    "mesh": "r04_c09_pavers_5",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 293,
+    "mesh": "r05_c00_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 167,
+    "mesh": "r05_c02_concrete_2",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 90,
+    "mesh": "r05_c03_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 304,
+    "mesh": "r05_c06_concrete_1",
+    "new_overlaps": {}
+  },
+  {
+    "changed_face_probes": 88,
+    "mesh": "r05_c07_concrete_2",
+    "new_overlaps": {}
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "berkeley": {
+    "buildings": {
+      "feature_records": 407,
+      "height": 9,
+      "building:levels": 198,
+      "roof:shape": 8,
+      "roof:height": 0,
+      "building:material": 2,
+      "building:colour": 0
+    },
+    "pedestrian_ways": {
+      "feature_records": 1728,
+      "width": 0,
+      "est_width": 0,
+      "surface": 775,
+      "incline": 60
+    },
+    "stairways": {
+      "feature_records": 401,
+      "width": 0,
+      "step_count": 87,
+      "incline": 181,
+      "handrail": 142
+    },
+    "trees": {
+      "feature_records": 187,
+      "height": 0,
+      "species": 91,
+      "diameter_crown": 0
+    }
+  },
+  "nairobi": {
+    "buildings": {
+      "feature_records": 13,
+      "height": 1,
+      "building:levels": 8,
+      "roof:shape": 6,
+      "roof:height": 0,
+      "building:material": 0,
+      "building:colour": 2
+    },
+    "pedestrian_ways": {
+      "feature_records": 4,
+      "width": 0,
+      "est_width": 0,
+      "surface": 0,
+      "incline": 0
+    },
+    "stairways": {
+      "feature_records": 0,
+      "width": 0,
+      "step_count": 0,
+      "incline": 0,
+      "handrail": 0
+    },
+    "trees": {
+      "feature_records": 0,
+      "height": 0,
+      "species": 0,
+      "diameter_crown": 0
+    }
+  }
+}

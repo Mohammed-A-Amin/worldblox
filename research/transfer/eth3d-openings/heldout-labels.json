@@ -1,0 +1,11 @@
+{
+ "image":"DSC_0292.JPG","size":[1000,666],
+ "scope":"Assistant marked visible four glazed arched facade bays before overlaying the fixed generated candidate. Edge bays are truncated by the photo. The base of the second opening is obscured by a shelf; its lower bound is approximate. No other facade regions are rated. A bounding rectangle includes the masonry above the curved head at its corners.",
+ "boxes":[
+ {"box":[0,43,151,281],"clipped":true,"center_probe":[68,158]},
+ {"box":[269,31,429,281],"clipped":false,"center_probe":[349,150],"occluded_base":true},
+ {"box":[569,22,749,284],"clipped":false,"center_probe":[649,155]},
+ {"box":[889,7,1000,281],"clipped":true,"center_probe":[951,150]}
+ ],
+ "solid_probes":[[205,162],[502,155],[807,152],[444,80],[853,235],[159,237]]
+}

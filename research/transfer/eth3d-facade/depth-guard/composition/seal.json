@@ -1,0 +1,2718 @@
+{
+  "composition_sha256": "596fdf0f82ae07aa94e4279f27bca430fcf6fd93be4236387213702cce9eadfc",
+  "f40_original_sha256": "d9050f4d3bb20e804953f06ca079e9b57602c5d00781979a2060bea5f8f2f381",
+  "nodes": {
+    "a-0": {
+      "after": {
+        "faces": 1189,
+        "geometry_sha256": "b8b5513c9bd4f22591c1b68f39ef48475467607430a9fb26e549194273cd4b93",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1189,
+        "geometry_sha256": "b8b5513c9bd4f22591c1b68f39ef48475467607430a9fb26e549194273cd4b93",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-1": {
+      "after": {
+        "faces": 162,
+        "geometry_sha256": "0b865b1720c8f74a42e9b36ea9ca318b41ae1727def9ccd0f60f41b1a3949e40",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 162,
+        "geometry_sha256": "0b865b1720c8f74a42e9b36ea9ca318b41ae1727def9ccd0f60f41b1a3949e40",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-10": {
+      "after": {
+        "faces": 547,
+        "geometry_sha256": "1cde4931685f15de32a705d19dd06b7efd9916aef29a4f4cbd48f77c2ec9a6dd",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 547,
+        "geometry_sha256": "1cde4931685f15de32a705d19dd06b7efd9916aef29a4f4cbd48f77c2ec9a6dd",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-11": {
+      "after": {
+        "faces": 1636,
+        "geometry_sha256": "bbc3dc96a8ddfe07354074028a16b79d93970bde95a4e143e856929f34b9a627",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1636,
+        "geometry_sha256": "bbc3dc96a8ddfe07354074028a16b79d93970bde95a4e143e856929f34b9a627",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-12": {
+      "after": {
+        "faces": 1425,
+        "geometry_sha256": "38ca8f41307f853cd8f16f66696d2d86f56c96958b7ba9bb3caf6c5664dfc474",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1425,
+        "geometry_sha256": "38ca8f41307f853cd8f16f66696d2d86f56c96958b7ba9bb3caf6c5664dfc474",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-13": {
+      "after": {
+        "faces": 506,
+        "geometry_sha256": "24ced35c41a73d947850eb266feb340008f95ba6610e89d1844d2197df6105e0",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 506,
+        "geometry_sha256": "24ced35c41a73d947850eb266feb340008f95ba6610e89d1844d2197df6105e0",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-14": {
+      "after": {
+        "faces": 1026,
+        "geometry_sha256": "2d975618427adf0393d221e00ef937a7d3869eb70d1ed1403ab5fb8d2cf62331",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1026,
+        "geometry_sha256": "2d975618427adf0393d221e00ef937a7d3869eb70d1ed1403ab5fb8d2cf62331",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-15": {
+      "after": {
+        "faces": 345,
+        "geometry_sha256": "fd5ed4bb9599b889abf37123910e1215aa69738bd33953ce9d707f9827a78220",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 345,
+        "geometry_sha256": "fd5ed4bb9599b889abf37123910e1215aa69738bd33953ce9d707f9827a78220",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-16": {
+      "after": {
+        "faces": 703,
+        "geometry_sha256": "00e66aea17911471f120a7b2d5f408e63297190daa95510465638f17e0010236",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 581,
+        "geometry_sha256": "6ccc3851dc0ea23287a037492c1311f40164711d8cb449ac40fe305c663bd1ec",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-17": {
+      "after": {
+        "faces": 960,
+        "geometry_sha256": "250e3395641eccafa6fab036d005bdc9827e6177a3aa65af8b24eae02a7b6102",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1231,
+        "geometry_sha256": "917905782f5f6eac05cd96cdd40fce95348b8ed924e99cff14df241bfe852fdb",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-18": {
+      "after": {
+        "faces": 1566,
+        "geometry_sha256": "00ad9f005e073d37e3502a1defd5c80562b56af1b356c2f38b4c494c5a1c9b3f",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1566,
+        "geometry_sha256": "00ad9f005e073d37e3502a1defd5c80562b56af1b356c2f38b4c494c5a1c9b3f",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-19": {
+      "after": {
+        "faces": 1688,
+        "geometry_sha256": "157e2f376119d649122b19895fc766f0daac93ac534e256c391a7c6e257d3c96",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1688,
+        "geometry_sha256": "157e2f376119d649122b19895fc766f0daac93ac534e256c391a7c6e257d3c96",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-2": {
+      "after": {
+        "faces": 1621,
+        "geometry_sha256": "81483c20e23cb7d793bfeb095371af981119efd1693a1b1a6c80ab94293d865e",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1621,
+        "geometry_sha256": "81483c20e23cb7d793bfeb095371af981119efd1693a1b1a6c80ab94293d865e",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-20": {
+      "after": {
+        "faces": 289,
+        "geometry_sha256": "d5852c7b01daa3fc62fc8ec9bf9d7c400848357040a349e7a6e24efc337509ff",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 289,
+        "geometry_sha256": "d5852c7b01daa3fc62fc8ec9bf9d7c400848357040a349e7a6e24efc337509ff",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-21": {
+      "after": {
+        "faces": 2369,
+        "geometry_sha256": "a08f47d293141b05a4427e3f9c224acd8b5f6a17bdc92c40346072a906d42c94",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 2369,
+        "geometry_sha256": "a08f47d293141b05a4427e3f9c224acd8b5f6a17bdc92c40346072a906d42c94",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-22": {
+      "after": {
+        "faces": 2369,
+        "geometry_sha256": "04581ccdc15d2a4908f5956df8b77010fd2aa084496d85961b6aad8aa6f713a2",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 2369,
+        "geometry_sha256": "04581ccdc15d2a4908f5956df8b77010fd2aa084496d85961b6aad8aa6f713a2",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-23": {
+      "after": {
+        "faces": 2453,
+        "geometry_sha256": "e6a578e70cb8e22f8e85212c4fb08526d3acf8a5349617f33a714b8e0d9bc4e4",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 2453,
+        "geometry_sha256": "e6a578e70cb8e22f8e85212c4fb08526d3acf8a5349617f33a714b8e0d9bc4e4",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-24": {
+      "after": {
+        "faces": 610,
+        "geometry_sha256": "19fa8bae4eaba76cb980801b3fff506d4a4c248c0a32a99aba1407f41b74350a",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 610,
+        "geometry_sha256": "19fa8bae4eaba76cb980801b3fff506d4a4c248c0a32a99aba1407f41b74350a",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-25": {
+      "after": {
+        "faces": 557,
+        "geometry_sha256": "bf819155da1f0c444a4defd79c5396ed1f69a75b294bd8f23233a4d1a31a9b59",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 557,
+        "geometry_sha256": "bf819155da1f0c444a4defd79c5396ed1f69a75b294bd8f23233a4d1a31a9b59",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-26": {
+      "after": {
+        "faces": 679,
+        "geometry_sha256": "39180c7c11d4d39077d1d8fa01e98de7f4a368d0ef6056ec99a6f26ca8e8818f",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 679,
+        "geometry_sha256": "39180c7c11d4d39077d1d8fa01e98de7f4a368d0ef6056ec99a6f26ca8e8818f",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-27": {
+      "after": {
+        "faces": 545,
+        "geometry_sha256": "8292ce1aee81b74adeffa63c7231c4883c71145546b9aebaffa804eaf6e9b352",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 545,
+        "geometry_sha256": "8292ce1aee81b74adeffa63c7231c4883c71145546b9aebaffa804eaf6e9b352",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-3": {
+      "after": {
+        "faces": 977,
+        "geometry_sha256": "d7bf18c05f00e85ff4ec2257c0ab8831cbf5298ea23dc2f28e15fdcd1174d747",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 977,
+        "geometry_sha256": "d7bf18c05f00e85ff4ec2257c0ab8831cbf5298ea23dc2f28e15fdcd1174d747",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-4": {
+      "after": {
+        "faces": 873,
+        "geometry_sha256": "e8d624fcb23b3cdd67d83066df4d490ee13472e03db6453f420d1b775c6c48dd",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 873,
+        "geometry_sha256": "e8d624fcb23b3cdd67d83066df4d490ee13472e03db6453f420d1b775c6c48dd",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-5": {
+      "after": {
+        "faces": 1061,
+        "geometry_sha256": "a46c6b547b7b029479a646457ccd8ad818726113f41c04e100e4dcb7191e1af9",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1061,
+        "geometry_sha256": "a46c6b547b7b029479a646457ccd8ad818726113f41c04e100e4dcb7191e1af9",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-6": {
+      "after": {
+        "faces": 1670,
+        "geometry_sha256": "4097746aaa310d1c6948c6a1404442a9e05253e860821d5efa640b21cda999bc",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1670,
+        "geometry_sha256": "4097746aaa310d1c6948c6a1404442a9e05253e860821d5efa640b21cda999bc",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-7": {
+      "after": {
+        "faces": 903,
+        "geometry_sha256": "854884a198dcba4926e83d4a9e2dfb5051b703f3f8466b8637c95e381b0494e0",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 903,
+        "geometry_sha256": "854884a198dcba4926e83d4a9e2dfb5051b703f3f8466b8637c95e381b0494e0",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-8": {
+      "after": {
+        "faces": 844,
+        "geometry_sha256": "2ddce064dd18a40a1ae0f6d15343fa83a30de283c889168c30e3e83193722c81",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 844,
+        "geometry_sha256": "2ddce064dd18a40a1ae0f6d15343fa83a30de283c889168c30e3e83193722c81",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "a-9": {
+      "after": {
+        "faces": 1252,
+        "geometry_sha256": "9df967635b5e1894f0e2c33118fde7489fd41297569cf34120c92354ba83cdc6",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 1252,
+        "geometry_sha256": "9df967635b5e1894f0e2c33118fde7489fd41297569cf34120c92354ba83cdc6",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-0": {
+      "after": {
+        "faces": 680,
+        "geometry_sha256": "30ce2660c07e8c563dd277c5faaaf9caca4fc0c3747692d2504e9112afdfe169",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 680,
+        "geometry_sha256": "30ce2660c07e8c563dd277c5faaaf9caca4fc0c3747692d2504e9112afdfe169",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-1": {
+      "after": {
+        "faces": 839,
+        "geometry_sha256": "325e10cb0671ad78ee130dbdf9d5400ee4f7b18b453288aaa77bb3fa6095a02b",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 839,
+        "geometry_sha256": "325e10cb0671ad78ee130dbdf9d5400ee4f7b18b453288aaa77bb3fa6095a02b",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-2": {
+      "after": {
+        "faces": 914,
+        "geometry_sha256": "caaf3c3ec8c02dbd477955ee5e5327a13f7322355da1150e974b112a7771c314",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 914,
+        "geometry_sha256": "caaf3c3ec8c02dbd477955ee5e5327a13f7322355da1150e974b112a7771c314",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-3": {
+      "after": {
+        "faces": 380,
+        "geometry_sha256": "bfac1221cc33360c64e2a1a6fe2d73d939b857ede3c99dde22d727b00ef16298",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 380,
+        "geometry_sha256": "bfac1221cc33360c64e2a1a6fe2d73d939b857ede3c99dde22d727b00ef16298",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-4": {
+      "after": {
+        "faces": 535,
+        "geometry_sha256": "d9f46c95c3e06a384e242e17fe2a721e8c380fcb6e07bba73bd2e93c928391c1",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 535,
+        "geometry_sha256": "d9f46c95c3e06a384e242e17fe2a721e8c380fcb6e07bba73bd2e93c928391c1",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-5": {
+      "after": {
+        "faces": 272,
+        "geometry_sha256": "29c0198ef2d4fd8d0f723d71bc9ed2d1856df6f15cc33e87578b9889ccf29850",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 272,
+        "geometry_sha256": "29c0198ef2d4fd8d0f723d71bc9ed2d1856df6f15cc33e87578b9889ccf29850",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "b-6": {
+      "after": {
+        "faces": 240,
+        "geometry_sha256": "6e80e37f2c7a9d6bc48c0d2de47a5248bf45ff76ec381050d68d72ba38683ad3",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "before": {
+        "faces": 240,
+        "geometry_sha256": "6e80e37f2c7a9d6bc48c0d2de47a5248bf45ff76ec381050d68d72ba38683ad3",
+        "material": {
+          "color": null,
+          "doubleSided": true,
+          "metallic": null,
+          "name": null,
+          "roughness": 1.0
+        },
+        "transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "opening_provenance": {
+    "a": {
+      "changed": [
+        "a-16",
+        "a-17"
+      ],
+      "f36_input_sha256": "61dfa4b733f10dded37481c73332cfac777426a2ae458c1051d5da0055bf5eaf",
+      "f41_input_sha256": "cd172b8102a8ed16ebbbba6b9580f7554b3ba9662cd81ee94bc645ca3ad70889"
+    },
+    "b": {
+      "changed": [],
+      "f36_input_sha256": "20de48cf42e177d048f251689fb702898446ab6d04e66f54e6f5f5bf3c0b1117",
+      "f41_input_sha256": "e8e2929621f6345a9f27ec2da956f14c197b904204d4aee7d9ab01f2a7ddb04a"
+    }
+  },
+  "protocol_sha256": "5683878ce372ed3e17baf8a7439e17f6a7b82f43bb467cfb16fffcbd0eb0471a",
+  "source_station_sha256": "14a8c4ecd82f5d0bac1af4a2e3e280454095ee39ea9c42c7b97d50b30ab50950",
+  "unchanged_nodes": [
+    "a-0",
+    "a-1",
+    "a-10",
+    "a-11",
+    "a-12",
+    "a-13",
+    "a-14",
+    "a-15",
+    "a-18",
+    "a-19",
+    "a-2",
+    "a-20",
+    "a-21",
+    "a-22",
+    "a-23",
+    "a-24",
+    "a-25",
+    "a-26",
+    "a-27",
+    "a-3",
+    "a-4",
+    "a-5",
+    "a-6",
+    "a-7",
+    "a-8",
+    "a-9",
+    "b-0",
+    "b-1",
+    "b-2",
+    "b-3",
+    "b-4",
+    "b-5",
+    "b-6"
+  ]
+}

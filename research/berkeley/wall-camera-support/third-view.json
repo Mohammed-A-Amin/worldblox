@@ -1,0 +1,204 @@
+{
+ "grade": "Absolute error cannot be computed from assumed level + camera-up alignment, GPS only and unlocated facade fragments. A successful texture match validates relative pixel prediction and can be shared across duplicate surfaces.",
+ "tested": [
+  {
+   "candidate": 0,
+   "provisional_plan_mapped_along_normal_m": [
+    -14.814069011627161,
+    15.209524327241805
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 1,
+   "provisional_plan_mapped_along_normal_m": [
+    -14.539874283034637,
+    15.079253246249294
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 2,
+   "provisional_plan_mapped_along_normal_m": [
+    -14.561554771151117,
+    15.046388782114649
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 3,
+   "provisional_plan_mapped_along_normal_m": [
+    -14.575947942645746,
+    14.97880230771057
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 4,
+   "provisional_plan_mapped_along_normal_m": [
+    19.42485471217194,
+    4.0661646864913275
+   ],
+   "same_tie_third_view_observations": [
+    {
+     "extra_view": "332129543",
+     "passed": false,
+     "projected_xy": [
+      979.3926037022414,
+      568.0832272216079
+     ],
+     "two_sources": [
+      {
+       "cc": 0.8931245803833008,
+       "dist_px": 1.0997284163517698,
+       "gap": 0.22588121891021729,
+       "xy": [
+        980,
+        569
+       ]
+      },
+      {
+       "cc": 0.7483413219451904,
+       "dist_px": 2.501547669350493,
+       "gap": 0.10127276182174683,
+       "xy": [
+        981,
+        570
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "candidate": 5,
+   "provisional_plan_mapped_along_normal_m": [
+    11.287864264669393,
+    4.274501843009914
+   ],
+   "same_tie_third_view_observations": [
+    {
+     "extra_view": "332129543",
+     "passed": false,
+     "projected_xy": [
+      1032.6890033885563,
+      564.763194382366
+     ],
+     "two_sources": [
+      {
+       "cc": 0.18941275775432587,
+       "dist_px": 2.959801912202643,
+       "gap": 0.07294592261314392,
+       "xy": [
+        1030,
+        566
+       ]
+      },
+      {
+       "cc": 0.27405616641044617,
+       "dist_px": 6.970906017170359,
+       "gap": 0.1149575263261795,
+       "xy": [
+        1031,
+        558
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "candidate": 6,
+   "provisional_plan_mapped_along_normal_m": [
+    10.444098889558326,
+    4.1155684673627455
+   ],
+   "same_tie_third_view_observations": [
+    {
+     "extra_view": "332129543",
+     "passed": false,
+     "projected_xy": [
+      1043.0342717520446,
+      573.9161342952276
+     ],
+     "two_sources": [
+      {
+       "cc": 0.1527530550956726,
+       "dist_px": 6.983233107846433,
+       "gap": 0.022034987807273865,
+       "xy": [
+        1044,
+        567
+       ]
+      },
+      {
+       "cc": 0.13096439838409424,
+       "dist_px": 6.916219208687046,
+       "gap": 0.021931134164333344,
+       "xy": [
+        1043,
+        567
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "candidate": 7,
+   "provisional_plan_mapped_along_normal_m": [
+    10.176994798370727,
+    3.7164310047270184
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 8,
+   "provisional_plan_mapped_along_normal_m": [
+    10.479473758186764,
+    3.101939527371154
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 9,
+   "provisional_plan_mapped_along_normal_m": [
+    10.38980789789842,
+    3.114790762609804
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 10,
+   "provisional_plan_mapped_along_normal_m": [
+    10.415462878562824,
+    3.0674403767062213
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 11,
+   "provisional_plan_mapped_along_normal_m": [
+    10.551097582767179,
+    2.9509617342458547
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 12,
+   "provisional_plan_mapped_along_normal_m": [
+    11.28050005509965,
+    2.221637812807906
+   ],
+   "same_tie_third_view_observations": []
+  },
+  {
+   "candidate": 13,
+   "provisional_plan_mapped_along_normal_m": [
+    15.081115880392781,
+    0.2844698227363911
+   ],
+   "same_tie_third_view_observations": []
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+  "berkeley-rack-surfaces-gated": {
+    "all": {
+      "sites": 9410,
+      "reference_street": 6002,
+      "street_covered": 2644,
+      "landscape_covered": 480,
+      "added": 0,
+      "added_street": 0,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1371002799": {
+      "sites": 3225,
+      "reference_street": 2660,
+      "street_covered": 806,
+      "landscape_covered": 0,
+      "added": 0,
+      "added_street": 0,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1379450167": {
+      "sites": 3353,
+      "reference_street": 2875,
+      "street_covered": 1731,
+      "landscape_covered": 49,
+      "added": 0,
+      "added_street": 0,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1411037930": {
+      "sites": 2832,
+      "reference_street": 467,
+      "street_covered": 107,
+      "landscape_covered": 431,
+      "added": 0,
+      "added_street": 0,
+      "added_landscape": 0,
+      "loss": 0
+    }
+  },
+  "berkeley-rack-connect-nearest": {
+    "all": {
+      "sites": 9410,
+      "reference_street": 6002,
+      "street_covered": 2891,
+      "landscape_covered": 499,
+      "added": 267,
+      "added_street": 247,
+      "added_landscape": 19,
+      "loss": 0
+    },
+    "w1371002799": {
+      "sites": 3225,
+      "reference_street": 2660,
+      "street_covered": 994,
+      "landscape_covered": 0,
+      "added": 188,
+      "added_street": 188,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1379450167": {
+      "sites": 3353,
+      "reference_street": 2875,
+      "street_covered": 1775,
+      "landscape_covered": 49,
+      "added": 44,
+      "added_street": 44,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1411037930": {
+      "sites": 2832,
+      "reference_street": 467,
+      "street_covered": 122,
+      "landscape_covered": 450,
+      "added": 35,
+      "added_street": 15,
+      "added_landscape": 19,
+      "loss": 0
+    }
+  },
+  "berkeley-rack-connect-footway": {
+    "all": {
+      "sites": 9410,
+      "reference_street": 6002,
+      "street_covered": 2703,
+      "landscape_covered": 499,
+      "added": 79,
+      "added_street": 59,
+      "added_landscape": 19,
+      "loss": 0
+    },
+    "w1371002799": {
+      "sites": 3225,
+      "reference_street": 2660,
+      "street_covered": 806,
+      "landscape_covered": 0,
+      "added": 0,
+      "added_street": 0,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1379450167": {
+      "sites": 3353,
+      "reference_street": 2875,
+      "street_covered": 1775,
+      "landscape_covered": 49,
+      "added": 44,
+      "added_street": 44,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1411037930": {
+      "sites": 2832,
+      "reference_street": 467,
+      "street_covered": 122,
+      "landscape_covered": 450,
+      "added": 35,
+      "added_street": 15,
+      "added_landscape": 19,
+      "loss": 0
+    }
+  },
+  "berkeley-rack-connect-all": {
+    "all": {
+      "sites": 9410,
+      "reference_street": 6002,
+      "street_covered": 2965,
+      "landscape_covered": 499,
+      "added": 341,
+      "added_street": 321,
+      "added_landscape": 19,
+      "loss": 0
+    },
+    "w1371002799": {
+      "sites": 3225,
+      "reference_street": 2660,
+      "street_covered": 994,
+      "landscape_covered": 0,
+      "added": 188,
+      "added_street": 188,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1379450167": {
+      "sites": 3353,
+      "reference_street": 2875,
+      "street_covered": 1849,
+      "landscape_covered": 49,
+      "added": 118,
+      "added_street": 118,
+      "added_landscape": 0,
+      "loss": 0
+    },
+    "w1411037930": {
+      "sites": 2832,
+      "reference_street": 467,
+      "street_covered": 122,
+      "landscape_covered": 450,
+      "added": 35,
+      "added_street": 15,
+      "added_landscape": 19,
+      "loss": 0
+    }
+  }
+}

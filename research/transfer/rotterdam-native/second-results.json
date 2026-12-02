@@ -1,0 +1,770 @@
+{
+  "acquisition_groups": {
+    "ahn3": 1,
+    "ahn4": 1,
+    "ahn5": 13
+  },
+  "all": {
+    "common_sites": 5318,
+    "eligible_sites": 5318,
+    "features": 13,
+    "gate_chose_native": 1,
+    "methods": {
+      "construction_gate": {
+        "above_2m": 0,
+        "hits": 5318,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.36975464528234503,
+        "roof_triangles": 567,
+        "worsened_over_5cm": 0
+      },
+      "flat": {
+        "above_2m": 4,
+        "hits": 5318,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 2.1620100168081433,
+        "roof_triangles": 564,
+        "worsened_over_5cm": 12
+      },
+      "native_with_fallback": {
+        "above_2m": 0,
+        "hits": 5318,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.3901217023612581,
+        "roof_triangles": 590,
+        "worsened_over_5cm": 1
+      },
+      "supplied": {
+        "above_2m": 0,
+        "hits": 5318,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.3710160232369794,
+        "roof_triangles": 564,
+        "worsened_over_5cm": 0
+      }
+    },
+    "scored": 13
+  },
+  "construction_choices_sha256": "dc8870cd47be3bac50823d183e8e06124c9df6f4ac67bc9ef4f54d65e6c316db",
+  "excluded_supplied_acquisitions": [
+    "NL.IMBAG.Pand.0599100000631850",
+    "NL.IMBAG.Pand.0599100000631859"
+  ],
+  "full_native_run_sha256": "9ca8664921e77c76d7bb8484579b886e90707abb1bd9612a6d887afd9145772d",
+  "native_exportable_only": {
+    "common_sites": 4390,
+    "eligible_sites": 4390,
+    "features": 9,
+    "gate_chose_native": 1,
+    "methods": {
+      "construction_gate": {
+        "above_2m": 0,
+        "hits": 4390,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.3719843991511038,
+        "roof_triangles": 403,
+        "worsened_over_5cm": 0
+      },
+      "flat": {
+        "above_2m": 2,
+        "hits": 4390,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 2.307986503177219,
+        "roof_triangles": 400,
+        "worsened_over_5cm": 8
+      },
+      "native_with_fallback": {
+        "above_2m": 0,
+        "hits": 4390,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.40140348159842265,
+        "roof_triangles": 426,
+        "worsened_over_5cm": 1
+      },
+      "supplied": {
+        "above_2m": 0,
+        "hits": 4390,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.3738063895300201,
+        "roof_triangles": 400,
+        "worsened_over_5cm": 0
+      }
+    },
+    "scored": 9
+  },
+  "records": [
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.061354192469034174,
+          "p90": 0.1833703615804101
+        },
+        "flat": {
+          "median": 0.5949993133544922,
+          "p90": 1.252040481567383
+        },
+        "native_with_fallback": {
+          "median": 0.061354192469034174,
+          "p90": 0.1833703615804101
+        },
+        "supplied": {
+          "median": 0.061354192469034174,
+          "p90": 0.1833703615804101
+        }
+      },
+      "hits": {
+        "construction_gate": 313,
+        "flat": 313,
+        "native_with_fallback": 313,
+        "supplied": 313
+      },
+      "id": "NL.IMBAG.Pand.0599100000187001",
+      "native_mode": "standard",
+      "native_rejection": "Native triangulated building is not a closed positive solid",
+      "native_sha256": null,
+      "native_status": "rejected",
+      "paired": 313,
+      "primary_p90_m": {
+        "flat": 0.9884003639221192,
+        "native_with_fallback": 0.45550323845182467,
+        "supplied": 0.45550323845182467
+      },
+      "primary_pairs": 314,
+      "primary_supplied_hits": 314,
+      "reference_observations": 313,
+      "roof_triangles": {
+        "construction_gate": 65,
+        "flat": 65,
+        "native_with_fallback": 65,
+        "supplied": 65
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04493750471391422,
+          "p90": 0.5514091061888814
+        },
+        "flat": {
+          "median": 0.053299903869628906,
+          "p90": 0.5326194763183596
+        },
+        "native_with_fallback": {
+          "median": 0.046326540809682015,
+          "p90": 0.5938972079009951
+        },
+        "supplied": {
+          "median": 0.04493750471391422,
+          "p90": 0.5514091061888814
+        }
+      },
+      "hits": {
+        "construction_gate": 39,
+        "flat": 39,
+        "native_with_fallback": 39,
+        "supplied": 39
+      },
+      "id": "NL.IMBAG.Pand.0599100000631929",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "847a99a1f37733d5e8ba36c3980798b01eee9ccc1061b83923b2c6d088c16bfe",
+      "native_status": "exported",
+      "paired": 39,
+      "primary_p90_m": {
+        "flat": 0.039800071716308616,
+        "native_with_fallback": 0.6837384023707049,
+        "supplied": 0.6858222043483962
+      },
+      "primary_pairs": 39,
+      "primary_supplied_hits": 39,
+      "reference_observations": 39,
+      "roof_triangles": {
+        "construction_gate": 16,
+        "flat": 16,
+        "native_with_fallback": 20,
+        "supplied": 16
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.08772126697397553,
+          "p90": 0.5057010143736811
+        },
+        "flat": {
+          "median": 0.47429847717285156,
+          "p90": 0.7006988525390625
+        },
+        "native_with_fallback": {
+          "median": 0.09050840495548584,
+          "p90": 0.49876824367477823
+        },
+        "supplied": {
+          "median": 0.08772126697397553,
+          "p90": 0.5057010143736811
+        }
+      },
+      "hits": {
+        "construction_gate": 211,
+        "flat": 211,
+        "native_with_fallback": 211,
+        "supplied": 211
+      },
+      "id": "NL.IMBAG.Pand.0599100000631930",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "fec0bd1d69545fadf7f6d17e8386c8f14d5e42c213d2739757923891a0ac73e6",
+      "native_status": "exported",
+      "paired": 211,
+      "primary_p90_m": {
+        "flat": 0.6490001678466797,
+        "native_with_fallback": 0.758247825486805,
+        "supplied": 0.7763868777935592
+      },
+      "primary_pairs": 211,
+      "primary_supplied_hits": 211,
+      "reference_observations": 211,
+      "roof_triangles": {
+        "construction_gate": 56,
+        "flat": 56,
+        "native_with_fallback": 69,
+        "supplied": 56
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.05636563563288277,
+          "p90": 0.12690034883620527
+        },
+        "flat": {
+          "median": 0.4201984405517578,
+          "p90": 0.8758205413818361
+        },
+        "native_with_fallback": {
+          "median": 0.05636563563288277,
+          "p90": 0.12690034883620527
+        },
+        "supplied": {
+          "median": 0.05636563563288277,
+          "p90": 0.12690034883620527
+        }
+      },
+      "hits": {
+        "construction_gate": 105,
+        "flat": 105,
+        "native_with_fallback": 105,
+        "supplied": 105
+      },
+      "id": "NL.IMBAG.Pand.0599100000631933",
+      "native_mode": "standard",
+      "native_rejection": "Native triangulated building is not a closed positive solid",
+      "native_sha256": null,
+      "native_status": "rejected",
+      "paired": 105,
+      "primary_p90_m": {
+        "flat": 0.7260997772216797,
+        "native_with_fallback": 0.37062432365367004,
+        "supplied": 0.37062432365367004
+      },
+      "primary_pairs": 105,
+      "primary_supplied_hits": 105,
+      "reference_observations": 105,
+      "roof_triangles": {
+        "construction_gate": 10,
+        "flat": 10,
+        "native_with_fallback": 10,
+        "supplied": 10
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.06218046233962937,
+          "p90": 0.13690646749497334
+        },
+        "flat": {
+          "median": 0.3503999710083008,
+          "p90": 0.815260124206543
+        },
+        "native_with_fallback": {
+          "median": 0.058230869168831134,
+          "p90": 0.10056713863008968
+        },
+        "supplied": {
+          "median": 0.06218046233962937,
+          "p90": 0.13690646749497334
+        }
+      },
+      "hits": {
+        "construction_gate": 107,
+        "flat": 107,
+        "native_with_fallback": 107,
+        "supplied": 107
+      },
+      "id": "NL.IMBAG.Pand.0599100000650075",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "46c563b1e1c4322b1854b927a903cdc33b8bb52b02b3dbe2bdaf5407deae0dfc",
+      "native_status": "exported",
+      "paired": 107,
+      "primary_p90_m": {
+        "flat": 0.5338001251220703,
+        "native_with_fallback": 0.25872220282091973,
+        "supplied": 0.25926573599667824
+      },
+      "primary_pairs": 107,
+      "primary_supplied_hits": 107,
+      "reference_observations": 107,
+      "roof_triangles": {
+        "construction_gate": 5,
+        "flat": 5,
+        "native_with_fallback": 5,
+        "supplied": 5
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04331597393808906,
+          "p90": 0.09535457724350388
+        },
+        "flat": {
+          "median": 0.35470008850097656,
+          "p90": 0.7203004837036133
+        },
+        "native_with_fallback": {
+          "median": 0.05140830197974111,
+          "p90": 0.10709838061598413
+        },
+        "supplied": {
+          "median": 0.04331597393808906,
+          "p90": 0.09535457724350388
+        }
+      },
+      "hits": {
+        "construction_gate": 107,
+        "flat": 107,
+        "native_with_fallback": 107,
+        "supplied": 107
+      },
+      "id": "NL.IMBAG.Pand.0599100000650076",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "a22d723bdf9efbd9ab07d862b7dc20259b76e3e351d2789f8377757a042ebfcf",
+      "native_status": "exported",
+      "paired": 107,
+      "primary_p90_m": {
+        "flat": 0.5184001922607423,
+        "native_with_fallback": 0.2460083834543525,
+        "supplied": 0.2376517832439511
+      },
+      "primary_pairs": 107,
+      "primary_supplied_hits": 107,
+      "reference_observations": 107,
+      "roof_triangles": {
+        "construction_gate": 4,
+        "flat": 4,
+        "native_with_fallback": 4,
+        "supplied": 4
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.057882901250130736,
+          "p90": 0.6803460790318298
+        },
+        "flat": {
+          "median": 0.4376497268676758,
+          "p90": 2.784340190887454
+        },
+        "native_with_fallback": {
+          "median": 0.057882901250130736,
+          "p90": 0.6803460790318298
+        },
+        "supplied": {
+          "median": 0.057882901250130736,
+          "p90": 0.6803460790318298
+        }
+      },
+      "hits": {
+        "construction_gate": 274,
+        "flat": 274,
+        "native_with_fallback": 274,
+        "supplied": 274
+      },
+      "id": "NL.IMBAG.Pand.0599100000650077",
+      "native_mode": "standard",
+      "native_rejection": "Native triangulated building is not a closed positive solid",
+      "native_sha256": null,
+      "native_status": "rejected",
+      "paired": 274,
+      "primary_p90_m": {
+        "flat": 2.0039006233215333,
+        "native_with_fallback": 0.48320197719400293,
+        "supplied": 0.48320197719400293
+      },
+      "primary_pairs": 274,
+      "primary_supplied_hits": 274,
+      "reference_observations": 274,
+      "roof_triangles": {
+        "construction_gate": 43,
+        "flat": 43,
+        "native_with_fallback": 43,
+        "supplied": 43
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.050968375056077875,
+          "p90": 0.11454600404160598
+        },
+        "flat": {
+          "median": 0.34869956970214844,
+          "p90": 0.7074499130249023
+        },
+        "native_with_fallback": {
+          "median": 0.06330296276347536,
+          "p90": 0.12454940150418015
+        },
+        "supplied": {
+          "median": 0.050968375056077875,
+          "p90": 0.11454600404160598
+        }
+      },
+      "hits": {
+        "construction_gate": 86,
+        "flat": 86,
+        "native_with_fallback": 86,
+        "supplied": 86
+      },
+      "id": "NL.IMBAG.Pand.0599100000650099",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "cc88f995391efe975973d622b584a1734d745e2011fea905c534b21f92240286",
+      "native_status": "exported",
+      "paired": 86,
+      "primary_p90_m": {
+        "flat": 0.4929995536804199,
+        "native_with_fallback": 0.36308317827786674,
+        "supplied": 0.3402235499681199
+      },
+      "primary_pairs": 86,
+      "primary_supplied_hits": 86,
+      "reference_observations": 86,
+      "roof_triangles": {
+        "construction_gate": 24,
+        "flat": 24,
+        "native_with_fallback": 29,
+        "supplied": 24
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04586202823443841,
+          "p90": 0.8603769431680366
+        },
+        "flat": {
+          "median": 0.42930030822753906,
+          "p90": 9.348400115966797
+        },
+        "native_with_fallback": {
+          "median": 0.04586202823443841,
+          "p90": 0.8603769431680366
+        },
+        "supplied": {
+          "median": 0.042916880673434576,
+          "p90": 0.8767748565782831
+        }
+      },
+      "hits": {
+        "construction_gate": 141,
+        "flat": 141,
+        "native_with_fallback": 141,
+        "supplied": 141
+      },
+      "id": "NL.IMBAG.Pand.0599100000650101",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "fd95b95ac09a2c27bc3d52f96f9b24c3575747fe7e2bcf861a93b1e5084ddf05",
+      "native_status": "exported",
+      "paired": 141,
+      "primary_p90_m": {
+        "flat": 9.172799682617187,
+        "native_with_fallback": 0.584069073855912,
+        "supplied": 0.7555483239028457
+      },
+      "primary_pairs": 143,
+      "primary_supplied_hits": 143,
+      "reference_observations": 141,
+      "roof_triangles": {
+        "construction_gate": 35,
+        "flat": 32,
+        "native_with_fallback": 35,
+        "supplied": 32
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": true
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.10328677420668342,
+          "p90": 0.468334006862106
+        },
+        "flat": {
+          "median": 1.194549560546875,
+          "p90": 2.4220504760742188
+        },
+        "native_with_fallback": {
+          "median": 0.10328677420668342,
+          "p90": 0.468334006862106
+        },
+        "supplied": {
+          "median": 0.10328677420668342,
+          "p90": 0.468334006862106
+        }
+      },
+      "hits": {
+        "construction_gate": 236,
+        "flat": 236,
+        "native_with_fallback": 236,
+        "supplied": 236
+      },
+      "id": "NL.IMBAG.Pand.0599100000671566",
+      "native_mode": "standard",
+      "native_rejection": "Native triangulated building is not a closed positive solid",
+      "native_sha256": null,
+      "native_status": "rejected",
+      "paired": 236,
+      "primary_p90_m": {
+        "flat": 2.4574005126953127,
+        "native_with_fallback": 1.123877083268625,
+        "supplied": 1.123877083268625
+      },
+      "primary_pairs": 237,
+      "primary_supplied_hits": 237,
+      "reference_observations": 236,
+      "roof_triangles": {
+        "construction_gate": 46,
+        "flat": 46,
+        "native_with_fallback": 46,
+        "supplied": 46
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04317646626298455,
+          "p90": 0.4218950298940846
+        },
+        "flat": {
+          "median": 1.4429006576538086,
+          "p90": 6.779319763183594
+        },
+        "native_with_fallback": {
+          "median": 0.04468600834854897,
+          "p90": 0.42477232028185413
+        },
+        "supplied": {
+          "median": 0.04317646626298455,
+          "p90": 0.4218950298940846
+        }
+      },
+      "hits": {
+        "construction_gate": 3619,
+        "flat": 3619,
+        "native_with_fallback": 3619,
+        "supplied": 3619
+      },
+      "id": "NL.IMBAG.Pand.0599100000760345",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "d5b2c4857a312eb18cb66652e6d3a5e79e4ace3fefe01e9acb457e67a7fb75fd",
+      "native_status": "exported",
+      "paired": 3619,
+      "primary_p90_m": {
+        "flat": 6.252000045776366,
+        "native_with_fallback": 0.4000539185791317,
+        "supplied": 0.3992693315533156
+      },
+      "primary_pairs": 3695,
+      "primary_supplied_hits": 3695,
+      "reference_observations": 3619,
+      "roof_triangles": {
+        "construction_gate": 233,
+        "flat": 233,
+        "native_with_fallback": 233,
+        "supplied": 233
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.10379044157404138,
+          "p90": 0.19368987059976472
+        },
+        "flat": {
+          "median": 0.24734926223754883,
+          "p90": 0.5623998641967773
+        },
+        "native_with_fallback": {
+          "median": 0.12883269407018538,
+          "p90": 0.2294384881759468
+        },
+        "supplied": {
+          "median": 0.10379044157404138,
+          "p90": 0.19368987059976472
+        }
+      },
+      "hits": {
+        "construction_gate": 56,
+        "flat": 56,
+        "native_with_fallback": 56,
+        "supplied": 56
+      },
+      "id": "NL.IMBAG.Pand.0599100000760361",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "edb5bd1f98a9142ff8793a1c796ef06a7a123688c3d39cb119f567e669f71ab4",
+      "native_status": "exported",
+      "paired": 56,
+      "primary_p90_m": {
+        "flat": 0.4330005645751953,
+        "native_with_fallback": 0.3647109578177954,
+        "supplied": 0.33531850227581383
+      },
+      "primary_pairs": 56,
+      "primary_supplied_hits": 56,
+      "reference_observations": 56,
+      "roof_triangles": {
+        "construction_gate": 13,
+        "flat": 13,
+        "native_with_fallback": 13,
+        "supplied": 13
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2023,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.16627424647443245,
+          "p90": 0.46798057935540277
+        },
+        "flat": {
+          "median": 0.3486499786376953,
+          "p90": 0.6054299354553222
+        },
+        "native_with_fallback": {
+          "median": 0.19620981413311434,
+          "p90": 0.6731632104339393
+        },
+        "supplied": {
+          "median": 0.16627424647443245,
+          "p90": 0.46798057935540277
+        }
+      },
+      "hits": {
+        "construction_gate": 24,
+        "flat": 24,
+        "native_with_fallback": 24,
+        "supplied": 24
+      },
+      "id": "NL.IMBAG.Pand.0599100010047812",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "6b26c040c31f808c3924c4d3402bcc5a87a787847937e3d0139c757b7d79e4b6",
+      "native_status": "exported",
+      "paired": 24,
+      "primary_p90_m": {
+        "flat": 0.941400146484375,
+        "native_with_fallback": 0.48484409926347066,
+        "supplied": 0.412611230463876
+      },
+      "primary_pairs": 27,
+      "primary_supplied_hits": 27,
+      "reference_observations": 24,
+      "roof_triangles": {
+        "construction_gate": 17,
+        "flat": 17,
+        "native_with_fallback": 18,
+        "supplied": 17
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    }
+  ],
+  "run": {
+    "binary": "roofer 1.0.0 (bb2a85a)",
+    "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+    "original_glb_sha256": "4695a5575de0f57e4aeecb51fba08558be35fe0bd5c3eae77df6847e0b372e32",
+    "protocol_sha256": "a965bd937caf0b2206be9798f2294e4f64a9486c3b3a32fcc1f88f0dcdead1f9",
+    "raw": {
+      "bounds": [
+        90372.07112111176,
+        436056.2294470625,
+        90499.86407187386,
+        436223.0018305694
+      ],
+      "classes": {
+        "1": 159350,
+        "2": 210206,
+        "26": 5935,
+        "6": 147410,
+        "9": 211
+      },
+      "crop_sha256": "f4c0e6aac089ac21f96e19e56ee9d4b513576b03efe36a62fe36453fb16afcbf",
+      "input_sha256": "3e13108085e9f38c76fbfee6341e4d9edbeaad323f9869a749153f7a6daa0106",
+      "input_url": "https://geotiles.citg.tudelft.nl/AHN5_T/37HN1_06.LAZ",
+      "raw_gps_time_range": [
+        355404866.7789871,
+        360328022.66234916
+      ],
+      "total": 523112
+    },
+    "source_models_sha256": "e0f35f01ee67f757abc6d3f515eadcb237e62129feba7e9c78ad25e4153d7a14",
+    "time_construction_seconds": 4.293153917009477,
+    "time_solver_seconds": 1.4557812919956632
+  },
+  "source_rasters": {
+    "construction": "e73d84adbb7dc73adfad1cb6ccbecaea2d59d7f60e97435d43156d16d327c74c",
+    "evaluation": "a6fd3932806c6beb5850caf304d44843b2498506765b92a6c18ad7cfeee2d75c"
+  }
+}

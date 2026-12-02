@@ -28,5 +28,142 @@
       "sha256": "5126109e54794342ff74fad8b32455620264ef10f6a5eb8d5558ded2302dee68",
       "license": "CC0-1.0"
     }
+  },
+  "portico": {
+    "labels": "Corresponding architectural landmarks picked in the primary and peer photographs at the 1000 px working width. Coordinates are pixels. The landing and roof front faces are distinct planes.",
+    "points_px": {
+      "canopy_left": [
+        [
+          385,
+          364
+        ],
+        [
+          436,
+          298
+        ]
+      ],
+      "canopy_right": [
+        [
+          536,
+          358
+        ],
+        [
+          610,
+          311
+        ]
+      ],
+      "pier_left_base": [
+        [
+          410,
+          490
+        ],
+        [
+          464,
+          464
+        ]
+      ],
+      "pier_right_base": [
+        [
+          508,
+          489
+        ],
+        [
+          578,
+          467
+        ]
+      ],
+      "arch_left": [
+        [
+          430,
+          392
+        ],
+        [
+          483,
+          346
+        ]
+      ],
+      "arch_crown": [
+        [
+          461,
+          378
+        ],
+        [
+          519,
+          326
+        ]
+      ],
+      "arch_right": [
+        [
+          493,
+          387
+        ],
+        [
+          557,
+          347
+        ]
+      ],
+      "landing_front_left": [
+        [
+          382,
+          540
+        ],
+        [
+          517,
+          535
+        ]
+      ],
+      "landing_front_right": [
+        [
+          490,
+          539
+        ],
+        [
+          644,
+          530
+        ]
+      ],
+      "left_stair_end_post": [
+        [
+          286,
+          538
+        ],
+        [
+          383,
+          530
+        ]
+      ],
+      "right_stair_end_post": [
+        [
+          590,
+          538
+        ],
+        [
+          751,
+          519
+        ]
+      ]
+    },
+    "check_px": {
+      "left_pier_upper_face": [
+        [
+          413,
+          421
+        ],
+        [
+          470,
+          376
+        ]
+      ],
+      "right_pier_upper_face": [
+        [
+          504,
+          428
+        ],
+        [
+          576,
+          393
+        ]
+      ]
+    }
   }
 }

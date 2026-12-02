@@ -1,0 +1,55 @@
+{
+  "frozen_reference_sha256": "9920f20ac23bf82bd2d96497fc4e853c5c46579cb00837c1a79db5e8c42e40a6",
+  "glb_sha256": "09f5110637075d9235b819562e33f1d0efad5e831e1a4d33a1995566bfee57f3",
+  "origin_east_up_south_m": [
+    744.6744868739439,
+    94.0,
+    450.58102178314743
+  ],
+  "eligible_points": 121,
+  "paired_points": 120,
+  "on_common_hits": {
+    "campus": {
+      "all_hits": 121,
+      "median_m": 0.43608450000000687,
+      "p90_m": 1.3750046000000014,
+      "mean_absolute_m": 0.7532442000000013
+    },
+    "roofer": {
+      "all_hits": 120,
+      "median_m": 0.13289100000000076,
+      "p90_m": 1.7323215000000058,
+      "mean_absolute_m": 0.6000292500000004
+    },
+    "landmark": {
+      "all_hits": 121,
+      "median_m": 0.15001358388958863,
+      "p90_m": 1.080749308290386,
+      "mean_absolute_m": 0.4732903373708621
+    }
+  },
+  "geometry": {
+    "eave_elevation_m": 107.2,
+    "frame": "regional X east / Y NAVD88 height / Z south, meters",
+    "geometry": "Three mansard and shallow-hip sections, dormer recesses and surrounds, actual roof crest geometry and chimney housings",
+    "source": "2021 USGS Alameda LiDAR sections, Daderot 2013 east image pair, c.1885 west archive elevation and UC Berkeley School of Information building description",
+    "dormer_counts": {
+      "east_center": 8,
+      "west_center": 7,
+      "north_end": 4,
+      "south_end": 4,
+      "wing_ox_eyes": 8
+    },
+    "estimated": "Material colors, individual slate pattern, dormer section depth, cresting motif, hidden flashing and small trim dimensions",
+    "highest_elevation_m": 114.88,
+    "triangles": {
+      "roof_slate": 1804,
+      "roof_copper": 288,
+      "roof_stone": 4764,
+      "roof_glass": 2024,
+      "roof_wood": 7972,
+      "roof_brick": 768,
+      "roof_iron": 11144
+    }
+  }
+}

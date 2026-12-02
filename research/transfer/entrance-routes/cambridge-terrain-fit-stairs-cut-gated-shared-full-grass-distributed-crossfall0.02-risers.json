@@ -1,0 +1,14 @@
+{
+  "cambridge-bike-stands": {
+    "pairs": 1812,
+    "finite": 1812,
+    "p90_m": 0.044284820556640625,
+    "over_25cm": 0
+  },
+  "cambridge-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-crossfall0.02": {
+    "pairs": 1812,
+    "finite": 1812,
+    "p90_m": 0.050067239442669734,
+    "over_25cm": 0
+  }
+}

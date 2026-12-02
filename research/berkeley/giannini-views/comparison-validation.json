@@ -1,0 +1,89 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "files": [
+    {
+      "file": "build/giannini-planes/planar-before-guard.glb",
+      "sha256": "e5b35ee50c0da79a7434fcbf8c756a373941eb8aa07c420f1a4681300293c431",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-planes/planar-studio.glb",
+      "sha256": "f3c29a4f9eea196548ff66597f70073d56385a3c6393b9ad9ebac838ed0e72a1",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-planes/planar.glb",
+      "sha256": "76e37084f260bd0fa8fe6184b6ba633075e5412067c44f8c2f2186a94c6ee93e",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal-budget/A/giannini-portal-studio.glb",
+      "sha256": "bd6085765b93aacbce805ebdc43922d21a408eff7676e68f927624d915e6d40c",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal-budget/A/giannini-portal-w06.glb",
+      "sha256": "edb269d1e9bd0b7173c53821e38b6694933067cf86f3cf13e09388e14773f9b2",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal-budget/B/giannini-portal-studio.glb",
+      "sha256": "25158bce5ae1e4af68bca7017060c6dc1b1983c4817eb3f3653de0c038c9ef58",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal-budget/B/giannini-portal-w06.glb",
+      "sha256": "ed817fc17c1b36a8feba89b5e32a54d7d7cf450fa22ad71897034ffe1a55790e",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal/giannini-portal-studio.glb",
+      "sha256": "1b4e1d15931d782fb19e4beab87a0fbcc54e1be1605eae82997110e5f9dd8c4f",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-portal/giannini-portal-w06.glb",
+      "sha256": "106d20d996b2eb236fe4e7e58d4dbdf1aecb6b4462dddd4e69724fabdb461e6a",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-stereo-transfer/flat.glb",
+      "sha256": "6a6e29d28018c9e4c349404cd449e3148cad916cb3e44f553ddb70ba7c78a673",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-stereo-transfer/guarded.glb",
+      "sha256": "bd7c696bc1b126c171a5f597df0b4f86b34786ac4dc449108e1df7915a796746",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-stereo-transfer/sparse.glb",
+      "sha256": "cfcb99a6c5aae058d5f0f96c99b943ec4a0e4c0f50e9e6a7e502f1055b198868",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-stereo-transfer/stereo.glb",
+      "sha256": "4f75482943925dabf8a58c3870bf8a423d9c8d310e6d20daea1f5def07fd4c2e",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "build/giannini-stereo-transfer/support-flat.glb",
+      "sha256": "0eb0d89ac52872e4d33243f8773992adf45d10b375bc1936eb654d943a8fd174",
+      "errors": 0,
+      "warnings": 0
+    }
+  ]
+}

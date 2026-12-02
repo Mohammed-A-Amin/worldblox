@@ -1,0 +1,80 @@
+{
+ "calibration_sha256": {
+  "cameras.txt": "0cf9d1f1615b89eed8e48a92ef0ee44352f0fbadbb1be0c00b12f15d01c1f83c",
+  "images.txt": "1afcc917c0538cf7168ca9c045574a786402553712be0ad2ae5affdc52b87f02"
+ },
+ "construction_views": [
+  "DSC_0286.JPG",
+  "DSC_0290.JPG",
+  "DSC_0294.JPG"
+ ],
+ "mesh_sha256": "520d4ba1a2e281fb36b0b6da24e130bcacdfffc32cfc68f967e5ed4bd5cbaea3",
+ "mesh_space": "glTF metres Y upward: source (x,y,z) becomes (x,z,-y).",
+ "openings": [
+  {
+   "corners_m": [
+    [
+     -2.150576495956098,
+     -5.441600101426477,
+     3.6138681345671504
+    ],
+    [
+     -2.3019008459431363,
+     -4.103358867585786,
+     3.5978290563346147
+    ],
+    [
+     -2.3196384862934227,
+     -3.9736908336318697,
+     1.4035284652193865
+    ],
+    [
+     -2.1595576925052464,
+     -5.389547947596522,
+     1.4061442644823083
+    ]
+   ],
+   "height_m": 2.2083556722485134,
+   "peer_box_indices": {
+    "DSC_0290.JPG": 0,
+    "DSC_0294.JPG": 1
+   },
+   "plane_normal": [
+    -0.9936683555455762,
+    -0.11234436887230564,
+    0.0013935458492076753
+   ],
+   "source_index": 1,
+   "width_m": 1.346865216300801
+  }
+ ],
+ "policy": "core",
+ "trials": [
+  {
+   "linked_camera_count": 3,
+   "normalized_bounds": [
+    0.175,
+    0.025,
+    1.0,
+    0.925
+   ],
+   "positive_point_fraction": 0.8596073765615705,
+   "source_index": 1,
+   "status": "retained",
+   "world_grid_points": 1681
+  },
+  {
+   "linked_camera_count": 2,
+   "normalized_bounds": [
+    0.35,
+    0.0,
+    1.0,
+    0.975
+   ],
+   "positive_point_fraction": 0.7239738251041047,
+   "source_index": 0,
+   "status": "insufficient_supported_area",
+   "world_grid_points": 1681
+  }
+ ]
+}

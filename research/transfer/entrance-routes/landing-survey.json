@@ -1,0 +1,50 @@
+{
+  "eligible_pairs": 640,
+  "observed_pairs": 275,
+  "observed_ways": 176,
+  "source": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+  "trials": {
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass": {
+      "samples": 275,
+      "median_m": 0.0500030517578125,
+      "p90_m": 0.20000152587890624,
+      "mean_m": 0.0975538401962495
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-crossfall0.02": {
+      "samples": 275,
+      "median_m": 0.05312842897946268,
+      "p90_m": 0.20010677902092192,
+      "mean_m": 0.10003210608563383
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-crossfall0.08": {
+      "samples": 275,
+      "median_m": 0.0664611288220982,
+      "p90_m": 0.22399475340172895,
+      "mean_m": 0.11246136681476193
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-anchor": {
+      "samples": 275,
+      "median_m": 0.0500030517578125,
+      "p90_m": 0.20584583863284533,
+      "mean_m": 0.09896218367137537
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed": {
+      "samples": 275,
+      "median_m": 0.0500030517578125,
+      "p90_m": 0.20999908447265625,
+      "mean_m": 0.09855874748925461
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-crossfall0.02": {
+      "samples": 275,
+      "median_m": 0.05317073585844412,
+      "p90_m": 0.21095705653534078,
+      "mean_m": 0.10062181575686328
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-crossfall0.08": {
+      "samples": 275,
+      "median_m": 0.0686595175408371,
+      "p90_m": 0.23031490622716716,
+      "mean_m": 0.11274615390768655
+    }
+  }
+}

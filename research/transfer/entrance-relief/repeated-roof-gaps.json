@@ -1,0 +1,118 @@
+{
+  "strips": [
+    {
+      "603": [
+        4675,
+        968
+      ],
+      "611": [
+        5112,
+        1005
+      ]
+    },
+    {
+      "3731": [
+        476,
+        12
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "size_m": 0.5,
+      "offset_frac": [
+        0,
+        0
+      ],
+      "comparable_cells": 608,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.6153846153846154
+    },
+    {
+      "size_m": 0.5,
+      "offset_frac": [
+        0.5,
+        0
+      ],
+      "comparable_cells": 611,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.6666666666666666
+    },
+    {
+      "size_m": 0.5,
+      "offset_frac": [
+        0,
+        0.5
+      ],
+      "comparable_cells": 617,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.6
+    },
+    {
+      "size_m": 0.5,
+      "offset_frac": [
+        0.5,
+        0.5
+      ],
+      "comparable_cells": 610,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.5714285714285714
+    },
+    {
+      "size_m": 1.0,
+      "offset_frac": [
+        0,
+        0
+      ],
+      "comparable_cells": 179,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.5142857142857142
+    },
+    {
+      "size_m": 1.0,
+      "offset_frac": [
+        0.5,
+        0
+      ],
+      "comparable_cells": 177,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.5
+    },
+    {
+      "size_m": 1.0,
+      "offset_frac": [
+        0,
+        0.5
+      ],
+      "comparable_cells": 181,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.6
+    },
+    {
+      "size_m": 1.0,
+      "offset_frac": [
+        0.5,
+        0.5
+      ],
+      "comparable_cells": 176,
+      "gap_cells": 0,
+      "held_upper_hits": 0,
+      "held_misses": 0,
+      "maximum_shared_miss_fraction": 0.6666666666666666
+    }
+  ]
+}

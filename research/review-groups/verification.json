@@ -1,0 +1,20 @@
+{
+  "berkeley-west": {
+    "assembly_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+    "labels_outside_selected_tiles_removed_without_changing_packet": true,
+    "packet_sha256": "bc856dc2f7dfa8dffc147a9c5ba9be419d434697f87c99ddf8349cc3301f4ac6",
+    "tile_order_and_duplicate_tile_invariant_verified": true
+  },
+  "nairobi": {
+    "assembly_sha256": "52104d1f387083e7c791c769e956338b12eefef8f9290dfaea8aad93b0a212ab",
+    "labels_outside_selected_tiles_removed_without_changing_packet": true,
+    "packet_sha256": "f440ef0ca19ced897e4e194dc3f0eb38b542e05be91d74edcc3c6650f4f2b4c3",
+    "tile_order_and_duplicate_tile_invariant_verified": true
+  },
+  "pacific": {
+    "assembly_sha256": "7029aebadacef5b5917bdc3a7b1f8b51ff4c4709da509015b28d6aa546cd043a",
+    "labels_outside_selected_tiles_removed_without_changing_packet": true,
+    "packet_sha256": "71938f31594ddc3fcde3c3c8a32e5377800a9e03bf7f31fd2b05799176f3ed68",
+    "tile_order_and_duplicate_tile_invariant_verified": true
+  }
+}

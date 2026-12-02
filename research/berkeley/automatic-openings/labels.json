@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "annotation": "Visual annotations by an assistant from the original construction photographs, before detector inference. Rectangles cover individual visible framed windows in declared regions, including separated sash panes in the same outer opening. The carved central recess is ignored. Centers outside the region are unscored. Both views show many of the same physical bays.",
+  "image_frame": "Pillow RGB thumbnail at max 1000 by 1000 pixels with LANCZOS. Coordinates are x1,y1,x2,y2 in that image.",
+  "views": {
+    "hilgard-3": {
+      "sha1": "1c70d668f5b79e6d7c5b6c7d586d957bee830eb5",
+      "region": [
+        200,
+        265,
+        804,
+        407
+      ],
+      "ignore": [
+        [
+          482,
+          264,
+          540,
+          323
+        ]
+      ],
+      "windows": [
+        [
+          229,
+          271,
+          273,
+          322
+        ],
+        [
+          293,
+          271,
+          335,
+          322
+        ],
+        [
+          358,
+          271,
+          398,
+          322
+        ],
+        [
+          423,
+          271,
+          461,
+          322
+        ],
+        [
+          558,
+          270,
+          595,
+          322
+        ],
+        [
+          619,
+          270,
+          659,
+          322
+        ],
+        [
+          681,
+          270,
+          724,
+          322
+        ],
+        [
+          743,
+          270,
+          786,
+          322
+        ],
+        [
+          212,
+          347,
+          258,
+          403
+        ],
+        [
+          280,
+          347,
+          324,
+          403
+        ],
+        [
+          350,
+          347,
+          392,
+          403
+        ],
+        [
+          418,
+          347,
+          458,
+          403
+        ],
+        [
+          562,
+          347,
+          602,
+          403
+        ],
+        [
+          627,
+          347,
+          671,
+          403
+        ],
+        [
+          694,
+          347,
+          737,
+          403
+        ],
+        [
+          760,
+          347,
+          806,
+          403
+        ]
+      ]
+    },
+    "hilgard-4": {
+      "sha1": "6f3745d3b17435da0601314497c258db256905a7",
+      "region": [
+        130,
+        155,
+        880,
+        389
+      ],
+      "ignore": [
+        [
+          470,
+          155,
+          559,
+          248
+        ]
+      ],
+      "windows": [
+        [
+          168,
+          173,
+          238,
+          252
+        ],
+        [
+          272,
+          173,
+          337,
+          252
+        ],
+        [
+          374,
+          173,
+          436,
+          252
+        ],
+        [
+          586,
+          173,
+          651,
+          252
+        ],
+        [
+          686,
+          173,
+          754,
+          252
+        ],
+        [
+          791,
+          173,
+          857,
+          252
+        ],
+        [
+          139,
+          291,
+          211,
+          384
+        ],
+        [
+          254,
+          291,
+          321,
+          384
+        ],
+        [
+          361,
+          291,
+          428,
+          384
+        ],
+        [
+          601,
+          291,
+          662,
+          384
+        ],
+        [
+          704,
+          291,
+          773,
+          384
+        ],
+        [
+          816,
+          291,
+          883,
+          384
+        ]
+      ]
+    },
+    "hilgard-15": {
+      "sha1": "1d3db95e109c21eb6e955faa2ea5c82d1e2ad01e",
+      "region": [
+        100,
+        180,
+        910,
+        500
+      ],
+      "ignore": [],
+      "windows": []
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Foothill Hillside 4",
+    "key": "w24907719-patch-0",
+    "below_primary": 81,
+    "below_held": 32,
+    "primary_vertical_trace_cells": 0,
+    "repeated_vertical_trace_cells": 0
+  },
+  {
+    "name": "Foothill Hillside 4",
+    "key": "w24907719-patch-1",
+    "below_primary": 0,
+    "below_held": 3,
+    "primary_vertical_trace_cells": 0,
+    "repeated_vertical_trace_cells": 0
+  },
+  {
+    "name": "Freeborn Hall",
+    "key": "w40413745-patch-0",
+    "below_primary": 162,
+    "below_held": 112,
+    "primary_vertical_trace_cells": 5,
+    "repeated_vertical_trace_cells": 3
+  }
+]

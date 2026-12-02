@@ -1,0 +1,116 @@
+{
+  "bounds": [
+    0.1145,
+    52.2033,
+    0.1199,
+    52.2075
+  ],
+  "ground": {
+    "bounds": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ],
+    "catalog": "https://data.source.coop/rebalance-earth/ea-dem/ea-lidar-dtm-1m-items.json",
+    "catalog_sha256": "684d73b42cc526d1b913581501d6bf4d31bd34518efeba4a5a14e3dff1a874ce",
+    "credits": "Environment Agency lidar, Open Government Licence. Rebalance Earth COG conversion.",
+    "margin_m": 96,
+    "missing_posts": 662,
+    "nearest_filled": true,
+    "sha256": "f06c64762aadcca202134b7e01c94d4989fb269427a979b9edac08f424d45d2e",
+    "sources": [
+      {
+        "id": "TL45ne_DTM_1m",
+        "posts": 36415,
+        "url": "https://data.source.coop/rebalance-earth/ea-dem/DTM/DEFLATE/TL45ne_DTM_1m.tif"
+      },
+      {
+        "id": "TL45nw_DTM_1m",
+        "posts": 335066,
+        "url": "https://data.source.coop/rebalance-earth/ea-dem/DTM/DEFLATE/TL45nw_DTM_1m.tif"
+      }
+    ],
+    "spacing_m": 1,
+    "vertical_datum": "Ordnance Datum Newlyn"
+  },
+  "landcover_source": {
+    "bounds": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ],
+    "color_role": "land-cover palette, no facade or aerial RGB observations",
+    "credits": [
+      "Copernicus DEM: DLR e.V. 2010\u20132014 and Airbus Defence and Space GmbH 2014\u20132018, provided under COPERNICUS by the European Union and ESA.",
+      "ESA WorldCover project 2021, CC BY 4.0.",
+      "NOAA National Centers for Environmental Information, ETOPO 2022, https://doi.org/10.25921/fd45-gt74."
+    ],
+    "elevation_posts_by_nominal_resolution_m": {
+      "30": 4320
+    },
+    "grid_post_spacing_m": 8.0,
+    "halo_m": 48.0,
+    "ocean_bathymetry_supported_posts": 0,
+    "snapshot_sha256": "0bbf7ee409593523939f7d097bea0114d270ccda1471dd894c40ac701eb774ad",
+    "sources": [
+      {
+        "available": true,
+        "layer": "dem30",
+        "source_version": "\"c5f5da8483b0726aa9c511ca0b04c4d2\"",
+        "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_E000_00_DEM/Copernicus_DSM_COG_10_N52_00_E000_00_DEM.tif"
+      },
+      {
+        "available": true,
+        "layer": "cover",
+        "source_version": "\"544c6e6893ab15da94beec7b8ce20785-5\"",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N51E000_Map.tif"
+      }
+    ],
+    "sources_metadata": [
+      "https://registry.opendata.aws/copernicus-dem/",
+      "https://esa-worldcover.org/en/data-access",
+      "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+    ],
+    "surface_role": "coarse DSM terrain proxy, no measured individual roofs",
+    "vertical_datum": "EGM2008",
+    "worldcover_class_counts": {
+      "10": 540,
+      "30": 593,
+      "50": 3180,
+      "80": 7
+    }
+  },
+  "surface": {
+    "bounds": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ],
+    "catalog": "https://data.source.coop/rebalance-earth/ea-dem/ea-lidar-fz-dsm-1m-items.json",
+    "catalog_sha256": "d625e90158a37051a4cd08642ebb5bfca463876685e568ceca292c2bfb7567f9",
+    "credits": "Environment Agency lidar, Open Government Licence. Rebalance Earth COG conversion.",
+    "margin_m": 96,
+    "missing_posts": 662,
+    "nearest_filled": false,
+    "sha256": "ff8ac6cbedaa13198a6b3a137ec7c06012a75ae589d17c581e6f92290c8d8285",
+    "sources": [
+      {
+        "id": "TL45ne_FZ_DSM_1m",
+        "posts": 36415,
+        "url": "https://data.source.coop/rebalance-earth/ea-dem/FZ_DSM/DEFLATE/TL45ne_FZ_DSM_1m.tif"
+      },
+      {
+        "id": "TL45nw_FZ_DSM_1m",
+        "posts": 335066,
+        "url": "https://data.source.coop/rebalance-earth/ea-dem/FZ_DSM/DEFLATE/TL45nw_FZ_DSM_1m.tif"
+      }
+    ],
+    "spacing_m": 1,
+    "vertical_datum": "Ordnance Datum Newlyn"
+  },
+  "surface_role": "measured above-ground surface, roof height observations",
+  "vertical_datum": "Ordnance Datum Newlyn"
+}

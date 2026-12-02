@@ -1,0 +1,256 @@
+{
+  "source": "build/giannini-views/images_2/frame_00225.jpeg",
+  "source_sha256": "8961918f9632d5a8651895288b650aafc766471ab5cd89a695e3edee532134ce",
+  "dimensions_px": [
+    1504,
+    1000
+  ],
+  "coordinate_convention": "Source JPEG pixels at half-resolution as supplied, origin top left, x right, y down. Labels are observed picture-left/picture-right.",
+  "independence": "Only frame_00225.jpeg and magnifications of its pixels were inspected. No geometry, fitting landmarks, other imagery, parameters, predicted projections or scan measurements were consulted.",
+  "trial": "W12 reserved camera 225, independent exterior and rear aperture image evidence",
+  "earlier_mouth_marks_sha256": "6590270516e56988cc5a1661243aa964b9893b0f23dd2da2f6837a76d2346f5d",
+  "landmarks": {
+    "left_window": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            635,
+            344
+          ],
+          "reading_halfwidth_px": 3,
+          "confidence": "medium",
+          "visible": true
+        },
+        "TR": {
+          "xy": [
+            718,
+            335
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "BR": {
+          "xy": [
+            701,
+            493
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "BL": {
+          "xy": [
+            615,
+            493
+          ],
+          "reading_halfwidth_px": 3,
+          "confidence": "medium",
+          "visible": true
+        }
+      },
+      "mouth_notes": "Stone reveal mouth above the sill. A narrow line of shadow merges with the left jamb; the recessed dark sash corners would move the two left points significantly inward.",
+      "rear": {
+        "TL": {
+          "xy": [
+            648,
+            355
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Clear upper-left dark frame-to-stone intersection beyond the broad left reveal."
+        },
+        "TR": {
+          "xy": [
+            715,
+            348
+          ],
+          "confidence": "low",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Upper frame disappears against the almost edge-on right pier. Actual rear jamb endpoint may extend behind this silhouette."
+        },
+        "BR": {
+          "xy": [
+            702,
+            492
+          ],
+          "confidence": "low",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Outer right side of the sash terminates at the foreground jamb and sill. Rear jamb endpoint is unresolved."
+        },
+        "BL": {
+          "xy": [
+            631,
+            491
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Left dark frame clearly meets ledge beyond the left reveal."
+        }
+      }
+    },
+    "door": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            770,
+            328
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "TR": {
+          "xy": [
+            923,
+            318
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "BR": {
+          "xy": [
+            912,
+            581
+          ],
+          "reading_halfwidth_px": 3,
+          "confidence": "medium",
+          "visible": true
+        },
+        "BL": {
+          "xy": [
+            749,
+            573
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        }
+      },
+      "mouth_notes": "Outer mouth of the entire portal under its decorated soffit and above its top step. The dark door and transom are at the back and occupy a narrower rectangle. The right interior reveal is nearly edge-on from this angle.",
+      "rear": {
+        "TL": {
+          "xy": [
+            808,
+            364
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Transom top-left black frame against inner stone reveal."
+        },
+        "TR": {
+          "xy": [
+            917,
+            359
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Transom top-right dark frame meets a narrow visible strip of inner stone."
+        },
+        "BR": {
+          "xy": [
+            911,
+            581
+          ],
+          "confidence": "low",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Base of door framing and white threshold meet within roughly two pixels of outer right edge. A separate rear corner cannot be verified."
+        },
+        "BL": {
+          "xy": [
+            794,
+            574
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Left edge of metal doorway against inner stone, ending at the threshold."
+        }
+      }
+    },
+    "right_window": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            985,
+            318
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "TR": {
+          "xy": [
+            1097,
+            318
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        },
+        "BR": {
+          "xy": [
+            1105,
+            503
+          ],
+          "reading_halfwidth_px": 3,
+          "confidence": "medium",
+          "visible": true
+        },
+        "BL": {
+          "xy": [
+            991,
+            503
+          ],
+          "reading_halfwidth_px": 2,
+          "confidence": "high",
+          "visible": true
+        }
+      },
+      "mouth_notes": "Outer face-to-reveal transition above the sill. The right reveal is shallow in projection and the outer bright trim blends into the front stone within several pixels.",
+      "rear": {
+        "TL": {
+          "xy": [
+            988,
+            332
+          ],
+          "confidence": "medium",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Upper sash starts adjacent to the foreground left pier. A small side reveal is difficult to discriminate from its silhouette."
+        },
+        "TR": {
+          "xy": [
+            1092,
+            331
+          ],
+          "confidence": "high",
+          "usable_as_independent_3d_corner_projection": true,
+          "visibility": "Upper-right dark frame-to-stone intersection below the soffit is distinct."
+        },
+        "BR": {
+          "xy": [
+            1104,
+            502
+          ],
+          "confidence": "medium",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Visible green framing meets the lower ledge but outer rear corner and bright side reveal approach within about two source pixels."
+        },
+        "BL": {
+          "xy": [
+            992,
+            502
+          ],
+          "confidence": "low",
+          "usable_as_independent_3d_corner_projection": false,
+          "visibility": "Outer left side runs into the near edge and sill, so actual rear endpoint may be occluded."
+        }
+      }
+    }
+  },
+  "semantics": {
+    "mouth": "Outer transition from the front masonry to each recess, near the sill at the bottom. All twelve nominal mouth positions are visible and retained.",
+    "rear": "Outer boundary of the set-back window framing or doorway assembly and transom against the stone. This excludes individual panes, the moving door leaves and their inner stiles. Markers designated false can describe a visible silhouette but are insufficient to score the true location of a rear corner.",
+    "limitations": "The viewpoints are fixed to one color image. Pixel separation along a sloping edge can be visible even when the rear corner itself is concealed. Near-coincident mouth/rear marks do not identify recess depth. Reading tolerances are subjective, in source pixels."
+  }
+}

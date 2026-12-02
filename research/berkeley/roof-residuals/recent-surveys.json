@@ -1,0 +1,47 @@
+{
+  "bay_delta_2025": {
+    "distance_to_nearest_tile_m": 2197.2897668234073,
+    "index": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/14673/tileindex_ca2025_sanfran_bay_m14673.gpkg",
+    "index_epsg": 6339,
+    "index_sha256": "8953b7eba276c3940c9ed0712953b072813adcf85731f2ca0dfb4e3bde4c1a5d",
+    "intersections": 0,
+    "tiles": 16256
+  },
+  "campus_bounds_wsen": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "san_francisco_2023": {
+    "bounds_wsen": [
+      -122.51606527133067,
+      37.69703511304518,
+      -122.32644888115873,
+      37.837397995573276
+    ],
+    "ept_url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+    "extent_intersects_grid": false
+  },
+  "usgs_lpc": {
+    "downloadable_count": 13,
+    "filtered_out": "2 items have been removed because they don't have a download url",
+    "titles": [
+      "USGS Lidar Point Cloud CA_ALAMEDACO_2006 000016",
+      "USGS Lidar Point Cloud CA_ALAMEDACO_2006 000017",
+      "USGS Lidar Point Cloud CA_ALAMEDACO_2006 000024",
+      "USGS Lidar Point Cloud CA_ALAMEDACO_2006 000025",
+      "USGS Lidar Point Cloud CA_AlamedaCounty_2021_B21 w6051n2142",
+      "USGS Lidar Point Cloud CA_AlamedaCounty_2021_B21 w6051n2145",
+      "USGS Lidar Point Cloud CA_AlamedaCounty_2021_B21 w6054n2142",
+      "USGS Lidar Point Cloud CA_AlamedaCounty_2021_B21 w6054n2145",
+      "USGS Lidar Point Cloud CA_NoCAL_3DEP_Supp_Funding_2018_D18 w2258n1962",
+      "USGS Lidar Point Cloud CA_NoCAL_3DEP_Supp_Funding_2018_D18 w2259n1961",
+      "USGS Lidar Point Cloud CA_NoCAL_3DEP_Supp_Funding_2018_D18 w2259n1962",
+      "USGS Lidar Point Cloud CA_NoCAL_3DEP_Supp_Funding_2018_D18 w2260n1962",
+      "USGS Lidar Point Cloud CA_NoCAL_3DEP_Supp_Funding_2018_D18 w2260n1963"
+    ],
+    "total": 15,
+    "url": "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Lidar+Point+Cloud+%28LPC%29&bbox=-122.267%2C37.8681%2C-122.2492%2C37.8754&max=100&outputFormat=JSON"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "base": "berkeley-campus-valley-entries",
+  "outcomes": {
+    "incomplete profile": 11,
+    "mapped rise count disagrees": 56,
+    "curved centerline": 5,
+    "fit": 5,
+    "unsupported rise": 2,
+    "approach mismatch": 4
+  },
+  "retained": 1,
+  "graded": 1,
+  "pairs": 44,
+  "mae_m": [
+    0.21426694830921764,
+    0.09494323036902973
+  ],
+  "rows": [
+    {
+      "id": "w224673580",
+      "reference_returns": 44,
+      "paired": 44,
+      "overlay_mae_m": 0.2217868957080433,
+      "buried_over_5cm": 32,
+      "mae_m": [
+        0.21426694830921764,
+        0.09494323036902973
+      ]
+    }
+  ]
+}

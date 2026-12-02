@@ -1,0 +1,37 @@
+{
+  "12697719746": {
+    "status": "eligible",
+    "host": "r03_c07_w1090888165_0_0_0_building",
+    "building": "w1090888165",
+    "way": "w1090888162",
+    "path_level": 2.0,
+    "grade": 105.11856330203061,
+    "origin": [
+      1030.4035102723942,
+      464.5545016305968
+    ],
+    "normal": [
+      0.0754283850700107,
+      0.9971512215936609
+    ],
+    "axis": [
+      0.9971512215936609,
+      -0.0754283850700107
+    ],
+    "door": "hinged",
+    "width_m": 0.95,
+    "height_m": 2.1,
+    "surveys": {
+      "CA_AlamedaCo_3_2021": {
+        "samples": 94,
+        "median_z": 105.11000000000001
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "samples": 8,
+        "median_z": 105.05000000000018
+      }
+    },
+    "wall_sample_count": 9,
+    "dimensions": "estimated"
+  }
+}

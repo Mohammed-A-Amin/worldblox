@@ -1,0 +1,18 @@
+{
+  "berkeley-bike-stands": {
+    "ends": 3880,
+    "finite": 3880,
+    "median_m": 0.04192828150032568,
+    "p90_m": 0.11771728085314948,
+    "over_20cm": 80,
+    "over_30cm": 27
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass": {
+    "ends": 3880,
+    "finite": 3880,
+    "median_m": 0.04552954517569674,
+    "p90_m": 0.12818595974684968,
+    "over_20cm": 105,
+    "over_30cm": 23
+  }
+}

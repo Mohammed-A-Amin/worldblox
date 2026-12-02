@@ -1,0 +1,12 @@
+{
+  "tile": "r03_c03",
+  "source_tile_sha256": "818787635ab6c3eaf5d9c8dbcab97bd943a7015c83e5ea70a282e14e9c8b4cd8",
+  "eligible_inner_tile_nodes": 10,
+  "retained": 0,
+  "rejected": {
+    "nonplanar paved support": 2,
+    "incomplete paved support": 7,
+    "support grade above 12 percent": 1
+  },
+  "rows": []
+}

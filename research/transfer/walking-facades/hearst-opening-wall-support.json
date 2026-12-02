@@ -1,0 +1,106 @@
+{
+  "feature": "w826209260",
+  "edge": 7,
+  "fits": [
+    [
+      1.5259006221260991,
+      75.66327682015083,
+      -0.31269163506835906,
+      1.9719705195064539,
+      1.4119276254316446
+    ],
+    [
+      1.2325030200991651,
+      72.81729721116116,
+      -0.740356420024652,
+      1.8966181734957224,
+      1.4711326831205582
+    ]
+  ],
+  "samples": {
+    "primary": [
+      {
+        "interior": {
+          "returns": 31,
+          "near_stereo": 0,
+          "near_map": 11,
+          "depth_quantiles_m": [
+            -0.11682721062796637,
+            0.6220916233129009,
+            0.8821102382079928
+          ]
+        },
+        "perimeter": {
+          "returns": 32,
+          "near_stereo": 0,
+          "near_map": 4,
+          "depth_quantiles_m": [
+            -0.004079976341463877,
+            1.517700954337013,
+            1.7682884121812867
+          ]
+        }
+      },
+      {
+        "interior": {
+          "returns": 19,
+          "near_stereo": 0,
+          "near_map": 7,
+          "depth_quantiles_m": [
+            -0.1577916229077465,
+            0.09802002335355517,
+            1.1047030325714313
+          ]
+        },
+        "perimeter": {
+          "returns": 15,
+          "near_stereo": 0,
+          "near_map": 3,
+          "depth_quantiles_m": [
+            -0.040662422546739435,
+            0.2948692318697946,
+            0.7773072722344582
+          ]
+        }
+      }
+    ],
+    "older": [
+      {
+        "interior": {
+          "returns": 1,
+          "near_stereo": 0,
+          "near_map": 0,
+          "depth_quantiles_m": [
+            0.8858440281441944,
+            0.8858440281441944,
+            0.8858440281441944
+          ]
+        },
+        "perimeter": {
+          "returns": 0,
+          "near_stereo": 0,
+          "near_map": 0,
+          "depth_quantiles_m": []
+        }
+      },
+      {
+        "interior": {
+          "returns": 1,
+          "near_stereo": 0,
+          "near_map": 1,
+          "depth_quantiles_m": [
+            0.006561922031317599,
+            0.006561922031317599,
+            0.006561922031317599
+          ]
+        },
+        "perimeter": {
+          "returns": 0,
+          "near_stereo": 0,
+          "near_map": 0,
+          "depth_quantiles_m": []
+        }
+      }
+    ]
+  }
+}

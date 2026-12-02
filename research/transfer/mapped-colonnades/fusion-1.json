@@ -1,0 +1,27 @@
+{
+  "w1345304264": {
+    "area_m2": 221.37999999999954,
+    "unfiltered_classified_ground_points": 210,
+    "ground_disagreements_over_half_meter": 0,
+    "unfiltered_ground_mae_m": 0.08172924086370166,
+    "primary_returns": 16580,
+    "interpolated_cells": 161,
+    "interpolated_reference_count": 30,
+    "interpolated_mae_m": 0.07435453472149144,
+    "reference_in_height_band": 260,
+    "reference_in_footprint": 215,
+    "additional_reference_beyond_ribbons": 192,
+    "reference_mae_m": 0.0808231608495769,
+    "reference_p90_m": 0.09596824920670884,
+    "baseline_same_points_mae_m": 2.37864732047186,
+    "faces": 16660,
+    "fusion": {
+      "fold": 1,
+      "vertical_shift_m": 0.07999999999992724,
+      "new_cells": 140,
+      "new_probes": 27,
+      "new_mae_raw_m": 0.07505448932276693,
+      "new_mae_aligned_m": 0.008212812728784881
+    }
+  }
+}

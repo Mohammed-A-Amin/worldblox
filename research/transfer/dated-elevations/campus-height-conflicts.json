@@ -1,0 +1,850 @@
+[
+  {
+    "feature": "w1024370045",
+    "name": "Anchor House",
+    "levels": 14,
+    "p90_roof_above_terrain_m": 8.05915655421691,
+    "shortfall_m": 25.54084344578309,
+    "flag": true
+  },
+  {
+    "feature": "w24025044",
+    "name": "Bancroft Parking Structure",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 2.7784097866607014,
+    "shortfall_m": 16.421590213339297,
+    "flag": true
+  },
+  {
+    "feature": "w1278116898",
+    "name": "Hub Bancroft",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 8.726214614674511,
+    "shortfall_m": 10.473785385325488,
+    "flag": true
+  },
+  {
+    "feature": "w431330575",
+    "name": "The Edge",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 9.724442200344436,
+    "shortfall_m": 9.475557799655563,
+    "flag": true
+  },
+  {
+    "feature": "r21240821",
+    "name": "2176 Kittredge Street",
+    "levels": 7,
+    "p90_roof_above_terrain_m": 10.3993278617849,
+    "shortfall_m": 6.4006721382151,
+    "flag": true
+  },
+  {
+    "feature": "w431330069.0",
+    "name": "The Standard",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 13.594827688705692,
+    "shortfall_m": 5.605172311294307,
+    "flag": true
+  },
+  {
+    "feature": "r21101300",
+    "name": "Main Stacks",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 5.539913033236546,
+    "shortfall_m": 4.060086966763453,
+    "flag": true
+  },
+  {
+    "feature": "w28997603",
+    "name": "Lower Hearst Structure",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 9.232106647786779,
+    "shortfall_m": 0.36789335221322084,
+    "flag": false
+  },
+  {
+    "feature": "w24025048",
+    "name": "North Gate Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 8.304938065121775,
+    "shortfall_m": -1.1049380651217753,
+    "flag": false
+  },
+  {
+    "feature": "w410353248",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 11.116046851844333,
+    "shortfall_m": -1.516046851844333,
+    "flag": false
+  },
+  {
+    "feature": "w25079275",
+    "name": "Grimes Engineering Center",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 8.911462324425113,
+    "shortfall_m": -1.7114623244251135,
+    "flag": false
+  },
+  {
+    "feature": "w124123324",
+    "name": null,
+    "levels": 3,
+    "p90_roof_above_terrain_m": 8.97414723146396,
+    "shortfall_m": -1.7741472314639601,
+    "flag": false
+  },
+  {
+    "feature": "w473599694",
+    "name": "Stern Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 11.550719344089014,
+    "shortfall_m": -1.9507193440890145,
+    "flag": false
+  },
+  {
+    "feature": "w124123321",
+    "name": null,
+    "levels": 3,
+    "p90_roof_above_terrain_m": 9.182912633256478,
+    "shortfall_m": -1.982912633256479,
+    "flag": false
+  },
+  {
+    "feature": "w124123322",
+    "name": null,
+    "levels": 3,
+    "p90_roof_above_terrain_m": 9.234922201442142,
+    "shortfall_m": -2.034922201442143,
+    "flag": false
+  },
+  {
+    "feature": "w431330557",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 11.75883138724846,
+    "shortfall_m": -2.15883138724846,
+    "flag": false
+  },
+  {
+    "feature": "w487897361",
+    "name": "The Berk on Arch",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 11.778714665108401,
+    "shortfall_m": -2.1787146651084015,
+    "flag": false
+  },
+  {
+    "feature": "w431330570",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 12.426814861951295,
+    "shortfall_m": -2.826814861951295,
+    "flag": false
+  },
+  {
+    "feature": "w473598453",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 12.462408234734392,
+    "shortfall_m": -2.862408234734392,
+    "flag": false
+  },
+  {
+    "feature": "w184405432",
+    "name": "The Berk",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 14.954174586834945,
+    "shortfall_m": -2.954174586834945,
+    "flag": false
+  },
+  {
+    "feature": "w270523632",
+    "name": "Free House",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 10.218098888948795,
+    "shortfall_m": -3.0180988889487956,
+    "flag": false
+  },
+  {
+    "feature": "w124123327",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 12.630508739970836,
+    "shortfall_m": -3.030508739970836,
+    "flag": false
+  },
+  {
+    "feature": "w826209253",
+    "name": null,
+    "levels": 3,
+    "p90_roof_above_terrain_m": 10.687126881075518,
+    "shortfall_m": -3.4871268810755183,
+    "flag": false
+  },
+  {
+    "feature": "w278068099",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 13.187835480410968,
+    "shortfall_m": -3.587835480410968,
+    "flag": false
+  },
+  {
+    "feature": "w28997619",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 13.194138863991029,
+    "shortfall_m": -3.594138863991029,
+    "flag": false
+  },
+  {
+    "feature": "w473599692",
+    "name": "Foothill Hillside 9",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 10.799570326874903,
+    "shortfall_m": -3.599570326874904,
+    "flag": false
+  },
+  {
+    "feature": "w109191426",
+    "name": "2251 College Building (Archaeological Research Facility)",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 10.852051346046903,
+    "shortfall_m": -3.6520513460469033,
+    "flag": false
+  },
+  {
+    "feature": "w473598541",
+    "name": "Howard Hall Apartments",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 13.39228473489096,
+    "shortfall_m": -3.792284734890961,
+    "flag": false
+  },
+  {
+    "feature": "w24025426",
+    "name": "C\u00e9sar E. Chavez Student Center",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 11.393272411176275,
+    "shortfall_m": -4.193272411176276,
+    "flag": false
+  },
+  {
+    "feature": "w24907719",
+    "name": "Foothill Hillside 4",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 14.178992853521125,
+    "shortfall_m": -4.578992853521125,
+    "flag": false
+  },
+  {
+    "feature": "w184876640",
+    "name": null,
+    "levels": 4,
+    "p90_roof_above_terrain_m": 14.237849545303794,
+    "shortfall_m": -4.637849545303794,
+    "flag": false
+  },
+  {
+    "feature": "w1007177038",
+    "name": "The Durant",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 16.76983654332723,
+    "shortfall_m": -4.76983654332723,
+    "flag": false
+  },
+  {
+    "feature": "w278068100",
+    "name": "\u0394\u03a3",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 16.94121243807741,
+    "shortfall_m": -4.941212438077411,
+    "flag": false
+  },
+  {
+    "feature": "w482840642",
+    "name": "David Blackwell Hall",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 24.182394690441235,
+    "shortfall_m": -4.982394690441236,
+    "flag": false
+  },
+  {
+    "feature": "w24025027",
+    "name": "Moffitt Undergraduate Library",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 17.186892515035574,
+    "shortfall_m": -5.186892515035574,
+    "flag": false
+  },
+  {
+    "feature": "w185769363",
+    "name": "Davis House",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 12.683053507660945,
+    "shortfall_m": -5.483053507660946,
+    "flag": false
+  },
+  {
+    "feature": "r945393.0",
+    "name": "International House",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 24.803157186846246,
+    "shortfall_m": -5.603157186846246,
+    "flag": false
+  },
+  {
+    "feature": "r6963702",
+    "name": "The Wright Institute",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 13.026655606392733,
+    "shortfall_m": -5.826655606392734,
+    "flag": false
+  },
+  {
+    "feature": "w62200983",
+    "name": "Christian Hall",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 25.135188213181827,
+    "shortfall_m": -5.935188213181828,
+    "flag": false
+  },
+  {
+    "feature": "w473599691",
+    "name": "Foothill Hillside 6 - 8",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 15.593558482436817,
+    "shortfall_m": -5.993558482436818,
+    "flag": false
+  },
+  {
+    "feature": "w24025033",
+    "name": "Bakar BioEnginuity Hub",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 18.100559688953098,
+    "shortfall_m": -6.100559688953098,
+    "flag": false
+  },
+  {
+    "feature": "w42638919",
+    "name": "Berkleyan Apartments",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 18.18532404028957,
+    "shortfall_m": -6.185324040289569,
+    "flag": false
+  },
+  {
+    "feature": "w24024671",
+    "name": "Hertz Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 13.436603919795719,
+    "shortfall_m": -6.236603919795719,
+    "flag": false
+  },
+  {
+    "feature": "w40413745",
+    "name": "Freeborn Hall",
+    "levels": 10,
+    "p90_roof_above_terrain_m": 30.404264995260217,
+    "shortfall_m": -6.404264995260217,
+    "flag": false
+  },
+  {
+    "feature": "w24025052",
+    "name": "Bowles Hall",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 18.510607325949433,
+    "shortfall_m": -6.510607325949433,
+    "flag": false
+  },
+  {
+    "feature": "w185769348",
+    "name": "Sherman Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 16.225463633635417,
+    "shortfall_m": -6.625463633635418,
+    "flag": false
+  },
+  {
+    "feature": "w24025443",
+    "name": "Kleeberger Field House",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 16.418144682545563,
+    "shortfall_m": -6.818144682545563,
+    "flag": false
+  },
+  {
+    "feature": "w246491108",
+    "name": "Bancroft Hotel",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 14.394750606385541,
+    "shortfall_m": -7.194750606385542,
+    "flag": false
+  },
+  {
+    "feature": "w24025047",
+    "name": "Hargrove Music Library",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 14.421904798727375,
+    "shortfall_m": -7.221904798727376,
+    "flag": false
+  },
+  {
+    "feature": "w109193724",
+    "name": "Ida Louise Jackson Graduate House",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 17.06991883327508,
+    "shortfall_m": -7.469918833275079,
+    "flag": false
+  },
+  {
+    "feature": "w312023663",
+    "name": "Wesley House",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 17.721787387595672,
+    "shortfall_m": -8.121787387595672,
+    "flag": false
+  },
+  {
+    "feature": "w24025034",
+    "name": "Lewis Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 15.433893021874129,
+    "shortfall_m": -8.23389302187413,
+    "flag": false
+  },
+  {
+    "feature": "w24026114",
+    "name": "Donner Laboratory",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 15.479972448337971,
+    "shortfall_m": -8.279972448337972,
+    "flag": false
+  },
+  {
+    "feature": "w32224854",
+    "name": "Gerson Bakar Faculty Building",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 22.77521528109775,
+    "shortfall_m": -8.375215281097752,
+    "flag": false
+  },
+  {
+    "feature": "r6632462",
+    "name": "Gaia Building",
+    "levels": 9,
+    "p90_roof_above_terrain_m": 29.991773270897895,
+    "shortfall_m": -8.391773270897897,
+    "flag": false
+  },
+  {
+    "feature": "r18934",
+    "name": "Dwinelle Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 22.94476945680652,
+    "shortfall_m": -8.54476945680652,
+    "flag": false
+  },
+  {
+    "feature": "w24025422",
+    "name": "Philosophy Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 18.488803847503647,
+    "shortfall_m": -8.888803847503647,
+    "flag": false
+  },
+  {
+    "feature": "w24025434",
+    "name": "O'Brien Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 16.14101243092884,
+    "shortfall_m": -8.94101243092884,
+    "flag": false
+  },
+  {
+    "feature": "w24024508",
+    "name": "Bancroft Library",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 21.438228477857024,
+    "shortfall_m": -9.438228477857024,
+    "flag": false
+  },
+  {
+    "feature": "w24025040",
+    "name": "Hilgard Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 16.746671010078742,
+    "shortfall_m": -9.546671010078743,
+    "flag": false
+  },
+  {
+    "feature": "w1371942534",
+    "name": "Earl F. Cheit Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 19.14668356706979,
+    "shortfall_m": -9.54668356706979,
+    "flag": false
+  },
+  {
+    "feature": "w24025042",
+    "name": "Giannini Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 16.800509098002838,
+    "shortfall_m": -9.600509098002838,
+    "flag": false
+  },
+  {
+    "feature": "w24024353",
+    "name": "Hearst Memorial Mining Building",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 19.225771625220432,
+    "shortfall_m": -9.625771625220432,
+    "flag": false
+  },
+  {
+    "feature": "r6632461.0",
+    "name": "David Brower Center",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 19.450458182947948,
+    "shortfall_m": -9.850458182947948,
+    "flag": false
+  },
+  {
+    "feature": "w37060630",
+    "name": "Longfellow Building",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 17.13583945834548,
+    "shortfall_m": -9.93583945834548,
+    "flag": false
+  },
+  {
+    "feature": "w24025046",
+    "name": "Calvin Laboratory",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 17.253134182271637,
+    "shortfall_m": -10.053134182271638,
+    "flag": false
+  },
+  {
+    "feature": "w32224838",
+    "name": "Student Services Building",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 19.72045239452352,
+    "shortfall_m": -10.12045239452352,
+    "flag": false
+  },
+  {
+    "feature": "w417682513",
+    "name": "Eshleman Hall",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 22.23746717897555,
+    "shortfall_m": -10.23746717897555,
+    "flag": false
+  },
+  {
+    "feature": "w24025041",
+    "name": "Wellman Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 17.67342500823478,
+    "shortfall_m": -10.47342500823478,
+    "flag": false
+  },
+  {
+    "feature": "w24024680",
+    "name": "Morgan Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.274054391391,
+    "shortfall_m": -10.674054391391001,
+    "flag": false
+  },
+  {
+    "feature": "w24025428",
+    "name": "Martin Luther King Jr. Student Union",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 22.765256535544385,
+    "shortfall_m": -10.765256535544385,
+    "flag": false
+  },
+  {
+    "feature": "w24024684",
+    "name": "Mulford Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.373924862265973,
+    "shortfall_m": -10.773924862265973,
+    "flag": false
+  },
+  {
+    "feature": "w24024682",
+    "name": "Koshland Hall",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 22.78978610916533,
+    "shortfall_m": -10.78978610916533,
+    "flag": false
+  },
+  {
+    "feature": "w24024509",
+    "name": "South Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.554068996340977,
+    "shortfall_m": -10.954068996340977,
+    "flag": false
+  },
+  {
+    "feature": "w31871980",
+    "name": "Earl Warren Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 18.15947154552331,
+    "shortfall_m": -10.95947154552331,
+    "flag": false
+  },
+  {
+    "feature": "w24025424",
+    "name": "Stephens Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.579303666032228,
+    "shortfall_m": -10.979303666032228,
+    "flag": false
+  },
+  {
+    "feature": "w24024349",
+    "name": "C V Starr East Asian Library",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.594563093459396,
+    "shortfall_m": -10.994563093459396,
+    "flag": false
+  },
+  {
+    "feature": "w24025431",
+    "name": "Zellerbach Playhouse",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.95347599894575,
+    "shortfall_m": -11.353475998945749,
+    "flag": false
+  },
+  {
+    "feature": "w24024672",
+    "name": "Minor Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 20.987369381710614,
+    "shortfall_m": -11.387369381710615,
+    "flag": false
+  },
+  {
+    "feature": "w24025437",
+    "name": "McCone Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 26.006784711775158,
+    "shortfall_m": -11.606784711775159,
+    "flag": false
+  },
+  {
+    "feature": "w24025442",
+    "name": "Recreational Sports Facility",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 21.311827881542648,
+    "shortfall_m": -11.711827881542648,
+    "flag": false
+  },
+  {
+    "feature": "w24025435",
+    "name": "McLaughlin Hall",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 23.750939989633142,
+    "shortfall_m": -11.750939989633142,
+    "flag": false
+  },
+  {
+    "feature": "w27293995.0",
+    "name": "The Law Building",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 19.46330184453501,
+    "shortfall_m": -12.263301844535011,
+    "flag": false
+  },
+  {
+    "feature": "w24025043",
+    "name": "Anthropology and Art Practice Building",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 19.516106467047653,
+    "shortfall_m": -12.316106467047653,
+    "flag": false
+  },
+  {
+    "feature": "w24024501",
+    "name": "Birge Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 26.795371321024334,
+    "shortfall_m": -12.395371321024335,
+    "flag": false
+  },
+  {
+    "feature": "w40413757",
+    "name": "Cheney Hall",
+    "levels": 9,
+    "p90_roof_above_terrain_m": 34.16109541721541,
+    "shortfall_m": -12.561095417215409,
+    "flag": false
+  },
+  {
+    "feature": "r94099",
+    "name": "Valley Life Sciences Building",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 27.1047757892627,
+    "shortfall_m": -12.704775789262701,
+    "flag": false
+  },
+  {
+    "feature": "w24025035",
+    "name": "Hildebrand Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 22.534270279188416,
+    "shortfall_m": -12.934270279188416,
+    "flag": false
+  },
+  {
+    "feature": "w24024499.0",
+    "name": "Campbell Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 27.418243906469463,
+    "shortfall_m": -13.018243906469465,
+    "flag": false
+  },
+  {
+    "feature": "w24025038",
+    "name": "Haviland Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 20.331590758548245,
+    "shortfall_m": -13.131590758548246,
+    "flag": false
+  },
+  {
+    "feature": "w24025051.0",
+    "name": "Stanley Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 20.69312682831389,
+    "shortfall_m": -13.49312682831389,
+    "flag": false
+  },
+  {
+    "feature": "w431329214",
+    "name": "Chou Hall (North Academic Building)",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 27.923746085788963,
+    "shortfall_m": -13.523746085788964,
+    "flag": false
+  },
+  {
+    "feature": "r21101411",
+    "name": "Doe Memorial Library",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 25.672849231414475,
+    "shortfall_m": -13.672849231414475,
+    "flag": false
+  },
+  {
+    "feature": "w24024350",
+    "name": "Sutardja Dai Hall (CITRIS)",
+    "levels": 7,
+    "p90_roof_above_terrain_m": 30.62137458444179,
+    "shortfall_m": -13.821374584441788,
+    "flag": false
+  },
+  {
+    "feature": "w24025028",
+    "name": "Sproul Hall",
+    "levels": 3,
+    "p90_roof_above_terrain_m": 22.347399744534965,
+    "shortfall_m": -15.147399744534965,
+    "flag": false
+  },
+  {
+    "feature": "w24024292",
+    "name": "Etcheverry Hall",
+    "levels": 5,
+    "p90_roof_above_terrain_m": 27.23030192576639,
+    "shortfall_m": -15.23030192576639,
+    "flag": false
+  },
+  {
+    "feature": "w24024351",
+    "name": "Davis Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 29.880657774231054,
+    "shortfall_m": -15.480657774231055,
+    "flag": false
+  },
+  {
+    "feature": "w24024683",
+    "name": "Barker Hall",
+    "levels": 7,
+    "p90_roof_above_terrain_m": 32.602059314274705,
+    "shortfall_m": -15.802059314274704,
+    "flag": false
+  },
+  {
+    "feature": "w202361277",
+    "name": "Innovative Genomics Institute",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 30.474662328526556,
+    "shortfall_m": -16.074662328526557,
+    "flag": false
+  },
+  {
+    "feature": "w24024502",
+    "name": "Latimer Hall",
+    "levels": 8,
+    "p90_roof_above_terrain_m": 35.76891719755043,
+    "shortfall_m": -16.56891719755043,
+    "flag": false
+  },
+  {
+    "feature": "w24024503",
+    "name": "Tan Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 32.8626313187423,
+    "shortfall_m": -18.462631318742304,
+    "flag": false
+  },
+  {
+    "feature": "w24024679",
+    "name": "Weill Hall",
+    "levels": 6,
+    "p90_roof_above_terrain_m": 32.9947412578447,
+    "shortfall_m": -18.594741257844703,
+    "flag": false
+  },
+  {
+    "feature": "w24025430",
+    "name": "Zellerbach Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 29.269150116296192,
+    "shortfall_m": -19.669150116296194,
+    "flag": false
+  },
+  {
+    "feature": "w24025440",
+    "name": "Haas Pavilion",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 30.843661612713785,
+    "shortfall_m": -21.243661612713787,
+    "flag": false
+  },
+  {
+    "feature": "r18935",
+    "name": "Cory Hall",
+    "levels": 4,
+    "p90_roof_above_terrain_m": 30.898670527741785,
+    "shortfall_m": -21.298670527741784,
+    "flag": false
+  },
+  {
+    "feature": "r6411209",
+    "name": "Evans Hall",
+    "levels": 11,
+    "p90_roof_above_terrain_m": 51.55582034627287,
+    "shortfall_m": -25.15582034627287,
+    "flag": false
+  }
+]

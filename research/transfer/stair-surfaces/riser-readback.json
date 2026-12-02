@@ -1,0 +1,30 @@
+{
+  "campus-stair-beds": {
+    "w1013176568": {
+      "boundaries": 33,
+      "largest_rise_m": 0.3100000000000023,
+      "samples": 396,
+      "hits_near_boundary": 390
+    },
+    "w311059231": {
+      "boundaries": 59,
+      "largest_rise_m": 0.27000000000001023,
+      "samples": 708,
+      "hits_near_boundary": 687
+    }
+  },
+  "campus-stair-closed-beds": {
+    "w1013176568": {
+      "boundaries": 33,
+      "largest_rise_m": 0.3100000000000023,
+      "samples": 396,
+      "hits_near_boundary": 396
+    },
+    "w311059231": {
+      "boundaries": 59,
+      "largest_rise_m": 0.27000000000001023,
+      "samples": 708,
+      "hits_near_boundary": 708
+    }
+  }
+}

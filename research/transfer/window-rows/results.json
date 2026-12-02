@@ -1,0 +1,648 @@
+{
+  "scale": 1.0,
+  "phase": 0.55,
+  "summary": {
+    "Tokyo": {
+      "buildings": 17,
+      "height_only": {
+        "proposed": 5983,
+        "truth": 996,
+        "matched": 31,
+        "vertical_only": 344
+      },
+      "mapped_floors": {
+        "proposed": 5265,
+        "truth": 996,
+        "matched": 33,
+        "vertical_only": 324
+      },
+      "tokyo_calibrated": {
+        "proposed": 5265,
+        "truth": 996,
+        "matched": 33,
+        "vertical_only": 324
+      }
+    },
+    "Osaka": {
+      "buildings": 9,
+      "height_only": {
+        "proposed": 2037,
+        "truth": 73,
+        "matched": 3,
+        "vertical_only": 52
+      },
+      "mapped_floors": {
+        "proposed": 1878,
+        "truth": 73,
+        "matched": 2,
+        "vertical_only": 46
+      },
+      "tokyo_calibrated": {
+        "proposed": 1878,
+        "truth": 73,
+        "matched": 2,
+        "vertical_only": 46
+      }
+    }
+  },
+  "buildings": [
+    {
+      "id": "bldg_63ee6fb2-f273-4052-bc5b-e991289b17f3",
+      "file": "52350420",
+      "floors": 1,
+      "height_only": {
+        "proposed": 184,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 46,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 46,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    },
+    {
+      "id": "bldg_f62d4f31-8056-4189-bcc0-98e33062be45",
+      "file": "52350420",
+      "floors": 9,
+      "height_only": {
+        "proposed": 460,
+        "truth": 4,
+        "matched": 0,
+        "vertical_only": 2
+      },
+      "mapped_floors": {
+        "proposed": 414,
+        "truth": 4,
+        "matched": 0,
+        "vertical_only": 2
+      },
+      "tokyo_calibrated": {
+        "proposed": 414,
+        "truth": 4,
+        "matched": 0,
+        "vertical_only": 2
+      }
+    },
+    {
+      "id": "bldg_52d87e9f-8d8b-4b3c-ab35-66825e6a3a38",
+      "file": "52350420",
+      "floors": 9,
+      "height_only": {
+        "proposed": 790,
+        "truth": 30,
+        "matched": 0,
+        "vertical_only": 30
+      },
+      "mapped_floors": {
+        "proposed": 711,
+        "truth": 30,
+        "matched": 0,
+        "vertical_only": 30
+      },
+      "tokyo_calibrated": {
+        "proposed": 711,
+        "truth": 30,
+        "matched": 0,
+        "vertical_only": 30
+      }
+    },
+    {
+      "id": "bldg_e4fad7f8-27a7-4bc0-bb07-7b591bdfb5b7",
+      "file": "52350441",
+      "floors": 5,
+      "height_only": {
+        "proposed": 204,
+        "truth": 8,
+        "matched": 2,
+        "vertical_only": 8
+      },
+      "mapped_floors": {
+        "proposed": 510,
+        "truth": 8,
+        "matched": 2,
+        "vertical_only": 8
+      },
+      "tokyo_calibrated": {
+        "proposed": 510,
+        "truth": 8,
+        "matched": 2,
+        "vertical_only": 8
+      }
+    },
+    {
+      "id": "bldg_67cd680e-7f4b-42da-891e-23416aa69b4e",
+      "file": "52350441",
+      "floors": 2,
+      "height_only": {
+        "proposed": 228,
+        "truth": 22,
+        "matched": 1,
+        "vertical_only": 9
+      },
+      "mapped_floors": {
+        "proposed": 76,
+        "truth": 22,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 76,
+        "truth": 22,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    },
+    {
+      "id": "bldg_69807078-8b67-44ed-a286-57c8b3eab28e",
+      "file": "52350441",
+      "floors": 2,
+      "height_only": {
+        "proposed": 78,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 52,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 2
+      },
+      "tokyo_calibrated": {
+        "proposed": 52,
+        "truth": 2,
+        "matched": 0,
+        "vertical_only": 2
+      }
+    },
+    {
+      "id": "bldg_8e34f93f-cad2-4678-b27d-98126e4aa349",
+      "file": "52350441",
+      "floors": 2,
+      "height_only": {
+        "proposed": 72,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "mapped_floors": {
+        "proposed": 48,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 2
+      },
+      "tokyo_calibrated": {
+        "proposed": 48,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 2
+      }
+    },
+    {
+      "id": "bldg_9b6b32fd-0f08-445a-95f0-adf3ea9bf290",
+      "file": "52350441",
+      "floors": 1,
+      "height_only": {
+        "proposed": 9,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "mapped_floors": {
+        "proposed": 9,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "tokyo_calibrated": {
+        "proposed": 9,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      }
+    },
+    {
+      "id": "bldg_7ff68ff9-4883-47ea-9c86-087beb9a2a96",
+      "file": "52350441",
+      "floors": 1,
+      "height_only": {
+        "proposed": 12,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "mapped_floors": {
+        "proposed": 12,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "tokyo_calibrated": {
+        "proposed": 12,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      }
+    },
+    {
+      "id": "bldg_d2805332-fe0e-48b6-a544-49f6aa860dc9",
+      "file": "53394509",
+      "floors": 21,
+      "height_only": {
+        "proposed": 2324,
+        "truth": 366,
+        "matched": 10,
+        "vertical_only": 91
+      },
+      "mapped_floors": {
+        "proposed": 1743,
+        "truth": 366,
+        "matched": 6,
+        "vertical_only": 70
+      },
+      "tokyo_calibrated": {
+        "proposed": 1743,
+        "truth": 366,
+        "matched": 6,
+        "vertical_only": 70
+      }
+    },
+    {
+      "id": "bldg_1f070abe-a9aa-4d6f-b6b6-1e7d82e22050",
+      "file": "53394509",
+      "floors": 10,
+      "height_only": {
+        "proposed": 100,
+        "truth": 12,
+        "matched": 0,
+        "vertical_only": 5
+      },
+      "mapped_floors": {
+        "proposed": 100,
+        "truth": 12,
+        "matched": 0,
+        "vertical_only": 5
+      },
+      "tokyo_calibrated": {
+        "proposed": 100,
+        "truth": 12,
+        "matched": 0,
+        "vertical_only": 5
+      }
+    },
+    {
+      "id": "bldg_e11bfca9-1576-40ea-ad2b-67bade10de0f",
+      "file": "53394509",
+      "floors": 9,
+      "height_only": {
+        "proposed": 252,
+        "truth": 39,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 252,
+        "truth": 39,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 252,
+        "truth": 39,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    },
+    {
+      "id": "bldg_2d8e3f73-090c-4ac8-9886-cb7d03641f85",
+      "file": "53394509",
+      "floors": 6,
+      "height_only": {
+        "proposed": 54,
+        "truth": 16,
+        "matched": 0,
+        "vertical_only": 11
+      },
+      "mapped_floors": {
+        "proposed": 54,
+        "truth": 16,
+        "matched": 0,
+        "vertical_only": 11
+      },
+      "tokyo_calibrated": {
+        "proposed": 54,
+        "truth": 16,
+        "matched": 0,
+        "vertical_only": 11
+      }
+    },
+    {
+      "id": "bldg_d05e33f9-21d5-48ab-b6b9-1949cff6353e",
+      "file": "53394509",
+      "floors": 10,
+      "height_only": {
+        "proposed": 270,
+        "truth": 58,
+        "matched": 5,
+        "vertical_only": 44
+      },
+      "mapped_floors": {
+        "proposed": 270,
+        "truth": 58,
+        "matched": 5,
+        "vertical_only": 44
+      },
+      "tokyo_calibrated": {
+        "proposed": 270,
+        "truth": 58,
+        "matched": 5,
+        "vertical_only": 44
+      }
+    },
+    {
+      "id": "bldg_e816b120-bcc4-40b5-aa20-c9a158bb97e2",
+      "file": "53394509",
+      "floors": 10,
+      "height_only": {
+        "proposed": 243,
+        "truth": 48,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 270,
+        "truth": 48,
+        "matched": 2,
+        "vertical_only": 21
+      },
+      "tokyo_calibrated": {
+        "proposed": 270,
+        "truth": 48,
+        "matched": 2,
+        "vertical_only": 21
+      }
+    },
+    {
+      "id": "bldg_ae3a0cf9-a70d-4181-9205-15f761ef42ff",
+      "file": "53394509",
+      "floors": 7,
+      "height_only": {
+        "proposed": 84,
+        "truth": 41,
+        "matched": 0,
+        "vertical_only": 20
+      },
+      "mapped_floors": {
+        "proposed": 84,
+        "truth": 41,
+        "matched": 0,
+        "vertical_only": 20
+      },
+      "tokyo_calibrated": {
+        "proposed": 84,
+        "truth": 41,
+        "matched": 0,
+        "vertical_only": 20
+      }
+    },
+    {
+      "id": "bldg_2389849d-90eb-4633-9585-d497e2e9bf90",
+      "file": "53394509",
+      "floors": 1,
+      "height_only": {
+        "proposed": 20,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 10,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 10,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    },
+    {
+      "id": "bldg_a87ca39c-c817-4ea5-aa9a-86c4a9a86c5b",
+      "file": "53394509",
+      "floors": 2,
+      "height_only": {
+        "proposed": 63,
+        "truth": 11,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 42,
+        "truth": 11,
+        "matched": 5,
+        "vertical_only": 11
+      },
+      "tokyo_calibrated": {
+        "proposed": 42,
+        "truth": 11,
+        "matched": 5,
+        "vertical_only": 11
+      }
+    },
+    {
+      "id": "bldg_cc11e633-a77d-486c-b690-42e85c569984",
+      "file": "53394509",
+      "floors": 4,
+      "height_only": {
+        "proposed": 40,
+        "truth": 11,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 32,
+        "truth": 11,
+        "matched": 0,
+        "vertical_only": 4
+      },
+      "tokyo_calibrated": {
+        "proposed": 32,
+        "truth": 11,
+        "matched": 0,
+        "vertical_only": 4
+      }
+    },
+    {
+      "id": "bldg_eaba33c4-4ac3-494f-8189-4b5a57342191",
+      "file": "53394509",
+      "floors": 12,
+      "height_only": {
+        "proposed": 468,
+        "truth": 25,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "mapped_floors": {
+        "proposed": 432,
+        "truth": 25,
+        "matched": 0,
+        "vertical_only": 8
+      },
+      "tokyo_calibrated": {
+        "proposed": 432,
+        "truth": 25,
+        "matched": 0,
+        "vertical_only": 8
+      }
+    },
+    {
+      "id": "bldg_fb6ec863-5418-4302-9f9a-6882e17e5094",
+      "file": "53394509",
+      "floors": 21,
+      "height_only": {
+        "proposed": 989,
+        "truth": 258,
+        "matched": 4,
+        "vertical_only": 115
+      },
+      "mapped_floors": {
+        "proposed": 903,
+        "truth": 258,
+        "matched": 2,
+        "vertical_only": 69
+      },
+      "tokyo_calibrated": {
+        "proposed": 903,
+        "truth": 258,
+        "matched": 2,
+        "vertical_only": 69
+      }
+    },
+    {
+      "id": "bldg_91c3e9e7-9b1e-47f1-8b14-c297240697ae",
+      "file": "53394600",
+      "floors": 10,
+      "height_only": {
+        "proposed": 135,
+        "truth": 23,
+        "matched": 3,
+        "vertical_only": 7
+      },
+      "mapped_floors": {
+        "proposed": 150,
+        "truth": 23,
+        "matched": 4,
+        "vertical_only": 12
+      },
+      "tokyo_calibrated": {
+        "proposed": 150,
+        "truth": 23,
+        "matched": 4,
+        "vertical_only": 12
+      }
+    },
+    {
+      "id": "bldg_5ebb6a04-02ac-47f2-8ad3-9d805481cbb4",
+      "file": "53394600",
+      "floors": 2,
+      "height_only": {
+        "proposed": 30,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "mapped_floors": {
+        "proposed": 20,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 20,
+        "truth": 3,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    },
+    {
+      "id": "bldg_6995255a-3d72-4993-97b9-88b6a70bb6b5",
+      "file": "53394600",
+      "floors": 7,
+      "height_only": {
+        "proposed": 147,
+        "truth": 55,
+        "matched": 7,
+        "vertical_only": 31
+      },
+      "mapped_floors": {
+        "proposed": 147,
+        "truth": 55,
+        "matched": 7,
+        "vertical_only": 31
+      },
+      "tokyo_calibrated": {
+        "proposed": 147,
+        "truth": 55,
+        "matched": 7,
+        "vertical_only": 31
+      }
+    },
+    {
+      "id": "bldg_7e563966-0b92-4a8a-a7d1-f09191581088",
+      "file": "53394600",
+      "floors": 10,
+      "height_only": {
+        "proposed": 740,
+        "truth": 28,
+        "matched": 2,
+        "vertical_only": 18
+      },
+      "mapped_floors": {
+        "proposed": 740,
+        "truth": 28,
+        "matched": 2,
+        "vertical_only": 18
+      },
+      "tokyo_calibrated": {
+        "proposed": 740,
+        "truth": 28,
+        "matched": 2,
+        "vertical_only": 18
+      }
+    },
+    {
+      "id": "bldg_2a6488b2-ef95-4d36-a1d4-75783ee72983",
+      "file": "53394600",
+      "floors": 2,
+      "height_only": {
+        "proposed": 24,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 1
+      },
+      "mapped_floors": {
+        "proposed": 16,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 0
+      },
+      "tokyo_calibrated": {
+        "proposed": 16,
+        "truth": 1,
+        "matched": 0,
+        "vertical_only": 0
+      }
+    }
+  ]
+}

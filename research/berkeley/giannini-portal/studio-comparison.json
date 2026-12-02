@@ -1,0 +1,78 @@
+{
+  "engine": "0.748.0.7481526",
+  "engine_receipt_origin": "Studio CreatorOutput",
+  "labels": [
+    {
+      "name": "Assisted portal",
+      "x": 174.18765258789062,
+      "y": 272.505859375
+    },
+    {
+      "name": "Automatic stereo",
+      "x": 551.8406372070312,
+      "y": 222.0600128173828
+    }
+  ],
+  "launch_and_loader_sha256": {
+    "open-comparison.command": "95e16a2a6efc9517493c73ce0ce9ade105385b8e429c5a6d98bb61516c90d7e4",
+    "pack_comparison.py": "bc21d819923c45f31ad5fb353a4bc97019f7e6c0e65f29f07eb5074308308652",
+    "show_comparison.luau": "f4fac5bde2d8cb4e1fb3d3bca8d8ccd047ace5263517791924d22b4c8642feeb"
+  },
+  "measured_spacing_m": 30.000000915527348,
+  "meters_per_stud": 0.28,
+  "models": [
+    {
+      "center_studs": [
+        -1265.2333984375,
+        105.13916015625,
+        -596.9332885742188
+      ],
+      "name": "Assisted portal",
+      "parts": 10,
+      "size_studs": [
+        23.20109748840332,
+        32.13350296020508,
+        41.865211486816406
+      ],
+      "source": "1b4e1d15931d782fb19e4beab87a0fbcc54e1be1605eae82997110e5f9dd8c4f",
+      "translation_studs": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 669
+    },
+    {
+      "center_studs": [
+        -1222.0538330078125,
+        109.44619750976562,
+        -691.146484375
+      ],
+      "name": "Automatic stereo",
+      "parts": 3,
+      "size_studs": [
+        63.88153076171875,
+        48.20793914794922,
+        76.17815399169922
+      ],
+      "source": "2bfd5e8fc04a8c879ffd2ce69b4301b02c9e6ccd82c6b5736f626c45b9396a8f",
+      "translation_studs": [
+        50.690962227384745,
+        0,
+        -94.39289266251217
+      ],
+      "triangles": 35014
+    }
+  ],
+  "native_model_centers_and_bounds_tolerance_studs": 0.05,
+  "native_receipt_time_utc": "2026-12-01T12:28:37.774Z",
+  "new_window_title": "Giannini Hall - Portal and stereo.rbxlx - Roblox Studio",
+  "place_sha256": "0ca93ad7b74a0d1d494b19ad06fbfd4d294a1bec3b0bbebb8466a53949f2b004",
+  "repacked_place_byte_identical": true,
+  "screenshot_sha256": "5d245af495e922d41b7730701a541c1e64346c7d673237a8182c4ff54d584958",
+  "spacing_m": 30,
+  "viewport": [
+    797,
+    647
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "berkeley": {
+    "node barrier=gate": {
+      "no stand-alone parser role": 47
+    },
+    "node barrier=lift_gate": {
+      "no stand-alone parser role": 1
+    },
+    "node highway=stop": {
+      "no stand-alone parser role": 39
+    },
+    "node highway=traffic_signals": {
+      "no stand-alone parser role": 21
+    },
+    "way barrier=hedge": {
+      "no stand-alone parser role": 28
+    }
+  },
+  "nairobi": {
+    "node barrier=gate": {
+      "no stand-alone parser role": 4
+    },
+    "node barrier=lift_gate": {
+      "no stand-alone parser role": 2
+    },
+    "way natural=tree_row": {
+      "no stand-alone parser role": 4
+    }
+  },
+  "cambridge": {
+    "node barrier=gate": {
+      "no stand-alone parser role": 51
+    },
+    "way barrier=hedge": {
+      "no stand-alone parser role": 6
+    }
+  },
+  "oakland": {
+    "node barrier=gate": {
+      "no stand-alone parser role": 7
+    },
+    "node barrier=lift_gate": {
+      "no stand-alone parser role": 1
+    },
+    "node highway=stop": {
+      "no stand-alone parser role": 25
+    },
+    "node highway=traffic_signals": {
+      "no stand-alone parser role": 28
+    }
+  }
+}

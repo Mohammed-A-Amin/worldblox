@@ -1,0 +1,6013 @@
+{
+  "baseline_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "evaluation_snapshot": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+  "features": [
+    {
+      "common": 35,
+      "eligible": 35,
+      "hits": {
+        "decimated": 35,
+        "raw-campus": 35,
+        "reduced": 35,
+        "worldblox": 35
+      },
+      "id": "r11307386",
+      "p90_m": {
+        "decimated": 0.0519404623250324,
+        "raw-campus": 0.05296385918130966,
+        "reduced": 0.09340949904281218,
+        "worldblox": 0.1595504463954484
+      }
+    },
+    {
+      "common": 31,
+      "eligible": 31,
+      "hits": {
+        "decimated": 31,
+        "raw-campus": 31,
+        "reduced": 31,
+        "worldblox": 31
+      },
+      "id": "r11307387",
+      "p90_m": {
+        "decimated": 1.0717000428530383,
+        "raw-campus": 2.2623170210302703,
+        "reduced": 2.464662783171377,
+        "worldblox": 2.464662783171377
+      }
+    },
+    {
+      "common": 325,
+      "eligible": 325,
+      "hits": {
+        "decimated": 325,
+        "raw-campus": 325,
+        "reduced": 325,
+        "worldblox": 325
+      },
+      "id": "r11307388",
+      "p90_m": {
+        "decimated": 1.9395829824862945,
+        "raw-campus": 0.7593153848904434,
+        "reduced": 4.592501170258277,
+        "worldblox": 1.9395829824862945
+      }
+    },
+    {
+      "common": 3,
+      "eligible": 3,
+      "hits": {
+        "decimated": 3,
+        "raw-campus": 3,
+        "reduced": 3,
+        "worldblox": 3
+      },
+      "id": "r14526854.0"
+    },
+    {
+      "common": 759,
+      "eligible": 759,
+      "hits": {
+        "decimated": 759,
+        "raw-campus": 759,
+        "reduced": 759,
+        "worldblox": 759
+      },
+      "id": "r1734951",
+      "p90_m": {
+        "decimated": 1.4889430902362593,
+        "raw-campus": 1.4889430902362593,
+        "reduced": 1.4889430902362593,
+        "worldblox": 1.4889430902362593
+      }
+    },
+    {
+      "common": 47,
+      "eligible": 70,
+      "hits": {
+        "decimated": 70,
+        "raw-campus": 47,
+        "reduced": 70,
+        "worldblox": 70
+      },
+      "id": "r1734952.0",
+      "p90_m": {
+        "decimated": 1.0899921497333138,
+        "raw-campus": 1.0034499164527992,
+        "reduced": 1.0899921497333138,
+        "worldblox": 1.0899921497333138
+      }
+    },
+    {
+      "common": 711,
+      "eligible": 711,
+      "hits": {
+        "decimated": 711,
+        "raw-campus": 711,
+        "reduced": 711,
+        "worldblox": 711
+      },
+      "id": "r1734979.0",
+      "p90_m": {
+        "decimated": 0.9109498954546922,
+        "raw-campus": 11.549118041992188,
+        "reduced": 0.9109498954546922,
+        "worldblox": 0.9109498954546922
+      }
+    },
+    {
+      "common": 818,
+      "eligible": 818,
+      "hits": {
+        "decimated": 818,
+        "raw-campus": 818,
+        "reduced": 818,
+        "worldblox": 818
+      },
+      "id": "r18934",
+      "p90_m": {
+        "decimated": 0.27633485907653044,
+        "raw-campus": 0.7876465773112914,
+        "reduced": 26.663346613663432,
+        "worldblox": 0.7876465773112914
+      }
+    },
+    {
+      "common": 492,
+      "eligible": 492,
+      "hits": {
+        "decimated": 492,
+        "raw-campus": 492,
+        "reduced": 492,
+        "worldblox": 492
+      },
+      "id": "r18935",
+      "p90_m": {
+        "decimated": 1.1114413444315234,
+        "raw-campus": 1.1114413444315234,
+        "reduced": 4.5984962557925515,
+        "worldblox": 1.1114413444315234
+      }
+    },
+    {
+      "common": 157,
+      "eligible": 157,
+      "hits": {
+        "decimated": 157,
+        "raw-campus": 157,
+        "reduced": 157,
+        "worldblox": 157
+      },
+      "id": "r21101300",
+      "p90_m": {
+        "decimated": 1.2245716723305862,
+        "raw-campus": 1.0878995918949215,
+        "reduced": 1.086156983746102,
+        "worldblox": 1.086156983746102
+      }
+    },
+    {
+      "common": 777,
+      "eligible": 777,
+      "hits": {
+        "decimated": 777,
+        "raw-campus": 777,
+        "reduced": 777,
+        "worldblox": 777
+      },
+      "id": "r21101411",
+      "p90_m": {
+        "decimated": 1.078595515446036,
+        "raw-campus": 1.078595515446036,
+        "reduced": 9.7867120527502,
+        "worldblox": 1.078595515446036
+      }
+    },
+    {
+      "common": 38,
+      "eligible": 97,
+      "hits": {
+        "decimated": 97,
+        "raw-campus": 38,
+        "reduced": 97,
+        "worldblox": 97
+      },
+      "id": "r21240821",
+      "p90_m": {
+        "decimated": 1.2343877329696709,
+        "raw-campus": 0.845397853331878,
+        "reduced": 1.2343877329696709,
+        "worldblox": 1.2343877329696709
+      }
+    },
+    {
+      "common": 86,
+      "eligible": 86,
+      "hits": {
+        "decimated": 86,
+        "raw-campus": 86,
+        "reduced": 86,
+        "worldblox": 86
+      },
+      "id": "r4202073",
+      "p90_m": {
+        "decimated": 0.96065320784151,
+        "raw-campus": 0.8770668650918694,
+        "reduced": 7.102500682639651,
+        "worldblox": 0.8620007458493575
+      }
+    },
+    {
+      "common": 275,
+      "eligible": 275,
+      "hits": {
+        "decimated": 275,
+        "raw-campus": 275,
+        "reduced": 275,
+        "worldblox": 275
+      },
+      "id": "r6411209",
+      "p90_m": {
+        "decimated": 2.450272862872219,
+        "raw-campus": 2.203487007490923,
+        "reduced": 21.68943448155037,
+        "worldblox": 2.450272862872219
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "r6415953.1"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "r6415953.4"
+    },
+    {
+      "common": 139,
+      "eligible": 139,
+      "hits": {
+        "decimated": 139,
+        "raw-campus": 139,
+        "reduced": 139,
+        "worldblox": 139
+      },
+      "id": "r6632461.0",
+      "p90_m": {
+        "decimated": 2.3471092881160303,
+        "raw-campus": 2.3326382350407244,
+        "reduced": 4.630644010552112,
+        "worldblox": 1.8876475562059711
+      }
+    },
+    {
+      "common": 61,
+      "eligible": 61,
+      "hits": {
+        "decimated": 61,
+        "raw-campus": 61,
+        "reduced": 61,
+        "worldblox": 61
+      },
+      "id": "r6632462",
+      "p90_m": {
+        "decimated": 1.2203052333923097,
+        "raw-campus": 0.3816568862711591,
+        "reduced": 7.047448469016572,
+        "worldblox": 1.3337652378580174
+      }
+    },
+    {
+      "common": 52,
+      "eligible": 52,
+      "hits": {
+        "decimated": 52,
+        "raw-campus": 52,
+        "reduced": 52,
+        "worldblox": 52
+      },
+      "id": "r6632463",
+      "p90_m": {
+        "decimated": 4.364126503546083,
+        "raw-campus": 3.9918932666166853,
+        "reduced": 3.7106028613284687,
+        "worldblox": 4.581945364541171
+      }
+    },
+    {
+      "common": 248,
+      "eligible": 248,
+      "hits": {
+        "decimated": 248,
+        "raw-campus": 248,
+        "reduced": 248,
+        "worldblox": 248
+      },
+      "id": "r6632464",
+      "p90_m": {
+        "decimated": 1.1045676205772033,
+        "raw-campus": 1.086571295856342,
+        "reduced": 2.7300835095576104,
+        "worldblox": 1.4453549430572366
+      }
+    },
+    {
+      "common": 22,
+      "eligible": 22,
+      "hits": {
+        "decimated": 22,
+        "raw-campus": 22,
+        "reduced": 22,
+        "worldblox": 22
+      },
+      "id": "r6632465",
+      "p90_m": {
+        "decimated": 0.2275604995531495,
+        "raw-campus": 4.153202044125144,
+        "reduced": 10.949911595325382,
+        "worldblox": 4.490441176440106
+      }
+    },
+    {
+      "common": 67,
+      "eligible": 67,
+      "hits": {
+        "decimated": 67,
+        "raw-campus": 67,
+        "reduced": 67,
+        "worldblox": 67
+      },
+      "id": "r6963702",
+      "p90_m": {
+        "decimated": 0.46448303917000533,
+        "raw-campus": 0.7802921789451971,
+        "reduced": 2.8665739271117783,
+        "worldblox": 0.7802921789451971
+      }
+    },
+    {
+      "common": 347,
+      "eligible": 347,
+      "hits": {
+        "decimated": 347,
+        "raw-campus": 347,
+        "reduced": 347,
+        "worldblox": 347
+      },
+      "id": "r7981332",
+      "p90_m": {
+        "decimated": 0.25395605107593455,
+        "raw-campus": 0.236639708160692,
+        "reduced": 2.9348354032580604,
+        "worldblox": 0.7124766383585304
+      }
+    },
+    {
+      "common": 1119,
+      "eligible": 1119,
+      "hits": {
+        "decimated": 1119,
+        "raw-campus": 1119,
+        "reduced": 1119,
+        "worldblox": 1119
+      },
+      "id": "r94099",
+      "p90_m": {
+        "decimated": 2.6184827844798053,
+        "raw-campus": 2.6184827844798053,
+        "reduced": 13.710422621775985,
+        "worldblox": 2.6184827844798053
+      }
+    },
+    {
+      "common": 555,
+      "eligible": 555,
+      "hits": {
+        "decimated": 555,
+        "raw-campus": 555,
+        "reduced": 555,
+        "worldblox": 555
+      },
+      "id": "r945393.0",
+      "p90_m": {
+        "decimated": 1.8400827086696616,
+        "raw-campus": 1.8400827086696616,
+        "reduced": 1.8400827086696616,
+        "worldblox": 1.8400827086696616
+      }
+    },
+    {
+      "common": 21,
+      "eligible": 21,
+      "hits": {
+        "decimated": 21,
+        "raw-campus": 21,
+        "reduced": 21,
+        "worldblox": 21
+      },
+      "id": "w1007177038",
+      "p90_m": {
+        "decimated": 17.46332909871471,
+        "raw-campus": 17.437024543774868,
+        "reduced": 16.513805389404297,
+        "worldblox": 18.624862196014888
+      }
+    },
+    {
+      "common": 288,
+      "eligible": 293,
+      "hits": {
+        "decimated": 293,
+        "raw-campus": 288,
+        "reduced": 293,
+        "worldblox": 293
+      },
+      "id": "w1008968284",
+      "p90_m": {
+        "decimated": 20.794763142709268,
+        "raw-campus": 20.782382353132398,
+        "reduced": 26.188055090055816,
+        "worldblox": 22.042558793220422
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w1013163022"
+    },
+    {
+      "common": 2,
+      "eligible": 3,
+      "hits": {
+        "decimated": 3,
+        "raw-campus": 2,
+        "reduced": 3,
+        "worldblox": 3
+      },
+      "id": "w1013163023"
+    },
+    {
+      "common": 3,
+      "eligible": 3,
+      "hits": {
+        "decimated": 3,
+        "raw-campus": 3,
+        "reduced": 3,
+        "worldblox": 3
+      },
+      "id": "w1013163515"
+    },
+    {
+      "common": 2,
+      "eligible": 3,
+      "hits": {
+        "decimated": 3,
+        "raw-campus": 2,
+        "reduced": 3,
+        "worldblox": 3
+      },
+      "id": "w1013176542"
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w1013176579"
+    },
+    {
+      "common": 918,
+      "eligible": 919,
+      "hits": {
+        "decimated": 919,
+        "raw-campus": 918,
+        "reduced": 919,
+        "worldblox": 919
+      },
+      "id": "w1013176600",
+      "p90_m": {
+        "decimated": 0.07198838686803555,
+        "raw-campus": 0.07134798124708226,
+        "reduced": 10.441238861176236,
+        "worldblox": 0.07066793879411508
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 0,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w1013182098"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1013182108"
+    },
+    {
+      "common": 31,
+      "eligible": 31,
+      "hits": {
+        "decimated": 31,
+        "raw-campus": 31,
+        "reduced": 31,
+        "worldblox": 31
+      },
+      "id": "w1013182110",
+      "p90_m": {
+        "decimated": 3.147660340234836,
+        "raw-campus": 1.2782049991275528,
+        "reduced": 1.223495417382992,
+        "worldblox": 1.223495417382992
+      }
+    },
+    {
+      "common": 358,
+      "eligible": 358,
+      "hits": {
+        "decimated": 358,
+        "raw-campus": 358,
+        "reduced": 358,
+        "worldblox": 358
+      },
+      "id": "w1024370045",
+      "p90_m": {
+        "decimated": 1.3912723827617914,
+        "raw-campus": 4.680502021046984,
+        "reduced": 40.42752663390025,
+        "worldblox": 4.680502021046984
+      }
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w1034706054"
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w1035238649"
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w1037015080"
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w1037276017"
+    },
+    {
+      "common": 17,
+      "eligible": 17,
+      "hits": {
+        "decimated": 17,
+        "raw-campus": 17,
+        "reduced": 17,
+        "worldblox": 17
+      },
+      "id": "w1039496978"
+    },
+    {
+      "common": 33,
+      "eligible": 38,
+      "hits": {
+        "decimated": 38,
+        "raw-campus": 33,
+        "reduced": 38,
+        "worldblox": 38
+      },
+      "id": "w1068362916",
+      "p90_m": {
+        "decimated": 0.2661576990948987,
+        "raw-campus": 0.2375923369538015,
+        "reduced": 4.934744248698055,
+        "worldblox": 1.0845549284240492
+      }
+    },
+    {
+      "common": 13,
+      "eligible": 13,
+      "hits": {
+        "decimated": 13,
+        "raw-campus": 13,
+        "reduced": 13,
+        "worldblox": 13
+      },
+      "id": "w1080852429"
+    },
+    {
+      "common": 102,
+      "eligible": 104,
+      "hits": {
+        "decimated": 104,
+        "raw-campus": 102,
+        "reduced": 104,
+        "worldblox": 104
+      },
+      "id": "w1090888144",
+      "p90_m": {
+        "decimated": 7.000304339754807,
+        "raw-campus": 7.741116966560341,
+        "reduced": 4.5258273029651095,
+        "worldblox": 4.5258273029651095
+      }
+    },
+    {
+      "common": 40,
+      "eligible": 40,
+      "hits": {
+        "decimated": 40,
+        "raw-campus": 40,
+        "reduced": 40,
+        "worldblox": 40
+      },
+      "id": "w1090888145",
+      "p90_m": {
+        "decimated": 0.7211767415076932,
+        "raw-campus": 0.23085001565235283,
+        "reduced": 2.765941007325358,
+        "worldblox": 2.765941007325358
+      }
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w1090888146"
+    },
+    {
+      "common": 9,
+      "eligible": 9,
+      "hits": {
+        "decimated": 9,
+        "raw-campus": 9,
+        "reduced": 9,
+        "worldblox": 9
+      },
+      "id": "w1090888147"
+    },
+    {
+      "common": 105,
+      "eligible": 105,
+      "hits": {
+        "decimated": 105,
+        "raw-campus": 105,
+        "reduced": 105,
+        "worldblox": 105
+      },
+      "id": "w1090888165",
+      "p90_m": {
+        "decimated": 2.094954025674923,
+        "raw-campus": 2.7305150767555273,
+        "reduced": 2.924713340806696,
+        "worldblox": 1.3027932730156813
+      }
+    },
+    {
+      "common": 80,
+      "eligible": 92,
+      "hits": {
+        "decimated": 92,
+        "raw-campus": 80,
+        "reduced": 92,
+        "worldblox": 92
+      },
+      "id": "w109187417",
+      "p90_m": {
+        "decimated": 0.33683211159371523,
+        "raw-campus": 0.3790092497255403,
+        "reduced": 1.0621325923636398,
+        "worldblox": 1.3689021691362289
+      }
+    },
+    {
+      "common": 153,
+      "eligible": 153,
+      "hits": {
+        "decimated": 153,
+        "raw-campus": 153,
+        "reduced": 153,
+        "worldblox": 153
+      },
+      "id": "w109187426",
+      "p90_m": {
+        "decimated": 1.8709036747008472,
+        "raw-campus": 0.5526161150808292,
+        "reduced": 5.101849580877602,
+        "worldblox": 0.5526161150808292
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 9,
+      "hits": {
+        "decimated": 9,
+        "raw-campus": 4,
+        "reduced": 9,
+        "worldblox": 9
+      },
+      "id": "w109189907"
+    },
+    {
+      "common": 428,
+      "eligible": 428,
+      "hits": {
+        "decimated": 428,
+        "raw-campus": 428,
+        "reduced": 428,
+        "worldblox": 428
+      },
+      "id": "w109189909",
+      "p90_m": {
+        "decimated": 0.6943808531497155,
+        "raw-campus": 0.6943808531497155,
+        "reduced": 0.6943808531497155,
+        "worldblox": 0.6943808531497155
+      }
+    },
+    {
+      "common": 45,
+      "eligible": 45,
+      "hits": {
+        "decimated": 45,
+        "raw-campus": 45,
+        "reduced": 45,
+        "worldblox": 45
+      },
+      "id": "w109189911",
+      "p90_m": {
+        "decimated": 0.04958679076309239,
+        "raw-campus": 0.05009762553346775,
+        "reduced": 0.0823892994250059,
+        "worldblox": 0.08992851541455309
+      }
+    },
+    {
+      "common": 502,
+      "eligible": 502,
+      "hits": {
+        "decimated": 502,
+        "raw-campus": 502,
+        "reduced": 502,
+        "worldblox": 502
+      },
+      "id": "w109189912",
+      "p90_m": {
+        "decimated": 0.47021911488535867,
+        "raw-campus": 0.7117909927868766,
+        "reduced": 60.1931684327548,
+        "worldblox": 0.7117909927868766
+      }
+    },
+    {
+      "common": 9,
+      "eligible": 9,
+      "hits": {
+        "decimated": 9,
+        "raw-campus": 9,
+        "reduced": 9,
+        "worldblox": 9
+      },
+      "id": "w109190447"
+    },
+    {
+      "common": 52,
+      "eligible": 53,
+      "hits": {
+        "decimated": 53,
+        "raw-campus": 52,
+        "reduced": 53,
+        "worldblox": 53
+      },
+      "id": "w109191196.0",
+      "p90_m": {
+        "decimated": 0.3159229416298927,
+        "raw-campus": 0.2741117843245064,
+        "reduced": 8.888835174776936,
+        "worldblox": 1.8438234625786092
+      }
+    },
+    {
+      "common": 77,
+      "eligible": 77,
+      "hits": {
+        "decimated": 77,
+        "raw-campus": 77,
+        "reduced": 77,
+        "worldblox": 77
+      },
+      "id": "w109191426",
+      "p90_m": {
+        "decimated": 0.2729286032132535,
+        "raw-campus": 0.28444700460762257,
+        "reduced": 4.320161245103129,
+        "worldblox": 0.45015426778933565
+      }
+    },
+    {
+      "common": 19,
+      "eligible": 19,
+      "hits": {
+        "decimated": 19,
+        "raw-campus": 19,
+        "reduced": 19,
+        "worldblox": 19
+      },
+      "id": "w109191619"
+    },
+    {
+      "common": 66,
+      "eligible": 66,
+      "hits": {
+        "decimated": 66,
+        "raw-campus": 66,
+        "reduced": 66,
+        "worldblox": 66
+      },
+      "id": "w109193724",
+      "p90_m": {
+        "decimated": 0.29953832183700513,
+        "raw-campus": 0.3127819164973715,
+        "reduced": 6.181935665231713,
+        "worldblox": 0.6015444947738473
+      }
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w1098756727"
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w109969437"
+    },
+    {
+      "common": 1,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 1,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w1099694530"
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w1099761195"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w118112312"
+    },
+    {
+      "common": 31,
+      "eligible": 34,
+      "hits": {
+        "decimated": 34,
+        "raw-campus": 31,
+        "reduced": 34,
+        "worldblox": 34
+      },
+      "id": "w118112313",
+      "p90_m": {
+        "decimated": 0.7074691675157254,
+        "raw-campus": 0.7084393575207173,
+        "reduced": 1.2132220949197432,
+        "worldblox": 1.2132220949197432
+      }
+    },
+    {
+      "common": 28,
+      "eligible": 28,
+      "hits": {
+        "decimated": 28,
+        "raw-campus": 28,
+        "reduced": 28,
+        "worldblox": 28
+      },
+      "id": "w118112314",
+      "p90_m": {
+        "decimated": 0.14775171186422262,
+        "raw-campus": 0.18896452060415075,
+        "reduced": 6.724628005347635,
+        "worldblox": 0.8851174086761804
+      }
+    },
+    {
+      "common": 23,
+      "eligible": 23,
+      "hits": {
+        "decimated": 23,
+        "raw-campus": 23,
+        "reduced": 23,
+        "worldblox": 23
+      },
+      "id": "w118112324",
+      "p90_m": {
+        "decimated": 0.38347177012161643,
+        "raw-campus": 0.39693889721733633,
+        "reduced": 4.105762980527615,
+        "worldblox": 1.3178472154643572
+      }
+    },
+    {
+      "common": 21,
+      "eligible": 21,
+      "hits": {
+        "decimated": 21,
+        "raw-campus": 21,
+        "reduced": 21,
+        "worldblox": 21
+      },
+      "id": "w118112329",
+      "p90_m": {
+        "decimated": 0.21079813901265254,
+        "raw-campus": 0.17073935054251876,
+        "reduced": 2.8534644752943166,
+        "worldblox": 0.43017218028131765
+      }
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w1226669349"
+    },
+    {
+      "common": 7,
+      "eligible": 7,
+      "hits": {
+        "decimated": 7,
+        "raw-campus": 7,
+        "reduced": 7,
+        "worldblox": 7
+      },
+      "id": "w1228693172"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1240919637"
+    },
+    {
+      "common": 21,
+      "eligible": 21,
+      "hits": {
+        "decimated": 21,
+        "raw-campus": 21,
+        "reduced": 21,
+        "worldblox": 21
+      },
+      "id": "w124123321",
+      "p90_m": {
+        "decimated": 0.25441236499231934,
+        "raw-campus": 0.2546639073177204,
+        "reduced": 0.28696896138249883,
+        "worldblox": 0.5577032493288385
+      }
+    },
+    {
+      "common": 21,
+      "eligible": 21,
+      "hits": {
+        "decimated": 21,
+        "raw-campus": 21,
+        "reduced": 21,
+        "worldblox": 21
+      },
+      "id": "w124123322",
+      "p90_m": {
+        "decimated": 0.18104395746458124,
+        "raw-campus": 0.18642139624007825,
+        "reduced": 1.3111874947574478,
+        "worldblox": 0.496209584734288
+      }
+    },
+    {
+      "common": 22,
+      "eligible": 22,
+      "hits": {
+        "decimated": 22,
+        "raw-campus": 22,
+        "reduced": 22,
+        "worldblox": 22
+      },
+      "id": "w124123324",
+      "p90_m": {
+        "decimated": 0.1548512017783054,
+        "raw-campus": 0.15032733682527635,
+        "reduced": 0.2562706775830251,
+        "worldblox": 0.27271400790787087
+      }
+    },
+    {
+      "common": 7,
+      "eligible": 7,
+      "hits": {
+        "decimated": 7,
+        "raw-campus": 7,
+        "reduced": 7,
+        "worldblox": 7
+      },
+      "id": "w124123325"
+    },
+    {
+      "common": 28,
+      "eligible": 28,
+      "hits": {
+        "decimated": 28,
+        "raw-campus": 28,
+        "reduced": 28,
+        "worldblox": 28
+      },
+      "id": "w124123326",
+      "p90_m": {
+        "decimated": 0.15878951361425353,
+        "raw-campus": 0.13756826282661905,
+        "reduced": 0.8652116431866546,
+        "worldblox": 1.4569116308263155
+      }
+    },
+    {
+      "common": 55,
+      "eligible": 55,
+      "hits": {
+        "decimated": 55,
+        "raw-campus": 55,
+        "reduced": 55,
+        "worldblox": 55
+      },
+      "id": "w124123327",
+      "p90_m": {
+        "decimated": 0.19702045793123094,
+        "raw-campus": 0.19425585020712505,
+        "reduced": 0.4343687598422122,
+        "worldblox": 0.5735292979484855
+      }
+    },
+    {
+      "common": 161,
+      "eligible": 166,
+      "hits": {
+        "decimated": 166,
+        "raw-campus": 161,
+        "reduced": 166,
+        "worldblox": 166
+      },
+      "id": "w1278116898",
+      "p90_m": {
+        "decimated": 1.020496274035807,
+        "raw-campus": 0.9182178424448182,
+        "reduced": 1.1047833623838983,
+        "worldblox": 1.1047833623838983
+      }
+    },
+    {
+      "common": 24,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 24,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w128463206",
+      "p90_m": {
+        "decimated": 0.0736189228594469,
+        "raw-campus": 0.07365106691781449,
+        "reduced": 0.09667827217293307,
+        "worldblox": 0.7698850035388298
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1314520877"
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w1314520880"
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w1321995812"
+    },
+    {
+      "common": 8,
+      "eligible": 11,
+      "hits": {
+        "decimated": 11,
+        "raw-campus": 8,
+        "reduced": 11,
+        "worldblox": 11
+      },
+      "id": "w1321995816"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1341427607"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1345306086"
+    },
+    {
+      "common": 112,
+      "eligible": 112,
+      "hits": {
+        "decimated": 112,
+        "raw-campus": 112,
+        "reduced": 112,
+        "worldblox": 112
+      },
+      "id": "w1371942534",
+      "p90_m": {
+        "decimated": 0.38523704893506905,
+        "raw-campus": 0.38589982950993973,
+        "reduced": 15.226685142142367,
+        "worldblox": 0.7091574813002652
+      }
+    },
+    {
+      "common": 10,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 10,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w1373999643"
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w1375154401"
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w1377139715"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1379450170"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1389946257"
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w1428117489"
+    },
+    {
+      "common": 728,
+      "eligible": 728,
+      "hits": {
+        "decimated": 728,
+        "raw-campus": 728,
+        "reduced": 728,
+        "worldblox": 728
+      },
+      "id": "w1460048471",
+      "p90_m": {
+        "decimated": 19.348603677836742,
+        "raw-campus": 19.348603677836742,
+        "reduced": 19.348603677836742,
+        "worldblox": 19.348603677836742
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 13,
+      "hits": {
+        "decimated": 13,
+        "raw-campus": 0,
+        "reduced": 13,
+        "worldblox": 13
+      },
+      "id": "w1460053151"
+    },
+    {
+      "common": 5,
+      "eligible": 52,
+      "hits": {
+        "decimated": 52,
+        "raw-campus": 5,
+        "reduced": 52,
+        "worldblox": 52
+      },
+      "id": "w1460053152"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1460053153"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w1543112788"
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w1549191798"
+    },
+    {
+      "common": 472,
+      "eligible": 483,
+      "hits": {
+        "decimated": 483,
+        "raw-campus": 472,
+        "reduced": 483,
+        "worldblox": 483
+      },
+      "id": "w1554386339",
+      "p90_m": {
+        "decimated": 1.3362303196594993,
+        "raw-campus": 0.4951249056478554,
+        "reduced": 6.33947680883646,
+        "worldblox": 1.3362303196594993
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w1562322753"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w1573505055"
+    },
+    {
+      "common": 71,
+      "eligible": 71,
+      "hits": {
+        "decimated": 71,
+        "raw-campus": 71,
+        "reduced": 71,
+        "worldblox": 71
+      },
+      "id": "w184405432",
+      "p90_m": {
+        "decimated": 2.4937597088816688,
+        "raw-campus": 2.584509738532219,
+        "reduced": 4.0486414946577725,
+        "worldblox": 1.9768169078290896
+      }
+    },
+    {
+      "common": 29,
+      "eligible": 29,
+      "hits": {
+        "decimated": 29,
+        "raw-campus": 29,
+        "reduced": 29,
+        "worldblox": 29
+      },
+      "id": "w184876640",
+      "p90_m": {
+        "decimated": 0.6303780112230837,
+        "raw-campus": 0.3229525319815165,
+        "reduced": 0.9515482573550256,
+        "worldblox": 0.8832221516065796
+      }
+    },
+    {
+      "common": 37,
+      "eligible": 38,
+      "hits": {
+        "decimated": 38,
+        "raw-campus": 37,
+        "reduced": 38,
+        "worldblox": 38
+      },
+      "id": "w185769348",
+      "p90_m": {
+        "decimated": 0.6935952141851883,
+        "raw-campus": 0.7073370208602112,
+        "reduced": 7.936432800517689,
+        "worldblox": 0.8421738258534275
+      }
+    },
+    {
+      "common": 44,
+      "eligible": 44,
+      "hits": {
+        "decimated": 44,
+        "raw-campus": 44,
+        "reduced": 44,
+        "worldblox": 44
+      },
+      "id": "w185769351",
+      "p90_m": {
+        "decimated": 0.4565419209048744,
+        "raw-campus": 0.4691492810714383,
+        "reduced": 2.7384259450885,
+        "worldblox": 1.1245736770049632
+      }
+    },
+    {
+      "common": 85,
+      "eligible": 85,
+      "hits": {
+        "decimated": 85,
+        "raw-campus": 85,
+        "reduced": 85,
+        "worldblox": 85
+      },
+      "id": "w185769353",
+      "p90_m": {
+        "decimated": 1.0578756739296071,
+        "raw-campus": 1.0598906890737232,
+        "reduced": 7.681377312095138,
+        "worldblox": 1.05920979730538
+      }
+    },
+    {
+      "common": 36,
+      "eligible": 36,
+      "hits": {
+        "decimated": 36,
+        "raw-campus": 36,
+        "reduced": 36,
+        "worldblox": 36
+      },
+      "id": "w185769362",
+      "p90_m": {
+        "decimated": 0.9285278718923919,
+        "raw-campus": 1.1580548343563564,
+        "reduced": 11.269522667907118,
+        "worldblox": 1.5366129304933267
+      }
+    },
+    {
+      "common": 71,
+      "eligible": 71,
+      "hits": {
+        "decimated": 71,
+        "raw-campus": 71,
+        "reduced": 71,
+        "worldblox": 71
+      },
+      "id": "w185769363",
+      "p90_m": {
+        "decimated": 1.9282352372619016,
+        "raw-campus": 1.938162035331004,
+        "reduced": 7.541448100351829,
+        "worldblox": 1.8539013788699492
+      }
+    },
+    {
+      "common": 150,
+      "eligible": 150,
+      "hits": {
+        "decimated": 150,
+        "raw-campus": 150,
+        "reduced": 150,
+        "worldblox": 150
+      },
+      "id": "w202361277",
+      "p90_m": {
+        "decimated": 3.3631498475983665,
+        "raw-campus": 3.085313607571467,
+        "reduced": 2.646885282521728,
+        "worldblox": 2.646885282521728
+      }
+    },
+    {
+      "common": 36,
+      "eligible": 38,
+      "hits": {
+        "decimated": 38,
+        "raw-campus": 36,
+        "reduced": 38,
+        "worldblox": 38
+      },
+      "id": "w220721651",
+      "p90_m": {
+        "decimated": 0.25086602182928885,
+        "raw-campus": 0.2515550191628364,
+        "reduced": 1.7216644287109375,
+        "worldblox": 0.5991457952052244
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w233937592"
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w233937593"
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w24024292",
+      "p90_m": {
+        "decimated": 1.5480310572471905,
+        "raw-campus": 1.263175251071098,
+        "reduced": 6.000415709719972,
+        "worldblox": 3.490419877739341
+      }
+    },
+    {
+      "common": 227,
+      "eligible": 227,
+      "hits": {
+        "decimated": 227,
+        "raw-campus": 227,
+        "reduced": 227,
+        "worldblox": 227
+      },
+      "id": "w24024349",
+      "p90_m": {
+        "decimated": 0.2875758903040122,
+        "raw-campus": 0.3347585887938436,
+        "reduced": 3.932495927485249,
+        "worldblox": 0.6483411344535143
+      }
+    },
+    {
+      "common": 362,
+      "eligible": 362,
+      "hits": {
+        "decimated": 362,
+        "raw-campus": 362,
+        "reduced": 362,
+        "worldblox": 362
+      },
+      "id": "w24024350",
+      "p90_m": {
+        "decimated": 3.9574760856677527,
+        "raw-campus": 3.9574760856677527,
+        "reduced": 14.233044536660927,
+        "worldblox": 3.9574760856677527
+      }
+    },
+    {
+      "common": 276,
+      "eligible": 276,
+      "hits": {
+        "decimated": 276,
+        "raw-campus": 276,
+        "reduced": 276,
+        "worldblox": 276
+      },
+      "id": "w24024351",
+      "p90_m": {
+        "decimated": 0.375011918071678,
+        "raw-campus": 0.563656288919006,
+        "reduced": 47.77066505969171,
+        "worldblox": 3.120799606489527
+      }
+    },
+    {
+      "common": 529,
+      "eligible": 529,
+      "hits": {
+        "decimated": 529,
+        "raw-campus": 529,
+        "reduced": 529,
+        "worldblox": 529
+      },
+      "id": "w24024353",
+      "p90_m": {
+        "decimated": 2.0917514168078126,
+        "raw-campus": 2.015859147245933,
+        "reduced": 5.80891688666521,
+        "worldblox": 2.0917514168078126
+      }
+    },
+    {
+      "common": 152,
+      "eligible": 152,
+      "hits": {
+        "decimated": 152,
+        "raw-campus": 152,
+        "reduced": 152,
+        "worldblox": 152
+      },
+      "id": "w24024499.0",
+      "p90_m": {
+        "decimated": 1.8758549727642064,
+        "raw-campus": 1.6683503203643115,
+        "reduced": 4.165270577141566,
+        "worldblox": 1.6683503203643115
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w24024500.0"
+    },
+    {
+      "common": 155,
+      "eligible": 157,
+      "hits": {
+        "decimated": 157,
+        "raw-campus": 155,
+        "reduced": 157,
+        "worldblox": 157
+      },
+      "id": "w24024501",
+      "p90_m": {
+        "decimated": 0.6757088048922655,
+        "raw-campus": 0.6891702726506043,
+        "reduced": 2.8589740246367707,
+        "worldblox": 1.5225730589396786
+      }
+    },
+    {
+      "common": 277,
+      "eligible": 277,
+      "hits": {
+        "decimated": 277,
+        "raw-campus": 277,
+        "reduced": 277,
+        "worldblox": 277
+      },
+      "id": "w24024502",
+      "p90_m": {
+        "decimated": 2.0573847180090183,
+        "raw-campus": 2.1375553275244785,
+        "reduced": 3.2211311286915247,
+        "worldblox": 1.9116985147871164
+      }
+    },
+    {
+      "common": 165,
+      "eligible": 165,
+      "hits": {
+        "decimated": 165,
+        "raw-campus": 165,
+        "reduced": 165,
+        "worldblox": 165
+      },
+      "id": "w24024503",
+      "p90_m": {
+        "decimated": 1.1233184025052536,
+        "raw-campus": 0.9784802471074041,
+        "reduced": 6.794426404103154,
+        "worldblox": 1.1233184025052536
+      }
+    },
+    {
+      "common": 86,
+      "eligible": 86,
+      "hits": {
+        "decimated": 86,
+        "raw-campus": 86,
+        "reduced": 86,
+        "worldblox": 86
+      },
+      "id": "w24024504",
+      "p90_m": {
+        "decimated": 0.28676377561945543,
+        "raw-campus": 0.25520023716853757,
+        "reduced": 0.5555403678274331,
+        "worldblox": 0.24988504157408897
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w24024507.0"
+    },
+    {
+      "common": 344,
+      "eligible": 344,
+      "hits": {
+        "decimated": 344,
+        "raw-campus": 344,
+        "reduced": 344,
+        "worldblox": 344
+      },
+      "id": "w24024508",
+      "p90_m": {
+        "decimated": 2.0458822258543035,
+        "raw-campus": 1.1204892925647054,
+        "reduced": 9.513221329423507,
+        "worldblox": 2.0458822258543035
+      }
+    },
+    {
+      "common": 203,
+      "eligible": 203,
+      "hits": {
+        "decimated": 203,
+        "raw-campus": 203,
+        "reduced": 203,
+        "worldblox": 203
+      },
+      "id": "w24024512",
+      "p90_m": {
+        "decimated": 0.39667253605264824,
+        "raw-campus": 0.33792415341582116,
+        "reduced": 8.141169263132271,
+        "worldblox": 0.8140232378651518
+      }
+    },
+    {
+      "common": 220,
+      "eligible": 226,
+      "hits": {
+        "decimated": 226,
+        "raw-campus": 220,
+        "reduced": 226,
+        "worldblox": 226
+      },
+      "id": "w24024670",
+      "p90_m": {
+        "decimated": 0.18348816396955242,
+        "raw-campus": 0.1817683270055852,
+        "reduced": 1.133887271251971,
+        "worldblox": 1.133887271251971
+      }
+    },
+    {
+      "common": 289,
+      "eligible": 289,
+      "hits": {
+        "decimated": 289,
+        "raw-campus": 289,
+        "reduced": 289,
+        "worldblox": 289
+      },
+      "id": "w24024671",
+      "p90_m": {
+        "decimated": 0.14075871199146378,
+        "raw-campus": 0.13369263597078315,
+        "reduced": 8.1196558748812,
+        "worldblox": 0.39521264541221224
+      }
+    },
+    {
+      "common": 156,
+      "eligible": 157,
+      "hits": {
+        "decimated": 157,
+        "raw-campus": 156,
+        "reduced": 157,
+        "worldblox": 157
+      },
+      "id": "w24024672",
+      "p90_m": {
+        "decimated": 1.1071839987740262,
+        "raw-campus": 1.3535019977148508,
+        "reduced": 7.647714244817109,
+        "worldblox": 1.1071839987740262
+      }
+    },
+    {
+      "common": 422,
+      "eligible": 422,
+      "hits": {
+        "decimated": 422,
+        "raw-campus": 422,
+        "reduced": 422,
+        "worldblox": 422
+      },
+      "id": "w24024679",
+      "p90_m": {
+        "decimated": 2.0157104229508187,
+        "raw-campus": 2.7824753278980467,
+        "reduced": 3.0564659611585343,
+        "worldblox": 2.0157104229508187
+      }
+    },
+    {
+      "common": 207,
+      "eligible": 207,
+      "hits": {
+        "decimated": 207,
+        "raw-campus": 207,
+        "reduced": 207,
+        "worldblox": 207
+      },
+      "id": "w24024680",
+      "p90_m": {
+        "decimated": 1.9499733482120662,
+        "raw-campus": 1.9499733482120662,
+        "reduced": 21.199922391988107,
+        "worldblox": 1.9499733482120662
+      }
+    },
+    {
+      "common": 322,
+      "eligible": 322,
+      "hits": {
+        "decimated": 322,
+        "raw-campus": 322,
+        "reduced": 322,
+        "worldblox": 322
+      },
+      "id": "w24024682",
+      "p90_m": {
+        "decimated": 0.35365272083644056,
+        "raw-campus": 1.5110891287311774,
+        "reduced": 5.293881277711563,
+        "worldblox": 1.5110891287311774
+      }
+    },
+    {
+      "common": 172,
+      "eligible": 172,
+      "hits": {
+        "decimated": 172,
+        "raw-campus": 172,
+        "reduced": 172,
+        "worldblox": 172
+      },
+      "id": "w24024683",
+      "p90_m": {
+        "decimated": 1.1871609153614746,
+        "raw-campus": 1.0020946300623166,
+        "reduced": 3.172685800829396,
+        "worldblox": 1.7455264372356585
+      }
+    },
+    {
+      "common": 250,
+      "eligible": 250,
+      "hits": {
+        "decimated": 250,
+        "raw-campus": 250,
+        "reduced": 250,
+        "worldblox": 250
+      },
+      "id": "w24024684",
+      "p90_m": {
+        "decimated": 0.3925438111540131,
+        "raw-campus": 0.386120241889725,
+        "reduced": 32.5367421514837,
+        "worldblox": 0.7874782585667517
+      }
+    },
+    {
+      "common": 158,
+      "eligible": 158,
+      "hits": {
+        "decimated": 158,
+        "raw-campus": 158,
+        "reduced": 158,
+        "worldblox": 158
+      },
+      "id": "w24024685",
+      "p90_m": {
+        "decimated": 0.31744381507917163,
+        "raw-campus": 0.31706942195830845,
+        "reduced": 9.423475129355761,
+        "worldblox": 0.763938086982887
+      }
+    },
+    {
+      "common": 71,
+      "eligible": 71,
+      "hits": {
+        "decimated": 71,
+        "raw-campus": 71,
+        "reduced": 71,
+        "worldblox": 71
+      },
+      "id": "w24025026",
+      "p90_m": {
+        "decimated": 0.35925916847980943,
+        "raw-campus": 0.3615662784905993,
+        "reduced": 3.1581937435571064,
+        "worldblox": 0.7536387138230083
+      }
+    },
+    {
+      "common": 409,
+      "eligible": 415,
+      "hits": {
+        "decimated": 415,
+        "raw-campus": 409,
+        "reduced": 415,
+        "worldblox": 415
+      },
+      "id": "w24025027",
+      "p90_m": {
+        "decimated": 0.8654583151316091,
+        "raw-campus": 1.2111080497227047,
+        "reduced": 16.00637874653038,
+        "worldblox": 1.7158599482831502
+      }
+    },
+    {
+      "common": 391,
+      "eligible": 393,
+      "hits": {
+        "decimated": 393,
+        "raw-campus": 391,
+        "reduced": 393,
+        "worldblox": 393
+      },
+      "id": "w24025028",
+      "p90_m": {
+        "decimated": 1.3839248765033005,
+        "raw-campus": 0.43733628685522774,
+        "reduced": 10.8405947364475,
+        "worldblox": 1.3839248765033005
+      }
+    },
+    {
+      "common": 68,
+      "eligible": 68,
+      "hits": {
+        "decimated": 68,
+        "raw-campus": 68,
+        "reduced": 68,
+        "worldblox": 68
+      },
+      "id": "w24025029",
+      "p90_m": {
+        "decimated": 1.0576325135907,
+        "raw-campus": 1.1208249878651932,
+        "reduced": 7.290643824445536,
+        "worldblox": 1.6004134286758196
+      }
+    },
+    {
+      "common": 27,
+      "eligible": 27,
+      "hits": {
+        "decimated": 27,
+        "raw-campus": 27,
+        "reduced": 27,
+        "worldblox": 27
+      },
+      "id": "w24025030",
+      "p90_m": {
+        "decimated": 0.46047344547917013,
+        "raw-campus": 0.32355714871633573,
+        "reduced": 2.634748091156857,
+        "worldblox": 1.0795471122744575
+      }
+    },
+    {
+      "common": 190,
+      "eligible": 190,
+      "hits": {
+        "decimated": 190,
+        "raw-campus": 190,
+        "reduced": 190,
+        "worldblox": 190
+      },
+      "id": "w24025031",
+      "p90_m": {
+        "decimated": 0.17688057982486355,
+        "raw-campus": 0.9456867813135615,
+        "reduced": 0.9456867813135615,
+        "worldblox": 0.9456867813135615
+      }
+    },
+    {
+      "common": 89,
+      "eligible": 91,
+      "hits": {
+        "decimated": 91,
+        "raw-campus": 89,
+        "reduced": 91,
+        "worldblox": 91
+      },
+      "id": "w24025032",
+      "p90_m": {
+        "decimated": 0.1542803896866502,
+        "raw-campus": 0.1543021359532503,
+        "reduced": 2.9913569323632125,
+        "worldblox": 0.413922130552632
+      }
+    },
+    {
+      "common": 504,
+      "eligible": 504,
+      "hits": {
+        "decimated": 504,
+        "raw-campus": 504,
+        "reduced": 504,
+        "worldblox": 504
+      },
+      "id": "w24025033",
+      "p90_m": {
+        "decimated": 1.20030411531075,
+        "raw-campus": 1.8769848985014017,
+        "reduced": 7.476456353900772,
+        "worldblox": 1.8769848985014017
+      }
+    },
+    {
+      "common": 234,
+      "eligible": 234,
+      "hits": {
+        "decimated": 234,
+        "raw-campus": 234,
+        "reduced": 234,
+        "worldblox": 234
+      },
+      "id": "w24025034",
+      "p90_m": {
+        "decimated": 0.4492431316607912,
+        "raw-campus": 0.386197075042179,
+        "reduced": 9.402797184282425,
+        "worldblox": 1.3610544585601851
+      }
+    },
+    {
+      "common": 234,
+      "eligible": 234,
+      "hits": {
+        "decimated": 234,
+        "raw-campus": 234,
+        "reduced": 234,
+        "worldblox": 234
+      },
+      "id": "w24025035",
+      "p90_m": {
+        "decimated": 1.3516886467014788,
+        "raw-campus": 1.293323529972794,
+        "reduced": 6.208169417185745,
+        "worldblox": 1.4868513546405597
+      }
+    },
+    {
+      "common": 106,
+      "eligible": 106,
+      "hits": {
+        "decimated": 106,
+        "raw-campus": 106,
+        "reduced": 106,
+        "worldblox": 106
+      },
+      "id": "w24025036",
+      "p90_m": {
+        "decimated": 2.120982389693765,
+        "raw-campus": 1.7828469969028333,
+        "reduced": 1.78640872028231,
+        "worldblox": 2.973902448015238
+      }
+    },
+    {
+      "common": 133,
+      "eligible": 133,
+      "hits": {
+        "decimated": 133,
+        "raw-campus": 133,
+        "reduced": 133,
+        "worldblox": 133
+      },
+      "id": "w24025037",
+      "p90_m": {
+        "decimated": 1.482808177794601,
+        "raw-campus": 1.478691761057908,
+        "reduced": 3.966585319182718,
+        "worldblox": 1.0555728805837021
+      }
+    },
+    {
+      "common": 156,
+      "eligible": 161,
+      "hits": {
+        "decimated": 161,
+        "raw-campus": 156,
+        "reduced": 161,
+        "worldblox": 161
+      },
+      "id": "w24025038",
+      "p90_m": {
+        "decimated": 0.35030577664903007,
+        "raw-campus": 0.3918582261510366,
+        "reduced": 8.249911547988077,
+        "worldblox": 0.6776478685251917
+      }
+    },
+    {
+      "common": 63,
+      "eligible": 63,
+      "hits": {
+        "decimated": 63,
+        "raw-campus": 63,
+        "reduced": 63,
+        "worldblox": 63
+      },
+      "id": "w24025039",
+      "p90_m": {
+        "decimated": 0.6127444555127374,
+        "raw-campus": 0.5689170069046444,
+        "reduced": 5.504259162020029,
+        "worldblox": 0.9163603297337091
+      }
+    },
+    {
+      "common": 270,
+      "eligible": 270,
+      "hits": {
+        "decimated": 270,
+        "raw-campus": 270,
+        "reduced": 270,
+        "worldblox": 270
+      },
+      "id": "w24025040",
+      "p90_m": {
+        "decimated": 0.5492030779036736,
+        "raw-campus": 0.45724719835940975,
+        "reduced": 9.250776457272247,
+        "worldblox": 1.624110015503264
+      }
+    },
+    {
+      "common": 171,
+      "eligible": 171,
+      "hits": {
+        "decimated": 171,
+        "raw-campus": 171,
+        "reduced": 171,
+        "worldblox": 171
+      },
+      "id": "w24025041",
+      "p90_m": {
+        "decimated": 0.3199421972710468,
+        "raw-campus": 0.3244256531766183,
+        "reduced": 15.868948668965928,
+        "worldblox": 0.677047237733035
+      }
+    },
+    {
+      "common": 271,
+      "eligible": 271,
+      "hits": {
+        "decimated": 271,
+        "raw-campus": 271,
+        "reduced": 271,
+        "worldblox": 271
+      },
+      "id": "w24025042",
+      "p90_m": {
+        "decimated": 0.33281339779310315,
+        "raw-campus": 0.8332950209675829,
+        "reduced": 5.8902672701957215,
+        "worldblox": 0.8332950209675829
+      }
+    },
+    {
+      "common": 454,
+      "eligible": 455,
+      "hits": {
+        "decimated": 455,
+        "raw-campus": 454,
+        "reduced": 455,
+        "worldblox": 455
+      },
+      "id": "w24025043",
+      "p90_m": {
+        "decimated": 0.1093577816033985,
+        "raw-campus": 0.1190219318495977,
+        "reduced": 4.503670100823195,
+        "worldblox": 0.543103692921199
+      }
+    },
+    {
+      "common": 505,
+      "eligible": 510,
+      "hits": {
+        "decimated": 510,
+        "raw-campus": 505,
+        "reduced": 510,
+        "worldblox": 510
+      },
+      "id": "w24025044",
+      "p90_m": {
+        "decimated": 0.05799541461703087,
+        "raw-campus": 0.05678289218046473,
+        "reduced": 1.418475209280021,
+        "worldblox": 0.6343139860988318
+      }
+    },
+    {
+      "common": 146,
+      "eligible": 146,
+      "hits": {
+        "decimated": 146,
+        "raw-campus": 146,
+        "reduced": 146,
+        "worldblox": 146
+      },
+      "id": "w24025046",
+      "p90_m": {
+        "decimated": 1.3263586157135379,
+        "raw-campus": 0.41685478514972374,
+        "reduced": 9.426370093167264,
+        "worldblox": 1.3263586157135379
+      }
+    },
+    {
+      "common": 127,
+      "eligible": 129,
+      "hits": {
+        "decimated": 129,
+        "raw-campus": 127,
+        "reduced": 129,
+        "worldblox": 129
+      },
+      "id": "w24025047",
+      "p90_m": {
+        "decimated": 0.11714944244726838,
+        "raw-campus": 0.11546144915676564,
+        "reduced": 2.3226742743448656,
+        "worldblox": 0.32406719993524014
+      }
+    },
+    {
+      "common": 190,
+      "eligible": 190,
+      "hits": {
+        "decimated": 190,
+        "raw-campus": 190,
+        "reduced": 190,
+        "worldblox": 190
+      },
+      "id": "w24025048",
+      "p90_m": {
+        "decimated": 0.29569511067696935,
+        "raw-campus": 0.8488096444658794,
+        "reduced": 0.8488096444658794,
+        "worldblox": 0.8488096444658794
+      }
+    },
+    {
+      "common": 61,
+      "eligible": 61,
+      "hits": {
+        "decimated": 61,
+        "raw-campus": 61,
+        "reduced": 61,
+        "worldblox": 61
+      },
+      "id": "w24025049",
+      "p90_m": {
+        "decimated": 0.28800368523936015,
+        "raw-campus": 0.30092285832600396,
+        "reduced": 10.721079414344786,
+        "worldblox": 0.6051284696471555
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 11,
+      "hits": {
+        "decimated": 11,
+        "raw-campus": 4,
+        "reduced": 11,
+        "worldblox": 11
+      },
+      "id": "w24025050.0"
+    },
+    {
+      "common": 363,
+      "eligible": 365,
+      "hits": {
+        "decimated": 365,
+        "raw-campus": 363,
+        "reduced": 365,
+        "worldblox": 365
+      },
+      "id": "w24025051.0",
+      "p90_m": {
+        "decimated": 0.44063081955727057,
+        "raw-campus": 0.43791441199268777,
+        "reduced": 56.1393430197337,
+        "worldblox": 1.0833317984877397
+      }
+    },
+    {
+      "common": 190,
+      "eligible": 197,
+      "hits": {
+        "decimated": 197,
+        "raw-campus": 190,
+        "reduced": 197,
+        "worldblox": 197
+      },
+      "id": "w24025052",
+      "p90_m": {
+        "decimated": 1.6070081170317876,
+        "raw-campus": 0.7832899074540393,
+        "reduced": 1.6070081170317876,
+        "worldblox": 1.6070081170317876
+      }
+    },
+    {
+      "common": 138,
+      "eligible": 138,
+      "hits": {
+        "decimated": 138,
+        "raw-campus": 138,
+        "reduced": 138,
+        "worldblox": 138
+      },
+      "id": "w24025422",
+      "p90_m": {
+        "decimated": 1.114101619218762,
+        "raw-campus": 2.2600662260152484,
+        "reduced": 11.172765938532322,
+        "worldblox": 2.2600662260152484
+      }
+    },
+    {
+      "common": 149,
+      "eligible": 149,
+      "hits": {
+        "decimated": 149,
+        "raw-campus": 149,
+        "reduced": 149,
+        "worldblox": 149
+      },
+      "id": "w24025424",
+      "p90_m": {
+        "decimated": 2.2824472510449683,
+        "raw-campus": 1.7068333814586016,
+        "reduced": 7.699519664633684,
+        "worldblox": 1.7068333814586016
+      }
+    },
+    {
+      "common": 57,
+      "eligible": 60,
+      "hits": {
+        "decimated": 60,
+        "raw-campus": 57,
+        "reduced": 60,
+        "worldblox": 60
+      },
+      "id": "w24025425",
+      "p90_m": {
+        "decimated": 0.1316782303438998,
+        "raw-campus": 0.1442200770692295,
+        "reduced": 7.5249977417315215,
+        "worldblox": 0.8434741052512293
+      }
+    },
+    {
+      "common": 398,
+      "eligible": 399,
+      "hits": {
+        "decimated": 399,
+        "raw-campus": 398,
+        "reduced": 399,
+        "worldblox": 399
+      },
+      "id": "w24025426",
+      "p90_m": {
+        "decimated": 0.5587873965535963,
+        "raw-campus": 0.4687778966992895,
+        "reduced": 4.521983279821558,
+        "worldblox": 0.5587873965535963
+      }
+    },
+    {
+      "common": 159,
+      "eligible": 161,
+      "hits": {
+        "decimated": 161,
+        "raw-campus": 159,
+        "reduced": 161,
+        "worldblox": 161
+      },
+      "id": "w24025427",
+      "p90_m": {
+        "decimated": 1.7179053040421992,
+        "raw-campus": 1.0689097440176325,
+        "reduced": 1.7179053040421992,
+        "worldblox": 1.7179053040421992
+      }
+    },
+    {
+      "common": 488,
+      "eligible": 488,
+      "hits": {
+        "decimated": 488,
+        "raw-campus": 488,
+        "reduced": 488,
+        "worldblox": 488
+      },
+      "id": "w24025428",
+      "p90_m": {
+        "decimated": 3.809651391594256,
+        "raw-campus": 3.809651391594256,
+        "reduced": 14.721687123989426,
+        "worldblox": 3.809651391594256
+      }
+    },
+    {
+      "common": 425,
+      "eligible": 425,
+      "hits": {
+        "decimated": 425,
+        "raw-campus": 425,
+        "reduced": 425,
+        "worldblox": 425
+      },
+      "id": "w24025430",
+      "p90_m": {
+        "decimated": 3.6281804372464124,
+        "raw-campus": 1.2299009771673584,
+        "reduced": 10.627788214882102,
+        "worldblox": 3.6281804372464124
+      }
+    },
+    {
+      "common": 216,
+      "eligible": 216,
+      "hits": {
+        "decimated": 216,
+        "raw-campus": 216,
+        "reduced": 216,
+        "worldblox": 216
+      },
+      "id": "w24025431",
+      "p90_m": {
+        "decimated": 0.6902544961208719,
+        "raw-campus": 0.6143179104781211,
+        "reduced": 15.715964015654492,
+        "worldblox": 1.5111928483107349
+      }
+    },
+    {
+      "common": 105,
+      "eligible": 106,
+      "hits": {
+        "decimated": 106,
+        "raw-campus": 105,
+        "reduced": 106,
+        "worldblox": 106
+      },
+      "id": "w24025434",
+      "p90_m": {
+        "decimated": 1.50318685370508,
+        "raw-campus": 1.5123747517270718,
+        "reduced": 1.6311523991628776,
+        "worldblox": 1.1839509032958433
+      }
+    },
+    {
+      "common": 135,
+      "eligible": 135,
+      "hits": {
+        "decimated": 135,
+        "raw-campus": 135,
+        "reduced": 135,
+        "worldblox": 135
+      },
+      "id": "w24025435",
+      "p90_m": {
+        "decimated": 0.7816297253166126,
+        "raw-campus": 0.9159682509487546,
+        "reduced": 3.1529885699711118,
+        "worldblox": 1.2392373307033837
+      }
+    },
+    {
+      "common": 306,
+      "eligible": 306,
+      "hits": {
+        "decimated": 306,
+        "raw-campus": 306,
+        "reduced": 306,
+        "worldblox": 306
+      },
+      "id": "w24025437",
+      "p90_m": {
+        "decimated": 0.11152046863742271,
+        "raw-campus": 1.1379502780079562,
+        "reduced": 8.143094642796335,
+        "worldblox": 1.1379502780079562
+      }
+    },
+    {
+      "common": 160,
+      "eligible": 160,
+      "hits": {
+        "decimated": 160,
+        "raw-campus": 160,
+        "reduced": 160,
+        "worldblox": 160
+      },
+      "id": "w24025438",
+      "p90_m": {
+        "decimated": 1.9073139902338738,
+        "raw-campus": 1.7380638135890498,
+        "reduced": 3.572060598629481,
+        "worldblox": 2.052977366441186
+      }
+    },
+    {
+      "common": 1109,
+      "eligible": 1109,
+      "hits": {
+        "decimated": 1109,
+        "raw-campus": 1109,
+        "reduced": 1109,
+        "worldblox": 1109
+      },
+      "id": "w24025440",
+      "p90_m": {
+        "decimated": 0.8073355768745788,
+        "raw-campus": 0.2653426941634848,
+        "reduced": 19.844449484371584,
+        "worldblox": 0.8073355768745788
+      }
+    },
+    {
+      "common": 667,
+      "eligible": 671,
+      "hits": {
+        "decimated": 671,
+        "raw-campus": 667,
+        "reduced": 671,
+        "worldblox": 671
+      },
+      "id": "w24025442",
+      "p90_m": {
+        "decimated": 0.2797748866071202,
+        "raw-campus": 0.34739089653276434,
+        "reduced": 6.4904066665220395,
+        "worldblox": 1.026955785671376
+      }
+    },
+    {
+      "common": 317,
+      "eligible": 317,
+      "hits": {
+        "decimated": 317,
+        "raw-campus": 317,
+        "reduced": 317,
+        "worldblox": 317
+      },
+      "id": "w24025443",
+      "p90_m": {
+        "decimated": 0.1833674621412428,
+        "raw-campus": 0.25838997438837635,
+        "reduced": 0.6909921752025243,
+        "worldblox": 0.37676153142018365
+      }
+    },
+    {
+      "common": 244,
+      "eligible": 249,
+      "hits": {
+        "decimated": 249,
+        "raw-campus": 244,
+        "reduced": 249,
+        "worldblox": 249
+      },
+      "id": "w24025448",
+      "p90_m": {
+        "decimated": 1.1117495843772087,
+        "raw-campus": 0.2737867962059212,
+        "reduced": 5.33808933329577,
+        "worldblox": 1.1117495843772087
+      }
+    },
+    {
+      "common": 68,
+      "eligible": 68,
+      "hits": {
+        "decimated": 68,
+        "raw-campus": 68,
+        "reduced": 68,
+        "worldblox": 68
+      },
+      "id": "w24025450",
+      "p90_m": {
+        "decimated": 0.9422504063433539,
+        "raw-campus": 1.0986490721817008,
+        "reduced": 14.589893090521171,
+        "worldblox": 1.0986490721817008
+      }
+    },
+    {
+      "common": 196,
+      "eligible": 196,
+      "hits": {
+        "decimated": 196,
+        "raw-campus": 196,
+        "reduced": 196,
+        "worldblox": 196
+      },
+      "id": "w24026114",
+      "p90_m": {
+        "decimated": 1.379808674396152,
+        "raw-campus": 1.044063083105641,
+        "reduced": 6.309656122851663,
+        "worldblox": 1.4308670819945561
+      }
+    },
+    {
+      "common": 59,
+      "eligible": 59,
+      "hits": {
+        "decimated": 59,
+        "raw-campus": 59,
+        "reduced": 59,
+        "worldblox": 59
+      },
+      "id": "w246491108",
+      "p90_m": {
+        "decimated": 0.8039431655073721,
+        "raw-campus": 0.6806447230718848,
+        "reduced": 9.729036586041795,
+        "worldblox": 1.871667832969424
+      }
+    },
+    {
+      "common": 38,
+      "eligible": 38,
+      "hits": {
+        "decimated": 38,
+        "raw-campus": 38,
+        "reduced": 38,
+        "worldblox": 38
+      },
+      "id": "w247336859",
+      "p90_m": {
+        "decimated": 0.4114361312683174,
+        "raw-campus": 1.6228389952194668,
+        "reduced": 7.818567464177066,
+        "worldblox": 1.6228389952194668
+      }
+    },
+    {
+      "common": 120,
+      "eligible": 121,
+      "hits": {
+        "decimated": 121,
+        "raw-campus": 120,
+        "reduced": 121,
+        "worldblox": 121
+      },
+      "id": "w24907719",
+      "p90_m": {
+        "decimated": 0.31007348784953315,
+        "raw-campus": 0.3116691480273062,
+        "reduced": 6.7140308751764985,
+        "worldblox": 0.6838527164782734
+      }
+    },
+    {
+      "common": 278,
+      "eligible": 278,
+      "hits": {
+        "decimated": 278,
+        "raw-campus": 278,
+        "reduced": 278,
+        "worldblox": 278
+      },
+      "id": "w25079275",
+      "p90_m": {
+        "decimated": 1.8480294242526456,
+        "raw-campus": 1.8480294242526456,
+        "reduced": 1.8480294242526456,
+        "worldblox": 1.8480294242526456
+      }
+    },
+    {
+      "common": 27,
+      "eligible": 27,
+      "hits": {
+        "decimated": 27,
+        "raw-campus": 27,
+        "reduced": 27,
+        "worldblox": 27
+      },
+      "id": "w25887540",
+      "p90_m": {
+        "decimated": 20.842210908754584,
+        "raw-campus": 16.870523729925743,
+        "reduced": 15.194865875271919,
+        "worldblox": 16.870523729925743
+      }
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w263159512"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w267565292"
+    },
+    {
+      "common": 73,
+      "eligible": 75,
+      "hits": {
+        "decimated": 75,
+        "raw-campus": 73,
+        "reduced": 75,
+        "worldblox": 75
+      },
+      "id": "w270518509",
+      "p90_m": {
+        "decimated": 0.2982353926050621,
+        "raw-campus": 0.29760591028278893,
+        "reduced": 12.612660960781735,
+        "worldblox": 0.570358230612055
+      }
+    },
+    {
+      "common": 63,
+      "eligible": 63,
+      "hits": {
+        "decimated": 63,
+        "raw-campus": 63,
+        "reduced": 63,
+        "worldblox": 63
+      },
+      "id": "w270523631",
+      "p90_m": {
+        "decimated": 0.054940771710136005,
+        "raw-campus": 0.05472292920759401,
+        "reduced": 2.75954870259107,
+        "worldblox": 0.15278008835546758
+      }
+    },
+    {
+      "common": 48,
+      "eligible": 48,
+      "hits": {
+        "decimated": 48,
+        "raw-campus": 48,
+        "reduced": 48,
+        "worldblox": 48
+      },
+      "id": "w270523632",
+      "p90_m": {
+        "decimated": 0.5902109663460622,
+        "raw-campus": 1.5203608169519653,
+        "reduced": 14.21072071574571,
+        "worldblox": 1.5203608169519653
+      }
+    },
+    {
+      "common": 920,
+      "eligible": 920,
+      "hits": {
+        "decimated": 920,
+        "raw-campus": 920,
+        "reduced": 920,
+        "worldblox": 920
+      },
+      "id": "w27293995.0",
+      "p90_m": {
+        "decimated": 0.8536482347469148,
+        "raw-campus": 1.509450244774891,
+        "reduced": 49.622771580931825,
+        "worldblox": 1.509450244774891
+      }
+    },
+    {
+      "common": 73,
+      "eligible": 73,
+      "hits": {
+        "decimated": 73,
+        "raw-campus": 73,
+        "reduced": 73,
+        "worldblox": 73
+      },
+      "id": "w27293997.0",
+      "p90_m": {
+        "decimated": 7.602501616302841,
+        "raw-campus": 7.602501616302841,
+        "reduced": 18.47164440138979,
+        "worldblox": 7.602501616302841
+      }
+    },
+    {
+      "common": 69,
+      "eligible": 69,
+      "hits": {
+        "decimated": 69,
+        "raw-campus": 69,
+        "reduced": 69,
+        "worldblox": 69
+      },
+      "id": "w278068099",
+      "p90_m": {
+        "decimated": 0.2663896396137602,
+        "raw-campus": 0.24911413565666296,
+        "reduced": 2.546010541051629,
+        "worldblox": 0.41712505262706845
+      }
+    },
+    {
+      "common": 90,
+      "eligible": 90,
+      "hits": {
+        "decimated": 90,
+        "raw-campus": 90,
+        "reduced": 90,
+        "worldblox": 90
+      },
+      "id": "w278068100",
+      "p90_m": {
+        "decimated": 1.710508308249101,
+        "raw-campus": 1.828765315298253,
+        "reduced": 6.388090491309299,
+        "worldblox": 1.828765315298253
+      }
+    },
+    {
+      "common": 14,
+      "eligible": 14,
+      "hits": {
+        "decimated": 14,
+        "raw-campus": 14,
+        "reduced": 14,
+        "worldblox": 14
+      },
+      "id": "w278589018"
+    },
+    {
+      "common": 36,
+      "eligible": 37,
+      "hits": {
+        "decimated": 37,
+        "raw-campus": 36,
+        "reduced": 37,
+        "worldblox": 37
+      },
+      "id": "w278589021",
+      "p90_m": {
+        "decimated": 0.5176835236525079,
+        "raw-campus": 0.5214351958103833,
+        "reduced": 2.1074142456054688,
+        "worldblox": 0.9194194449676303
+      }
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w278589024"
+    },
+    {
+      "common": 17,
+      "eligible": 18,
+      "hits": {
+        "decimated": 18,
+        "raw-campus": 17,
+        "reduced": 18,
+        "worldblox": 18
+      },
+      "id": "w278589027"
+    },
+    {
+      "common": 18,
+      "eligible": 18,
+      "hits": {
+        "decimated": 18,
+        "raw-campus": 18,
+        "reduced": 18,
+        "worldblox": 18
+      },
+      "id": "w278589028"
+    },
+    {
+      "common": 180,
+      "eligible": 180,
+      "hits": {
+        "decimated": 180,
+        "raw-campus": 180,
+        "reduced": 180,
+        "worldblox": 180
+      },
+      "id": "w28134905",
+      "p90_m": {
+        "decimated": 2.9732816338591936,
+        "raw-campus": 2.7164168593397613,
+        "reduced": 9.168866651742972,
+        "worldblox": 2.7164168593397613
+      }
+    },
+    {
+      "common": 184,
+      "eligible": 184,
+      "hits": {
+        "decimated": 184,
+        "raw-campus": 184,
+        "reduced": 184,
+        "worldblox": 184
+      },
+      "id": "w28134907",
+      "p90_m": {
+        "decimated": 0.467984392192043,
+        "raw-campus": 0.46549653665705143,
+        "reduced": 7.69665833190969,
+        "worldblox": 1.4578032568404893
+      }
+    },
+    {
+      "common": 415,
+      "eligible": 418,
+      "hits": {
+        "decimated": 418,
+        "raw-campus": 415,
+        "reduced": 418,
+        "worldblox": 418
+      },
+      "id": "w28997603",
+      "p90_m": {
+        "decimated": 1.3607130854805065,
+        "raw-campus": 1.333681165544161,
+        "reduced": 6.790596757641622,
+        "worldblox": 1.3232709635483078
+      }
+    },
+    {
+      "common": 69,
+      "eligible": 69,
+      "hits": {
+        "decimated": 69,
+        "raw-campus": 69,
+        "reduced": 69,
+        "worldblox": 69
+      },
+      "id": "w28997604",
+      "p90_m": {
+        "decimated": 0.536559483661165,
+        "raw-campus": 0.5615153494306213,
+        "reduced": 1.2939030520258514,
+        "worldblox": 0.5615153494306213
+      }
+    },
+    {
+      "common": 63,
+      "eligible": 63,
+      "hits": {
+        "decimated": 63,
+        "raw-campus": 63,
+        "reduced": 63,
+        "worldblox": 63
+      },
+      "id": "w28997605",
+      "p90_m": {
+        "decimated": 0.36603266965308034,
+        "raw-campus": 0.35830820224672955,
+        "reduced": 1.4673275883366927,
+        "worldblox": 0.5773721464244232
+      }
+    },
+    {
+      "common": 7,
+      "eligible": 7,
+      "hits": {
+        "decimated": 7,
+        "raw-campus": 7,
+        "reduced": 7,
+        "worldblox": 7
+      },
+      "id": "w28997615"
+    },
+    {
+      "common": 8,
+      "eligible": 8,
+      "hits": {
+        "decimated": 8,
+        "raw-campus": 8,
+        "reduced": 8,
+        "worldblox": 8
+      },
+      "id": "w28997617"
+    },
+    {
+      "common": 53,
+      "eligible": 53,
+      "hits": {
+        "decimated": 53,
+        "raw-campus": 53,
+        "reduced": 53,
+        "worldblox": 53
+      },
+      "id": "w28997619",
+      "p90_m": {
+        "decimated": 0.28044008852451746,
+        "raw-campus": 0.500888436008263,
+        "reduced": 8.44379949851817,
+        "worldblox": 0.9697215490588008
+      }
+    },
+    {
+      "common": 89,
+      "eligible": 89,
+      "hits": {
+        "decimated": 89,
+        "raw-campus": 89,
+        "reduced": 89,
+        "worldblox": 89
+      },
+      "id": "w28997626",
+      "p90_m": {
+        "decimated": 0.20120722257984483,
+        "raw-campus": 0.2099005787700264,
+        "reduced": 2.6980135634788445,
+        "worldblox": 0.831765669787751
+      }
+    },
+    {
+      "common": 140,
+      "eligible": 140,
+      "hits": {
+        "decimated": 140,
+        "raw-campus": 140,
+        "reduced": 140,
+        "worldblox": 140
+      },
+      "id": "w28997627",
+      "p90_m": {
+        "decimated": 0.17532463255693106,
+        "raw-campus": 0.13848137876873384,
+        "reduced": 7.581443820713681,
+        "worldblox": 0.78905699554981
+      }
+    },
+    {
+      "common": 59,
+      "eligible": 59,
+      "hits": {
+        "decimated": 59,
+        "raw-campus": 59,
+        "reduced": 59,
+        "worldblox": 59
+      },
+      "id": "w29123466",
+      "p90_m": {
+        "decimated": 0.369526780694026,
+        "raw-campus": 0.3537986767030853,
+        "reduced": 0.9044043188314818,
+        "worldblox": 0.9044043188314818
+      }
+    },
+    {
+      "common": 14,
+      "eligible": 14,
+      "hits": {
+        "decimated": 14,
+        "raw-campus": 14,
+        "reduced": 14,
+        "worldblox": 14
+      },
+      "id": "w308186254"
+    },
+    {
+      "common": 6,
+      "eligible": 6,
+      "hits": {
+        "decimated": 6,
+        "raw-campus": 6,
+        "reduced": 6,
+        "worldblox": 6
+      },
+      "id": "w308186255"
+    },
+    {
+      "common": 12,
+      "eligible": 12,
+      "hits": {
+        "decimated": 12,
+        "raw-campus": 12,
+        "reduced": 12,
+        "worldblox": 12
+      },
+      "id": "w309025791"
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w311941949"
+    },
+    {
+      "common": 63,
+      "eligible": 72,
+      "hits": {
+        "decimated": 72,
+        "raw-campus": 63,
+        "reduced": 72,
+        "worldblox": 72
+      },
+      "id": "w312023663",
+      "p90_m": {
+        "decimated": 0.3911664031648685,
+        "raw-campus": 0.376750932288951,
+        "reduced": 6.570043185208067,
+        "worldblox": 1.1540513617083237
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w312023664"
+    },
+    {
+      "common": 35,
+      "eligible": 35,
+      "hits": {
+        "decimated": 35,
+        "raw-campus": 35,
+        "reduced": 35,
+        "worldblox": 35
+      },
+      "id": "w312023665",
+      "p90_m": {
+        "decimated": 0.5965845602100618,
+        "raw-campus": 0.56977652174613,
+        "reduced": 21.02520794336381,
+        "worldblox": 1.4107834952024578
+      }
+    },
+    {
+      "common": 53,
+      "eligible": 53,
+      "hits": {
+        "decimated": 53,
+        "raw-campus": 53,
+        "reduced": 53,
+        "worldblox": 53
+      },
+      "id": "w312181848",
+      "p90_m": {
+        "decimated": 0.7911267645114466,
+        "raw-campus": 1.2721076319497204,
+        "reduced": 3.349855232953238,
+        "worldblox": 1.2721076319497204
+      }
+    },
+    {
+      "common": 17,
+      "eligible": 17,
+      "hits": {
+        "decimated": 17,
+        "raw-campus": 17,
+        "reduced": 17,
+        "worldblox": 17
+      },
+      "id": "w312354278"
+    },
+    {
+      "common": 40,
+      "eligible": 41,
+      "hits": {
+        "decimated": 41,
+        "raw-campus": 40,
+        "reduced": 41,
+        "worldblox": 41
+      },
+      "id": "w313188630",
+      "p90_m": {
+        "decimated": 0.28191297589872477,
+        "raw-campus": 0.4616734587468061,
+        "reduced": 9.17576018915827,
+        "worldblox": 0.9161843207918751
+      }
+    },
+    {
+      "common": 139,
+      "eligible": 139,
+      "hits": {
+        "decimated": 139,
+        "raw-campus": 139,
+        "reduced": 139,
+        "worldblox": 139
+      },
+      "id": "w313188874",
+      "p90_m": {
+        "decimated": 0.46415439049194207,
+        "raw-campus": 0.5527120225641199,
+        "reduced": 0.7785584019123151,
+        "worldblox": 0.7785584019123151
+      }
+    },
+    {
+      "common": 79,
+      "eligible": 79,
+      "hits": {
+        "decimated": 79,
+        "raw-campus": 79,
+        "reduced": 79,
+        "worldblox": 79
+      },
+      "id": "w313188875",
+      "p90_m": {
+        "decimated": 0.25316363243590845,
+        "raw-campus": 0.550700327399062,
+        "reduced": 6.364578282576877,
+        "worldblox": 0.550700327399062
+      }
+    },
+    {
+      "common": 153,
+      "eligible": 155,
+      "hits": {
+        "decimated": 155,
+        "raw-campus": 153,
+        "reduced": 155,
+        "worldblox": 155
+      },
+      "id": "w313189108",
+      "p90_m": {
+        "decimated": 2.815446163669813,
+        "raw-campus": 2.7558186138739504,
+        "reduced": 1.4753830434103719,
+        "worldblox": 1.4753830434103719
+      }
+    },
+    {
+      "common": 69,
+      "eligible": 69,
+      "hits": {
+        "decimated": 69,
+        "raw-campus": 69,
+        "reduced": 69,
+        "worldblox": 69
+      },
+      "id": "w314522129",
+      "p90_m": {
+        "decimated": 0.20144158408408827,
+        "raw-campus": 0.20008237419247055,
+        "reduced": 3.0384846588757117,
+        "worldblox": 0.3694084898909097
+      }
+    },
+    {
+      "common": 102,
+      "eligible": 102,
+      "hits": {
+        "decimated": 102,
+        "raw-campus": 102,
+        "reduced": 102,
+        "worldblox": 102
+      },
+      "id": "w314522130",
+      "p90_m": {
+        "decimated": 3.7270321805974804,
+        "raw-campus": 3.670656467054872,
+        "reduced": 8.554847698221637,
+        "worldblox": 3.9753597464173858
+      }
+    },
+    {
+      "common": 98,
+      "eligible": 98,
+      "hits": {
+        "decimated": 98,
+        "raw-campus": 98,
+        "reduced": 98,
+        "worldblox": 98
+      },
+      "id": "w314724579",
+      "p90_m": {
+        "decimated": 4.398772195772484,
+        "raw-campus": 3.3425069663676665,
+        "reduced": 14.572907992389801,
+        "worldblox": 3.3425069663676665
+      }
+    },
+    {
+      "common": 10,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 10,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w31780609"
+    },
+    {
+      "common": 147,
+      "eligible": 147,
+      "hits": {
+        "decimated": 147,
+        "raw-campus": 147,
+        "reduced": 147,
+        "worldblox": 147
+      },
+      "id": "w31871980",
+      "p90_m": {
+        "decimated": 2.539480061085488,
+        "raw-campus": 1.963189643781209,
+        "reduced": 3.981645639061358,
+        "worldblox": 2.993435014336609
+      }
+    },
+    {
+      "common": 61,
+      "eligible": 61,
+      "hits": {
+        "decimated": 61,
+        "raw-campus": 61,
+        "reduced": 61,
+        "worldblox": 61
+      },
+      "id": "w319200451",
+      "p90_m": {
+        "decimated": 0.20646270430728464,
+        "raw-campus": 0.20592682823084374,
+        "reduced": 4.287200087434115,
+        "worldblox": 0.5165473133199328
+      }
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w319352572"
+    },
+    {
+      "common": 284,
+      "eligible": 284,
+      "hits": {
+        "decimated": 284,
+        "raw-campus": 284,
+        "reduced": 284,
+        "worldblox": 284
+      },
+      "id": "w32224838",
+      "p90_m": {
+        "decimated": 0.38260091952173386,
+        "raw-campus": 0.7270415229638175,
+        "reduced": 11.933785199335636,
+        "worldblox": 0.7270415229638175
+      }
+    },
+    {
+      "common": 368,
+      "eligible": 368,
+      "hits": {
+        "decimated": 368,
+        "raw-campus": 368,
+        "reduced": 368,
+        "worldblox": 368
+      },
+      "id": "w32224854",
+      "p90_m": {
+        "decimated": 0.8420254942792866,
+        "raw-campus": 0.8420254942792866,
+        "reduced": 44.39753933584052,
+        "worldblox": 0.8420254942792866
+      }
+    },
+    {
+      "common": 31,
+      "eligible": 31,
+      "hits": {
+        "decimated": 31,
+        "raw-campus": 31,
+        "reduced": 31,
+        "worldblox": 31
+      },
+      "id": "w35894521",
+      "p90_m": {
+        "decimated": 2.2819948213657426,
+        "raw-campus": 3.2523206772438016,
+        "reduced": 26.551975108461278,
+        "worldblox": 3.6215632198687615
+      }
+    },
+    {
+      "common": 148,
+      "eligible": 148,
+      "hits": {
+        "decimated": 148,
+        "raw-campus": 148,
+        "reduced": 148,
+        "worldblox": 148
+      },
+      "id": "w37060577",
+      "p90_m": {
+        "decimated": 0.5994211431471828,
+        "raw-campus": 0.24935517667814946,
+        "reduced": 6.508245877201126,
+        "worldblox": 0.5994211431471828
+      }
+    },
+    {
+      "common": 181,
+      "eligible": 181,
+      "hits": {
+        "decimated": 181,
+        "raw-campus": 181,
+        "reduced": 181,
+        "worldblox": 181
+      },
+      "id": "w37060579",
+      "p90_m": {
+        "decimated": 0.2955354149470608,
+        "raw-campus": 0.22352340244474078,
+        "reduced": 2.619128081295557,
+        "worldblox": 1.0193642597900237
+      }
+    },
+    {
+      "common": 110,
+      "eligible": 110,
+      "hits": {
+        "decimated": 110,
+        "raw-campus": 110,
+        "reduced": 110,
+        "worldblox": 110
+      },
+      "id": "w37060599",
+      "p90_m": {
+        "decimated": 0.7470055175218592,
+        "raw-campus": 0.3046513112898269,
+        "reduced": 9.799501081055464,
+        "worldblox": 0.7470055175218592
+      }
+    },
+    {
+      "common": 68,
+      "eligible": 68,
+      "hits": {
+        "decimated": 68,
+        "raw-campus": 68,
+        "reduced": 68,
+        "worldblox": 68
+      },
+      "id": "w37060630",
+      "p90_m": {
+        "decimated": 0.2110174389305172,
+        "raw-campus": 0.23275536200092264,
+        "reduced": 0.9755530486015617,
+        "worldblox": 0.5076618367107502
+      }
+    },
+    {
+      "common": 54,
+      "eligible": 54,
+      "hits": {
+        "decimated": 54,
+        "raw-campus": 54,
+        "reduced": 54,
+        "worldblox": 54
+      },
+      "id": "w37061251",
+      "p90_m": {
+        "decimated": 0.9219992121598117,
+        "raw-campus": 1.4334538647866448,
+        "reduced": 4.113771819172417,
+        "worldblox": 1.3777064760198805
+      }
+    },
+    {
+      "common": 138,
+      "eligible": 138,
+      "hits": {
+        "decimated": 138,
+        "raw-campus": 138,
+        "reduced": 138,
+        "worldblox": 138
+      },
+      "id": "w37061256",
+      "p90_m": {
+        "decimated": 0.3515824659468805,
+        "raw-campus": 0.3674787015094523,
+        "reduced": 2.0252596907000764,
+        "worldblox": 0.6630787294570906
+      }
+    },
+    {
+      "common": 49,
+      "eligible": 49,
+      "hits": {
+        "decimated": 49,
+        "raw-campus": 49,
+        "reduced": 49,
+        "worldblox": 49
+      },
+      "id": "w37061257",
+      "p90_m": {
+        "decimated": 2.0253040713168446,
+        "raw-campus": 1.7004716442755412,
+        "reduced": 5.7792014324652605,
+        "worldblox": 1.7975413742332285
+      }
+    },
+    {
+      "common": 109,
+      "eligible": 110,
+      "hits": {
+        "decimated": 110,
+        "raw-campus": 109,
+        "reduced": 110,
+        "worldblox": 110
+      },
+      "id": "w37061262",
+      "p90_m": {
+        "decimated": 1.719156706272557,
+        "raw-campus": 0.44835653695738575,
+        "reduced": 1.719156706272557,
+        "worldblox": 1.719156706272557
+      }
+    },
+    {
+      "common": 31,
+      "eligible": 31,
+      "hits": {
+        "decimated": 31,
+        "raw-campus": 31,
+        "reduced": 31,
+        "worldblox": 31
+      },
+      "id": "w376127948.0",
+      "p90_m": {
+        "decimated": 0.35060907728423274,
+        "raw-campus": 0.27930249416851893,
+        "reduced": 0.956957548806173,
+        "worldblox": 0.7405486229536251
+      }
+    },
+    {
+      "common": 323,
+      "eligible": 323,
+      "hits": {
+        "decimated": 323,
+        "raw-campus": 323,
+        "reduced": 323,
+        "worldblox": 323
+      },
+      "id": "w38896119",
+      "p90_m": {
+        "decimated": 0.38789751710287995,
+        "raw-campus": 1.4501182455994928,
+        "reduced": 11.415656551274177,
+        "worldblox": 1.4501182455994928
+      }
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w396383943.0"
+    },
+    {
+      "common": 21,
+      "eligible": 21,
+      "hits": {
+        "decimated": 21,
+        "raw-campus": 21,
+        "reduced": 21,
+        "worldblox": 21
+      },
+      "id": "w40413745",
+      "p90_m": {
+        "decimated": 0.1977536164968825,
+        "raw-campus": 0.19901300338366923,
+        "reduced": 1.2887497800298604,
+        "worldblox": 0.8060110620559016
+      }
+    },
+    {
+      "common": 8,
+      "eligible": 8,
+      "hits": {
+        "decimated": 8,
+        "raw-campus": 8,
+        "reduced": 8,
+        "worldblox": 8
+      },
+      "id": "w40413757"
+    },
+    {
+      "common": 36,
+      "eligible": 36,
+      "hits": {
+        "decimated": 36,
+        "raw-campus": 36,
+        "reduced": 36,
+        "worldblox": 36
+      },
+      "id": "w410353241",
+      "p90_m": {
+        "decimated": 0.20164774290539356,
+        "raw-campus": 0.1863140830868133,
+        "reduced": 2.1413546599111584,
+        "worldblox": 0.7478596256456242
+      }
+    },
+    {
+      "common": 25,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 25,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w410353247",
+      "p90_m": {
+        "decimated": 1.092323384832262,
+        "raw-campus": 1.0589022228250184,
+        "reduced": 2.3590034484863285,
+        "worldblox": 0.7129513188586232
+      }
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w410353248",
+      "p90_m": {
+        "decimated": 0.24531358005164777,
+        "raw-campus": 0.2409394520235651,
+        "reduced": 0.2756415179660111,
+        "worldblox": 0.2697243213688737
+      }
+    },
+    {
+      "common": 10,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 10,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w410353251"
+    },
+    {
+      "common": 40,
+      "eligible": 40,
+      "hits": {
+        "decimated": 40,
+        "raw-campus": 40,
+        "reduced": 40,
+        "worldblox": 40
+      },
+      "id": "w410353255",
+      "p90_m": {
+        "decimated": 0.8006628943653915,
+        "raw-campus": 0.7990770694852763,
+        "reduced": 16.40916503019925,
+        "worldblox": 0.9480819474728123
+      }
+    },
+    {
+      "common": 41,
+      "eligible": 41,
+      "hits": {
+        "decimated": 41,
+        "raw-campus": 41,
+        "reduced": 41,
+        "worldblox": 41
+      },
+      "id": "w41746134",
+      "p90_m": {
+        "decimated": 0.03948087118078547,
+        "raw-campus": 0.03881972038951176,
+        "reduced": 0.09560670950733652,
+        "worldblox": 0.2998829682770321
+      }
+    },
+    {
+      "common": 64,
+      "eligible": 64,
+      "hits": {
+        "decimated": 64,
+        "raw-campus": 64,
+        "reduced": 64,
+        "worldblox": 64
+      },
+      "id": "w41746138",
+      "p90_m": {
+        "decimated": 0.4429303125224867,
+        "raw-campus": 0.8747184462310813,
+        "reduced": 0.8747184462310813,
+        "worldblox": 0.8747184462310813
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w41746141"
+    },
+    {
+      "common": 209,
+      "eligible": 209,
+      "hits": {
+        "decimated": 209,
+        "raw-campus": 209,
+        "reduced": 209,
+        "worldblox": 209
+      },
+      "id": "w41746152",
+      "p90_m": {
+        "decimated": 0.3281348995301673,
+        "raw-campus": 0.30742506227598776,
+        "reduced": 3.5021737940376143,
+        "worldblox": 0.5507404806626371
+      }
+    },
+    {
+      "common": 13,
+      "eligible": 13,
+      "hits": {
+        "decimated": 13,
+        "raw-campus": 13,
+        "reduced": 13,
+        "worldblox": 13
+      },
+      "id": "w417682505"
+    },
+    {
+      "common": 177,
+      "eligible": 177,
+      "hits": {
+        "decimated": 177,
+        "raw-campus": 177,
+        "reduced": 177,
+        "worldblox": 177
+      },
+      "id": "w417682513",
+      "p90_m": {
+        "decimated": 1.439115002166067,
+        "raw-campus": 1.468104317547451,
+        "reduced": 15.05785286613818,
+        "worldblox": 1.4693811819383942
+      }
+    },
+    {
+      "common": 137,
+      "eligible": 137,
+      "hits": {
+        "decimated": 137,
+        "raw-campus": 137,
+        "reduced": 137,
+        "worldblox": 137
+      },
+      "id": "w42638919",
+      "p90_m": {
+        "decimated": 0.5105827838030693,
+        "raw-campus": 0.8644387569618667,
+        "reduced": 4.167705907487172,
+        "worldblox": 0.8621312406074938
+      }
+    },
+    {
+      "common": 18,
+      "eligible": 18,
+      "hits": {
+        "decimated": 18,
+        "raw-campus": 18,
+        "reduced": 18,
+        "worldblox": 18
+      },
+      "id": "w431122954"
+    },
+    {
+      "common": 8,
+      "eligible": 9,
+      "hits": {
+        "decimated": 9,
+        "raw-campus": 8,
+        "reduced": 9,
+        "worldblox": 9
+      },
+      "id": "w431122964"
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w431122967"
+    },
+    {
+      "common": 10,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 10,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w431122982"
+    },
+    {
+      "common": 441,
+      "eligible": 441,
+      "hits": {
+        "decimated": 441,
+        "raw-campus": 441,
+        "reduced": 441,
+        "worldblox": 441
+      },
+      "id": "w431328514",
+      "p90_m": {
+        "decimated": 4.55588392760113,
+        "raw-campus": 3.4914057343732168,
+        "reduced": 12.94713852130971,
+        "worldblox": 3.4914057343732168
+      }
+    },
+    {
+      "common": 80,
+      "eligible": 80,
+      "hits": {
+        "decimated": 80,
+        "raw-campus": 80,
+        "reduced": 80,
+        "worldblox": 80
+      },
+      "id": "w431328517",
+      "p90_m": {
+        "decimated": 1.1779315171170954,
+        "raw-campus": 10.78029965290895,
+        "reduced": 1.1779315171170954,
+        "worldblox": 1.1779315171170954
+      }
+    },
+    {
+      "common": 35,
+      "eligible": 35,
+      "hits": {
+        "decimated": 35,
+        "raw-campus": 35,
+        "reduced": 35,
+        "worldblox": 35
+      },
+      "id": "w431329067",
+      "p90_m": {
+        "decimated": 1.429431202290317,
+        "raw-campus": 1.39686527113912,
+        "reduced": 1.6820444303122941,
+        "worldblox": 1.4667888479936557
+      }
+    },
+    {
+      "common": 167,
+      "eligible": 167,
+      "hits": {
+        "decimated": 167,
+        "raw-campus": 167,
+        "reduced": 167,
+        "worldblox": 167
+      },
+      "id": "w431329069",
+      "p90_m": {
+        "decimated": 2.455020851012387,
+        "raw-campus": 1.9640180375402347,
+        "reduced": 24.205165274936753,
+        "worldblox": 2.2056743046309584
+      }
+    },
+    {
+      "common": 190,
+      "eligible": 190,
+      "hits": {
+        "decimated": 190,
+        "raw-campus": 190,
+        "reduced": 190,
+        "worldblox": 190
+      },
+      "id": "w431329071",
+      "p90_m": {
+        "decimated": 0.13273335449853055,
+        "raw-campus": 0.13287053950383101,
+        "reduced": 3.794320306928897,
+        "worldblox": 0.8528440913271679
+      }
+    },
+    {
+      "common": 163,
+      "eligible": 164,
+      "hits": {
+        "decimated": 164,
+        "raw-campus": 163,
+        "reduced": 164,
+        "worldblox": 164
+      },
+      "id": "w431329214",
+      "p90_m": {
+        "decimated": 0.9939166806540187,
+        "raw-campus": 0.6161390614042175,
+        "reduced": 3.4999286890017536,
+        "worldblox": 1.0306213160909012
+      }
+    },
+    {
+      "common": 63,
+      "eligible": 63,
+      "hits": {
+        "decimated": 63,
+        "raw-campus": 63,
+        "reduced": 63,
+        "worldblox": 63
+      },
+      "id": "w431330064",
+      "p90_m": {
+        "decimated": 0.14926730947784111,
+        "raw-campus": 0.1473909964170332,
+        "reduced": 2.17443607775879,
+        "worldblox": 0.6556237462344768
+      }
+    },
+    {
+      "common": 76,
+      "eligible": 76,
+      "hits": {
+        "decimated": 76,
+        "raw-campus": 76,
+        "reduced": 76,
+        "worldblox": 76
+      },
+      "id": "w431330065",
+      "p90_m": {
+        "decimated": 0.4340103679654277,
+        "raw-campus": 0.38893709562306356,
+        "reduced": 0.863250732421875,
+        "worldblox": 1.0209383280398114
+      }
+    },
+    {
+      "common": 41,
+      "eligible": 49,
+      "hits": {
+        "decimated": 49,
+        "raw-campus": 41,
+        "reduced": 49,
+        "worldblox": 49
+      },
+      "id": "w431330066",
+      "p90_m": {
+        "decimated": 0.34083753322532573,
+        "raw-campus": 0.3477997357703231,
+        "reduced": 0.5346686517549841,
+        "worldblox": 0.5508147389347471
+      }
+    },
+    {
+      "common": 35,
+      "eligible": 37,
+      "hits": {
+        "decimated": 37,
+        "raw-campus": 35,
+        "reduced": 37,
+        "worldblox": 37
+      },
+      "id": "w431330068",
+      "p90_m": {
+        "decimated": 0.11825064782763664,
+        "raw-campus": 0.11618520104680388,
+        "reduced": 0.17831074614298642,
+        "worldblox": 0.258863648853432
+      }
+    },
+    {
+      "common": 11,
+      "eligible": 11,
+      "hits": {
+        "decimated": 11,
+        "raw-campus": 11,
+        "reduced": 11,
+        "worldblox": 11
+      },
+      "id": "w431330069.0"
+    },
+    {
+      "common": 50,
+      "eligible": 50,
+      "hits": {
+        "decimated": 50,
+        "raw-campus": 50,
+        "reduced": 50,
+        "worldblox": 50
+      },
+      "id": "w431330555",
+      "p90_m": {
+        "decimated": 0.484924126115277,
+        "raw-campus": 0.5373013097579489,
+        "reduced": 17.620716586069964,
+        "worldblox": 1.1647216234727924
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w431330556"
+    },
+    {
+      "common": 32,
+      "eligible": 32,
+      "hits": {
+        "decimated": 32,
+        "raw-campus": 32,
+        "reduced": 32,
+        "worldblox": 32
+      },
+      "id": "w431330557",
+      "p90_m": {
+        "decimated": 0.13630206282855542,
+        "raw-campus": 0.13561765969387668,
+        "reduced": 1.2167452088563182,
+        "worldblox": 0.8037826984055658
+      }
+    },
+    {
+      "common": 53,
+      "eligible": 53,
+      "hits": {
+        "decimated": 53,
+        "raw-campus": 53,
+        "reduced": 53,
+        "worldblox": 53
+      },
+      "id": "w431330568",
+      "p90_m": {
+        "decimated": 0.05746591537307499,
+        "raw-campus": 0.056020772351178076,
+        "reduced": 5.621309858128118,
+        "worldblox": 0.302685743003417
+      }
+    },
+    {
+      "common": 79,
+      "eligible": 79,
+      "hits": {
+        "decimated": 79,
+        "raw-campus": 79,
+        "reduced": 79,
+        "worldblox": 79
+      },
+      "id": "w431330570",
+      "p90_m": {
+        "decimated": 0.8523823338488058,
+        "raw-campus": 0.6222714717946821,
+        "reduced": 3.950573609969456,
+        "worldblox": 0.8617308817224315
+      }
+    },
+    {
+      "common": 56,
+      "eligible": 56,
+      "hits": {
+        "decimated": 56,
+        "raw-campus": 56,
+        "reduced": 56,
+        "worldblox": 56
+      },
+      "id": "w431330571",
+      "p90_m": {
+        "decimated": 0.5703963851582188,
+        "raw-campus": 0.3777724731720582,
+        "reduced": 3.46251420783868,
+        "worldblox": 1.1325438802546586
+      }
+    },
+    {
+      "common": 77,
+      "eligible": 78,
+      "hits": {
+        "decimated": 78,
+        "raw-campus": 77,
+        "reduced": 78,
+        "worldblox": 78
+      },
+      "id": "w431330574",
+      "p90_m": {
+        "decimated": 0.055235567451325095,
+        "raw-campus": 0.052333396758990604,
+        "reduced": 0.11985873434655334,
+        "worldblox": 0.37791387753135275
+      }
+    },
+    {
+      "common": 68,
+      "eligible": 68,
+      "hits": {
+        "decimated": 68,
+        "raw-campus": 68,
+        "reduced": 68,
+        "worldblox": 68
+      },
+      "id": "w431330575",
+      "p90_m": {
+        "decimated": 0.265043659273293,
+        "raw-campus": 0.0990694839508892,
+        "reduced": 19.200574961372002,
+        "worldblox": 0.5661785067261519
+      }
+    },
+    {
+      "common": 140,
+      "eligible": 146,
+      "hits": {
+        "decimated": 146,
+        "raw-campus": 140,
+        "reduced": 146,
+        "worldblox": 146
+      },
+      "id": "w431330579",
+      "p90_m": {
+        "decimated": 0.6158083769094566,
+        "raw-campus": 0.4438445712520775,
+        "reduced": 5.830600549006308,
+        "worldblox": 0.9479430337688363
+      }
+    },
+    {
+      "common": 31,
+      "eligible": 33,
+      "hits": {
+        "decimated": 33,
+        "raw-campus": 31,
+        "reduced": 33,
+        "worldblox": 33
+      },
+      "id": "w431330580",
+      "p90_m": {
+        "decimated": 0.2664915441525437,
+        "raw-campus": 0.26261567886336934,
+        "reduced": 4.596664032529674,
+        "worldblox": 0.5126863033098061
+      }
+    },
+    {
+      "common": 24,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 24,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w431330584",
+      "p90_m": {
+        "decimated": 0.10011641884110102,
+        "raw-campus": 0.10879163713239702,
+        "reduced": 2.8648031545681762,
+        "worldblox": 1.5334404901901577
+      }
+    },
+    {
+      "common": 12,
+      "eligible": 12,
+      "hits": {
+        "decimated": 12,
+        "raw-campus": 12,
+        "reduced": 12,
+        "worldblox": 12
+      },
+      "id": "w431330588"
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w431330592"
+    },
+    {
+      "common": 24,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 24,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w43178178",
+      "p90_m": {
+        "decimated": 0.4633383975280849,
+        "raw-campus": 0.47125817956886845,
+        "reduced": 3.3332503387868697,
+        "worldblox": 0.9533974705229681
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w473598394"
+    },
+    {
+      "common": 251,
+      "eligible": 251,
+      "hits": {
+        "decimated": 251,
+        "raw-campus": 251,
+        "reduced": 251,
+        "worldblox": 251
+      },
+      "id": "w473598398",
+      "p90_m": {
+        "decimated": 7.34634550658572,
+        "raw-campus": 4.213777320990999,
+        "reduced": 21.368455200226947,
+        "worldblox": 4.213777320990999
+      }
+    },
+    {
+      "common": 13,
+      "eligible": 13,
+      "hits": {
+        "decimated": 13,
+        "raw-campus": 13,
+        "reduced": 13,
+        "worldblox": 13
+      },
+      "id": "w473598403"
+    },
+    {
+      "common": 7,
+      "eligible": 7,
+      "hits": {
+        "decimated": 7,
+        "raw-campus": 7,
+        "reduced": 7,
+        "worldblox": 7
+      },
+      "id": "w473598407"
+    },
+    {
+      "common": 91,
+      "eligible": 91,
+      "hits": {
+        "decimated": 91,
+        "raw-campus": 91,
+        "reduced": 91,
+        "worldblox": 91
+      },
+      "id": "w473598409",
+      "p90_m": {
+        "decimated": 0.3359714864309922,
+        "raw-campus": 1.5894893932364766,
+        "reduced": 3.1589010996877107,
+        "worldblox": 1.5894893932364766
+      }
+    },
+    {
+      "common": 70,
+      "eligible": 70,
+      "hits": {
+        "decimated": 70,
+        "raw-campus": 70,
+        "reduced": 70,
+        "worldblox": 70
+      },
+      "id": "w473598413",
+      "p90_m": {
+        "decimated": 0.38054050796587213,
+        "raw-campus": 0.381661430807578,
+        "reduced": 2.9592044265627875,
+        "worldblox": 1.1384722966308674
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w473598415"
+    },
+    {
+      "common": 45,
+      "eligible": 45,
+      "hits": {
+        "decimated": 45,
+        "raw-campus": 45,
+        "reduced": 45,
+        "worldblox": 45
+      },
+      "id": "w473598416",
+      "p90_m": {
+        "decimated": 0.45771881186603025,
+        "raw-campus": 0.37910904095321907,
+        "reduced": 1.4673465450542238,
+        "worldblox": 0.5947495669176704
+      }
+    },
+    {
+      "common": 12,
+      "eligible": 12,
+      "hits": {
+        "decimated": 12,
+        "raw-campus": 12,
+        "reduced": 12,
+        "worldblox": 12
+      },
+      "id": "w473598417"
+    },
+    {
+      "common": 23,
+      "eligible": 23,
+      "hits": {
+        "decimated": 23,
+        "raw-campus": 23,
+        "reduced": 23,
+        "worldblox": 23
+      },
+      "id": "w473598418",
+      "p90_m": {
+        "decimated": 0.17037524683173616,
+        "raw-campus": 0.14008200256204192,
+        "reduced": 2.1079214140000717,
+        "worldblox": 0.5239659529013921
+      }
+    },
+    {
+      "common": 23,
+      "eligible": 23,
+      "hits": {
+        "decimated": 23,
+        "raw-campus": 23,
+        "reduced": 23,
+        "worldblox": 23
+      },
+      "id": "w473598421",
+      "p90_m": {
+        "decimated": 0.3292773928883662,
+        "raw-campus": 0.32471817826010185,
+        "reduced": 5.750069880767675,
+        "worldblox": 0.7508404901290305
+      }
+    },
+    {
+      "common": 9,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 9,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w473598423"
+    },
+    {
+      "common": 16,
+      "eligible": 16,
+      "hits": {
+        "decimated": 16,
+        "raw-campus": 16,
+        "reduced": 16,
+        "worldblox": 16
+      },
+      "id": "w473598428"
+    },
+    {
+      "common": 25,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 25,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w473598433",
+      "p90_m": {
+        "decimated": 0.6006110153364944,
+        "raw-campus": 0.6482517373380688,
+        "reduced": 2.250396780790257,
+        "worldblox": 1.170401670218041
+      }
+    },
+    {
+      "common": 76,
+      "eligible": 77,
+      "hits": {
+        "decimated": 77,
+        "raw-campus": 76,
+        "reduced": 77,
+        "worldblox": 77
+      },
+      "id": "w473598447",
+      "p90_m": {
+        "decimated": 0.2096287780381445,
+        "raw-campus": 0.21738488652213306,
+        "reduced": 3.1153848924606535,
+        "worldblox": 0.2258103815588015
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w473598450"
+    },
+    {
+      "common": 3,
+      "eligible": 3,
+      "hits": {
+        "decimated": 3,
+        "raw-campus": 3,
+        "reduced": 3,
+        "worldblox": 3
+      },
+      "id": "w473598451"
+    },
+    {
+      "common": 22,
+      "eligible": 22,
+      "hits": {
+        "decimated": 22,
+        "raw-campus": 22,
+        "reduced": 22,
+        "worldblox": 22
+      },
+      "id": "w473598453",
+      "p90_m": {
+        "decimated": 0.20089701789874256,
+        "raw-campus": 2.3129277755145345,
+        "reduced": 19.01220112051733,
+        "worldblox": 0.6739952789757925
+      }
+    },
+    {
+      "common": 2,
+      "eligible": 2,
+      "hits": {
+        "decimated": 2,
+        "raw-campus": 2,
+        "reduced": 2,
+        "worldblox": 2
+      },
+      "id": "w473598457"
+    },
+    {
+      "common": 70,
+      "eligible": 70,
+      "hits": {
+        "decimated": 70,
+        "raw-campus": 70,
+        "reduced": 70,
+        "worldblox": 70
+      },
+      "id": "w473598462",
+      "p90_m": {
+        "decimated": 0.7171050831961056,
+        "raw-campus": 0.8493323102990026,
+        "reduced": 14.719427343150707,
+        "worldblox": 0.7171050831961056
+      }
+    },
+    {
+      "common": 91,
+      "eligible": 91,
+      "hits": {
+        "decimated": 91,
+        "raw-campus": 91,
+        "reduced": 91,
+        "worldblox": 91
+      },
+      "id": "w473598465",
+      "p90_m": {
+        "decimated": 1.1840496820829998,
+        "raw-campus": 1.3921526394418322,
+        "reduced": 5.485181369853677,
+        "worldblox": 1.3921526394418322
+      }
+    },
+    {
+      "common": 6,
+      "eligible": 6,
+      "hits": {
+        "decimated": 6,
+        "raw-campus": 6,
+        "reduced": 6,
+        "worldblox": 6
+      },
+      "id": "w473598467"
+    },
+    {
+      "common": 16,
+      "eligible": 16,
+      "hits": {
+        "decimated": 16,
+        "raw-campus": 16,
+        "reduced": 16,
+        "worldblox": 16
+      },
+      "id": "w473598477"
+    },
+    {
+      "common": 50,
+      "eligible": 50,
+      "hits": {
+        "decimated": 50,
+        "raw-campus": 50,
+        "reduced": 50,
+        "worldblox": 50
+      },
+      "id": "w473598479",
+      "p90_m": {
+        "decimated": 1.9962219107895922,
+        "raw-campus": 0.8426470690190135,
+        "reduced": 6.663949327192046,
+        "worldblox": 0.8426470690190135
+      }
+    },
+    {
+      "common": 42,
+      "eligible": 42,
+      "hits": {
+        "decimated": 42,
+        "raw-campus": 42,
+        "reduced": 42,
+        "worldblox": 42
+      },
+      "id": "w473598483",
+      "p90_m": {
+        "decimated": 0.430104904057569,
+        "raw-campus": 0.7082932668310661,
+        "reduced": 1.9256029540436441,
+        "worldblox": 0.7082932668310661
+      }
+    },
+    {
+      "common": 107,
+      "eligible": 107,
+      "hits": {
+        "decimated": 107,
+        "raw-campus": 107,
+        "reduced": 107,
+        "worldblox": 107
+      },
+      "id": "w473598485",
+      "p90_m": {
+        "decimated": 0.26743131979197876,
+        "raw-campus": 0.41095964597560786,
+        "reduced": 8.477972857207675,
+        "worldblox": 1.2302939244570745
+      }
+    },
+    {
+      "common": 25,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 25,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w473598490",
+      "p90_m": {
+        "decimated": 0.3118483650886846,
+        "raw-campus": 0.2568312540493821,
+        "reduced": 4.1306822698869725,
+        "worldblox": 0.7880574377154631
+      }
+    },
+    {
+      "common": 70,
+      "eligible": 73,
+      "hits": {
+        "decimated": 73,
+        "raw-campus": 70,
+        "reduced": 73,
+        "worldblox": 73
+      },
+      "id": "w473598491",
+      "p90_m": {
+        "decimated": 0.70090098368496,
+        "raw-campus": 0.6691533602618052,
+        "reduced": 1.374524538248548,
+        "worldblox": 1.374524538248548
+      }
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w473598493",
+      "p90_m": {
+        "decimated": 0.24666388439455889,
+        "raw-campus": 0.25881698882416815,
+        "reduced": 2.7545469628410757,
+        "worldblox": 0.6126059387401912
+      }
+    },
+    {
+      "common": 24,
+      "eligible": 27,
+      "hits": {
+        "decimated": 27,
+        "raw-campus": 24,
+        "reduced": 27,
+        "worldblox": 27
+      },
+      "id": "w473598497",
+      "p90_m": {
+        "decimated": 2.5609238422973917,
+        "raw-campus": 2.557632644346441,
+        "reduced": 2.6354008337330272,
+        "worldblox": 2.6788782886507505
+      }
+    },
+    {
+      "common": 32,
+      "eligible": 32,
+      "hits": {
+        "decimated": 32,
+        "raw-campus": 32,
+        "reduced": 32,
+        "worldblox": 32
+      },
+      "id": "w473598503",
+      "p90_m": {
+        "decimated": 1.7204887074625281,
+        "raw-campus": 2.113517183958104,
+        "reduced": 6.538693134223229,
+        "worldblox": 2.872817279699829
+      }
+    },
+    {
+      "common": 82,
+      "eligible": 83,
+      "hits": {
+        "decimated": 83,
+        "raw-campus": 82,
+        "reduced": 83,
+        "worldblox": 83
+      },
+      "id": "w473598508",
+      "p90_m": {
+        "decimated": 0.5472264656594444,
+        "raw-campus": 0.351022007119967,
+        "reduced": 2.2167975348220357,
+        "worldblox": 0.867753317320252
+      }
+    },
+    {
+      "common": 6,
+      "eligible": 7,
+      "hits": {
+        "decimated": 7,
+        "raw-campus": 6,
+        "reduced": 7,
+        "worldblox": 7
+      },
+      "id": "w473598509"
+    },
+    {
+      "common": 132,
+      "eligible": 132,
+      "hits": {
+        "decimated": 132,
+        "raw-campus": 132,
+        "reduced": 132,
+        "worldblox": 132
+      },
+      "id": "w473598522",
+      "p90_m": {
+        "decimated": 0.2547865719508765,
+        "raw-campus": 0.3250524572380841,
+        "reduced": 7.5552445370995,
+        "worldblox": 1.4067048974588499
+      }
+    },
+    {
+      "common": 31,
+      "eligible": 32,
+      "hits": {
+        "decimated": 32,
+        "raw-campus": 31,
+        "reduced": 32,
+        "worldblox": 32
+      },
+      "id": "w473598526",
+      "p90_m": {
+        "decimated": 0.594554613365915,
+        "raw-campus": 0.2807263585289377,
+        "reduced": 2.2553236441180218,
+        "worldblox": 0.594554613365915
+      }
+    },
+    {
+      "common": 32,
+      "eligible": 32,
+      "hits": {
+        "decimated": 32,
+        "raw-campus": 32,
+        "reduced": 32,
+        "worldblox": 32
+      },
+      "id": "w473598528",
+      "p90_m": {
+        "decimated": 2.19424797655207,
+        "raw-campus": 2.2755903940170326,
+        "reduced": 9.34772287213432,
+        "worldblox": 1.55613777646672
+      }
+    },
+    {
+      "common": 14,
+      "eligible": 14,
+      "hits": {
+        "decimated": 14,
+        "raw-campus": 14,
+        "reduced": 14,
+        "worldblox": 14
+      },
+      "id": "w473598529"
+    },
+    {
+      "common": 22,
+      "eligible": 22,
+      "hits": {
+        "decimated": 22,
+        "raw-campus": 22,
+        "reduced": 22,
+        "worldblox": 22
+      },
+      "id": "w473598532",
+      "p90_m": {
+        "decimated": 0.6743672159080799,
+        "raw-campus": 0.5926555535541931,
+        "reduced": 2.9413791341594244,
+        "worldblox": 1.4799599576626177
+      }
+    },
+    {
+      "common": 53,
+      "eligible": 53,
+      "hits": {
+        "decimated": 53,
+        "raw-campus": 53,
+        "reduced": 53,
+        "worldblox": 53
+      },
+      "id": "w473598536",
+      "p90_m": {
+        "decimated": 0.08498918869672707,
+        "raw-campus": 0.6857242163290556,
+        "reduced": 8.726341484305323,
+        "worldblox": 1.373507754229906
+      }
+    },
+    {
+      "common": 26,
+      "eligible": 26,
+      "hits": {
+        "decimated": 26,
+        "raw-campus": 26,
+        "reduced": 26,
+        "worldblox": 26
+      },
+      "id": "w473598541",
+      "p90_m": {
+        "decimated": 0.08647829827713593,
+        "raw-campus": 0.07228260943711007,
+        "reduced": 2.4416810335758967,
+        "worldblox": 1.0341316522681296
+      }
+    },
+    {
+      "common": 5,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 5,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w473598546"
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w473598552",
+      "p90_m": {
+        "decimated": 0.11617265776773425,
+        "raw-campus": 0.11392325435181053,
+        "reduced": 2.0350721364804953,
+        "worldblox": 0.7991214329474219
+      }
+    },
+    {
+      "common": 76,
+      "eligible": 76,
+      "hits": {
+        "decimated": 76,
+        "raw-campus": 76,
+        "reduced": 76,
+        "worldblox": 76
+      },
+      "id": "w473598566",
+      "p90_m": {
+        "decimated": 1.0271174461792327,
+        "raw-campus": 0.9444691630318189,
+        "reduced": 11.61326658907366,
+        "worldblox": 1.1682575998830487
+      }
+    },
+    {
+      "common": 37,
+      "eligible": 37,
+      "hits": {
+        "decimated": 37,
+        "raw-campus": 37,
+        "reduced": 37,
+        "worldblox": 37
+      },
+      "id": "w473598568",
+      "p90_m": {
+        "decimated": 1.4575140925202383,
+        "raw-campus": 4.725350211366325,
+        "reduced": 22.26591638544167,
+        "worldblox": 4.725350211366325
+      }
+    },
+    {
+      "common": 25,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 25,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w473598572",
+      "p90_m": {
+        "decimated": 0.20544370485478972,
+        "raw-campus": 0.18504082086048754,
+        "reduced": 2.040295708497286,
+        "worldblox": 0.44027162440534656
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 5,
+      "hits": {
+        "decimated": 5,
+        "raw-campus": 4,
+        "reduced": 5,
+        "worldblox": 5
+      },
+      "id": "w473598580"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w473598583"
+    },
+    {
+      "common": 260,
+      "eligible": 260,
+      "hits": {
+        "decimated": 260,
+        "raw-campus": 260,
+        "reduced": 260,
+        "worldblox": 260
+      },
+      "id": "w473599691",
+      "p90_m": {
+        "decimated": 0.6548959541034094,
+        "raw-campus": 0.6548959541034094,
+        "reduced": 28.813185919745724,
+        "worldblox": 0.6548959541034094
+      }
+    },
+    {
+      "common": 39,
+      "eligible": 40,
+      "hits": {
+        "decimated": 40,
+        "raw-campus": 39,
+        "reduced": 40,
+        "worldblox": 40
+      },
+      "id": "w473599692",
+      "p90_m": {
+        "decimated": 0.2936033439099845,
+        "raw-campus": 0.27665296794164085,
+        "reduced": 7.792765887922537,
+        "worldblox": 0.7751663576518127
+      }
+    },
+    {
+      "common": 330,
+      "eligible": 334,
+      "hits": {
+        "decimated": 334,
+        "raw-campus": 330,
+        "reduced": 334,
+        "worldblox": 334
+      },
+      "id": "w473599694",
+      "p90_m": {
+        "decimated": 0.10278699264117114,
+        "raw-campus": 0.10518277151650185,
+        "reduced": 2.6498906166483636,
+        "worldblox": 0.508063829004894
+      }
+    },
+    {
+      "common": 29,
+      "eligible": 30,
+      "hits": {
+        "decimated": 30,
+        "raw-campus": 29,
+        "reduced": 30,
+        "worldblox": 30
+      },
+      "id": "w473599697",
+      "p90_m": {
+        "decimated": 0.06797352528571991,
+        "raw-campus": 0.06811436519704443,
+        "reduced": 0.12812274535644974,
+        "worldblox": 0.14351525527755485
+      }
+    },
+    {
+      "common": 201,
+      "eligible": 201,
+      "hits": {
+        "decimated": 201,
+        "raw-campus": 201,
+        "reduced": 201,
+        "worldblox": 201
+      },
+      "id": "w482840642",
+      "p90_m": {
+        "decimated": 1.4829217074361623,
+        "raw-campus": 1.5465780656193715,
+        "reduced": 18.45512426338685,
+        "worldblox": 2.7544956224769237
+      }
+    },
+    {
+      "common": 44,
+      "eligible": 44,
+      "hits": {
+        "decimated": 44,
+        "raw-campus": 44,
+        "reduced": 44,
+        "worldblox": 44
+      },
+      "id": "w487897361",
+      "p90_m": {
+        "decimated": 1.4515771452526112,
+        "raw-campus": 0.7677665190419277,
+        "reduced": 7.765622413464604,
+        "worldblox": 1.4515771452526112
+      }
+    },
+    {
+      "common": 115,
+      "eligible": 115,
+      "hits": {
+        "decimated": 115,
+        "raw-campus": 115,
+        "reduced": 115,
+        "worldblox": 115
+      },
+      "id": "w558624075",
+      "p90_m": {
+        "decimated": 0.181205458003322,
+        "raw-campus": 0.18235166148292023,
+        "reduced": 6.502867911942135,
+        "worldblox": 0.9024299749891015
+      }
+    },
+    {
+      "common": 24,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 24,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w60117887",
+      "p90_m": {
+        "decimated": 3.65009851126897,
+        "raw-campus": 3.465270611657406,
+        "reduced": 4.599797892420325,
+        "worldblox": 5.359147472685341
+      }
+    },
+    {
+      "common": 292,
+      "eligible": 292,
+      "hits": {
+        "decimated": 292,
+        "raw-campus": 292,
+        "reduced": 292,
+        "worldblox": 292
+      },
+      "id": "w621412774",
+      "p90_m": {
+        "decimated": 1.1039302277109388,
+        "raw-campus": 0.7796165583009618,
+        "reduced": 1.1239966123477987,
+        "worldblox": 0.7796165583009618
+      }
+    },
+    {
+      "common": 68,
+      "eligible": 68,
+      "hits": {
+        "decimated": 68,
+        "raw-campus": 68,
+        "reduced": 68,
+        "worldblox": 68
+      },
+      "id": "w62200983",
+      "p90_m": {
+        "decimated": 2.5505369132763125,
+        "raw-campus": 2.654950593938411,
+        "reduced": 10.317200250362262,
+        "worldblox": 1.712176613454743
+      }
+    },
+    {
+      "common": 83,
+      "eligible": 83,
+      "hits": {
+        "decimated": 83,
+        "raw-campus": 83,
+        "reduced": 83,
+        "worldblox": 83
+      },
+      "id": "w669491478",
+      "p90_m": {
+        "decimated": 1.333371553483883,
+        "raw-campus": 1.325100416949536,
+        "reduced": 1.5826298944229138,
+        "worldblox": 0.8112723819252949
+      }
+    },
+    {
+      "common": 180,
+      "eligible": 180,
+      "hits": {
+        "decimated": 180,
+        "raw-campus": 180,
+        "reduced": 180,
+        "worldblox": 180
+      },
+      "id": "w669491481",
+      "p90_m": {
+        "decimated": 1.0127807213770077,
+        "raw-campus": 1.1101813390888093,
+        "reduced": 4.428349362715944,
+        "worldblox": 0.7375017525414648
+      }
+    },
+    {
+      "common": 17,
+      "eligible": 17,
+      "hits": {
+        "decimated": 17,
+        "raw-campus": 17,
+        "reduced": 17,
+        "worldblox": 17
+      },
+      "id": "w669491483"
+    },
+    {
+      "common": 91,
+      "eligible": 91,
+      "hits": {
+        "decimated": 91,
+        "raw-campus": 91,
+        "reduced": 91,
+        "worldblox": 91
+      },
+      "id": "w669491486",
+      "p90_m": {
+        "decimated": 1.3741352193568588,
+        "raw-campus": 1.3741352193568588,
+        "reduced": 13.392797091569065,
+        "worldblox": 1.3741352193568588
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w822311894"
+    },
+    {
+      "common": 23,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 23,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w826209199",
+      "p90_m": {
+        "decimated": 0.10961785891679483,
+        "raw-campus": 0.09165844874863469,
+        "reduced": 2.485045461483344,
+        "worldblox": 0.39696171623901955
+      }
+    },
+    {
+      "common": 35,
+      "eligible": 39,
+      "hits": {
+        "decimated": 39,
+        "raw-campus": 35,
+        "reduced": 39,
+        "worldblox": 39
+      },
+      "id": "w826209243",
+      "p90_m": {
+        "decimated": 0.8790483520680541,
+        "raw-campus": 0.5265869007434872,
+        "reduced": 1.0485488717184808,
+        "worldblox": 1.0485488717184808
+      }
+    },
+    {
+      "common": 12,
+      "eligible": 12,
+      "hits": {
+        "decimated": 12,
+        "raw-campus": 12,
+        "reduced": 12,
+        "worldblox": 12
+      },
+      "id": "w826209246"
+    },
+    {
+      "common": 6,
+      "eligible": 6,
+      "hits": {
+        "decimated": 6,
+        "raw-campus": 6,
+        "reduced": 6,
+        "worldblox": 6
+      },
+      "id": "w826209250"
+    },
+    {
+      "common": 9,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 9,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w826209251"
+    },
+    {
+      "common": 99,
+      "eligible": 99,
+      "hits": {
+        "decimated": 99,
+        "raw-campus": 99,
+        "reduced": 99,
+        "worldblox": 99
+      },
+      "id": "w826209253",
+      "p90_m": {
+        "decimated": 0.06387241563381565,
+        "raw-campus": 0.06317689992951045,
+        "reduced": 4.643594805406778,
+        "worldblox": 0.9760922218432174
+      }
+    },
+    {
+      "common": 24,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 24,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w826209254",
+      "p90_m": {
+        "decimated": 0.41559271788010077,
+        "raw-campus": 0.4151760020453693,
+        "reduced": 3.9852442570151907,
+        "worldblox": 1.1085355426798995
+      }
+    },
+    {
+      "common": 4,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 4,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w826209256"
+    },
+    {
+      "common": 57,
+      "eligible": 59,
+      "hits": {
+        "decimated": 59,
+        "raw-campus": 57,
+        "reduced": 59,
+        "worldblox": 59
+      },
+      "id": "w826209257",
+      "p90_m": {
+        "decimated": 0.2686212148060263,
+        "raw-campus": 0.29666836424366916,
+        "reduced": 1.0647832168218854,
+        "worldblox": 1.0647832168218854
+      }
+    },
+    {
+      "common": 47,
+      "eligible": 47,
+      "hits": {
+        "decimated": 47,
+        "raw-campus": 47,
+        "reduced": 47,
+        "worldblox": 47
+      },
+      "id": "w826209258",
+      "p90_m": {
+        "decimated": 0.1305255908546428,
+        "raw-campus": 0.14953893552055314,
+        "reduced": 5.219982803715411,
+        "worldblox": 0.7147396851286885
+      }
+    },
+    {
+      "common": 25,
+      "eligible": 25,
+      "hits": {
+        "decimated": 25,
+        "raw-campus": 25,
+        "reduced": 25,
+        "worldblox": 25
+      },
+      "id": "w826209260",
+      "p90_m": {
+        "decimated": 2.900249255326679,
+        "raw-campus": 2.857801356066699,
+        "reduced": 4.2359887803817315,
+        "worldblox": 1.8104741383919365
+      }
+    },
+    {
+      "common": 28,
+      "eligible": 28,
+      "hits": {
+        "decimated": 28,
+        "raw-campus": 28,
+        "reduced": 28,
+        "worldblox": 28
+      },
+      "id": "w826209261",
+      "p90_m": {
+        "decimated": 0.6794763013122591,
+        "raw-campus": 0.6836675801282539,
+        "reduced": 2.958794040396974,
+        "worldblox": 1.0153549595132718
+      }
+    },
+    {
+      "common": 87,
+      "eligible": 87,
+      "hits": {
+        "decimated": 87,
+        "raw-campus": 87,
+        "reduced": 87,
+        "worldblox": 87
+      },
+      "id": "w826209262",
+      "p90_m": {
+        "decimated": 0.30786760594104123,
+        "raw-campus": 0.23080063961969596,
+        "reduced": 0.5589488524718235,
+        "worldblox": 0.32038865812837974
+      }
+    },
+    {
+      "common": 88,
+      "eligible": 88,
+      "hits": {
+        "decimated": 88,
+        "raw-campus": 88,
+        "reduced": 88,
+        "worldblox": 88
+      },
+      "id": "w826209263",
+      "p90_m": {
+        "decimated": 0.14938847456676846,
+        "raw-campus": 0.1297675155333053,
+        "reduced": 7.098802673829766,
+        "worldblox": 0.38255166000537855
+      }
+    },
+    {
+      "common": 37,
+      "eligible": 37,
+      "hits": {
+        "decimated": 37,
+        "raw-campus": 37,
+        "reduced": 37,
+        "worldblox": 37
+      },
+      "id": "w826209265",
+      "p90_m": {
+        "decimated": 0.17048329050050198,
+        "raw-campus": 0.13644540140321332,
+        "reduced": 0.1987695146604579,
+        "worldblox": 0.3766985099090842
+      }
+    },
+    {
+      "common": 47,
+      "eligible": 47,
+      "hits": {
+        "decimated": 47,
+        "raw-campus": 47,
+        "reduced": 47,
+        "worldblox": 47
+      },
+      "id": "w826209266",
+      "p90_m": {
+        "decimated": 0.09914717358552705,
+        "raw-campus": 0.1625786731150553,
+        "reduced": 5.309698259596175,
+        "worldblox": 0.783843599680756
+      }
+    },
+    {
+      "common": 9,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 9,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w826209281"
+    },
+    {
+      "common": 22,
+      "eligible": 23,
+      "hits": {
+        "decimated": 23,
+        "raw-campus": 22,
+        "reduced": 23,
+        "worldblox": 23
+      },
+      "id": "w826209316",
+      "p90_m": {
+        "decimated": 0.6081045052913441,
+        "raw-campus": 0.5986797078648453,
+        "reduced": 1.1807435679359286,
+        "worldblox": 1.1807435679359286
+      }
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w826209317",
+      "p90_m": {
+        "decimated": 0.16437487505072568,
+        "raw-campus": 0.17156316679407269,
+        "reduced": 1.9877944733261845,
+        "worldblox": 0.7667084103627414
+      }
+    },
+    {
+      "common": 23,
+      "eligible": 24,
+      "hits": {
+        "decimated": 24,
+        "raw-campus": 23,
+        "reduced": 24,
+        "worldblox": 24
+      },
+      "id": "w826209320",
+      "p90_m": {
+        "decimated": 0.2158310294668155,
+        "raw-campus": 0.1998653220384313,
+        "reduced": 3.151411627472555,
+        "worldblox": 0.577694098918596
+      }
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w826209321"
+    },
+    {
+      "common": 65,
+      "eligible": 66,
+      "hits": {
+        "decimated": 66,
+        "raw-campus": 65,
+        "reduced": 66,
+        "worldblox": 66
+      },
+      "id": "w826209323",
+      "p90_m": {
+        "decimated": 0.2171140659730071,
+        "raw-campus": 0.24509978424521542,
+        "reduced": 1.498230916351477,
+        "worldblox": 0.6429731763140951
+      }
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w826209324"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w826209325"
+    },
+    {
+      "common": 9,
+      "eligible": 9,
+      "hits": {
+        "decimated": 9,
+        "raw-campus": 9,
+        "reduced": 9,
+        "worldblox": 9
+      },
+      "id": "w826209326"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w826209328"
+    },
+    {
+      "common": 12,
+      "eligible": 12,
+      "hits": {
+        "decimated": 12,
+        "raw-campus": 12,
+        "reduced": 12,
+        "worldblox": 12
+      },
+      "id": "w826209329"
+    },
+    {
+      "common": 3,
+      "eligible": 4,
+      "hits": {
+        "decimated": 4,
+        "raw-campus": 3,
+        "reduced": 4,
+        "worldblox": 4
+      },
+      "id": "w826209330"
+    },
+    {
+      "common": 28,
+      "eligible": 28,
+      "hits": {
+        "decimated": 28,
+        "raw-campus": 28,
+        "reduced": 28,
+        "worldblox": 28
+      },
+      "id": "w826209337",
+      "p90_m": {
+        "decimated": 0.5571629813709564,
+        "raw-campus": 1.780210985854741,
+        "reduced": 12.600312616528358,
+        "worldblox": 1.780210985854741
+      }
+    },
+    {
+      "common": 1,
+      "eligible": 1,
+      "hits": {
+        "decimated": 1,
+        "raw-campus": 1,
+        "reduced": 1,
+        "worldblox": 1
+      },
+      "id": "w826209338"
+    },
+    {
+      "common": 15,
+      "eligible": 15,
+      "hits": {
+        "decimated": 15,
+        "raw-campus": 15,
+        "reduced": 15,
+        "worldblox": 15
+      },
+      "id": "w826209351"
+    },
+    {
+      "common": 14,
+      "eligible": 14,
+      "hits": {
+        "decimated": 14,
+        "raw-campus": 14,
+        "reduced": 14,
+        "worldblox": 14
+      },
+      "id": "w826209365"
+    },
+    {
+      "common": 19,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 19,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w826209383"
+    },
+    {
+      "common": 40,
+      "eligible": 40,
+      "hits": {
+        "decimated": 40,
+        "raw-campus": 40,
+        "reduced": 40,
+        "worldblox": 40
+      },
+      "id": "w826209388",
+      "p90_m": {
+        "decimated": 0.45808679053992024,
+        "raw-campus": 0.46066868940779104,
+        "reduced": 20.438769400209136,
+        "worldblox": 1.1170092012411617
+      }
+    },
+    {
+      "common": 72,
+      "eligible": 72,
+      "hits": {
+        "decimated": 72,
+        "raw-campus": 72,
+        "reduced": 72,
+        "worldblox": 72
+      },
+      "id": "w826209389",
+      "p90_m": {
+        "decimated": 1.025659847634965,
+        "raw-campus": 0.43490800341877645,
+        "reduced": 5.688154087070909,
+        "worldblox": 1.025659847634965
+      }
+    },
+    {
+      "common": 11,
+      "eligible": 11,
+      "hits": {
+        "decimated": 11,
+        "raw-campus": 11,
+        "reduced": 11,
+        "worldblox": 11
+      },
+      "id": "w826209390"
+    },
+    {
+      "common": 10,
+      "eligible": 10,
+      "hits": {
+        "decimated": 10,
+        "raw-campus": 10,
+        "reduced": 10,
+        "worldblox": 10
+      },
+      "id": "w826209391"
+    },
+    {
+      "common": 56,
+      "eligible": 58,
+      "hits": {
+        "decimated": 58,
+        "raw-campus": 56,
+        "reduced": 58,
+        "worldblox": 58
+      },
+      "id": "w826209393",
+      "p90_m": {
+        "decimated": 1.466002558082316,
+        "raw-campus": 0.09423668114285277,
+        "reduced": 2.2522436313013756,
+        "worldblox": 1.466002558082316
+      }
+    },
+    {
+      "common": 63,
+      "eligible": 63,
+      "hits": {
+        "decimated": 63,
+        "raw-campus": 63,
+        "reduced": 63,
+        "worldblox": 63
+      },
+      "id": "w826209394",
+      "p90_m": {
+        "decimated": 0.22385214717498628,
+        "raw-campus": 0.36729853824476233,
+        "reduced": 9.897775837511398,
+        "worldblox": 1.0397198124702534
+      }
+    },
+    {
+      "common": 20,
+      "eligible": 20,
+      "hits": {
+        "decimated": 20,
+        "raw-campus": 20,
+        "reduced": 20,
+        "worldblox": 20
+      },
+      "id": "w826209396",
+      "p90_m": {
+        "decimated": 0.1803237014589146,
+        "raw-campus": 0.23133277326168153,
+        "reduced": 4.877077409677732,
+        "worldblox": 0.3782941969811348
+      }
+    },
+    {
+      "common": 36,
+      "eligible": 38,
+      "hits": {
+        "decimated": 38,
+        "raw-campus": 36,
+        "reduced": 38,
+        "worldblox": 38
+      },
+      "id": "w826209397",
+      "p90_m": {
+        "decimated": 0.3561205883756884,
+        "raw-campus": 0.34980910658720177,
+        "reduced": 12.7468459648045,
+        "worldblox": 1.0754445093896905
+      }
+    },
+    {
+      "common": 51,
+      "eligible": 51,
+      "hits": {
+        "decimated": 51,
+        "raw-campus": 51,
+        "reduced": 51,
+        "worldblox": 51
+      },
+      "id": "w826209453",
+      "p90_m": {
+        "decimated": 1.648675457476088,
+        "raw-campus": 1.235298527636985,
+        "reduced": 2.010426154806936,
+        "worldblox": 1.235298527636985
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w833401028"
+    },
+    {
+      "common": 231,
+      "eligible": 238,
+      "hits": {
+        "decimated": 238,
+        "raw-campus": 231,
+        "reduced": 238,
+        "worldblox": 238
+      },
+      "id": "w874446647",
+      "p90_m": {
+        "decimated": 0.32378945988284613,
+        "raw-campus": 0.33878640581203,
+        "reduced": 4.260784305996751,
+        "worldblox": 1.0464055902843796
+      }
+    },
+    {
+      "common": 235,
+      "eligible": 239,
+      "hits": {
+        "decimated": 239,
+        "raw-campus": 235,
+        "reduced": 239,
+        "worldblox": 239
+      },
+      "id": "w874446648",
+      "p90_m": {
+        "decimated": 0.6098552074691524,
+        "raw-campus": 0.663564391522169,
+        "reduced": 19.477624571444224,
+        "worldblox": 1.2475786726460083
+      }
+    },
+    {
+      "common": 0,
+      "eligible": 0,
+      "hits": {
+        "decimated": 0,
+        "raw-campus": 0,
+        "reduced": 0,
+        "worldblox": 0
+      },
+      "id": "w903602692"
+    }
+  ],
+  "results": {
+    "all_features_with_reference_lattice": 395,
+    "common_sites": 43122,
+    "eligible_sites": 43478,
+    "hits": {
+      "decimated": 43478,
+      "raw-campus": 43122,
+      "reduced": 43478,
+      "worldblox": 43478
+    },
+    "mean_building_p90_m": {
+      "decimated": 1.231539519857551,
+      "raw-campus": 1.2954080772210494,
+      "reduced": 7.3250890271065625,
+      "worldblox": 1.558616266822758
+    },
+    "measured_features": 273,
+    "over_2m": {
+      "decimated": 38,
+      "raw-campus": 39,
+      "reduced": 209,
+      "worldblox": 38
+    }
+  }
+}

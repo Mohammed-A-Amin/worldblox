@@ -1,0 +1,142 @@
+[
+  {
+    "building": "w24026114",
+    "preview_photo": "332130133.png",
+    "preview_candidates": 25,
+    "construction_cameras": 5,
+    "points": 181,
+    "scale_m_per_unit": 3.8448078249627007,
+    "fit_gps_residuals_m": [
+      0.05121574453393697,
+      0.07327511562504219,
+      0.026398926055726392,
+      0.06041384701785398,
+      0.07724627566297208
+    ],
+    "reserved_gps_discrepancies_m": [
+      0.719266565663804,
+      2.105489115279277,
+      2.4163467855016614,
+      1.2071484486560542,
+      1.3943519660064365
+    ],
+    "points_within_2m_of_footprint_boundary_by_translation_east_south_m": {
+      "[0 0]": 27,
+      "[5 0]": 0,
+      "[-5  0]": 25,
+      "[0 5]": 69,
+      "[ 0 -5]": 0
+    },
+    "reserved": [
+      {
+        "photo": "521244681.png",
+        "matches": 24,
+        "local_center": [
+          -0.2627902482314955,
+          -0.6097881497647807,
+          -8.327367681670252
+        ],
+        "fit_inliers": 16,
+        "unused_matches": 8,
+        "unused_ok_4px": 7,
+        "unused_median_error_px": 0.6725309336366172
+      },
+      {
+        "photo": "521244693.png",
+        "matches": 26,
+        "local_center": [
+          -0.708726372248871,
+          -0.3777929539301265,
+          -6.449282064829651
+        ],
+        "fit_inliers": 16,
+        "unused_matches": 9,
+        "unused_ok_4px": 9,
+        "unused_median_error_px": 0.5584732962808294
+      },
+      {
+        "photo": "521244705.png",
+        "matches": 38,
+        "local_center": [
+          -0.3819314712821179,
+          -0.4698656298786952,
+          -4.141881860787841
+        ],
+        "fit_inliers": 23,
+        "unused_matches": 13,
+        "unused_ok_4px": 13,
+        "unused_median_error_px": 1.033755691799372
+      },
+      {
+        "photo": "521244713.png",
+        "matches": 46,
+        "local_center": [
+          0.3080115863807222,
+          0.3126103996694913,
+          -1.8045955251675267
+        ],
+        "fit_inliers": 30,
+        "unused_matches": 16,
+        "unused_ok_4px": 14,
+        "unused_median_error_px": 0.7509316180131431
+      },
+      {
+        "photo": "521244721.png",
+        "matches": 40,
+        "local_center": [
+          0.3562655485440202,
+          0.383268005052815,
+          0.886311397583841
+        ],
+        "fit_inliers": 26,
+        "unused_matches": 14,
+        "unused_ok_4px": 13,
+        "unused_median_error_px": 1.1654980960002042
+      }
+    ]
+  },
+  {
+    "building": "w312181848",
+    "preview_photo": "332134473.png",
+    "preview_candidates": 0,
+    "construction_cameras": 4,
+    "points": 108,
+    "scale_m_per_unit": 2.0961636104120442,
+    "fit_gps_residuals_m": [
+      0.3026813922614528,
+      0.1899717662586575,
+      0.43634788798982016,
+      0.3188221559470401
+    ],
+    "reserved_gps_discrepancies_m": [],
+    "points_within_2m_of_footprint_boundary_by_translation_east_south_m": {
+      "[0 0]": 0,
+      "[5 0]": 0,
+      "[-5  0]": 0,
+      "[0 5]": 0,
+      "[ 0 -5]": 0
+    },
+    "reserved": [
+      {
+        "photo": "556857574.png",
+        "matches": 0
+      },
+      {
+        "photo": "556857578.png",
+        "matches": 0
+      },
+      {
+        "photo": "556857582.png",
+        "matches": 0
+      },
+      {
+        "photo": "556857586.png",
+        "matches": 0
+      },
+      {
+        "photo": "556857590.png",
+        "matches": 0
+      }
+    ]
+  }
+]

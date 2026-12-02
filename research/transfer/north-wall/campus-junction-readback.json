@@ -1,0 +1,77 @@
+{
+  "changed_tiles": [
+    "r00_c00",
+    "r00_c04",
+    "r01_c03",
+    "r04_c06",
+    "r05_c00"
+  ],
+  "sites": [
+    {
+      "way": "w1082022438",
+      "tiles": [
+        "r00_c04"
+      ],
+      "probes": 79,
+      "before_asphalt": 79,
+      "before_concrete": 79,
+      "after_asphalt": 79,
+      "after_concrete": 18
+    },
+    {
+      "way": "w1415747883",
+      "tiles": [
+        "r00_c00"
+      ],
+      "probes": 64,
+      "before_asphalt": 64,
+      "before_concrete": 64,
+      "after_asphalt": 0,
+      "after_concrete": 64
+    },
+    {
+      "way": "w235820796",
+      "tiles": [
+        "r01_c03"
+      ],
+      "probes": 101,
+      "before_asphalt": 101,
+      "before_concrete": 101,
+      "after_asphalt": 101,
+      "after_concrete": 0
+    },
+    {
+      "way": "w302178897",
+      "tiles": [
+        "r05_c00"
+      ],
+      "probes": 63,
+      "before_asphalt": 63,
+      "before_concrete": 63,
+      "after_asphalt": 63,
+      "after_concrete": 0
+    },
+    {
+      "way": "w309025798",
+      "tiles": [
+        "r00_c00"
+      ],
+      "probes": 34,
+      "before_asphalt": 34,
+      "before_concrete": 34,
+      "after_asphalt": 0,
+      "after_concrete": 34
+    },
+    {
+      "way": "w312023657",
+      "tiles": [
+        "r04_c06"
+      ],
+      "probes": 64,
+      "before_asphalt": 64,
+      "before_concrete": 64,
+      "after_asphalt": 64,
+      "after_concrete": 0
+    }
+  ]
+}

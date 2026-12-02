@@ -1,0 +1,106 @@
+{
+  "additional_ray_hits": {
+    "new_earlier_flight_or_imagery_missing": 5,
+    "new_exported_crown_samples": 362,
+    "new_low_below_green_threshold": 16,
+    "new_low_green": 7,
+    "new_low_in_both_flights": 0,
+    "new_tall_below_green_threshold": 232,
+    "new_tall_green": 102,
+    "previously_covered_now_missing": 0
+  },
+  "assembly_sha256": [
+    "c3bb23c2c414ba7d5bd659ca8a8cb43609e566605be62f1f4633088bfd9fd7b5",
+    "cca18f21e4c9f94e0f1156823289244a58e860ec51fdb81d01619eb6d1ae5ff4"
+  ],
+  "candidate_accepted": 258,
+  "candidate_dropped_map_or_existing_tree": 511,
+  "candidate_eligible_peaks": 769,
+  "crown_disks_vs_input_geometry": {
+    "building_footprints": {
+      "minimum_clearance_m": 0.7991596706271604,
+      "overlap_count": 0
+    },
+    "existing_grove_or_tree_conservative_envelopes": {
+      "minimum_clearance_m": 0.050004406884803565,
+      "overlap_count": 0
+    },
+    "mapped_roads_paths_steps_bridges": {
+      "minimum_clearance_m": 0.05000892961569603,
+      "overlap_count": 0
+    },
+    "mapped_water": {
+      "minimum_clearance_m": 2.584760992589948,
+      "overlap_count": 0
+    }
+  },
+  "error_on_common_sites_by_release": [
+    {
+      "median_absolute_m": 2.2590725345624705,
+      "p90_absolute_m": 11.295335988542412,
+      "samples": 92
+    },
+    {
+      "median_absolute_m": 2.2590725345624705,
+      "p90_absolute_m": 11.295335988542412,
+      "samples": 92
+    }
+  ],
+  "glb_bytes": [
+    49930620,
+    50756540
+  ],
+  "historical_center_support": {
+    "at_least_two_m": 242,
+    "below_two_m": 14,
+    "with_height": 256
+  },
+  "method": "Paired exported geometry on identical 4 m sites. The baseline diagnosis motivated the candidate. Earlier returns, primary ground and primary imagery form a diagnostic proxy. No tree-instance ground truth or independently mapped species.",
+  "reproduce_from_repository_root": "python -m scripts.compare_survey_canopy build/berkeley-walking-scale build/berkeley-canopy-candidate --output research/berkeley/survey-canopy-comparison.json",
+  "source_snapshots": {
+    "evaluation_only_lidar": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+    "naip": "fcb830e8cda45b8d6d760349252e815e47417919a54175cd438cb68c44db633f",
+    "primary_lidar": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "tiles_with_changed_crown_coverage": 49,
+  "triangles": [
+    1423318,
+    1453594
+  ],
+  "vegetation_by_release": [
+    {
+      "exported_crown_hits": 3048,
+      "exported_crown_outside_reference_proxy": 2826,
+      "mapped_centers_with_foliage": 187,
+      "mapped_tree_centers": 187,
+      "matched_crown_height": {
+        "compared_samples": 92,
+        "median_absolute_m": 2.2590725345624705,
+        "median_signed_m": 2.0258268235284262,
+        "p90_absolute_m": 11.295335988542412
+      },
+      "matched_crown_samples": 92,
+      "proxy_assessable_samples": 77927,
+      "reference_without_exported_crown": 944,
+      "tall_green_proxy_coverage": 0.0888030888030888,
+      "tall_green_reference_samples": 1036
+    },
+    {
+      "exported_crown_hits": 3410,
+      "exported_crown_outside_reference_proxy": 3081,
+      "mapped_centers_with_foliage": 187,
+      "mapped_tree_centers": 187,
+      "matched_crown_height": {
+        "compared_samples": 194,
+        "median_absolute_m": 1.846172443922164,
+        "median_signed_m": 1.5703707260816344,
+        "p90_absolute_m": 7.773200516047834
+      },
+      "matched_crown_samples": 194,
+      "proxy_assessable_samples": 77927,
+      "reference_without_exported_crown": 842,
+      "tall_green_proxy_coverage": 0.18725868725868725,
+      "tall_green_reference_samples": 1036
+    }
+  ]
+}

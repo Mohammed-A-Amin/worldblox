@@ -1,0 +1,46 @@
+{
+  "matched_metric_profiles_at_iou_0_5": 12,
+  "median_paired_iou": 0.9911366489180558,
+  "median_profile_center_shift_m": 0.003059417401805194,
+  "original": {
+    "profiles": 12,
+    "reference_control_p90_px": 7.072839364151386,
+    "screened_pixels": {
+      "dormer_glass_px": {
+        "covered": 0,
+        "points": 8
+      },
+      "facade_window_glass_px": {
+        "covered": 11,
+        "points": 16
+      },
+      "solid_wall_or_roof_px": {
+        "covered": 0,
+        "points": 12
+      }
+    }
+  },
+  "sliced": {
+    "profiles": 12,
+    "reference_control_p90_px": 7.072839364151386,
+    "screened_pixels": {
+      "dormer_glass_px": {
+        "covered": 0,
+        "points": 8
+      },
+      "facade_window_glass_px": {
+        "covered": 11,
+        "points": 16
+      },
+      "solid_wall_or_roof_px": {
+        "covered": 0,
+        "points": 12
+      }
+    }
+  },
+  "source_sha256": {
+    "heldout-2018.json": "3f141359090ceba565b95a3b88f52b530f31d103dfe02c0af1712052f2e1763e",
+    "registered-candidate.json": "b106149ff1a2dfce97fa160e57b5ebf77ef5f44fc10d3b99155ed7573674045b",
+    "w24024509-observations.json": "6a20dad757d502cfde6ddbec3f58d9a8b66fa7af5b22018a7f912e6e03ad6bed"
+  }
+}

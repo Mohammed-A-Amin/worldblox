@@ -1,0 +1,296 @@
+{
+  "buildings": [
+    {
+      "2021": {
+        "errors": [
+          7.587777633666995,
+          3.5877776336669953
+        ],
+        "sites": 585
+      },
+      "east_half": true,
+      "height": 20.0,
+      "id": "w104334216",
+      "levels": 5.0,
+      "name": "3701 Broadway",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          3.938378143310544,
+          1.048374938964841
+        ],
+        "sites": 581
+      },
+      "east_half": true,
+      "height": 16.0,
+      "id": "w44015259",
+      "levels": 4.0,
+      "name": "Fabiola Building",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          9.179999618530275,
+          14.779998092651368
+        ],
+        "sites": 1708
+      },
+      "east_half": true,
+      "height": 28.0,
+      "id": "w22942652",
+      "levels": 7.0,
+      "name": "Kaiser Permanente Medical Center - Parking Garage",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          4.737090034484865,
+          6.8370904159545915
+        ],
+        "sites": 6
+      },
+      "east_half": false,
+      "height": 8.5,
+      "id": "w1509844815",
+      "levels": 2.0,
+      "name": "Mosswood Recreation Center",
+      "rate": 4.25
+    },
+    {
+      "2021": {
+        "errors": [
+          3.7794433593750014,
+          1.8444438934326186
+        ],
+        "sites": 36
+      },
+      "east_half": false,
+      "height": 8.5,
+      "id": "w93654453",
+      "levels": 2.0,
+      "name": "J. Mora Moss House",
+      "rate": 4.25
+    },
+    {
+      "2021": {
+        "errors": [
+          13.768375244140625,
+          18.568376388549805
+        ],
+        "sites": 195
+      },
+      "east_half": true,
+      "height": 24.0,
+      "id": "w1167784684",
+      "levels": 6.0,
+      "name": "One Piedmont",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          2.8973513793945322,
+          1.4539822387695303
+        ],
+        "sites": 921
+      },
+      "east_half": true,
+      "height": 29.201334816462737,
+      "id": "w308689976",
+      "levels": 8.0,
+      "name": "Kaiser Permanente Medical Center - Parking Garage",
+      "rate": 3.650166852057842
+    },
+    {
+      "2021": {
+        "errors": [
+          20.373723220825195,
+          16.32222480773926
+        ],
+        "sites": 449
+      },
+      "east_half": false,
+      "height": 32.85150166852058,
+      "id": "w435405123",
+      "levels": 9.0,
+      "name": null,
+      "rate": 3.650166852057842
+    },
+    {
+      "2021": {
+        "errors": [
+          7.747142715454103,
+          5.245000839233398
+        ],
+        "sites": 2920
+      },
+      "east_half": false,
+      "height": 20.0,
+      "id": "w435405126",
+      "levels": 5.0,
+      "name": "Merritt Pavilion",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          3.773335266113282,
+          0.3866645812988274
+        ],
+        "sites": 103
+      },
+      "east_half": false,
+      "height": 20.0,
+      "id": "w102718521",
+      "levels": 5.0,
+      "name": "The Saw Mill",
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          11.061667060852052,
+          14.261665916442873
+        ],
+        "sites": 10
+      },
+      "east_half": true,
+      "height": 16.0,
+      "id": "w431476774",
+      "levels": 4.0,
+      "name": null,
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          1.0744599151611318,
+          2.1155406188964854
+        ],
+        "sites": 33
+      },
+      "east_half": true,
+      "height": 12.75,
+      "id": "w1129161906",
+      "levels": 3.0,
+      "name": null,
+      "rate": 4.25
+    },
+    {
+      "2021": {
+        "errors": [
+          1.341000518798829,
+          3.079001464843749
+        ],
+        "sites": 107
+      },
+      "east_half": true,
+      "height": 20.0,
+      "id": "w312020716",
+      "levels": 5.0,
+      "name": null,
+      "rate": 4.0
+    },
+    {
+      "2021": {
+        "errors": [
+          1.3183328247070314,
+          4.453333053588867
+        ],
+        "sites": 66
+      },
+      "east_half": true,
+      "height": 12.75,
+      "id": "w431476769",
+      "levels": 3.0,
+      "name": "The Marscot",
+      "rate": 4.25
+    },
+    {
+      "2021": {
+        "errors": [
+          1.3124998474121092,
+          1.3975020980834962
+        ],
+        "sites": 18
+      },
+      "east_half": true,
+      "height": 8.5,
+      "id": "w788015613",
+      "levels": 2.0,
+      "name": null,
+      "rate": 4.25
+    }
+  ],
+  "matches": 15,
+  "order": [
+    "fixed_3.2m",
+    "learned"
+  ],
+  "summary": {
+    "2021_all": {
+      "better": [
+        0,
+        7
+      ],
+      "buildings": 15,
+      "median": [
+        3.938378143310544,
+        3.5877776336669953
+      ],
+      "p90": [
+        12.685691970825195,
+        15.705334121704103
+      ],
+      "sites": 7738,
+      "worse": [
+        0,
+        8
+      ]
+    },
+    "2021_east": {
+      "better": [
+        0,
+        3
+      ],
+      "buildings": 10,
+      "median": [
+        3.417864761352538,
+        3.3333895492553722
+      ],
+      "p90": [
+        11.332337879180908,
+        15.158835922241211
+      ],
+      "sites": 4224,
+      "worse": [
+        0,
+        7
+      ]
+    },
+    "2021_west": {
+      "better": [
+        0,
+        4
+      ],
+      "buildings": 5,
+      "median": [
+        4.737090034484865,
+        5.245000839233398
+      ],
+      "p90": [
+        15.32309101867676,
+        12.528171051025394
+      ],
+      "sites": 3514,
+      "worse": [
+        0,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "package": "campus-anchor-pane-edges",
+    "courtyard_height_above_sidewalk_m": 10.500002298751298,
+    "peak_above_sidewalk_m": 50.35700074235481,
+    "facades": {
+      "east": {
+        "samples": 264,
+        "deep_samples": 7,
+        "inner_back_at_estimated_depth": 6,
+        "glazing_at_inferred_depth": 257,
+        "framing_forward_of_panel": 93,
+        "endpoint_roof_heights_m": [
+          51.69790899598911,
+          49.02924212997479
+        ]
+      },
+      "south": {
+        "samples": 174,
+        "deep_samples": 5,
+        "inner_back_at_estimated_depth": 5,
+        "glazing_at_inferred_depth": 169,
+        "framing_forward_of_panel": 30,
+        "endpoint_roof_heights_m": [
+          53.660383667276236,
+          51.7523875520183
+        ]
+      }
+    }
+  },
+  {
+    "package": "campus-anchor-recessed",
+    "courtyard_height_above_sidewalk_m": 10.500002298751298,
+    "peak_above_sidewalk_m": 50.35700074235481,
+    "facades": {
+      "east": {
+        "samples": 264,
+        "deep_samples": 7,
+        "inner_back_at_estimated_depth": 6,
+        "glazing_at_inferred_depth": 257,
+        "framing_forward_of_panel": 257,
+        "endpoint_roof_heights_m": [
+          51.69790899598911,
+          49.02924212997479
+        ]
+      },
+      "south": {
+        "samples": 174,
+        "deep_samples": 5,
+        "inner_back_at_estimated_depth": 5,
+        "glazing_at_inferred_depth": 169,
+        "framing_forward_of_panel": 169,
+        "endpoint_roof_heights_m": [
+          53.660383667276236,
+          51.7523875520183
+        ]
+      }
+    }
+  }
+]

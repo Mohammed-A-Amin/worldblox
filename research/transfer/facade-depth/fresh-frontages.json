@@ -1,0 +1,38 @@
+[
+  {
+    "feature": "w24025035",
+    "name": "Hildebrand Hall",
+    "edge": "w24025035-e0001",
+    "score": 76
+  },
+  {
+    "feature": "w109189912",
+    "name": null,
+    "edge": "w109189912-e0007",
+    "score": 55
+  },
+  {
+    "feature": "w37060630",
+    "name": "Longfellow Building",
+    "edge": "w37060630-e0001",
+    "score": 54
+  },
+  {
+    "feature": "w24025043",
+    "name": "Anthropology and Art Practice Building",
+    "edge": "w24025043-e0006",
+    "score": 52
+  },
+  {
+    "feature": "w24025435",
+    "name": "McLaughlin Hall",
+    "edge": "w24025435-e0004",
+    "score": 52
+  },
+  {
+    "feature": "w28997603",
+    "name": "Lower Hearst Structure",
+    "edge": "w28997603-e0003",
+    "score": 51
+  }
+]

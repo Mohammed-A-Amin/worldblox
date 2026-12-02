@@ -1,0 +1,17 @@
+[
+  {
+    "id": "w24907719",
+    "name": "Foothill Hillside 4",
+    "returns": 248,
+    "before": {
+      "hits": 185,
+      "absolute_error_sum": 299.87827835984353,
+      "missing": 0
+    },
+    "after": {
+      "hits": 204,
+      "absolute_error_sum": 185.11872676685394,
+      "missing": 0
+    }
+  }
+]

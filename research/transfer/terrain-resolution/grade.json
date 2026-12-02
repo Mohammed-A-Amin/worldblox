@@ -1,0 +1,168 @@
+{
+  "source": {
+    "cells_with_ground_fraction": 0.6290987750592719,
+    "cells_with_surface_fraction": 0.9788525200320733,
+    "classes_with_halo": {
+      "1": 4357453,
+      "18": 128,
+      "2": 2725186,
+      "7": 3370
+    },
+    "dataset": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+    "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CA_NoCAL_Wildfires_B5b_2018/ept.json",
+    "ground_estimator": "mean of LAS class 2 within 1 m cells",
+    "horizontal": "EPSG:3857 (reprojected to build frame)",
+    "nodes": 194,
+    "points_with_halo": 7086137,
+    "raster_sha256": "8543d90d5feaa16bc96afb81c684e390efc9b9a513fc57c7867be1b2c4b7a330",
+    "surface_estimator": "second highest nonnoise first return per 1 m cell; highest if single",
+    "vertical": "NAVD88 metres",
+    "snapshot_manifest_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481"
+  },
+  "reports": {
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed": {
+      "open_ground": {
+        "eligible": 83138,
+        "paired": 83138,
+        "bias_m": 3.78630925709739,
+        "mae_m": 3.99598089484878,
+        "median_abs_m": 3.2867742773166597,
+        "p90_abs_m": 8.39697766251216
+      },
+      "walk_ground": {
+        "eligible": 8214,
+        "paired": 8214,
+        "bias_m": 4.000039127138665,
+        "mae_m": 4.138402718674624,
+        "median_abs_m": 3.5282180108492582,
+        "p90_abs_m": 8.22652977589019
+      },
+      "roof": {
+        "eligible": 1150,
+        "paired": 1150,
+        "bias_m": 1.8688342703943668,
+        "mae_m": 6.325409445140672,
+        "median_abs_m": 3.8318843841552734,
+        "p90_abs_m": 14.510769653320313
+      },
+      "roof_surface_only": {
+        "eligible": 31148,
+        "paired": 31148,
+        "bias_m": 1.0314612326970338,
+        "mae_m": 5.252336195010112,
+        "median_abs_m": 3.2879486083984375,
+        "p90_abs_m": 11.869880676269531,
+        "buildings_with_five_sites": 335,
+        "median_per_building_mae_m": 3.034256861760066
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dem1": {
+      "open_ground": {
+        "eligible": 83138,
+        "paired": 83138,
+        "bias_m": -0.004216476807166759,
+        "mae_m": 0.1402550023145261,
+        "median_abs_m": 0.06830223873955532,
+        "p90_abs_m": 0.25820496906563056
+      },
+      "walk_ground": {
+        "eligible": 8214,
+        "paired": 8214,
+        "bias_m": -0.001456899350084411,
+        "mae_m": 0.13295904140822593,
+        "median_abs_m": 0.0641526722895378,
+        "p90_abs_m": 0.2193541353941853
+      },
+      "roof": {
+        "eligible": 1150,
+        "paired": 1150,
+        "bias_m": -1.6128003344328508,
+        "mae_m": 6.309451436581819,
+        "median_abs_m": 4.093528747558594,
+        "p90_abs_m": 16.87308101654057
+      },
+      "roof_surface_only": {
+        "eligible": 31148,
+        "paired": 31148,
+        "bias_m": -3.4549704264421743,
+        "mae_m": 6.526563916892959,
+        "median_abs_m": 4.871003150939941,
+        "p90_abs_m": 14.654365921020508,
+        "buildings_with_five_sites": 335,
+        "median_per_building_mae_m": 3.516740417480469
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dem1-post3.584": {
+      "open_ground": {
+        "eligible": 83138,
+        "paired": 83138,
+        "bias_m": -0.004866359699480733,
+        "mae_m": 0.12915550753079602,
+        "median_abs_m": 0.0642155528559627,
+        "p90_abs_m": 0.22306282002496403
+      },
+      "walk_ground": {
+        "eligible": 8214,
+        "paired": 8214,
+        "bias_m": -0.0023712981942689893,
+        "mae_m": 0.12209032367498332,
+        "median_abs_m": 0.06092772469610708,
+        "p90_abs_m": 0.17830525460444732
+      },
+      "roof": {
+        "eligible": 1150,
+        "paired": 1150,
+        "bias_m": -1.6128003344328508,
+        "mae_m": 6.309451436581819,
+        "median_abs_m": 4.093528747558594,
+        "p90_abs_m": 16.87308101654057
+      },
+      "roof_surface_only": {
+        "eligible": 31148,
+        "paired": 31148,
+        "bias_m": -3.4549704264421743,
+        "mae_m": 6.526563916892959,
+        "median_abs_m": 4.871003150939941,
+        "p90_abs_m": 14.654365921020508,
+        "buildings_with_five_sites": 335,
+        "median_per_building_mae_m": 3.516740417480469
+      }
+    },
+    "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dsm-dem1-post3.584": {
+      "open_ground": {
+        "eligible": 83138,
+        "paired": 83138,
+        "bias_m": -0.004866359699480733,
+        "mae_m": 0.12915550753079602,
+        "median_abs_m": 0.0642155528559627,
+        "p90_abs_m": 0.22306282002496403
+      },
+      "walk_ground": {
+        "eligible": 8214,
+        "paired": 8214,
+        "bias_m": -0.0023712981942689893,
+        "mae_m": 0.12209032367498332,
+        "median_abs_m": 0.06092772469610708,
+        "p90_abs_m": 0.17830525460444732
+      },
+      "roof": {
+        "eligible": 1150,
+        "paired": 1150,
+        "bias_m": 0.5599776630591078,
+        "mae_m": 1.4852790577157655,
+        "median_abs_m": 0.4897607552125294,
+        "p90_abs_m": 3.406696928724442
+      },
+      "roof_surface_only": {
+        "eligible": 31148,
+        "paired": 31148,
+        "bias_m": 0.42856118664205245,
+        "mae_m": 0.933061151021075,
+        "median_abs_m": 0.295289225123021,
+        "p90_abs_m": 1.6187268604885898,
+        "buildings_with_five_sites": 335,
+        "median_per_building_mae_m": 0.5120988627707556
+      }
+    }
+  }
+}

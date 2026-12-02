@@ -67,3 +67,49 @@ def test_complete_small_build_roundtrip(tmp_path):
     info = verify(out)
     assert info["shared_terrain_edges_checked"] == 4
     assert info["unique_building_features"] == 1
+
+
+def test_brick_plaza_material_continues_across_tile_seam(tmp_path):
+    import json
+    import trimesh
+    from worldblox.mapdata import Feature
+    from worldblox.brick import REPEAT_M
+
+    grid = Grid((0, 0, .00032, .00014), tile_size=19)
+
+    class Survey:
+        provenance = {"naip": "synthetic brick paving"}
+
+        def ground(self, x, z):
+            return np.zeros_like(x, dtype=float) + 5
+
+        surface = ground
+
+        def color(self, x, z):
+            return np.broadcast_to([158, 133, 127], np.shape(x) + (3,))
+
+        def nir(self, x, z):
+            return np.full_like(x, 90)
+
+    area = box(9, 2, 27, 12)
+    feature = Feature("test-plaza", "area", "brick", area, {"highway": "pedestrian", "area": "yes"})
+    output = tmp_path / "brick"
+    compile_region(grid, Survey(), [], Scenery([feature], STRtree([area]), grid.polygon),
+                   {}, output, DEFAULT_POLICY, registered_facades=False)
+    sources = json.loads((output / "sources.json").read_text())
+    assert sources["brick_finish"]["rgb"] == [158, 133, 127]
+    manifest = json.loads((output / "manifest.json").read_text())
+    scene = trimesh.load_scene(output / "campus.glb", process=False)
+    nodes = [n for n in scene.graph.nodes_geometry if "_brick_" in n]
+    assert len(nodes) == 2
+    for name in nodes:
+        transform, key = scene.graph[name]
+        mesh = scene.geometry[key]
+        offset = transform[:3, 3] + manifest["assembled_origin_east_up_south_m"]
+        top = np.unique(mesh.faces[mesh.face_normals[:, 1] > .99])
+        world = mesh.vertices[top] + offset
+        np.testing.assert_allclose(mesh.visual.uv[top] * REPEAT_M,
+                                   world[:, [0, 2]] * [1, -1], atol=1e-5)
+        assert mesh.visual.material.normalTexture is not None
+        assert np.std(np.asarray(mesh.visual.material.baseColorTexture)[:, :, 0]) > 4
+    assert verify(output)["tiles"] == 2

@@ -1,0 +1,1376 @@
+{
+  "airborne_crest_checks": {
+    "earlier": {
+      "crest_above_stage_q10_q50_q90_m": [
+        12.799996948242187,
+        12.849998474121094,
+        12.883995056152344
+      ],
+      "median_signed_difference_from_drawing_m": 0.31300897587138365,
+      "observations": [
+        {
+          "crest": 135.55999755859375,
+          "crest_minus_deck_m": 12.819999694824219,
+          "deck": 122.73999786376953,
+          "station": -16.0
+        },
+        {
+          "crest": 135.47000122070312,
+          "crest_minus_deck_m": 12.710006713867188,
+          "deck": 122.75999450683594,
+          "station": -15.0
+        },
+        {
+          "crest": 135.52999877929688,
+          "crest_minus_deck_m": 12.770004272460938,
+          "deck": 122.75999450683594,
+          "station": -14.0
+        },
+        {
+          "crest": 135.5800018310547,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.73500061035156,
+          "station": -13.0
+        },
+        {
+          "crest": 135.5500030517578,
+          "crest_minus_deck_m": 12.800003051757812,
+          "deck": 122.75,
+          "station": -12.0
+        },
+        {
+          "crest": 135.55999755859375,
+          "crest_minus_deck_m": 12.794998168945312,
+          "deck": 122.76499938964844,
+          "station": -11.0
+        },
+        {
+          "crest": 135.55999755859375,
+          "crest_minus_deck_m": 12.799995422363281,
+          "deck": 122.76000213623047,
+          "station": -10.0
+        },
+        {
+          "crest": 135.5800018310547,
+          "crest_minus_deck_m": 12.835006713867188,
+          "deck": 122.7449951171875,
+          "station": -9.0
+        },
+        {
+          "crest": 135.58999633789062,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.7449951171875,
+          "station": -8.0
+        },
+        {
+          "crest": 135.60000610351562,
+          "crest_minus_deck_m": 12.855010986328125,
+          "deck": 122.7449951171875,
+          "station": -7.0
+        },
+        {
+          "crest": 135.60000610351562,
+          "crest_minus_deck_m": 12.840011596679688,
+          "deck": 122.75999450683594,
+          "station": -6.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.864990234375,
+          "deck": 122.7550048828125,
+          "station": -5.0
+        },
+        {
+          "crest": 135.61000061035156,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.76499938964844,
+          "station": -4.0
+        },
+        {
+          "crest": 135.60000610351562,
+          "crest_minus_deck_m": 12.835006713867188,
+          "deck": 122.76499938964844,
+          "station": -3.0
+        },
+        {
+          "crest": 135.6300048828125,
+          "crest_minus_deck_m": 12.870002746582031,
+          "deck": 122.76000213623047,
+          "station": -2.0
+        },
+        {
+          "crest": 135.6300048828125,
+          "crest_minus_deck_m": 12.870002746582031,
+          "deck": 122.76000213623047,
+          "station": -1.0
+        },
+        {
+          "crest": 135.61000061035156,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.76499938964844,
+          "station": 0.0
+        },
+        {
+          "crest": 135.63999938964844,
+          "crest_minus_deck_m": 12.884994506835938,
+          "deck": 122.7550048828125,
+          "station": 1.0
+        },
+        {
+          "crest": 135.63999938964844,
+          "crest_minus_deck_m": 12.895004272460938,
+          "deck": 122.7449951171875,
+          "station": 2.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.860000610351562,
+          "deck": 122.75999450683594,
+          "station": 3.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.8699951171875,
+          "deck": 122.75,
+          "station": 4.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.889991760253906,
+          "deck": 122.7300033569336,
+          "station": 5.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.884994506835938,
+          "deck": 122.73500061035156,
+          "station": 6.0
+        },
+        {
+          "crest": 135.60000610351562,
+          "crest_minus_deck_m": 12.860008239746094,
+          "deck": 122.73999786376953,
+          "station": 7.0
+        },
+        {
+          "crest": 135.61000061035156,
+          "crest_minus_deck_m": 12.870002746582031,
+          "deck": 122.73999786376953,
+          "station": 8.0
+        },
+        {
+          "crest": 135.61000061035156,
+          "crest_minus_deck_m": 12.865005493164062,
+          "deck": 122.7449951171875,
+          "station": 9.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.8699951171875,
+          "deck": 122.75,
+          "station": 10.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.879997253417969,
+          "deck": 122.73999786376953,
+          "station": 11.0
+        },
+        {
+          "crest": 135.6199951171875,
+          "crest_minus_deck_m": 12.8699951171875,
+          "deck": 122.75,
+          "station": 12.0
+        },
+        {
+          "crest": 135.61000061035156,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.76499938964844,
+          "station": 13.0
+        },
+        {
+          "crest": 135.58999633789062,
+          "crest_minus_deck_m": 12.834991455078125,
+          "deck": 122.7550048828125,
+          "station": 14.0
+        },
+        {
+          "crest": 135.58999633789062,
+          "crest_minus_deck_m": 12.849998474121094,
+          "deck": 122.73999786376953,
+          "station": 15.0
+        },
+        {
+          "crest": 135.58999633789062,
+          "crest_minus_deck_m": 12.839996337890625,
+          "deck": 122.75,
+          "station": 16.0
+        }
+      ],
+      "sampled_stations": 33
+    },
+    "primary": {
+      "crest_above_stage_q10_q50_q90_m": [
+        12.774993896484375,
+        12.860000610351562,
+        12.875007629394531
+      ],
+      "median_signed_difference_from_drawing_m": 0.3230111121018524,
+      "observations": [
+        {
+          "crest": 135.66000366210938,
+          "crest_minus_deck_m": 12.810005187988281,
+          "deck": 122.8499984741211,
+          "station": -16.0
+        },
+        {
+          "crest": 135.64999389648438,
+          "crest_minus_deck_m": 12.774993896484375,
+          "deck": 122.875,
+          "station": -15.0
+        },
+        {
+          "crest": 135.66000366210938,
+          "crest_minus_deck_m": 12.514999389648438,
+          "deck": 123.14500427246094,
+          "station": -14.0
+        },
+        {
+          "crest": 135.6699981689453,
+          "crest_minus_deck_m": 12.774993896484375,
+          "deck": 122.89500427246094,
+          "station": -13.0
+        },
+        {
+          "crest": 135.66000366210938,
+          "crest_minus_deck_m": 12.360000610351562,
+          "deck": 123.30000305175781,
+          "station": -12.0
+        },
+        {
+          "crest": 135.66000366210938,
+          "crest_minus_deck_m": 12.810005187988281,
+          "deck": 122.8499984741211,
+          "station": -11.0
+        },
+        {
+          "crest": 135.66000366210938,
+          "crest_minus_deck_m": 12.81500244140625,
+          "deck": 122.84500122070312,
+          "station": -10.0
+        },
+        {
+          "crest": 135.67999267578125,
+          "crest_minus_deck_m": 12.839996337890625,
+          "deck": 122.83999633789062,
+          "station": -9.0
+        },
+        {
+          "crest": 135.69000244140625,
+          "crest_minus_deck_m": 12.830001831054688,
+          "deck": 122.86000061035156,
+          "station": -8.0
+        },
+        {
+          "crest": 135.69000244140625,
+          "crest_minus_deck_m": 12.855003356933594,
+          "deck": 122.83499908447266,
+          "station": -7.0
+        },
+        {
+          "crest": 135.69000244140625,
+          "crest_minus_deck_m": 12.845001220703125,
+          "deck": 122.84500122070312,
+          "station": -6.0
+        },
+        {
+          "crest": 135.69000244140625,
+          "crest_minus_deck_m": 12.850006103515625,
+          "deck": 122.83999633789062,
+          "station": -5.0
+        },
+        {
+          "crest": 135.69000244140625,
+          "crest_minus_deck_m": 12.850006103515625,
+          "deck": 122.83999633789062,
+          "station": -4.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.864997863769531,
+          "deck": 122.83499908447266,
+          "station": -3.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.860000610351562,
+          "deck": 122.83999633789062,
+          "station": -2.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.864997863769531,
+          "deck": 122.83499908447266,
+          "station": -1.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.875007629394531,
+          "deck": 122.83499908447266,
+          "station": 0.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.860000610351562,
+          "deck": 122.83999633789062,
+          "station": 1.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.870010375976562,
+          "deck": 122.83999633789062,
+          "station": 2.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.864997863769531,
+          "deck": 122.83499908447266,
+          "station": 3.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.864997863769531,
+          "deck": 122.83499908447266,
+          "station": 4.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.8800048828125,
+          "deck": 122.83000183105469,
+          "station": 5.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.875007629394531,
+          "deck": 122.83499908447266,
+          "station": 6.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.81500244140625,
+          "deck": 122.89500427246094,
+          "station": 7.0
+        },
+        {
+          "crest": 135.72000122070312,
+          "crest_minus_deck_m": 12.5,
+          "deck": 123.22000122070312,
+          "station": 8.0
+        },
+        {
+          "crest": 135.72000122070312,
+          "crest_minus_deck_m": 12.8800048828125,
+          "deck": 122.83999633789062,
+          "station": 9.0
+        },
+        {
+          "crest": 135.72000122070312,
+          "crest_minus_deck_m": 12.865005493164062,
+          "deck": 122.85499572753906,
+          "station": 10.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.875007629394531,
+          "deck": 122.83499908447266,
+          "station": 11.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.870010375976562,
+          "deck": 122.83999633789062,
+          "station": 12.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.870010375976562,
+          "deck": 122.83999633789062,
+          "station": 13.0
+        },
+        {
+          "crest": 135.7100067138672,
+          "crest_minus_deck_m": 12.870010375976562,
+          "deck": 122.83999633789062,
+          "station": 14.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.864997863769531,
+          "deck": 122.83499908447266,
+          "station": 15.0
+        },
+        {
+          "crest": 135.6999969482422,
+          "crest_minus_deck_m": 12.875,
+          "deck": 122.82499694824219,
+          "station": 16.0
+        }
+      ],
+      "sampled_stations": 33
+    }
+  },
+  "asset": {
+    "all_parts_closed_consistent_positive_volume": true,
+    "local_sha256": "e5d1aee2b9d0e067d08939a90918ea68913982a51c792ac6b8f3631a10ff4995",
+    "local_to_world_m": [
+      [
+        -0.6203994237640357,
+        0.0,
+        0.7842860160638161,
+        1100.8576615332613
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        122.83999633789062
+      ],
+      [
+        -0.7842860160638161,
+        0.0,
+        -0.6203994237640357,
+        204.40109487206774
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mesh_count": 13,
+    "registered_sha256": "e3a2f2b899751b7568cc8b4c1ea291cc99943df1508b5bdfd7829b9999957f55",
+    "triangles": 828,
+    "wall_thickness_approx_m": 0.6096,
+    "wall_to_cornice_m": 12.53698949824971,
+    "wall_width_m": 40.33176196032673,
+    "world_bounds_east_up_south_m": [
+      [
+        1087.86865234375,
+        122.83999633789062,
+        188.5852813720703
+      ],
+      [
+        1113.4727783203125,
+        135.37698364257812,
+        220.59510803222656
+      ]
+    ]
+  },
+  "campus_changed": false,
+  "drawing_metres_per_normalized_pixel": 0.044457409568261386,
+  "earlier_lidar_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+  "glb_checks": {
+    "glb_sha256": {
+      "local": "e5d1aee2b9d0e067d08939a90918ea68913982a51c792ac6b8f3631a10ff4995",
+      "registered": "e3a2f2b899751b7568cc8b4c1ea291cc99943df1508b5bdfd7829b9999957f55"
+    },
+    "mesh_transform_max_vertex_error_m": 6.0734741855812585e-05,
+    "positive_unit_rotation_determinant": 1.0,
+    "source_metadata_in_both_glbs": true,
+    "tested_openings": [
+      {
+        "adjacent_solid_hits": 3,
+        "opening_height_m": 2.823045507584598,
+        "opening_width_m": 1.2448074679113188,
+        "rays_through_void": 5
+      },
+      {
+        "adjacent_solid_hits": 3,
+        "opening_height_m": 5.468261376896151,
+        "opening_width_m": 2.4540490081680306,
+        "rays_through_void": 5
+      },
+      {
+        "adjacent_solid_hits": 3,
+        "opening_height_m": 2.823045507584598,
+        "opening_width_m": 1.2448074679113188,
+        "rays_through_void": 5
+      }
+    ]
+  },
+  "gltf_validation": {
+    "greek-stage-local": {
+      "errors": 0,
+      "infos": 0,
+      "warnings": 0
+    },
+    "greek-stage-registered": {
+      "errors": 0,
+      "infos": 0,
+      "warnings": 0
+    }
+  },
+  "photo_check": {
+    "camera": "Sanfranman59, 26 April 2009, 1600x1200",
+    "drawn_control_px": [
+      [
+        270.4,
+        367.4
+      ],
+      [
+        270.4,
+        538.8
+      ],
+      [
+        996.8000000000001,
+        367.4
+      ],
+      [
+        996.8000000000001,
+        538.8
+      ]
+    ],
+    "normalization": "Planar homography from four column-axis endpoints. Aperture polygons labeled on the same image for evaluation. The camera/marks were selected manually.",
+    "openings": [
+      {
+        "centroid_error_px": 7.055680870303054,
+        "drawn_opening_px": [
+          370.0,
+          529.5,
+          398.0,
+          593.0
+        ],
+        "iou": 0.7706940383451614,
+        "predicted_photo_quad_px": [
+          [
+            460.46721024071354,
+            336.50427371941095
+          ],
+          [
+            496.410793917056,
+            336.9908917833766
+          ],
+          [
+            497.62057474045093,
+            415.7397118341322
+          ],
+          [
+            462.00238998154117,
+            415.25859718559303
+          ]
+        ],
+        "reviewed_photo_quad_px": [
+          [
+            462.5,
+            332.0
+          ],
+          [
+            499.0,
+            332.1
+          ],
+          [
+            498.0,
+            407.0
+          ],
+          [
+            463.4,
+            407.0
+          ]
+        ]
+      },
+      {
+        "centroid_error_px": 5.666266282963609,
+        "drawn_opening_px": [
+          606.0,
+          470.0,
+          661.2,
+          593.0
+        ],
+        "iou": 0.91184110361749,
+        "predicted_photo_quad_px": [
+          [
+            764.5396567581122,
+            265.53925216506406
+          ],
+          [
+            835.9935997563401,
+            266.50872399960645
+          ],
+          [
+            832.3829564349695,
+            420.26153367045737
+          ],
+          [
+            762.1817055279773,
+            419.3132862966582
+          ]
+        ],
+        "reviewed_photo_quad_px": [
+          [
+            765.0,
+            260.0
+          ],
+          [
+            836.0,
+            261.0
+          ],
+          [
+            832.3,
+            414.0
+          ],
+          [
+            765.0,
+            416.0
+          ]
+        ]
+      },
+      {
+        "centroid_error_px": 7.204865521352394,
+        "drawn_opening_px": [
+          869.2,
+          529.5,
+          897.2,
+          593.0
+        ],
+        "iou": 0.806529077964298,
+        "predicted_photo_quad_px": [
+          [
+            1101.138222762533,
+            345.17792436481085
+          ],
+          [
+            1137.0637756330807,
+            345.6642983207909
+          ],
+          [
+            1132.4752180433272,
+            424.3150468955221
+          ],
+          [
+            1096.8747391703687,
+            423.8341714102404
+          ]
+        ],
+        "reviewed_photo_quad_px": [
+          [
+            1101.4,
+            341.2
+          ],
+          [
+            1138.5,
+            342.0
+          ],
+          [
+            1133.0,
+            415.0
+          ],
+          [
+            1099.0,
+            414.2
+          ]
+        ]
+      }
+    ],
+    "photographic_control_px": [
+      [
+        325.5,
+        127.0
+      ],
+      [
+        333.0,
+        346.4
+      ],
+      [
+        1280.0,
+        140.0
+      ],
+      [
+        1264.0,
+        359.0
+      ]
+    ]
+  },
+  "primary_lidar_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+  "raw_crest_check": {
+    "definition": "Signed offset from mapped stage line, positive toward audience. Non-ground returns within \u00b11 m of the drawing-predicted roof elevation and within \u00b14 m horizontally, minimum three points per 1 m station. Crest localization cannot independently localize a specific vertical wall face or door.",
+    "flights": {
+      "earlier": {
+        "LAS_files": 14,
+        "median_station_q10_q50_q90_across_m": [
+          -2.6105624746731277,
+          -1.543129682731061,
+          -0.2874386472493635
+        ],
+        "observed_stations": 33,
+        "points_in_eligible_stations": 584,
+        "raw_non_ground_source": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+        "stations": [
+          {
+            "q10_q50_q90_across_m": [
+              -1.947437090977873,
+              -0.739188632221853,
+              -0.057125013736074176
+            ],
+            "return_count": 17,
+            "station": -16.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.441375597957168,
+              -1.4390035652882642,
+              -0.04017902516215943
+            ],
+            "return_count": 14,
+            "station": -15.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.191435546773061,
+              -1.3242018167499872,
+              -0.2634002400776674
+            ],
+            "return_count": 12,
+            "station": -14.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4643445115805926,
+              -1.4012538471513571,
+              -0.31544616475794207
+            ],
+            "return_count": 16,
+            "station": -13.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.276943716276474,
+              -1.0467395179594803,
+              -0.3112479293923758
+            ],
+            "return_count": 15,
+            "station": -12.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -1.8308005677937704,
+              -0.890381624278838,
+              -0.013576343451974593
+            ],
+            "return_count": 12,
+            "station": -11.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.509188857150929,
+              -1.7022960587817255,
+              -0.44601151653118426
+            ],
+            "return_count": 14,
+            "station": -10.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.5131499957883685,
+              -1.1461795918220898,
+              -0.13157219784321653
+            ],
+            "return_count": 14,
+            "station": -9.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.2890132937728547,
+              -1.7823605571819394,
+              -0.47951580503375824
+            ],
+            "return_count": 20,
+            "station": -8.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.6776235859048176,
+              -1.9491755367926809,
+              -0.2884026025349643
+            ],
+            "return_count": 23,
+            "station": -7.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.6229275845108138,
+              -1.9962035361336368,
+              -0.36138284405523
+            ],
+            "return_count": 19,
+            "station": -6.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.385367955971878,
+              -1.6668659829597487,
+              -0.3215710126612003
+            ],
+            "return_count": 25,
+            "station": -5.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.7047134441144562,
+              -1.9593382397579822,
+              -0.2874386472493635
+            ],
+            "return_count": 20,
+            "station": -4.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.383296076623283,
+              -1.837247716015711,
+              -0.20780890406582975
+            ],
+            "return_count": 21,
+            "station": -3.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5676343263526866,
+              -1.543129682731061,
+              -0.3024644260832545
+            ],
+            "return_count": 22,
+            "station": -2.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.392479396003528,
+              -2.078241428947954,
+              -0.2648240911146895
+            ],
+            "return_count": 24,
+            "station": -1.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.488502935468043,
+              -1.6365451156244002,
+              -0.06957321639286095
+            ],
+            "return_count": 22,
+            "station": 0.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.809826074610665,
+              -2.0125121050519352,
+              -0.3979368529086619
+            ],
+            "return_count": 23,
+            "station": 1.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.290408474155146,
+              -1.7789978029217721,
+              -0.07672072527849089
+            ],
+            "return_count": 24,
+            "station": 2.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.4861264872654902,
+              -2.0663969676261438,
+              -0.2886875949202639
+            ],
+            "return_count": 22,
+            "station": 3.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.4541831729589405,
+              -2.0202862840047304,
+              -0.3936598374415008
+            ],
+            "return_count": 18,
+            "station": 4.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.657450809430529,
+              -1.7625134940407121,
+              -0.2709394612821631
+            ],
+            "return_count": 20,
+            "station": 5.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.032825806082458,
+              -1.250431088773882,
+              -0.054370282290199426
+            ],
+            "return_count": 20,
+            "station": 6.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.520237794072488,
+              -1.3208351364074975,
+              -0.02984858277348716
+            ],
+            "return_count": 15,
+            "station": 7.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.3365779855662,
+              -1.4944558148696963,
+              -0.3427532834971153
+            ],
+            "return_count": 12,
+            "station": 8.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.5893468857345434,
+              -1.5935859535711798,
+              -0.3973902768429025
+            ],
+            "return_count": 13,
+            "station": 9.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.0904104230962055,
+              -1.0287960492529704,
+              -0.03408821031493853
+            ],
+            "return_count": 14,
+            "station": 10.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.602167477616616,
+              -1.4258705549764743,
+              -0.43360054409963694
+            ],
+            "return_count": 19,
+            "station": 11.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.3357548152896657,
+              -1.4515495619073384,
+              -0.17899700008401398
+            ],
+            "return_count": 16,
+            "station": 12.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.6105624746731277,
+              -1.17377816328736,
+              -0.17035382752969422
+            ],
+            "return_count": 10,
+            "station": 13.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4964829297653943,
+              -1.553035448677563,
+              -0.37685630995120656
+            ],
+            "return_count": 15,
+            "station": 14.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.1293715149599133,
+              -1.2323221668245354,
+              -0.4202281179486919
+            ],
+            "return_count": 15,
+            "station": 15.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.644626698338674,
+              -1.5307514575002927,
+              -0.1479803333571428
+            ],
+            "return_count": 18,
+            "station": 16.0
+          }
+        ]
+      },
+      "primary": {
+        "LAS_files": 21,
+        "median_station_q10_q50_q90_across_m": [
+          -2.4864670289469752,
+          -1.3817512554869973,
+          -0.28296446038717327
+        ],
+        "observed_stations": 33,
+        "points_in_eligible_stations": 9546,
+        "raw_non_ground_source": "CA_AlamedaCo_3_2021",
+        "stations": [
+          {
+            "q10_q50_q90_across_m": [
+              -2.3149475334577634,
+              -1.1733869884483172,
+              -0.08977503327242405
+            ],
+            "return_count": 244,
+            "station": -16.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.340112598242294,
+              -1.2221467337724246,
+              -0.109111262179536
+            ],
+            "return_count": 237,
+            "station": -15.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.307960825977688,
+              -1.234612375942123,
+              -0.1287705187946475
+            ],
+            "return_count": 242,
+            "station": -14.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.366260382098967,
+              -1.200829274133719,
+              -0.1282639267406786
+            ],
+            "return_count": 234,
+            "station": -13.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.320370784881711,
+              -1.2303165607737259,
+              -0.13943869721534852
+            ],
+            "return_count": 242,
+            "station": -12.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.3154036922622288,
+              -1.2330866790555257,
+              -0.1247338997014818
+            ],
+            "return_count": 239,
+            "station": -11.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.367431691336999,
+              -1.2275795554050548,
+              -0.14642593837104736
+            ],
+            "return_count": 239,
+            "station": -10.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.3545455296898865,
+              -1.2273363291228947,
+              -0.14701741517676448
+            ],
+            "return_count": 236,
+            "station": -9.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.426427663376426,
+              -1.6739318969678458,
+              -0.23038293748681005
+            ],
+            "return_count": 313,
+            "station": -8.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5467512467876934,
+              -1.9192200532325818,
+              -0.3207165576217358
+            ],
+            "return_count": 354,
+            "station": -7.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5527485975024025,
+              -1.8902336082999556,
+              -0.2976138988798389
+            ],
+            "return_count": 358,
+            "station": -6.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.546161249571461,
+              -1.9869047782926135,
+              -0.31904295214420314
+            ],
+            "return_count": 364,
+            "station": -5.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5993150792280115,
+              -1.967511048480298,
+              -0.3212761136923202
+            ],
+            "return_count": 362,
+            "station": -4.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5728952062058164,
+              -1.8848475253167267,
+              -0.2794836874130216
+            ],
+            "return_count": 354,
+            "station": -3.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.54447690680328,
+              -1.903062635587066,
+              -0.34307903667717565
+            ],
+            "return_count": 352,
+            "station": -2.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5317741030925065,
+              -1.9314423615848273,
+              -0.33715363360087347
+            ],
+            "return_count": 356,
+            "station": -1.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.555634288388991,
+              -1.9566531044424331,
+              -0.30932766559505076
+            ],
+            "return_count": 356,
+            "station": 0.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.567522650477584,
+              -1.937640638021731,
+              -0.35105396263610533
+            ],
+            "return_count": 355,
+            "station": 1.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.6126877706642886,
+              -1.9803746631386232,
+              -0.36759342813967005
+            ],
+            "return_count": 349,
+            "station": 2.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.539589208471499,
+              -1.938956393158926,
+              -0.37722762119849607
+            ],
+            "return_count": 349,
+            "station": 3.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.6272322662709406,
+              -2.0096893209830577,
+              -0.3730304002195235
+            ],
+            "return_count": 346,
+            "station": 4.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.5663308178309667,
+              -1.9588862452525309,
+              -0.3823910722278176
+            ],
+            "return_count": 354,
+            "station": 5.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -3.44123125573656,
+              -1.7411464978610254,
+              -0.3252126873583137
+            ],
+            "return_count": 315,
+            "station": 6.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.445272914845543,
+              -1.319346041180831,
+              -0.2655442820025224
+            ],
+            "return_count": 238,
+            "station": 7.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4654765445465046,
+              -1.3784259665404945,
+              -0.24893561722962765
+            ],
+            "return_count": 240,
+            "station": 8.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4843364472494294,
+              -1.3529034508688564,
+              -0.28444614255369727
+            ],
+            "return_count": 236,
+            "station": 9.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.454606387794193,
+              -1.312126121091231,
+              -0.23943366694697596
+            ],
+            "return_count": 248,
+            "station": 10.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.452099341489644,
+              -1.3817512554869973,
+              -0.28296446038717327
+            ],
+            "return_count": 237,
+            "station": 11.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4864670289469752,
+              -1.349372044152016,
+              -0.25769845415113607
+            ],
+            "return_count": 237,
+            "station": 12.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.4373267288240252,
+              -1.3623933658685878,
+              -0.2524143455892097
+            ],
+            "return_count": 239,
+            "station": 13.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.491835552480394,
+              -1.381129082564473,
+              -0.30027414698586186
+            ],
+            "return_count": 237,
+            "station": 14.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.465038666629585,
+              -1.3243354886706475,
+              -0.26840063411699994
+            ],
+            "return_count": 245,
+            "station": 15.0
+          },
+          {
+            "q10_q50_q90_across_m": [
+              -2.471044270047085,
+              -1.4025316235154932,
+              -0.32757084977731415
+            ],
+            "return_count": 239,
+            "station": 16.0
+          }
+        ]
+      }
+    }
+  },
+  "registration": "Center and direction taken from longest shared boundary of stage and backstage OSM parts; floor elevation from 2021 stage-side probes. No independent wall normal offset solved.",
+  "shared_map_edge_m": 40.43295399941421,
+  "source_osm": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "sources": {
+    "appearance": "Unmeasured neutral display colour; half-round tapered engaged column envelope and approximate wall thickness. No original photo textures.",
+    "architectural_elevation": {
+      "name": "John Galen Howard, stage elevation, 1903. Historic Structure Report, Frederic Knapp Architect, April 2007, appendix; reproduced by UC Berkeley Capital Strategies.",
+      "pdf_sha256": "519922406ef9d5cb91d164ce4f13200a2ecf3f18485d6721629be4f5965b56bd",
+      "reuse": "Facts and measurements are carried in the mesh. No open licence for the PDF or an archival scan was established; images and original drawings are not distributed.",
+      "sheet": "PDF page 312, original elevation of stage. PDF page 308 shows the full stage elevation.",
+      "url": "https://capitalstrategies.berkeley.edu/sites/default/files/2021lrdpeir_addendum5-greek-theatre-final-with-appendices-locked.pdf#page=312"
+    },
+    "context_photo": {
+      "name": "Pillsbury Picture Co., May 17, 1906, Library of Congress Prints and Photographs Division",
+      "reuse": "No known restrictions on publication per Library of Congress; oblique context only.",
+      "sha256": "d209889081ba0926842ec125adfb6e1410556d2de02d8a55bfe29fb97e74d5c5",
+      "url": "https://www.loc.gov/item/2007663412/"
+    },
+    "extra_context_photo": {
+      "name": "MooreGreekTheaterUCBerkeley, DirectorG, uploaded June 2007",
+      "reuse": "Public domain per the Commons item; oblique event scene with temporary scaffolding; visual context only.",
+      "sha256": "ecbd4e5a493f34bca55806b286b9a50cec2ae09beedf02e2dd0b6146cae50117",
+      "url": "https://commons.wikimedia.org/wiki/File:MooreGreekTheaterUCBerkeley.JPG"
+    },
+    "footprints": {
+      "license": "Open Database License 1.0",
+      "source": "OpenStreetMap contributors, w431122954 and w431122967",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    "published_period_plan": {
+      "name": "John Galen Howard, The Greek Theatre, University of California, The Architect and Engineer, January 1915, p. 57.",
+      "pdf_sha256": "57beb9b3761c517da77715e37b6d8a0d0c276ff1ee1d5dc53b0025fe3d6a79f4",
+      "reuse": "US 1915 publication; period proposal, some elements unexecuted.",
+      "url": "https://www.usmodernist.org/AECA/AECA-1915-01.pdf#page=59"
+    },
+    "site_dimensions": {
+      "name": "Cal Performances, Greek Theatre venue technical specifications",
+      "url": "https://calperformances.org/venue-rental/greek-theatre/",
+      "use": "Current stage deck width 127 feet, depth 28 feet, separate from the stage wall silhouette."
+    },
+    "survey": {
+      "earlier_metadata_url": "https://www.fisheries.noaa.gov/inport/item/58957",
+      "name": "USGS/NOAA 2021 Alameda County and 2018 Northern California airborne laser mapping, via Worldblox pinned survey manifests",
+      "url": "https://www.fisheries.noaa.gov/inport/item/71712"
+    },
+    "verification_photo": {
+      "license": "CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/",
+      "name": "Sanfranman59, Hearst Greek Theatre (Berkeley, CA), April 26 2009",
+      "sha256": "490cd9b68d42fa7ba58b432ec2e24535d0bd69976b7c15256999ac17087c0660",
+      "url": "https://commons.wikimedia.org/wiki/File:Hearst_Greek_Theatre_(Berkeley,_CA).JPG",
+      "use": "Independent wall-plane consistency and aperture test; photo not embedded."
+    }
+  }
+}

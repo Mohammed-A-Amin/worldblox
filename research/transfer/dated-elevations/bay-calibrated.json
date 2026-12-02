@@ -1,0 +1,101 @@
+{
+  "east_threshold_sweep": [
+    [
+      0.6,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 142,
+        "matched_at_5px": 106,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.65,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 142,
+        "matched_at_5px": 106,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.7,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 131,
+        "matched_at_5px": 96,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.75,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 48,
+        "matched_at_5px": 39,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.8,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 30,
+        "matched_at_5px": 30,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.85,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 30,
+        "matched_at_5px": 30,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.9,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 29,
+        "matched_at_5px": 29,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ],
+    [
+      0.95,
+      {
+        "side": "east",
+        "drawn_regular_double_bays": 106,
+        "detections": 29,
+        "matched_at_5px": 29,
+        "median_center_error_px": 0.7071067811865476
+      }
+    ]
+  ],
+  "selected": 0.6,
+  "evaluation": [
+    {
+      "side": "east",
+      "drawn_regular_double_bays": 106,
+      "detections": 142,
+      "matched_at_5px": 106,
+      "median_center_error_px": 0.7071067811865476
+    },
+    {
+      "side": "south",
+      "drawn_regular_double_bays": 73,
+      "detections": 118,
+      "matched_at_5px": 70,
+      "median_center_error_px": 2.5
+    }
+  ]
+}

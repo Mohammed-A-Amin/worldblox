@@ -1,0 +1,34 @@
+{
+  "campus-anchor-pane-edges": {
+    "east": {
+      "panes": 212,
+      "lower_supported": 212,
+      "upper_supported": 212,
+      "rays_hit": 212,
+      "rays_hit_vertical_frame": 15
+    },
+    "south": {
+      "panes": 148,
+      "lower_supported": 146,
+      "upper_supported": 147,
+      "rays_hit": 147,
+      "rays_hit_vertical_frame": 7
+    }
+  },
+  "campus-anchor-mullions": {
+    "east": {
+      "panes": 212,
+      "lower_supported": 212,
+      "upper_supported": 212,
+      "rays_hit": 212,
+      "rays_hit_vertical_frame": 204
+    },
+    "south": {
+      "panes": 148,
+      "lower_supported": 146,
+      "upper_supported": 147,
+      "rays_hit": 147,
+      "rays_hit_vertical_frame": 144
+    }
+  }
+}

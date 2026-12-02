@@ -1,0 +1,173 @@
+{
+  "before_oracle_request_sha256": "b35ae79d7fde4e7783f7023da428202189605040ca15c44921da1255151ee12a",
+  "before_oracle_one_sha256": "f1315197314eb3ea371039c658c99f95c9a109cc645c7d42a63a54cb89e75013",
+  "scale_bar": {
+    "endpoints_px": [
+      [
+        1329,
+        550
+      ],
+      [
+        1455,
+        550
+      ]
+    ],
+    "length_ft": 10,
+    "metres_per_px": 0.02419047619047619,
+    "digitization": "Two end ticks of north elevation feet ruler at sheet width 1800. +/-1 pixel at each aperture edge gives about +/-0.048 m in width before any source uncertainty."
+  },
+  "visible_assemblies": [
+    {
+      "panel": "north",
+      "class": "window",
+      "box": [
+        396.5,
+        211,
+        804.5,
+        268.5
+      ],
+      "id": "n_second_floor_strip"
+    },
+    {
+      "panel": "north",
+      "class": "window",
+      "box": [
+        852.5,
+        208,
+        919,
+        288
+      ],
+      "id": "n_upper_center_casement"
+    },
+    {
+      "panel": "north",
+      "class": "window",
+      "box": [
+        1057.5,
+        208,
+        1181,
+        269
+      ],
+      "id": "n_upper_east_casements"
+    },
+    {
+      "panel": "north",
+      "class": "window",
+      "box": [
+        385,
+        343,
+        568,
+        415.5
+      ],
+      "id": "n_first_floor_fernery"
+    },
+    {
+      "panel": "north",
+      "class": "window",
+      "box": [
+        1053.5,
+        344.5,
+        1120.5,
+        405.5
+      ],
+      "id": "n_lower_east_casement"
+    },
+    {
+      "panel": "west",
+      "class": "window",
+      "box": [
+        568.5,
+        764.5,
+        636.5,
+        911.5
+      ],
+      "id": "w_fixed_stair_glazing"
+    },
+    {
+      "panel": "west",
+      "class": "door",
+      "box": [
+        599,
+        941.5,
+        636,
+        1027.5
+      ],
+      "id": "w_wood_slab_entrance"
+    }
+  ],
+  "ambiguities": [
+    {
+      "panel": "north",
+      "class": "uncertain",
+      "box": [
+        1221,
+        422,
+        1255,
+        447
+      ],
+      "id": "n_carport_small_occluded_rectangle",
+      "reason": "Lower part hidden behind planter; no reliable opening class."
+    },
+    {
+      "panel": "north",
+      "class": "uncertain",
+      "box": [
+        980,
+        413.5,
+        1010,
+        436
+      ],
+      "id": "n_small_recess",
+      "reason": "Tiny niche, grille or fixture with no visible casing/sash or door."
+    },
+    {
+      "panel": "west",
+      "class": "enclosure",
+      "box": [
+        840,
+        737.5,
+        902,
+        926
+      ],
+      "id": "w_screen_porch_alteration",
+      "reason": "Annotated former screened porch now enclosed with storefront. Full frame, basement opening count and separate door identity indeterminate."
+    },
+    {
+      "panel": "west",
+      "class": "void",
+      "box": [
+        687,
+        928,
+        885,
+        1046.5
+      ],
+      "id": "w_carport",
+      "reason": "Explicitly marked CARPORT, no visible leaf or sash."
+    },
+    {
+      "panel": "west",
+      "class": "void",
+      "box": [
+        969.5,
+        928,
+        1024,
+        1046.5
+      ],
+      "id": "w_open",
+      "reason": "Explicitly marked OPEN, no leaf or sash."
+    },
+    {
+      "panel": "west",
+      "class": "glazed_or_tiled_panel",
+      "box": [
+        569,
+        911.5,
+        635,
+        983
+      ],
+      "id": "w_entry_grid",
+      "reason": "Grid between/beside tall stair glazing and entrance door; no clearly separable independent opening."
+    }
+  ],
+  "annotation_scope": "Drawn exterior primary door and window assemblies. North strip glass and fernery are each one connected architectural assembly. The two separate west staircase and door frames are divided by a cornice line and a tiled/transom zone. The lower door has a narrower independently visible jamb pair and hardware. Roof fan, open vehicular voids, and unclassifiable recesses/porch panels are outside the primary population. Labeler used drawing and notes, with no access to either prediction geometry while collecting these targets. Historical drawing truth only."
+}

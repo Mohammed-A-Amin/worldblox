@@ -1,0 +1,111 @@
+{
+  "candidate_ept_nodes": 26,
+  "non_ground_nonnoise_nonwithheld_points_in_object_bounds_plus_halo": 384449,
+  "primary_snapshot": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+  "walls": [
+    {
+      "a": [
+        300.94458816958473,
+        206.00495891081974
+      ],
+      "b": [
+        305.7133861714545,
+        263.8883565795767
+      ],
+      "normal_direction_east_south": [
+        0.996623429322221,
+        -0.08210810024605204
+      ],
+      "support": [
+        {
+          "cells": 2320,
+          "normal_offset_m": -2,
+          "occupied_0_5m_cells": 107,
+          "occupied_fraction": 0.046120689655172416,
+          "returns": 953
+        },
+        {
+          "cells": 2320,
+          "normal_offset_m": -1,
+          "occupied_0_5m_cells": 18,
+          "occupied_fraction": 0.007758620689655172,
+          "returns": 164
+        },
+        {
+          "cells": 2320,
+          "normal_offset_m": 0,
+          "occupied_0_5m_cells": 3,
+          "occupied_fraction": 0.001293103448275862,
+          "returns": 13
+        },
+        {
+          "cells": 2320,
+          "normal_offset_m": 1,
+          "occupied_0_5m_cells": 76,
+          "occupied_fraction": 0.032758620689655175,
+          "returns": 1652
+        },
+        {
+          "cells": 2320,
+          "normal_offset_m": 2,
+          "occupied_0_5m_cells": 87,
+          "occupied_fraction": 0.0375,
+          "returns": 2817
+        }
+      ],
+      "wall_length_m": 58.0795072298491
+    },
+    {
+      "a": [
+        325.47486275371136,
+        250.82435676023687
+      ],
+      "b": [
+        321.83227535026293,
+        213.18627401973973
+      ],
+      "normal_direction_east_south": [
+        -0.9953495259718964,
+        0.09632923308903135
+      ],
+      "support": [
+        {
+          "cells": 1480,
+          "normal_offset_m": -2,
+          "occupied_0_5m_cells": 131,
+          "occupied_fraction": 0.08851351351351351,
+          "returns": 1200
+        },
+        {
+          "cells": 1480,
+          "normal_offset_m": -1,
+          "occupied_0_5m_cells": 130,
+          "occupied_fraction": 0.08783783783783784,
+          "returns": 1487
+        },
+        {
+          "cells": 1480,
+          "normal_offset_m": 0,
+          "occupied_0_5m_cells": 29,
+          "occupied_fraction": 0.019594594594594596,
+          "returns": 75
+        },
+        {
+          "cells": 1480,
+          "normal_offset_m": 1,
+          "occupied_0_5m_cells": 1,
+          "occupied_fraction": 0.0006756756756756757,
+          "returns": 18
+        },
+        {
+          "cells": 1480,
+          "normal_offset_m": 2,
+          "occupied_0_5m_cells": 1,
+          "occupied_fraction": 0.0006756756756756757,
+          "returns": 19
+        }
+      ],
+      "wall_length_m": 37.8139354652788
+    }
+  ]
+}

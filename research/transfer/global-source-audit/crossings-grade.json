@@ -1,0 +1,469 @@
+{
+  "patterns": {
+    "zebra": 16,
+    "lines": 30,
+    "zebra:double": 24,
+    "ladder": 6
+  },
+  "brighter_inside": 57,
+  "median_brightness_difference": 1.1335000000000002,
+  "rendered_crossing": "w1289039512",
+  "cases": [
+    {
+      "id": "w1031891205",
+      "pattern": "zebra",
+      "area_m2": 4.82,
+      "brightness_difference": -5.503
+    },
+    {
+      "id": "w1031891209",
+      "pattern": "zebra",
+      "area_m2": 4.7,
+      "brightness_difference": 0.658
+    },
+    {
+      "id": "w1031891210",
+      "pattern": "zebra",
+      "area_m2": 4.71,
+      "brightness_difference": -0.587
+    },
+    {
+      "id": "w1031891215",
+      "pattern": "zebra",
+      "area_m2": 2.66,
+      "brightness_difference": 0.175
+    },
+    {
+      "id": "w1031891216",
+      "pattern": "zebra",
+      "area_m2": 4.69,
+      "brightness_difference": 1.702
+    },
+    {
+      "id": "w1034707650",
+      "pattern": "lines",
+      "area_m2": 1.18,
+      "brightness_difference": 0.443
+    },
+    {
+      "id": "w1035238650",
+      "pattern": "zebra",
+      "area_m2": 2.95,
+      "brightness_difference": 0.864
+    },
+    {
+      "id": "w1081646313",
+      "pattern": "zebra:double",
+      "area_m2": 8.79,
+      "brightness_difference": 0.153
+    },
+    {
+      "id": "w1082022436",
+      "pattern": "zebra:double",
+      "area_m2": 4.27,
+      "brightness_difference": 4.454
+    },
+    {
+      "id": "w1082022437",
+      "pattern": "zebra:double",
+      "area_m2": 11.07,
+      "brightness_difference": -1.789
+    },
+    {
+      "id": "w1087818833",
+      "pattern": "zebra:double",
+      "area_m2": 3.46,
+      "brightness_difference": 4.24
+    },
+    {
+      "id": "w1087818836",
+      "pattern": "ladder",
+      "area_m2": 11.61,
+      "brightness_difference": -1.528
+    },
+    {
+      "id": "w1087818837",
+      "pattern": "lines",
+      "area_m2": 1.16,
+      "brightness_difference": 1.741
+    },
+    {
+      "id": "w1151395261",
+      "pattern": "zebra:double",
+      "area_m2": 3.35,
+      "brightness_difference": 1.15
+    },
+    {
+      "id": "w1153344631",
+      "pattern": "ladder",
+      "area_m2": 3.37,
+      "brightness_difference": 2.451
+    },
+    {
+      "id": "w1153344633",
+      "pattern": "ladder",
+      "area_m2": 3.3,
+      "brightness_difference": -1.0
+    },
+    {
+      "id": "w1153344639",
+      "pattern": "lines",
+      "area_m2": 1.64,
+      "brightness_difference": 5.174
+    },
+    {
+      "id": "w1153344641",
+      "pattern": "lines",
+      "area_m2": 1.98,
+      "brightness_difference": 3.907
+    },
+    {
+      "id": "w1153344642",
+      "pattern": "zebra:double",
+      "area_m2": 6.93,
+      "brightness_difference": 0.444
+    },
+    {
+      "id": "w1153344643",
+      "pattern": "zebra:double",
+      "area_m2": 8.28,
+      "brightness_difference": 2.249
+    },
+    {
+      "id": "w1234807516",
+      "pattern": "lines",
+      "area_m2": 3.21,
+      "brightness_difference": 0.569
+    },
+    {
+      "id": "w1234807517",
+      "pattern": "lines",
+      "area_m2": 1.6,
+      "brightness_difference": 6.406
+    },
+    {
+      "id": "w1234807518",
+      "pattern": "lines",
+      "area_m2": 1.61,
+      "brightness_difference": 1.501
+    },
+    {
+      "id": "w1234807519",
+      "pattern": "lines",
+      "area_m2": 1.91,
+      "brightness_difference": 0.459
+    },
+    {
+      "id": "w1247322334",
+      "pattern": "lines",
+      "area_m2": 1.97,
+      "brightness_difference": 1.851
+    },
+    {
+      "id": "w1289039503",
+      "pattern": "lines",
+      "area_m2": 1.99,
+      "brightness_difference": 4.845
+    },
+    {
+      "id": "w1289039504",
+      "pattern": "zebra:double",
+      "area_m2": 8.59,
+      "brightness_difference": 0.604
+    },
+    {
+      "id": "w1289039505",
+      "pattern": "zebra:double",
+      "area_m2": 8.41,
+      "brightness_difference": -2.989
+    },
+    {
+      "id": "w1289039506",
+      "pattern": "lines",
+      "area_m2": 1.65,
+      "brightness_difference": 3.642
+    },
+    {
+      "id": "w1289039508",
+      "pattern": "zebra",
+      "area_m2": 12.5,
+      "brightness_difference": 0.763
+    },
+    {
+      "id": "w1289039510",
+      "pattern": "zebra",
+      "area_m2": 3.93,
+      "brightness_difference": 0.483
+    },
+    {
+      "id": "w1289039511",
+      "pattern": "zebra",
+      "area_m2": 9.85,
+      "brightness_difference": -1.527
+    },
+    {
+      "id": "w1289039512",
+      "pattern": "zebra",
+      "area_m2": 14.89,
+      "brightness_difference": -0.006
+    },
+    {
+      "id": "w1304745482",
+      "pattern": "ladder",
+      "area_m2": 3.08,
+      "brightness_difference": -4.385
+    },
+    {
+      "id": "w1305513154",
+      "pattern": "zebra",
+      "area_m2": 3.53,
+      "brightness_difference": -2.805
+    },
+    {
+      "id": "w1318022261",
+      "pattern": "lines",
+      "area_m2": 2.24,
+      "brightness_difference": 3.632
+    },
+    {
+      "id": "w1447913877",
+      "pattern": "lines",
+      "area_m2": 1.94,
+      "brightness_difference": 16.958
+    },
+    {
+      "id": "w1447913878",
+      "pattern": "lines",
+      "area_m2": 1.99,
+      "brightness_difference": -0.641
+    },
+    {
+      "id": "w1447913907",
+      "pattern": "lines",
+      "area_m2": 1.99,
+      "brightness_difference": 2.582
+    },
+    {
+      "id": "w1447913908",
+      "pattern": "lines",
+      "area_m2": 0.99,
+      "brightness_difference": 0.839
+    },
+    {
+      "id": "w1447913909",
+      "pattern": "lines",
+      "area_m2": 1.0,
+      "brightness_difference": 7.754
+    },
+    {
+      "id": "w1448111110",
+      "pattern": "lines",
+      "area_m2": 1.53,
+      "brightness_difference": 3.098
+    },
+    {
+      "id": "w1448111113",
+      "pattern": "lines",
+      "area_m2": 1.93,
+      "brightness_difference": -0.089
+    },
+    {
+      "id": "w1448111114",
+      "pattern": "zebra:double",
+      "area_m2": 3.15,
+      "brightness_difference": 0.622
+    },
+    {
+      "id": "w1448111133",
+      "pattern": "lines",
+      "area_m2": 1.92,
+      "brightness_difference": 1.164
+    },
+    {
+      "id": "w1448111134",
+      "pattern": "zebra:double",
+      "area_m2": 8.57,
+      "brightness_difference": 0.702
+    },
+    {
+      "id": "w1448111135",
+      "pattern": "ladder",
+      "area_m2": 3.57,
+      "brightness_difference": 0.583
+    },
+    {
+      "id": "w1448111645",
+      "pattern": "zebra:double",
+      "area_m2": 6.66,
+      "brightness_difference": 1.018
+    },
+    {
+      "id": "w1448111646",
+      "pattern": "zebra:double",
+      "area_m2": 7.09,
+      "brightness_difference": 4.615
+    },
+    {
+      "id": "w1448111652",
+      "pattern": "zebra:double",
+      "area_m2": 3.32,
+      "brightness_difference": 1.143
+    },
+    {
+      "id": "w1448112505",
+      "pattern": "zebra:double",
+      "area_m2": 1.78,
+      "brightness_difference": 4.066
+    },
+    {
+      "id": "w1448112510",
+      "pattern": "zebra:double",
+      "area_m2": 1.91,
+      "brightness_difference": 5.02
+    },
+    {
+      "id": "w1448114099",
+      "pattern": "zebra:double",
+      "area_m2": 1.77,
+      "brightness_difference": -1.109
+    },
+    {
+      "id": "w1448115475",
+      "pattern": "zebra:double",
+      "area_m2": 0.65,
+      "brightness_difference": 2.997
+    },
+    {
+      "id": "w1518985626",
+      "pattern": "zebra:double",
+      "area_m2": 3.56,
+      "brightness_difference": 2.89
+    },
+    {
+      "id": "w1546880689",
+      "pattern": "zebra:double",
+      "area_m2": 1.78,
+      "brightness_difference": 7.164
+    },
+    {
+      "id": "w1552125748",
+      "pattern": "zebra:double",
+      "area_m2": 5.33,
+      "brightness_difference": 2.142
+    },
+    {
+      "id": "w1552125750",
+      "pattern": "zebra:double",
+      "area_m2": 3.52,
+      "brightness_difference": 3.318
+    },
+    {
+      "id": "w1553732226",
+      "pattern": "ladder",
+      "area_m2": 11.96,
+      "brightness_difference": -0.455
+    },
+    {
+      "id": "w1554386335",
+      "pattern": "lines",
+      "area_m2": 1.92,
+      "brightness_difference": 1.3
+    },
+    {
+      "id": "w234529333",
+      "pattern": "lines",
+      "area_m2": 0.82,
+      "brightness_difference": 3.32
+    },
+    {
+      "id": "w311059208",
+      "pattern": "lines",
+      "area_m2": 0.87,
+      "brightness_difference": 1.698
+    },
+    {
+      "id": "w360161680",
+      "pattern": "zebra",
+      "area_m2": 4.88,
+      "brightness_difference": -2.653
+    },
+    {
+      "id": "w431122956",
+      "pattern": "zebra",
+      "area_m2": 4.7,
+      "brightness_difference": 1.124
+    },
+    {
+      "id": "w435440773",
+      "pattern": "zebra",
+      "area_m2": 5.06,
+      "brightness_difference": -2.225
+    },
+    {
+      "id": "w482840644",
+      "pattern": "lines",
+      "area_m2": 1.71,
+      "brightness_difference": 2.722
+    },
+    {
+      "id": "w908588754",
+      "pattern": "lines",
+      "area_m2": 0.96,
+      "brightness_difference": 0.147
+    },
+    {
+      "id": "w910274503",
+      "pattern": "lines",
+      "area_m2": 0.8,
+      "brightness_difference": 2.978
+    },
+    {
+      "id": "w910274509",
+      "pattern": "lines",
+      "area_m2": 1.63,
+      "brightness_difference": 0.577
+    },
+    {
+      "id": "w910274525",
+      "pattern": "zebra",
+      "area_m2": 11.16,
+      "brightness_difference": 6.065
+    },
+    {
+      "id": "w910274526",
+      "pattern": "zebra",
+      "area_m2": 7.55,
+      "brightness_difference": -0.937
+    },
+    {
+      "id": "w910274532",
+      "pattern": "lines",
+      "area_m2": 1.77,
+      "brightness_difference": 4.102
+    },
+    {
+      "id": "w910274542",
+      "pattern": "lines",
+      "area_m2": 3.2,
+      "brightness_difference": -0.342
+    },
+    {
+      "id": "w910274562",
+      "pattern": "lines",
+      "area_m2": 1.15,
+      "brightness_difference": 2.591
+    },
+    {
+      "id": "w994110801",
+      "pattern": "zebra:double",
+      "area_m2": 5.06,
+      "brightness_difference": 4.456
+    },
+    {
+      "id": "w994110805",
+      "pattern": "zebra:double",
+      "area_m2": 3.33,
+      "brightness_difference": -0.72
+    }
+  ]
+}

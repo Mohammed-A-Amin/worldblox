@@ -1,0 +1,2384 @@
+{
+  "calibration_code_sha256": "75b96e863d936d37bae61219ccca8b1fbe2aca0ddaa1116bc2f294e805c1bc0f",
+  "candidate_programs": [
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 3,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n3-p1.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 3,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n3-p2.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 3,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n3-p1.5-b0.75",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 3,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n3-p2.5-b0.75",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 6,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n6-p1.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 6,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n6-p2.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 6,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n6-p1.5-b0.75",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 6,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n6-p2.5-b0.75",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 12,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n12-p1.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 12,
+        "outlier_m": 5.0,
+        "plane_blend": 0.0
+      },
+      "name": "roof-n12-p2.5-b0.0",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 1.5,
+        "neighbors": 12,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n12-p1.5-b0.75",
+      "rules": []
+    },
+    {
+      "base": {
+        "canopy_threshold": 0.72,
+        "distance_power": 2.5,
+        "neighbors": 12,
+        "outlier_m": 5.0,
+        "plane_blend": 0.75
+      },
+      "name": "roof-n12-p2.5-b0.75",
+      "rules": []
+    }
+  ],
+  "decision": {
+    "comparisons": {
+      "development": {
+        "handwritten": {
+          "coverage_no_regression_each_building": true,
+          "loss_delta_m": -0.06188550009602032,
+          "paired_spatial_bootstrap_95pct_m": [
+            -0.12628463056733338,
+            -0.010373033665051205
+          ],
+          "passes": false,
+          "pooled_p90_delta_m": 0.004182648556218638,
+          "spatial_clusters": 28
+        },
+        "r3-a6": {
+          "coverage_no_regression_each_building": true,
+          "loss_delta_m": -0.052049320446651365,
+          "paired_spatial_bootstrap_95pct_m": [
+            -0.11423652821453265,
+            -0.0018221833978279234
+          ],
+          "passes": false,
+          "pooled_p90_delta_m": 0.07671199520229521,
+          "spatial_clusters": 28
+        }
+      },
+      "validation": {
+        "handwritten": {
+          "coverage_no_regression_each_building": true,
+          "loss_delta_m": 0.0009508339121983906,
+          "paired_spatial_bootstrap_95pct_m": [
+            -0.08082759764892242,
+            0.0748934334486911
+          ],
+          "passes": false,
+          "pooled_p90_delta_m": 0.020854798268620467,
+          "spatial_clusters": 16
+        },
+        "r3-a6": {
+          "coverage_no_regression_each_building": true,
+          "loss_delta_m": 0.025403677743742636,
+          "paired_spatial_bootstrap_95pct_m": [
+            -0.034581606208790056,
+            0.07972037363004704
+          ],
+          "passes": false,
+          "pooled_p90_delta_m": 0.010360030154984212,
+          "spatial_clusters": 16
+        }
+      }
+    },
+    "deployed": "r3-a6",
+    "promoted": false
+  },
+  "deployment_program": {
+    "base": {
+      "canopy_threshold": 0.72,
+      "distance_power": 1.5,
+      "neighbors": 4,
+      "outlier_m": 5.0,
+      "plane_blend": 0.0
+    },
+    "name": "r3-a6",
+    "rules": [
+      {
+        "above": 2.5,
+        "feature": "height_spread",
+        "use": {
+          "distance_power": 2.5,
+          "neighbors": 3
+        }
+      },
+      {
+        "above": 200.0,
+        "feature": "sample_count",
+        "use": {
+          "plane_blend": 0.2
+        }
+      }
+    ]
+  },
+  "development": {
+    "cases": [
+      {
+        "cluster": [
+          7,
+          6
+        ],
+        "feature_id": "w431330588",
+        "fit_sites": 22,
+        "guard_discarded_sites": 25,
+        "withheld_sites": 29
+      },
+      {
+        "cluster": [
+          2,
+          0
+        ],
+        "feature_id": "w826209324",
+        "fit_sites": 36,
+        "guard_discarded_sites": 24,
+        "withheld_sites": 27
+      },
+      {
+        "cluster": [
+          2,
+          0
+        ],
+        "feature_id": "w826209328",
+        "fit_sites": 38,
+        "guard_discarded_sites": 28,
+        "withheld_sites": 33
+      },
+      {
+        "cluster": [
+          6,
+          4
+        ],
+        "feature_id": "w109191619",
+        "fit_sites": 45,
+        "guard_discarded_sites": 28,
+        "withheld_sites": 31
+      },
+      {
+        "cluster": [
+          1,
+          0
+        ],
+        "feature_id": "w826209365",
+        "fit_sites": 44,
+        "guard_discarded_sites": 31,
+        "withheld_sites": 36
+      },
+      {
+        "cluster": [
+          0,
+          0
+        ],
+        "feature_id": "w124123321",
+        "fit_sites": 75,
+        "guard_discarded_sites": 22,
+        "withheld_sites": 30
+      },
+      {
+        "cluster": [
+          0,
+          0
+        ],
+        "feature_id": "w826209260",
+        "fit_sites": 72,
+        "guard_discarded_sites": 29,
+        "withheld_sites": 32
+      },
+      {
+        "cluster": [
+          0,
+          0
+        ],
+        "feature_id": "w124123326",
+        "fit_sites": 87,
+        "guard_discarded_sites": 30,
+        "withheld_sites": 40
+      },
+      {
+        "cluster": [
+          0,
+          5
+        ],
+        "feature_id": "w376127948.0",
+        "fit_sites": 100,
+        "guard_discarded_sites": 38,
+        "withheld_sites": 37
+      },
+      {
+        "cluster": [
+          7,
+          6
+        ],
+        "feature_id": "w410353241",
+        "fit_sites": 84,
+        "guard_discarded_sites": 55,
+        "withheld_sites": 55
+      },
+      {
+        "cluster": [
+          5,
+          0
+        ],
+        "feature_id": "w220721651",
+        "fit_sites": 113,
+        "guard_discarded_sites": 41,
+        "withheld_sites": 46
+      },
+      {
+        "cluster": [
+          2,
+          5
+        ],
+        "feature_id": "w109189911",
+        "fit_sites": 106,
+        "guard_discarded_sites": 61,
+        "withheld_sites": 68
+      },
+      {
+        "cluster": [
+          5,
+          6
+        ],
+        "feature_id": "w37061257",
+        "fit_sites": 136,
+        "guard_discarded_sites": 56,
+        "withheld_sites": 60
+      },
+      {
+        "cluster": [
+          7,
+          6
+        ],
+        "feature_id": "w431330555",
+        "fit_sites": 132,
+        "guard_discarded_sites": 58,
+        "withheld_sites": 71
+      },
+      {
+        "cluster": [
+          5,
+          6
+        ],
+        "feature_id": "w431330571",
+        "fit_sites": 144,
+        "guard_discarded_sites": 69,
+        "withheld_sites": 71
+      },
+      {
+        "cluster": [
+          2,
+          0
+        ],
+        "feature_id": "w826209394",
+        "fit_sites": 173,
+        "guard_discarded_sites": 70,
+        "withheld_sites": 79
+      },
+      {
+        "cluster": [
+          5,
+          3
+        ],
+        "feature_id": "w24025026",
+        "fit_sites": 181,
+        "guard_discarded_sites": 77,
+        "withheld_sites": 81
+      },
+      {
+        "cluster": [
+          6,
+          5
+        ],
+        "feature_id": "w314522129",
+        "fit_sites": 174,
+        "guard_discarded_sites": 87,
+        "withheld_sites": 86
+      },
+      {
+        "cluster": [
+          1,
+          0
+        ],
+        "feature_id": "w826209389",
+        "fit_sites": 196,
+        "guard_discarded_sites": 86,
+        "withheld_sites": 85
+      },
+      {
+        "cluster": [
+          0,
+          0
+        ],
+        "feature_id": "w109187417",
+        "fit_sites": 206,
+        "guard_discarded_sites": 103,
+        "withheld_sites": 108
+      },
+      {
+        "cluster": [
+          6,
+          5
+        ],
+        "feature_id": "w24025032",
+        "fit_sites": 228,
+        "guard_discarded_sites": 103,
+        "withheld_sites": 109
+      },
+      {
+        "cluster": [
+          1,
+          0
+        ],
+        "feature_id": "w826209253",
+        "fit_sites": 231,
+        "guard_discarded_sites": 122,
+        "withheld_sites": 130
+      },
+      {
+        "cluster": [
+          5,
+          1
+        ],
+        "feature_id": "w24025435",
+        "fit_sites": 334,
+        "guard_discarded_sites": 148,
+        "withheld_sites": 140
+      },
+      {
+        "cluster": [
+          5,
+          1
+        ],
+        "feature_id": "w431328517",
+        "fit_sites": 223,
+        "guard_discarded_sites": 100,
+        "withheld_sites": 105
+      },
+      {
+        "cluster": [
+          0,
+          5
+        ],
+        "feature_id": "r6632461.0",
+        "fit_sites": 354,
+        "guard_discarded_sites": 157,
+        "withheld_sites": 156
+      },
+      {
+        "cluster": [
+          7,
+          6
+        ],
+        "feature_id": "w313189108",
+        "fit_sites": 358,
+        "guard_discarded_sites": 168,
+        "withheld_sites": 174
+      },
+      {
+        "cluster": [
+          7,
+          2
+        ],
+        "feature_id": "w24024501",
+        "fit_sites": 371,
+        "guard_discarded_sites": 170,
+        "withheld_sites": 176
+      },
+      {
+        "cluster": [
+          4,
+          1
+        ],
+        "feature_id": "w24025038",
+        "fit_sites": 383,
+        "guard_discarded_sites": 171,
+        "withheld_sites": 181
+      },
+      {
+        "cluster": [
+          7,
+          6
+        ],
+        "feature_id": "w1278116898",
+        "fit_sites": 377,
+        "guard_discarded_sites": 183,
+        "withheld_sites": 191
+      },
+      {
+        "cluster": [
+          2,
+          4
+        ],
+        "feature_id": "w28134905",
+        "fit_sites": 429,
+        "guard_discarded_sites": 201,
+        "withheld_sites": 209
+      },
+      {
+        "cluster": [
+          6,
+          5
+        ],
+        "feature_id": "w24025031",
+        "fit_sites": 455,
+        "guard_discarded_sites": 214,
+        "withheld_sites": 216
+      },
+      {
+        "cluster": [
+          6,
+          6
+        ],
+        "feature_id": "w41746152",
+        "fit_sites": 481,
+        "guard_discarded_sites": 220,
+        "withheld_sites": 222
+      },
+      {
+        "cluster": [
+          2,
+          1
+        ],
+        "feature_id": "w24024680",
+        "fit_sites": 503,
+        "guard_discarded_sites": 230,
+        "withheld_sites": 240
+      },
+      {
+        "cluster": [
+          1,
+          2
+        ],
+        "feature_id": "w24024684",
+        "fit_sites": 578,
+        "guard_discarded_sites": 283,
+        "withheld_sites": 291
+      },
+      {
+        "cluster": [
+          3,
+          1
+        ],
+        "feature_id": "w24025042",
+        "fit_sites": 637,
+        "guard_discarded_sites": 293,
+        "withheld_sites": 300
+      },
+      {
+        "cluster": [
+          6,
+          1
+        ],
+        "feature_id": "w25079275",
+        "fit_sites": 644,
+        "guard_discarded_sites": 300,
+        "withheld_sites": 309
+      },
+      {
+        "cluster": [
+          5,
+          1
+        ],
+        "feature_id": "w24025437",
+        "fit_sites": 685,
+        "guard_discarded_sites": 338,
+        "withheld_sites": 348
+      },
+      {
+        "cluster": [
+          1,
+          1
+        ],
+        "feature_id": "w24024682",
+        "fit_sites": 711,
+        "guard_discarded_sites": 349,
+        "withheld_sites": 356
+      },
+      {
+        "cluster": [
+          6,
+          6
+        ],
+        "feature_id": "w38896119",
+        "fit_sites": 705,
+        "guard_discarded_sites": 346,
+        "withheld_sites": 358
+      },
+      {
+        "cluster": [
+          4,
+          5
+        ],
+        "feature_id": "w24025426",
+        "fit_sites": 898,
+        "guard_discarded_sites": 423,
+        "withheld_sites": 437
+      },
+      {
+        "cluster": [
+          4,
+          5
+        ],
+        "feature_id": "w24025430",
+        "fit_sites": 909,
+        "guard_discarded_sites": 461,
+        "withheld_sites": 475
+      },
+      {
+        "cluster": [
+          4,
+          2
+        ],
+        "feature_id": "w24025027",
+        "fit_sites": 918,
+        "guard_discarded_sites": 444,
+        "withheld_sites": 446
+      },
+      {
+        "cluster": [
+          6,
+          0
+        ],
+        "feature_id": "r18935",
+        "fit_sites": 1123,
+        "guard_discarded_sites": 537,
+        "withheld_sites": 546
+      },
+      {
+        "cluster": [
+          7,
+          0
+        ],
+        "feature_id": "w24024353",
+        "fit_sites": 1171,
+        "guard_discarded_sites": 571,
+        "withheld_sites": 578
+      },
+      {
+        "cluster": [
+          1,
+          6
+        ],
+        "feature_id": "w109189912",
+        "fit_sites": 1111,
+        "guard_discarded_sites": 540,
+        "withheld_sites": 547
+      },
+      {
+        "cluster": [
+          5,
+          2
+        ],
+        "feature_id": "r21101411",
+        "fit_sites": 1662,
+        "guard_discarded_sites": 811,
+        "withheld_sites": 817
+      },
+      {
+        "cluster": [
+          2,
+          1
+        ],
+        "feature_id": "w1460048471",
+        "fit_sites": 366,
+        "guard_discarded_sites": 187,
+        "withheld_sites": 203
+      },
+      {
+        "cluster": [
+          3,
+          3
+        ],
+        "feature_id": "r94099",
+        "fit_sites": 2811,
+        "guard_discarded_sites": 1387,
+        "withheld_sites": 1419
+      }
+    ],
+    "scores": {
+      "handwritten": {
+        "building_balanced_loss_m": 1.3250368777957977,
+        "buildings": 48,
+        "combined_score": 0.43010070487485297,
+        "coverage": 1.0,
+        "median_abs_m": 0.4872390882713802,
+        "p90_abs_m": 2.534585426738963,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "r3-a6": {
+        "building_balanced_loss_m": 1.3152006981464284,
+        "buildings": 48,
+        "combined_score": 0.4319279969121508,
+        "coverage": 1.0,
+        "median_abs_m": 0.46370383155101536,
+        "p90_abs_m": 2.4620560800928866,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n12-p1.5-b0.0": {
+        "building_balanced_loss_m": 1.4269950768938584,
+        "buildings": 48,
+        "combined_score": 0.4120321501763532,
+        "coverage": 1.0,
+        "median_abs_m": 0.5796491964326975,
+        "p90_abs_m": 2.658506465871144,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n12-p1.5-b0.75": {
+        "building_balanced_loss_m": 1.2953400740757666,
+        "buildings": 48,
+        "combined_score": 0.4356652904265859,
+        "coverage": 1.0,
+        "median_abs_m": 0.4558284027146513,
+        "p90_abs_m": 2.589536359476991,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n12-p2.5-b0.0": {
+        "building_balanced_loss_m": 1.3867053099059052,
+        "buildings": 48,
+        "combined_score": 0.4189876294528479,
+        "coverage": 1.0,
+        "median_abs_m": 0.5472955209608728,
+        "p90_abs_m": 2.5895422003089834,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n12-p2.5-b0.75": {
+        "building_balanced_loss_m": 1.2631513776997771,
+        "buildings": 48,
+        "combined_score": 0.44186173751063024,
+        "coverage": 1.0,
+        "median_abs_m": 0.4340020780460563,
+        "p90_abs_m": 2.538768075295182,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n3-p1.5-b0.0": {
+        "building_balanced_loss_m": 1.328306695703233,
+        "buildings": 48,
+        "combined_score": 0.4294966817925865,
+        "coverage": 1.0,
+        "median_abs_m": 0.47217320724156053,
+        "p90_abs_m": 2.4874672690726105,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n3-p1.5-b0.75": {
+        "building_balanced_loss_m": 1.2958366477832044,
+        "buildings": 48,
+        "combined_score": 0.4355710590148354,
+        "coverage": 1.0,
+        "median_abs_m": 0.42713531770613145,
+        "p90_abs_m": 2.5224869670989376,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n3-p2.5-b0.0": {
+        "building_balanced_loss_m": 1.3161898359368582,
+        "buildings": 48,
+        "combined_score": 0.4317435403974638,
+        "coverage": 1.0,
+        "median_abs_m": 0.4651410318277982,
+        "p90_abs_m": 2.4664744950871573,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n3-p2.5-b0.75": {
+        "building_balanced_loss_m": 1.2937334284131723,
+        "buildings": 48,
+        "combined_score": 0.4359704521949659,
+        "coverage": 1.0,
+        "median_abs_m": 0.4213225353220551,
+        "p90_abs_m": 2.522114555116413,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n6-p1.5-b0.0": {
+        "building_balanced_loss_m": 1.353012005150635,
+        "buildings": 48,
+        "combined_score": 0.4249872069547652,
+        "coverage": 1.0,
+        "median_abs_m": 0.519200402814846,
+        "p90_abs_m": 2.534597816745147,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n6-p1.5-b0.75": {
+        "building_balanced_loss_m": 1.2925261727082313,
+        "buildings": 48,
+        "combined_score": 0.4362000364072919,
+        "coverage": 1.0,
+        "median_abs_m": 0.4111743175669744,
+        "p90_abs_m": 2.543721908874469,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n6-p2.5-b0.0": {
+        "building_balanced_loss_m": 1.3326306703201325,
+        "buildings": 48,
+        "combined_score": 0.42870052800204284,
+        "coverage": 1.0,
+        "median_abs_m": 0.5001534862932928,
+        "p90_abs_m": 2.5167734909580175,
+        "samples": 10784,
+        "triangles": 104760
+      },
+      "roof-n6-p2.5-b0.75": {
+        "building_balanced_loss_m": 1.2817505590845413,
+        "buildings": 48,
+        "combined_score": 0.4382599999893104,
+        "coverage": 1.0,
+        "median_abs_m": 0.4034841948075254,
+        "p90_abs_m": 2.5406389541688092,
+        "samples": 10784,
+        "triangles": 104760
+      }
+    }
+  },
+  "development_winner": {
+    "base": {
+      "canopy_threshold": 0.72,
+      "distance_power": 2.5,
+      "neighbors": 12,
+      "outlier_m": 5.0,
+      "plane_blend": 0.75
+    },
+    "name": "roof-n12-p2.5-b0.75",
+    "rules": []
+  },
+  "frozen_control_sha256": "91668265f4ccad55d5acb5cd6110b5426711f69abf2e7ff3413b2c7ecf9ccc59",
+  "map_snapshot_sha256": "0431ab2ca9ebae70cfae42ba5f9e352edcefba93cd59d475f1261931b547f1a5",
+  "primary_observation": {
+    "dataset": "CA_AlamedaCo_3_2021",
+    "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_AlamedaCo_3_2021/ept.json",
+    "raster_sha256": "8c60f411c56f72a54b9b2a25ef6aa36f5776740c439b324de2b3de2357db8a46",
+    "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+    "surface_estimator": "second highest nonnoise first return per 1 m cell; highest if single"
+  },
+  "protocol": {
+    "bootstrap_draws": 4096,
+    "eligible_area_min_m2": 120,
+    "geographic_uncertainty_cell_m": 120,
+    "input_channels": [
+      "construction flight ground",
+      "construction flight surface",
+      "mapped geometry and tags"
+    ],
+    "limitations": "Same-acquisition height interpolation. No independent flight, facade, roof-material or tree discrimination claim. Operational image-based canopy masking is outside this measurement. The released control was already trained on this campus.",
+    "limits_before_patch_support_filter": [
+      48,
+      36
+    ],
+    "loss_m": "mean across buildings of median absolute error plus 0.35 times P90 absolute error",
+    "nearest_fit_site_guard_m": 2.0,
+    "patch_selection": "5 m spatial hash masks approximately one-quarter of observed roof sites",
+    "promotion": "both controls on both splits: at least 12 buildings and 6 clusters, at least 1 cm loss improvement, paired cluster-bootstrap upper 95% bound below zero, no pooled P90 or per-building coverage regression",
+    "relative_cut_east_m": 939.6819675088316,
+    "search": "12 predeclared settings, identical footprints, fit masks, target sites and triangle budgets; only the development winner is compared with the two controls on validation",
+    "split": "complete footprints west/east of 60% projected width, 5 m clearance on both sides; area-stratified by footprint",
+    "target": "construction-flight top surface within a mapped building envelope; envelopes can be residual polygons after OSM part resolution and returns can include vegetation"
+  },
+  "schema_version": 1,
+  "scope": {
+    "bounds_wgs84": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ],
+    "dataset": "CA_AlamedaCo_3_2021",
+    "generator_sha256": "061a40fd58bf9cde20ef6c842205b62bae7ca7c395ce4189a02a485b7a30b304",
+    "raster_sha256": "8c60f411c56f72a54b9b2a25ef6aa36f5776740c439b324de2b3de2357db8a46",
+    "snapshot_manifest_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  },
+  "validation": {
+    "cases": [
+      {
+        "cluster": [
+          8,
+          5
+        ],
+        "feature_id": "w308186254",
+        "fit_sites": 54,
+        "guard_discarded_sites": 14,
+        "withheld_sites": 12
+      },
+      {
+        "cluster": [
+          9,
+          6
+        ],
+        "feature_id": "w473598583",
+        "fit_sites": 47,
+        "guard_discarded_sites": 20,
+        "withheld_sites": 26
+      },
+      {
+        "cluster": [
+          12,
+          6
+        ],
+        "feature_id": "w278589028",
+        "fit_sites": 57,
+        "guard_discarded_sites": 26,
+        "withheld_sites": 28
+      },
+      {
+        "cluster": [
+          10,
+          4
+        ],
+        "feature_id": "w118112329",
+        "fit_sites": 59,
+        "guard_discarded_sites": 31,
+        "withheld_sites": 32
+      },
+      {
+        "cluster": [
+          10,
+          4
+        ],
+        "feature_id": "w118112324",
+        "fit_sites": 57,
+        "guard_discarded_sites": 36,
+        "withheld_sites": 36
+      },
+      {
+        "cluster": [
+          12,
+          5
+        ],
+        "feature_id": "w473598490",
+        "fit_sites": 67,
+        "guard_discarded_sites": 37,
+        "withheld_sites": 38
+      },
+      {
+        "cluster": [
+          10,
+          4
+        ],
+        "feature_id": "w118112314",
+        "fit_sites": 72,
+        "guard_discarded_sites": 36,
+        "withheld_sites": 41
+      },
+      {
+        "cluster": [
+          12,
+          6
+        ],
+        "feature_id": "w473598528",
+        "fit_sites": 75,
+        "guard_discarded_sites": 41,
+        "withheld_sites": 50
+      },
+      {
+        "cluster": [
+          12,
+          5
+        ],
+        "feature_id": "w473598503",
+        "fit_sites": 95,
+        "guard_discarded_sites": 47,
+        "withheld_sites": 43
+      },
+      {
+        "cluster": [
+          8,
+          3
+        ],
+        "feature_id": "w25887540",
+        "fit_sites": 103,
+        "guard_discarded_sites": 43,
+        "withheld_sites": 38
+      },
+      {
+        "cluster": [
+          12,
+          5
+        ],
+        "feature_id": "w278589021",
+        "fit_sites": 85,
+        "guard_discarded_sites": 55,
+        "withheld_sites": 64
+      },
+      {
+        "cluster": [
+          8,
+          6
+        ],
+        "feature_id": "w410353255",
+        "fit_sites": 98,
+        "guard_discarded_sites": 57,
+        "withheld_sites": 54
+      },
+      {
+        "cluster": [
+          9,
+          5
+        ],
+        "feature_id": "w313188630",
+        "fit_sites": 131,
+        "guard_discarded_sites": 53,
+        "withheld_sites": 60
+      },
+      {
+        "cluster": [
+          9,
+          5
+        ],
+        "feature_id": "w270523632",
+        "fit_sites": 128,
+        "guard_discarded_sites": 61,
+        "withheld_sites": 70
+      },
+      {
+        "cluster": [
+          8,
+          3
+        ],
+        "feature_id": "w24025450",
+        "fit_sites": 155,
+        "guard_discarded_sites": 76,
+        "withheld_sites": 84
+      },
+      {
+        "cluster": [
+          10,
+          6
+        ],
+        "feature_id": "r6963702",
+        "fit_sites": 171,
+        "guard_discarded_sites": 89,
+        "withheld_sites": 90
+      },
+      {
+        "cluster": [
+          12,
+          5
+        ],
+        "feature_id": "w473598462",
+        "fit_sites": 177,
+        "guard_discarded_sites": 88,
+        "withheld_sites": 100
+      },
+      {
+        "cluster": [
+          11,
+          6
+        ],
+        "feature_id": "w473598566",
+        "fit_sites": 210,
+        "guard_discarded_sites": 76,
+        "withheld_sites": 79
+      },
+      {
+        "cluster": [
+          9,
+          6
+        ],
+        "feature_id": "w184405432",
+        "fit_sites": 203,
+        "guard_discarded_sites": 90,
+        "withheld_sites": 86
+      },
+      {
+        "cluster": [
+          8,
+          6
+        ],
+        "feature_id": "w1007177038",
+        "fit_sites": 198,
+        "guard_discarded_sites": 91,
+        "withheld_sites": 97
+      },
+      {
+        "cluster": [
+          11,
+          6
+        ],
+        "feature_id": "w473598447",
+        "fit_sites": 202,
+        "guard_discarded_sites": 91,
+        "withheld_sites": 97
+      },
+      {
+        "cluster": [
+          12,
+          6
+        ],
+        "feature_id": "w278068100",
+        "fit_sites": 214,
+        "guard_discarded_sites": 96,
+        "withheld_sites": 100
+      },
+      {
+        "cluster": [
+          12,
+          6
+        ],
+        "feature_id": "w473598409",
+        "fit_sites": 215,
+        "guard_discarded_sites": 109,
+        "withheld_sites": 117
+      },
+      {
+        "cluster": [
+          9,
+          6
+        ],
+        "feature_id": "w473598465",
+        "fit_sites": 217,
+        "guard_discarded_sites": 124,
+        "withheld_sites": 135
+      },
+      {
+        "cluster": [
+          8,
+          2
+        ],
+        "feature_id": "w24025036",
+        "fit_sites": 257,
+        "guard_discarded_sites": 118,
+        "withheld_sites": 132
+      },
+      {
+        "cluster": [
+          9,
+          3
+        ],
+        "feature_id": "w1371942534",
+        "fit_sites": 292,
+        "guard_discarded_sites": 114,
+        "withheld_sites": 118
+      },
+      {
+        "cluster": [
+          9,
+          4
+        ],
+        "feature_id": "w24025046",
+        "fit_sites": 359,
+        "guard_discarded_sites": 153,
+        "withheld_sites": 152
+      },
+      {
+        "cluster": [
+          8,
+          3
+        ],
+        "feature_id": "w24024672",
+        "fit_sites": 358,
+        "guard_discarded_sites": 172,
+        "withheld_sites": 186
+      },
+      {
+        "cluster": [
+          9,
+          2
+        ],
+        "feature_id": "w431329214",
+        "fit_sites": 400,
+        "guard_discarded_sites": 180,
+        "withheld_sites": 176
+      },
+      {
+        "cluster": [
+          8,
+          2
+        ],
+        "feature_id": "w24025035",
+        "fit_sites": 527,
+        "guard_discarded_sites": 251,
+        "withheld_sites": 249
+      },
+      {
+        "cluster": [
+          8,
+          3
+        ],
+        "feature_id": "w24024671",
+        "fit_sites": 655,
+        "guard_discarded_sites": 312,
+        "withheld_sites": 303
+      },
+      {
+        "cluster": [
+          8,
+          0
+        ],
+        "feature_id": "w473599694",
+        "fit_sites": 871,
+        "guard_discarded_sites": 378,
+        "withheld_sites": 402
+      },
+      {
+        "cluster": [
+          8,
+          5
+        ],
+        "feature_id": "w24025043",
+        "fit_sites": 995,
+        "guard_discarded_sites": 487,
+        "withheld_sites": 516
+      },
+      {
+        "cluster": [
+          8,
+          5
+        ],
+        "feature_id": "w24025044",
+        "fit_sites": 1117,
+        "guard_discarded_sites": 545,
+        "withheld_sites": 562
+      },
+      {
+        "cluster": [
+          9,
+          5
+        ],
+        "feature_id": "w27293995.0",
+        "fit_sites": 2082,
+        "guard_discarded_sites": 995,
+        "withheld_sites": 1007
+      },
+      {
+        "cluster": [
+          11,
+          4
+        ],
+        "feature_id": "r1734979.0",
+        "fit_sites": 1926,
+        "guard_discarded_sites": 1188,
+        "withheld_sites": 1033
+      }
+    ],
+    "per_building": {
+      "handwritten": [
+        {
+          "coverage": 1.0,
+          "feature_id": "w308186254",
+          "median_abs_m": 1.577936000060781,
+          "p90_abs_m": 3.3906924294199445,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 12
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598583",
+          "median_abs_m": 1.6376559160022381,
+          "p90_abs_m": 2.8855110118192115,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 26
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589028",
+          "median_abs_m": 1.258600531583582,
+          "p90_abs_m": 2.952461352787768,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 28
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112329",
+          "median_abs_m": 0.6071547977069471,
+          "p90_abs_m": 1.4738496446708182,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 32
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112324",
+          "median_abs_m": 0.6654386580353489,
+          "p90_abs_m": 1.3147191431338143,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 36
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598490",
+          "median_abs_m": 0.8124212511586393,
+          "p90_abs_m": 1.549887947310387,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112314",
+          "median_abs_m": 0.1971291943053899,
+          "p90_abs_m": 1.0316338976127355,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 41
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598528",
+          "median_abs_m": 0.5898298940630156,
+          "p90_abs_m": 2.7127082720928684,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 50
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598503",
+          "median_abs_m": 1.537907998132681,
+          "p90_abs_m": 3.2259551762509435,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 43
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w25887540",
+          "median_abs_m": 2.128438861656818,
+          "p90_abs_m": 9.411872147910175,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589021",
+          "median_abs_m": 1.076935378755337,
+          "p90_abs_m": 2.65235275334384,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 64
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w410353255",
+          "median_abs_m": 0.835101310127591,
+          "p90_abs_m": 1.8442231202049983,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 54
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w313188630",
+          "median_abs_m": 0.7466614702480285,
+          "p90_abs_m": 2.141247222594741,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 60
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w270523632",
+          "median_abs_m": 0.8391148804140798,
+          "p90_abs_m": 3.9782935617740276,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 70
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025450",
+          "median_abs_m": 0.6933260524315514,
+          "p90_abs_m": 6.8168424518020725,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 84
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r6963702",
+          "median_abs_m": 0.4471664034874294,
+          "p90_abs_m": 1.200855926197001,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 90
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598462",
+          "median_abs_m": 0.45785419372309377,
+          "p90_abs_m": 1.7962102043933754,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598566",
+          "median_abs_m": 0.6615586731350334,
+          "p90_abs_m": 2.384057514568707,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 79
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w184405432",
+          "median_abs_m": 0.9381854414687467,
+          "p90_abs_m": 2.433144590659296,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 86
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1007177038",
+          "median_abs_m": 0.7414199494947695,
+          "p90_abs_m": 1.808391225003638,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598447",
+          "median_abs_m": 0.11122439056534006,
+          "p90_abs_m": 0.47662868715214446,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278068100",
+          "median_abs_m": 0.7693578372695384,
+          "p90_abs_m": 2.9601975574464325,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598409",
+          "median_abs_m": 0.602012236768104,
+          "p90_abs_m": 2.2186495224714755,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 117
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598465",
+          "median_abs_m": 0.6213946904489234,
+          "p90_abs_m": 5.333661403242701,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 135
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025036",
+          "median_abs_m": 1.0902566662087239,
+          "p90_abs_m": 5.157500559360088,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 132
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1371942534",
+          "median_abs_m": 0.6389196813363398,
+          "p90_abs_m": 1.638676085948525,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 118
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025046",
+          "median_abs_m": 0.6475742933052828,
+          "p90_abs_m": 2.1855345087657145,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 152
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024672",
+          "median_abs_m": 0.6231231246091582,
+          "p90_abs_m": 1.334306108559396,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 186
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w431329214",
+          "median_abs_m": 0.41059439460923386,
+          "p90_abs_m": 2.5901397241560176,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 176
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025035",
+          "median_abs_m": 0.6170195336962507,
+          "p90_abs_m": 2.456386418051111,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 249
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024671",
+          "median_abs_m": 0.27282207742710796,
+          "p90_abs_m": 2.5473458675610576,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 303
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473599694",
+          "median_abs_m": 0.07315521077275378,
+          "p90_abs_m": 1.814047441956148,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 402
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025043",
+          "median_abs_m": 0.04782443340901921,
+          "p90_abs_m": 0.8412286092632186,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 516
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025044",
+          "median_abs_m": 0.019519093129247267,
+          "p90_abs_m": 1.7699291397057506,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 562
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w27293995.0",
+          "median_abs_m": 0.5566223939761414,
+          "p90_abs_m": 2.3437191746712127,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1007
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r1734979.0",
+          "median_abs_m": 0.4605922672052287,
+          "p90_abs_m": 1.7589205445124,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1033
+        }
+      ],
+      "r3-a6": [
+        {
+          "coverage": 1.0,
+          "feature_id": "w308186254",
+          "median_abs_m": 1.5560846090641292,
+          "p90_abs_m": 4.056347620727218,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 12
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598583",
+          "median_abs_m": 1.6650567496075226,
+          "p90_abs_m": 2.921476784223316,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 26
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589028",
+          "median_abs_m": 1.2083806229706937,
+          "p90_abs_m": 3.3201400754186894,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 28
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112329",
+          "median_abs_m": 0.6071547977069471,
+          "p90_abs_m": 1.4738496446708182,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 32
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112324",
+          "median_abs_m": 0.6654386580353489,
+          "p90_abs_m": 1.3147191431338143,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 36
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598490",
+          "median_abs_m": 0.6114647329915073,
+          "p90_abs_m": 1.482358577526961,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112314",
+          "median_abs_m": 0.140439039079979,
+          "p90_abs_m": 1.043455642965398,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 41
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598528",
+          "median_abs_m": 0.7079506476643758,
+          "p90_abs_m": 2.382703157703072,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 50
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598503",
+          "median_abs_m": 1.4926525626540865,
+          "p90_abs_m": 3.2159795753144484,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 43
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w25887540",
+          "median_abs_m": 2.2914837032739044,
+          "p90_abs_m": 9.660475385700103,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589021",
+          "median_abs_m": 1.0165729475236276,
+          "p90_abs_m": 2.6377868137121396,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 64
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w410353255",
+          "median_abs_m": 0.9104562871379045,
+          "p90_abs_m": 1.6787449594749433,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 54
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w313188630",
+          "median_abs_m": 0.6300407809805364,
+          "p90_abs_m": 2.1964521798773546,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 60
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w270523632",
+          "median_abs_m": 0.7021633704426335,
+          "p90_abs_m": 4.021589742376561,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 70
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025450",
+          "median_abs_m": 0.6446045493087311,
+          "p90_abs_m": 6.472445623449867,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 84
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r6963702",
+          "median_abs_m": 0.4471664034874294,
+          "p90_abs_m": 1.200855926197001,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 90
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598462",
+          "median_abs_m": 0.43245677983559005,
+          "p90_abs_m": 1.6026981328962477,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598566",
+          "median_abs_m": 0.6020783138107646,
+          "p90_abs_m": 2.343833354366527,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 79
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w184405432",
+          "median_abs_m": 0.8931140990562056,
+          "p90_abs_m": 2.579851018323808,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 86
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1007177038",
+          "median_abs_m": 0.6645113004309309,
+          "p90_abs_m": 1.9275440366950594,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598447",
+          "median_abs_m": 0.10603963478270373,
+          "p90_abs_m": 0.6079802543054215,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278068100",
+          "median_abs_m": 0.7659934968522464,
+          "p90_abs_m": 3.44289187432394,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598409",
+          "median_abs_m": 0.5813260662841628,
+          "p90_abs_m": 2.210793164329886,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 117
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598465",
+          "median_abs_m": 0.6095786741974223,
+          "p90_abs_m": 5.52719731042348,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 135
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025036",
+          "median_abs_m": 0.8920588275473946,
+          "p90_abs_m": 4.3836650717945815,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 132
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1371942534",
+          "median_abs_m": 0.5487423062857033,
+          "p90_abs_m": 1.6057747261994393,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 118
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025046",
+          "median_abs_m": 0.6500174376593151,
+          "p90_abs_m": 2.17317743484129,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 152
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024672",
+          "median_abs_m": 0.610005479147496,
+          "p90_abs_m": 1.4867249690095647,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 186
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w431329214",
+          "median_abs_m": 0.3966031549071687,
+          "p90_abs_m": 2.448222922737415,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 176
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025035",
+          "median_abs_m": 0.6398600929383065,
+          "p90_abs_m": 2.4317713073294698,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 249
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024671",
+          "median_abs_m": 0.2573171568794379,
+          "p90_abs_m": 2.4904489305970343,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 303
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473599694",
+          "median_abs_m": 0.06626257078856668,
+          "p90_abs_m": 1.6493214373845824,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 402
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025043",
+          "median_abs_m": 0.04490045296160616,
+          "p90_abs_m": 0.8976127769414717,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 516
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025044",
+          "median_abs_m": 0.01704962085042183,
+          "p90_abs_m": 1.7505509840874571,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 562
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w27293995.0",
+          "median_abs_m": 0.5378532177178528,
+          "p90_abs_m": 2.230940971258181,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1007
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r1734979.0",
+          "median_abs_m": 0.43609738017175914,
+          "p90_abs_m": 1.7973144953643105,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1033
+        }
+      ],
+      "roof-n12-p2.5-b0.75": [
+        {
+          "coverage": 1.0,
+          "feature_id": "w308186254",
+          "median_abs_m": 1.991258565361342,
+          "p90_abs_m": 3.755836225381795,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 12
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598583",
+          "median_abs_m": 1.2406169574068926,
+          "p90_abs_m": 3.4266513015333047,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 26
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589028",
+          "median_abs_m": 1.6524316320686552,
+          "p90_abs_m": 3.5956265029824266,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 28
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112329",
+          "median_abs_m": 0.39800087392690386,
+          "p90_abs_m": 1.1739900152032479,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 32
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112324",
+          "median_abs_m": 0.8814139386337132,
+          "p90_abs_m": 1.274487914309212,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 36
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598490",
+          "median_abs_m": 0.6380235516557491,
+          "p90_abs_m": 1.7108192013423127,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w118112314",
+          "median_abs_m": 0.32220147248492026,
+          "p90_abs_m": 1.2950442003827476,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 41
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598528",
+          "median_abs_m": 0.7152346607037572,
+          "p90_abs_m": 2.5406839104776595,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 50
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598503",
+          "median_abs_m": 0.9437187479232989,
+          "p90_abs_m": 4.665488024286663,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 43
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w25887540",
+          "median_abs_m": 2.616209457743018,
+          "p90_abs_m": 9.35463775825245,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 38
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278589021",
+          "median_abs_m": 1.103051541180747,
+          "p90_abs_m": 2.290177829290073,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 64
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w410353255",
+          "median_abs_m": 0.8141076864312993,
+          "p90_abs_m": 1.9585168474147907,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 54
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w313188630",
+          "median_abs_m": 0.5921119704242983,
+          "p90_abs_m": 2.060372732142641,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 60
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w270523632",
+          "median_abs_m": 0.6262302274486231,
+          "p90_abs_m": 3.1154958451311967,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 70
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025450",
+          "median_abs_m": 0.5617698974684373,
+          "p90_abs_m": 8.421331022075647,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 84
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r6963702",
+          "median_abs_m": 0.4319670425640467,
+          "p90_abs_m": 1.0367409154613985,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 90
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598462",
+          "median_abs_m": 0.44503062875349997,
+          "p90_abs_m": 1.354835146282071,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598566",
+          "median_abs_m": 0.6829620402431829,
+          "p90_abs_m": 1.893719814173963,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 79
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w184405432",
+          "median_abs_m": 0.9033783845563335,
+          "p90_abs_m": 2.5092048947518606,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 86
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1007177038",
+          "median_abs_m": 0.749265317231476,
+          "p90_abs_m": 1.8446321563277464,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598447",
+          "median_abs_m": 0.07302323246308617,
+          "p90_abs_m": 1.1582675277991292,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 97
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w278068100",
+          "median_abs_m": 0.8501677084327071,
+          "p90_abs_m": 2.8024135450400167,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 100
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598409",
+          "median_abs_m": 0.5688189725528048,
+          "p90_abs_m": 2.374648225449602,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 117
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473598465",
+          "median_abs_m": 0.8371708955860697,
+          "p90_abs_m": 5.427289365082958,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 135
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025036",
+          "median_abs_m": 0.8193054131941011,
+          "p90_abs_m": 5.829573056080099,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 132
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w1371942534",
+          "median_abs_m": 0.4021556666970554,
+          "p90_abs_m": 1.763589178084001,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 118
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025046",
+          "median_abs_m": 0.3996432225487041,
+          "p90_abs_m": 2.2123077624134972,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 152
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024672",
+          "median_abs_m": 0.5506897321774531,
+          "p90_abs_m": 1.4418997980798949,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 186
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w431329214",
+          "median_abs_m": 0.3598213473339058,
+          "p90_abs_m": 2.2437297000061136,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 176
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025035",
+          "median_abs_m": 0.7511861214441069,
+          "p90_abs_m": 2.275780461282973,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 249
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24024671",
+          "median_abs_m": 0.09958336037792037,
+          "p90_abs_m": 2.2465434775406385,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 303
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w473599694",
+          "median_abs_m": 0.12472702113262812,
+          "p90_abs_m": 1.942456084600965,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 402
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025043",
+          "median_abs_m": 0.0436342374469163,
+          "p90_abs_m": 0.8440876570389477,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 516
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w24025044",
+          "median_abs_m": 0.04821167653246761,
+          "p90_abs_m": 1.6219268568945524,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 562
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "w27293995.0",
+          "median_abs_m": 0.5121298109018824,
+          "p90_abs_m": 2.4127995955929404,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1007
+        },
+        {
+          "coverage": 1.0,
+          "feature_id": "r1734979.0",
+          "median_abs_m": 0.23547610224537152,
+          "p90_abs_m": 1.5886052161535422,
+          "reference": "construction flight, withheld 5 m patches",
+          "registration_ground_offset_m": null,
+          "roof_method": "airborne surface reconstruction",
+          "samples": 1033
+        }
+      ]
+    },
+    "scores": {
+      "handwritten": {
+        "building_balanced_loss_m": 1.6406381253321751,
+        "buildings": 36,
+        "combined_score": 0.37869634252675444,
+        "coverage": 1.0,
+        "median_abs_m": 0.4360105291492431,
+        "p90_abs_m": 2.192194386761694,
+        "samples": 6413,
+        "triangles": 59140
+      },
+      "r3-a6": {
+        "building_balanced_loss_m": 1.616185281500631,
+        "buildings": 36,
+        "combined_score": 0.3822359246002657,
+        "coverage": 1.0,
+        "median_abs_m": 0.4182597439717739,
+        "p90_abs_m": 2.2026891548753302,
+        "samples": 6413,
+        "triangles": 59140
+      },
+      "roof-n12-p2.5-b0.75": {
+        "building_balanced_loss_m": 1.6415889592443735,
+        "buildings": 36,
+        "combined_score": 0.3785600316432463,
+        "coverage": 1.0,
+        "median_abs_m": 0.3488350358898913,
+        "p90_abs_m": 2.2130491850303144,
+        "samples": 6413,
+        "triangles": 59140
+      }
+    }
+  }
+}

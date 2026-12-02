@@ -1,0 +1,100 @@
+{
+  "1011972754": {
+    "inside": {
+      "points": 31,
+      "supporting_nodes": {
+        "r02_c04_ground": 31
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": -2.806872097170711,
+      "median_newer_minus_older_m": 0.30999755859375,
+      "median_newer_minus_support_m": 3.1353340502951568
+    },
+    "surround": {
+      "points": 50,
+      "supporting_nodes": {
+        "r02_c04_ground": 12,
+        "r02_c04_grass_5": 8,
+        "r02_c04_concrete_3": 6,
+        "r02_c04_brick_2": 21,
+        "r02_c04_pavers_8": 2,
+        "r02_c04_wood_16": 1
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": 0.026265575051311885,
+      "median_newer_minus_older_m": 0.3149986267089844,
+      "median_newer_minus_support_m": 0.387478954842166
+    }
+  },
+  "1011972755": {
+    "inside": {
+      "points": 28,
+      "supporting_nodes": {
+        "r02_c04_ground": 28
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": -1.9644460837761883,
+      "median_newer_minus_older_m": 0.375,
+      "median_newer_minus_support_m": 2.3036220417016366
+    },
+    "surround": {
+      "points": 48,
+      "supporting_nodes": {
+        "r02_c04_grass_5": 23,
+        "r02_c04_ground": 9,
+        "r02_c04_concrete_3": 7,
+        "r02_c04_brick_2": 9
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": -0.02329463990972158,
+      "median_newer_minus_older_m": 0.3549995422363281,
+      "median_newer_minus_support_m": 0.44060156028544384
+    }
+  },
+  "1011972762": {
+    "inside": {
+      "points": 37,
+      "supporting_nodes": {
+        "r02_c04_r21101300_0_0_0_building": 37
+      },
+      "hidden_by": {
+        "r02_c04_r21101300_0_0_0_building": 6
+      },
+      "median_support_minus_older_m": 0.12545252844857657,
+      "median_newer_minus_older_m": 0.31999969482421875,
+      "median_newer_minus_support_m": 0.23597953461691645
+    },
+    "surround": {
+      "points": 47,
+      "supporting_nodes": {
+        "r02_c04_r21101300_0_0_0_building": 47
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": 0.4257750944002936,
+      "median_newer_minus_older_m": 0.12000274658203125,
+      "median_newer_minus_support_m": -0.2166373676171105
+    }
+  },
+  "1033362950": {
+    "inside": {
+      "points": 7,
+      "supporting_nodes": {
+        "r01_c05_grass_3": 7
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": -0.5471451756537249,
+      "median_newer_minus_older_m": 1.0200042724609375,
+      "median_newer_minus_support_m": 1.7946745147419847
+    },
+    "surround": {
+      "points": 29,
+      "supporting_nodes": {
+        "r01_c05_grass_3": 29
+      },
+      "hidden_by": {},
+      "median_support_minus_older_m": 0.0208037437780888,
+      "median_newer_minus_older_m": 0.31999969482421875,
+      "median_newer_minus_support_m": 0.8394109063571591
+    }
+  }
+}

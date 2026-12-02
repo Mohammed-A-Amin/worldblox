@@ -1,0 +1,1216 @@
+{
+  "build/berkeley-bike-stands": {
+    "bounds_wsen": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "values_by_attribute_and_element_type": {
+      "backrest": {
+        "node": {
+          "no": 65,
+          "yes": 75
+        },
+        "way": {
+          "no": 16,
+          "yes": 9
+        }
+      },
+      "barrier": {
+        "node": {
+          "block": 1,
+          "bollard": 40,
+          "entrance": 1,
+          "fence": 1,
+          "gate": 47,
+          "guard_rail": 2,
+          "kerb": 227,
+          "lift_gate": 1
+        },
+        "way": {
+          "bollard": 4,
+          "chain": 2,
+          "fence": 39,
+          "gate": 1,
+          "guard_rail": 1,
+          "hedge": 28,
+          "kerb": 7,
+          "planter": 1,
+          "retaining_wall": 44,
+          "wall": 79,
+          "yes": 2
+        }
+      },
+      "bench:material": {},
+      "bicycle_parking": {
+        "node": {
+          "bollard": 9,
+          "lockers": 1,
+          "rack": 1,
+          "stands": 41,
+          "wave": 15
+        },
+        "way": {
+          "stands": 13,
+          "wave": 1
+        }
+      },
+      "bridge": {
+        "way": {
+          "boardwalk": 1,
+          "yes": 38
+        }
+      },
+      "building:colour": {},
+      "building:levels": {
+        "way": {
+          "1": 20,
+          "10": 1,
+          "12": 1,
+          "14": 1,
+          "17": 1,
+          "2": 26,
+          "3": 36,
+          "4": 37,
+          "5": 17,
+          "6": 10,
+          "7": 4,
+          "8": 9,
+          "9": 2
+        }
+      },
+      "building:material": {
+        "way": {
+          "concrete": 1
+        }
+      },
+      "circumference": {},
+      "colour": {
+        "node": {
+          "black": 6,
+          "blue": 3,
+          "brown": 26,
+          "gray": 3,
+          "grey": 6,
+          "orange": 2,
+          "silver": 12,
+          "white": 3,
+          "yellow": 5
+        },
+        "way": {
+          "black": 1,
+          "brown": 1,
+          "gray": 2,
+          "silver": 4
+        }
+      },
+      "covered": {
+        "node": {
+          "no": 66,
+          "partial": 3,
+          "yes": 7
+        },
+        "way": {
+          "colonnade": 2,
+          "no": 150,
+          "yes": 30
+        }
+      },
+      "crossing:island": {
+        "node": {
+          "no": 48
+        },
+        "way": {
+          "no": 27
+        }
+      },
+      "crossing:markings": {
+        "node": {
+          "ladder": 8,
+          "lines": 29,
+          "no": 4,
+          "yes": 2,
+          "zebra": 21,
+          "zebra:double": 31
+        },
+        "way": {
+          "ladder": 7,
+          "lines": 30,
+          "no": 5,
+          "yes": 10,
+          "zebra": 16,
+          "zebra:double": 25
+        }
+      },
+      "crossing:signals": {
+        "node": {
+          "no": 39,
+          "yes": 34
+        },
+        "way": {
+          "no": 41,
+          "yes": 24
+        }
+      },
+      "cutting": {
+        "way": {
+          "yes": 2
+        }
+      },
+      "diameter_crown": {},
+      "door": {
+        "node": {
+          "double": 7,
+          "hinged": 69,
+          "no": 2,
+          "yes": 7
+        }
+      },
+      "embankment": {},
+      "entrance": {
+        "node": {
+          "emergency": 6,
+          "exit": 1,
+          "library": 1,
+          "main": 16,
+          "staircase": 2,
+          "toilet": 1,
+          "yes": 146
+        }
+      },
+      "est_width": {},
+      "fence_type": {
+        "way": {
+          "bars": 1,
+          "railing": 9
+        }
+      },
+      "ford": {
+        "node": {
+          "stepping_stones": 1,
+          "yes": 3
+        },
+        "way": {
+          "stepping_stones": 1
+        }
+      },
+      "handrail": {
+        "way": {
+          "no": 27,
+          "yes": 127
+        }
+      },
+      "handrail:left": {
+        "way": {
+          "yes": 1
+        }
+      },
+      "handrail:right": {
+        "way": {
+          "yes": 1
+        }
+      },
+      "height": {
+        "way": {
+          "12": 1,
+          "14": 1,
+          "19.5": 1,
+          "29.26": 2,
+          "4.57": 1,
+          "5": 1,
+          "61": 1,
+          "93.6": 1
+        }
+      },
+      "incline": {
+        "way": {
+          "0%": 1,
+          "down": 102,
+          "up": 138,
+          "wheelchair": 1,
+          "wheelchair_ramp": 1
+        }
+      },
+      "intermittent": {},
+      "kerb": {
+        "node": {
+          "flush": 39,
+          "lowered": 175,
+          "raised": 5
+        },
+        "way": {
+          "raised": 7
+        }
+      },
+      "kerb:height": {},
+      "lanes": {
+        "way": {
+          "1": 48,
+          "2": 82,
+          "3": 19,
+          "4": 7
+        }
+      },
+      "layer": {
+        "node": {
+          "-1": 7,
+          "1": 1
+        },
+        "way": {
+          "-1": 59,
+          "0": 1,
+          "1": 60,
+          "2": 7,
+          "3": 1
+        }
+      },
+      "leaf_cycle": {
+        "node": {
+          "deciduous": 8,
+          "evergreen": 1
+        },
+        "way": {
+          "evergreen": 2
+        }
+      },
+      "leaf_type": {
+        "node": {
+          "broadleaved": 11
+        },
+        "way": {
+          "broadleaved": 2,
+          "mixed": 12,
+          "needleleaved": 2
+        }
+      },
+      "lit": {
+        "node": {
+          "no": 37,
+          "yes": 29
+        },
+        "way": {
+          "no": 40,
+          "yes": 111
+        }
+      },
+      "material": {
+        "node": {
+          "bronze": 5,
+          "ceramic;glass": 1,
+          "concrete": 14,
+          "granite": 5,
+          "marble": 4,
+          "metal": 42,
+          "plastic": 1,
+          "steel": 4,
+          "stone": 3,
+          "wood": 91
+        },
+        "way": {
+          "concrete": 37,
+          "marble": 2,
+          "metal": 4,
+          "stone": 6,
+          "wood": 13
+        }
+      },
+      "min_height": {
+        "way": {
+          "4": 1
+        }
+      },
+      "ramp": {
+        "way": {
+          "no": 62,
+          "separate": 23,
+          "yes": 3
+        }
+      },
+      "ramp:wheelchair": {},
+      "roof:colour": {},
+      "roof:direction": {},
+      "roof:height": {},
+      "roof:material": {
+        "way": {
+          "glass": 1
+        }
+      },
+      "roof:orientation": {},
+      "roof:shape": {
+        "way": {
+          "dome": 2,
+          "flat": 2,
+          "gabled": 2,
+          "many": 1,
+          "pyramidal": 1
+        }
+      },
+      "seasonal": {
+        "node": {
+          "no": 2
+        },
+        "way": {
+          "no": 1
+        }
+      },
+      "sidewalk": {
+        "way": {
+          "both": 26,
+          "left": 8,
+          "no": 32,
+          "right": 15,
+          "separate": 49
+        }
+      },
+      "sidewalk:left": {
+        "way": {
+          "no": 61,
+          "separate": 5
+        }
+      },
+      "sidewalk:right": {
+        "way": {
+          "no": 3,
+          "separate": 71
+        }
+      },
+      "smoothness": {
+        "way": {
+          "excellent": 1,
+          "good": 2
+        }
+      },
+      "species": {
+        "node": {
+          "Aesculus californica": 1,
+          "Fagus sylvatica f. purpurea": 1,
+          "Platanus \u00d7 acerifolia": 86,
+          "Quercus agrifolia": 1,
+          "Taxodium distichum": 1,
+          "Umbellularia californica": 1
+        },
+        "way": {
+          "Coast Redwood": 1,
+          "Eucalyptus globulus": 1
+        }
+      },
+      "step_count": {
+        "way": {
+          "1": 4,
+          "10": 6,
+          "11": 6,
+          "12": 7,
+          "13": 5,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "19": 1,
+          "2": 6,
+          "20": 2,
+          "21": 1,
+          "22": 2,
+          "25": 1,
+          "28": 1,
+          "3": 10,
+          "31": 2,
+          "32": 1,
+          "4": 8,
+          "5": 6,
+          "6": 2,
+          "7": 1,
+          "8": 10,
+          "9": 4
+        }
+      },
+      "support": {
+        "node": {
+          "ground": 4,
+          "pedestal": 2,
+          "pole": 18,
+          "rock": 4,
+          "stone": 1,
+          "wall": 11,
+          "wall_mounted": 2
+        },
+        "way": {
+          "cage": 1
+        }
+      },
+      "surface": {
+        "node": {
+          "asphalt": 1,
+          "grass": 1
+        },
+        "way": {
+          "asphalt": 510,
+          "brick": 44,
+          "bricks": 4,
+          "compacted": 7,
+          "concrete": 428,
+          "concrete:plates": 3,
+          "decomposed_granite": 2,
+          "dirt": 19,
+          "exposed_aggregate_concrete": 2,
+          "fine_gravel": 1,
+          "glass": 1,
+          "grass": 4,
+          "paved": 120,
+          "paving_stones": 87,
+          "railway_sleepers": 1,
+          "sett": 1,
+          "stepping_stones": 10,
+          "unpaved": 1,
+          "wood": 19
+        }
+      },
+      "tactile_paving": {
+        "node": {
+          "incorrect": 3,
+          "no": 48,
+          "yes": 204
+        },
+        "way": {
+          "no": 68
+        }
+      },
+      "tidal": {},
+      "tracktype": {},
+      "tunnel": {},
+      "wall": {
+        "way": {
+          "brick;concrete": 1,
+          "concrete": 2
+        }
+      },
+      "width": {
+        "node": {
+          "1": 1,
+          "2": 6
+        }
+      }
+    }
+  },
+  "build/cambridge-bike-stands": {
+    "bounds_wsen": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=0.1132,52.2024,0.1212,52.2084": "bdc91d22965fcaf0b3074d4d0f1a8f6de6d8a706da9ae2c2f2e7c09a63dec9ea",
+      "https://api.openstreetmap.org/api/0.6/relation/1840656/full.json": "ce224883fc7c39a5310eb5b3bad83700ef8e1de83a15091218931d2bc1485dfa",
+      "https://api.openstreetmap.org/api/0.6/relation/1999159/full.json": "7ba8ab251e25d15a725fa4dc0f02684effdebe1b78fe2d1dab6ec3cff9e95e51",
+      "https://api.openstreetmap.org/api/0.6/relation/2127476/full.json": "eff3a06bab5deed308f63e3ce5099b77956c6e835d9c80d5048fd786d4f83b8f",
+      "https://api.openstreetmap.org/api/0.6/relation/28817/full.json": "23a21470a5c369b82c9e55a30b861b48867ece89707d0b75ecf5298b3ed75982",
+      "https://api.openstreetmap.org/api/0.6/relation/919869/full.json": "a955e280bba92da5b35a38c4a888ba2a764d28e23f1281c7876e5bb946e47d8a"
+    },
+    "values_by_attribute_and_element_type": {
+      "backrest": {
+        "node": {
+          "no": 1,
+          "yes": 1
+        }
+      },
+      "barrier": {
+        "node": {
+          "bollard": 1,
+          "door": 1,
+          "entrance": 3,
+          "gate": 51,
+          "kerb": 2
+        },
+        "way": {
+          "fence": 31,
+          "gate": 2,
+          "hedge": 6,
+          "kerb": 4,
+          "retaining_wall": 2,
+          "wall": 55
+        }
+      },
+      "bench:material": {},
+      "bicycle_parking": {
+        "node": {
+          "high_capacity": 1,
+          "stands": 20,
+          "wall_loops": 17
+        },
+        "way": {
+          "ground_slots": 1,
+          "high_capacity": 2,
+          "railings": 1,
+          "stands": 2
+        }
+      },
+      "bridge": {
+        "way": {
+          "yes": 3
+        }
+      },
+      "building:colour": {},
+      "building:levels": {
+        "way": {
+          "0": 1,
+          "1": 1,
+          "2": 4,
+          "3": 15,
+          "4": 8,
+          "5": 1
+        }
+      },
+      "building:material": {
+        "way": {
+          "limestone": 4
+        }
+      },
+      "circumference": {},
+      "colour": {
+        "node": {
+          "black": 1,
+          "red": 2,
+          "white": 1
+        }
+      },
+      "covered": {
+        "node": {
+          "booth": 3,
+          "no": 24,
+          "yes": 1
+        },
+        "way": {
+          "no": 5,
+          "yes": 2
+        }
+      },
+      "crossing:island": {},
+      "crossing:markings": {},
+      "crossing:signals": {},
+      "cutting": {},
+      "diameter_crown": {},
+      "door": {},
+      "embankment": {},
+      "entrance": {
+        "node": {
+          "archway": 2,
+          "emergency": 7,
+          "gate": 1,
+          "home": 151,
+          "home;porters": 1,
+          "main": 70,
+          "office": 1,
+          "porters": 5,
+          "secondary": 31,
+          "service": 9,
+          "staircase": 3,
+          "yes": 67
+        }
+      },
+      "est_width": {},
+      "fence_type": {
+        "way": {
+          "metal": 1,
+          "railing": 3
+        }
+      },
+      "ford": {},
+      "handrail": {
+        "way": {
+          "no": 2,
+          "yes": 6
+        }
+      },
+      "handrail:left": {},
+      "handrail:right": {},
+      "height": {
+        "node": {
+          "0.65": 1
+        },
+        "way": {
+          "29": 2,
+          "3": 2,
+          "46": 4
+        }
+      },
+      "incline": {
+        "way": {
+          "0%": 1,
+          "down": 4,
+          "up": 114
+        }
+      },
+      "intermittent": {
+        "way": {
+          "no": 1
+        }
+      },
+      "kerb": {
+        "node": {
+          "lowered": 2
+        },
+        "way": {
+          "lowered": 3
+        }
+      },
+      "kerb:height": {},
+      "lanes": {
+        "way": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "layer": {
+        "way": {
+          "-1": 2,
+          "1": 20,
+          "2": 1
+        }
+      },
+      "leaf_cycle": {
+        "node": {
+          "deciduous": 1
+        }
+      },
+      "leaf_type": {
+        "node": {
+          "broadleaved": 2
+        }
+      },
+      "lit": {
+        "node": {
+          "yes": 1
+        },
+        "way": {
+          "no": 6,
+          "yes": 66
+        }
+      },
+      "material": {
+        "node": {
+          "bronze": 3,
+          "metal": 2,
+          "painted metal": 1,
+          "stone": 1
+        },
+        "way": {
+          "metal": 1,
+          "stone": 6
+        }
+      },
+      "min_height": {},
+      "ramp": {
+        "way": {
+          "no": 6
+        }
+      },
+      "ramp:wheelchair": {},
+      "roof:colour": {},
+      "roof:direction": {},
+      "roof:height": {},
+      "roof:material": {},
+      "roof:orientation": {},
+      "roof:shape": {
+        "way": {
+          "gabled": 1,
+          "gambrel": 1
+        }
+      },
+      "seasonal": {},
+      "sidewalk": {
+        "way": {
+          "both": 5,
+          "left": 1,
+          "no": 2,
+          "right": 1
+        }
+      },
+      "sidewalk:left": {},
+      "sidewalk:right": {},
+      "smoothness": {
+        "way": {
+          "good": 3,
+          "intermediate": 2
+        }
+      },
+      "species": {
+        "node": {
+          "Aesculus hippocastanum": 1
+        }
+      },
+      "step_count": {
+        "node": {
+          "4": 4,
+          "5": 1
+        },
+        "way": {
+          "1": 2,
+          "10": 3,
+          "11": 2,
+          "12": 1,
+          "13": 1,
+          "15": 1,
+          "16": 1,
+          "18": 3,
+          "19": 1,
+          "2": 9,
+          "20": 1,
+          "24": 1,
+          "3": 18,
+          "4": 16,
+          "5": 18,
+          "6": 7,
+          "7": 4,
+          "8": 10,
+          "9": 2
+        }
+      },
+      "support": {
+        "node": {
+          "ground": 1
+        }
+      },
+      "surface": {
+        "way": {
+          "asphalt": 31,
+          "cobblestone": 1,
+          "compacted": 1,
+          "concrete": 5,
+          "concrete:plates": 3,
+          "fine_gravel": 1,
+          "gravel": 3,
+          "paved": 9,
+          "paving_stones": 45,
+          "sett": 3,
+          "wood": 2
+        }
+      },
+      "tactile_paving": {
+        "node": {
+          "no": 3
+        },
+        "way": {
+          "no": 2,
+          "yes": 1
+        }
+      },
+      "tidal": {},
+      "tracktype": {},
+      "tunnel": {},
+      "wall": {
+        "way": {
+          "metal": 3,
+          "stone": 1,
+          "stone_wall": 2
+        }
+      },
+      "width": {
+        "way": {
+          "14.4": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "4.8": 1,
+          "6": 1
+        }
+      }
+    }
+  },
+  "build/global-feature-inventory/nairobi": {
+    "bounds_wsen": [
+      36.821,
+      -1.2878,
+      36.823,
+      -1.2862
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=36.8202,-1.2887,36.8238,-1.2853": "c204272bdb4bbc59bf57bfdf2d9c2a16e1a2c5bde8d3ed9834ee36708ad4dd43",
+      "https://api.openstreetmap.org/api/0.6/relation/21407527/full.json": "f400f5ae18ac7de40239263648d3e7d861daad13da96f2e97316cb3ff8ee9253"
+    },
+    "values_by_attribute_and_element_type": {
+      "backrest": {},
+      "barrier": {
+        "node": {
+          "gate": 4,
+          "kerb": 1,
+          "lift_gate": 2
+        },
+        "way": {
+          "fence": 2,
+          "wall": 1
+        }
+      },
+      "bench:material": {},
+      "bicycle_parking": {},
+      "bridge": {},
+      "building:colour": {
+        "way": {
+          "#C2B69B": 1
+        }
+      },
+      "building:levels": {
+        "way": {
+          "16": 1,
+          "3": 1,
+          "5": 4,
+          "6": 1
+        }
+      },
+      "building:material": {},
+      "circumference": {},
+      "colour": {},
+      "covered": {},
+      "crossing:island": {},
+      "crossing:markings": {},
+      "crossing:signals": {},
+      "cutting": {},
+      "diameter_crown": {},
+      "door": {},
+      "embankment": {},
+      "entrance": {},
+      "est_width": {},
+      "fence_type": {},
+      "ford": {},
+      "handrail": {},
+      "handrail:left": {},
+      "handrail:right": {},
+      "height": {
+        "way": {
+          "18.3": 1
+        }
+      },
+      "incline": {},
+      "intermittent": {},
+      "kerb": {
+        "node": {
+          "raised": 1
+        }
+      },
+      "kerb:height": {},
+      "lanes": {
+        "way": {
+          "1": 2,
+          "2": 4
+        }
+      },
+      "layer": {},
+      "leaf_cycle": {
+        "way": {
+          "evergreen": 7
+        }
+      },
+      "leaf_type": {
+        "way": {
+          "broadleaved": 7
+        }
+      },
+      "lit": {},
+      "material": {},
+      "min_height": {},
+      "ramp": {},
+      "ramp:wheelchair": {},
+      "roof:colour": {
+        "way": {
+          "#8fbaaf": 1,
+          "#91cae6": 1,
+          "#de7d62": 3
+        }
+      },
+      "roof:direction": {},
+      "roof:height": {},
+      "roof:material": {},
+      "roof:orientation": {},
+      "roof:shape": {
+        "way": {
+          "gabled": 5
+        }
+      },
+      "seasonal": {},
+      "sidewalk": {},
+      "sidewalk:left": {},
+      "sidewalk:right": {},
+      "smoothness": {},
+      "species": {},
+      "step_count": {},
+      "support": {},
+      "surface": {
+        "way": {
+          "asphalt": 12,
+          "paving_stones": 1
+        }
+      },
+      "tactile_paving": {},
+      "tidal": {},
+      "tracktype": {},
+      "tunnel": {},
+      "wall": {},
+      "width": {}
+    }
+  },
+  "build/oakland-irregular-roof-creases": {
+    "bounds_wsen": [
+      -122.264,
+      37.82,
+      -122.255,
+      37.827
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2650,37.8191,-122.2540,37.8279": "89e9b96b4045099bc2003985495bb0eba5ae715d741d1922b5e889fd987a94a6"
+    },
+    "values_by_attribute_and_element_type": {
+      "backrest": {
+        "node": {
+          "no": 5,
+          "yes": 1
+        }
+      },
+      "barrier": {
+        "node": {
+          "bollard": 1,
+          "bollard;kerb": 1,
+          "gate": 7,
+          "kerb": 148,
+          "lift_gate": 1
+        },
+        "way": {
+          "fence": 7,
+          "retaining_wall": 6,
+          "wall": 1
+        }
+      },
+      "bench:material": {},
+      "bicycle_parking": {
+        "node": {
+          "lockers": 1,
+          "loops": 1,
+          "stands": 3
+        }
+      },
+      "bridge": {
+        "way": {
+          "yes": 15
+        }
+      },
+      "building:colour": {},
+      "building:levels": {
+        "way": {
+          "1": 3,
+          "12": 2,
+          "13": 1,
+          "2": 4,
+          "3": 5,
+          "4": 3,
+          "5": 5,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      "building:material": {},
+      "circumference": {},
+      "colour": {
+        "node": {
+          "white": 1
+        }
+      },
+      "covered": {
+        "node": {
+          "no": 4
+        },
+        "way": {
+          "yes": 9
+        }
+      },
+      "crossing:island": {
+        "node": {
+          "no": 79,
+          "yes": 12
+        },
+        "way": {
+          "no": 73,
+          "yes": 10
+        }
+      },
+      "crossing:markings": {
+        "node": {
+          "ladder": 19,
+          "lines": 39,
+          "lines;zebra": 1,
+          "no": 28,
+          "zebra": 19
+        },
+        "way": {
+          "ladder": 16,
+          "lines": 28,
+          "no": 29,
+          "yes": 2,
+          "zebra": 14
+        }
+      },
+      "crossing:signals": {
+        "node": {
+          "no": 13,
+          "yes": 34
+        },
+        "way": {
+          "no": 11,
+          "yes": 23
+        }
+      },
+      "cutting": {},
+      "diameter_crown": {},
+      "door": {},
+      "embankment": {},
+      "entrance": {
+        "node": {
+          "main": 1,
+          "yes": 4
+        }
+      },
+      "est_width": {},
+      "fence_type": {},
+      "ford": {},
+      "handrail": {
+        "way": {
+          "no": 1,
+          "yes": 11
+        }
+      },
+      "handrail:left": {},
+      "handrail:right": {},
+      "height": {
+        "way": {
+          "48": 2
+        }
+      },
+      "incline": {
+        "way": {
+          "6%": 1,
+          "down": 12,
+          "up": 2
+        }
+      },
+      "intermittent": {},
+      "kerb": {
+        "node": {
+          "flush": 123,
+          "lowered": 12,
+          "raised": 16
+        }
+      },
+      "kerb:height": {},
+      "lanes": {
+        "way": {
+          "1": 15,
+          "2": 44,
+          "3": 27,
+          "4": 19,
+          "5": 5
+        }
+      },
+      "layer": {
+        "way": {
+          "1": 23,
+          "3": 1
+        }
+      },
+      "leaf_cycle": {},
+      "leaf_type": {},
+      "lit": {
+        "node": {
+          "no": 10
+        },
+        "way": {
+          "no": 2,
+          "yes": 3
+        }
+      },
+      "material": {},
+      "min_height": {},
+      "ramp": {
+        "way": {
+          "no": 7,
+          "separate": 1
+        }
+      },
+      "ramp:wheelchair": {},
+      "roof:colour": {},
+      "roof:direction": {},
+      "roof:height": {},
+      "roof:material": {},
+      "roof:orientation": {},
+      "roof:shape": {},
+      "seasonal": {},
+      "sidewalk": {
+        "way": {
+          "both": 18,
+          "left": 5,
+          "no": 15,
+          "right": 6,
+          "separate": 6
+        }
+      },
+      "sidewalk:left": {
+        "way": {
+          "no": 74,
+          "separate": 7
+        }
+      },
+      "sidewalk:right": {
+        "way": {
+          "no": 6,
+          "separate": 75
+        }
+      },
+      "smoothness": {},
+      "species": {},
+      "step_count": {
+        "way": {
+          "39": 1,
+          "40": 1,
+          "7": 2
+        }
+      },
+      "support": {},
+      "surface": {
+        "node": {
+          "asphalt": 10,
+          "concrete": 1
+        },
+        "way": {
+          "asphalt": 186,
+          "bricks": 1,
+          "concrete": 164,
+          "ground": 1,
+          "paved": 6,
+          "paving_stones": 3,
+          "unpaved": 1
+        }
+      },
+      "tactile_paving": {
+        "node": {
+          "no": 106,
+          "yes": 118
+        },
+        "way": {
+          "no": 126
+        }
+      },
+      "tidal": {},
+      "tracktype": {},
+      "tunnel": {},
+      "wall": {},
+      "width": {
+        "way": {
+          "0.6": 1,
+          "1.5": 1
+        }
+      }
+    }
+  }
+}

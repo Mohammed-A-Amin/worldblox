@@ -1,0 +1,36 @@
+{
+  "changed_tiles": [
+    "r01_c07_ground",
+    "r01_c08_ground",
+    "r02_c09_ground",
+    "r02_c10_ground"
+  ],
+  "venues": {
+    "r1734979.0": {
+      "before": {
+        "mae_m": 0.1328950549606659,
+        "p90_m": 0.23214416746352814,
+        "terrain_above_4cm": 2008
+      },
+      "candidate": {
+        "mae_m": 0.12510165021955466,
+        "p90_m": 0.21314571436702465,
+        "terrain_above_4cm": 659
+      },
+      "points": 24374
+    },
+    "w24025050.0": {
+      "before": {
+        "mae_m": 0.13924088723716674,
+        "p90_m": 0.3155865154266735,
+        "terrain_above_4cm": 263
+      },
+      "candidate": {
+        "mae_m": 0.14005656623590226,
+        "p90_m": 0.3155865154266735,
+        "terrain_above_4cm": 162
+      },
+      "points": 7581
+    }
+  }
+}

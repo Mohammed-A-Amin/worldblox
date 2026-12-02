@@ -1,0 +1,1701 @@
+{
+  "all": {
+    "detector_passes": 30,
+    "groups": {
+      "first": {
+        "accepted_openings": 2,
+        "conflicting_pairs": 0,
+        "input_boxes": [
+          2,
+          3,
+          2
+        ],
+        "mesh_sha256": "ca9db25002feb4f2132fe9824bebe5f564709b456a18b91f8618cb7f4a5fc5b8",
+        "source_detections_sha256": "001dc5cb01a0623e12c06bec7a99e2e4059cc4502b8ec44c4d29b5c04bb0bafe"
+      },
+      "opposite": {
+        "accepted_openings": 16,
+        "conflicting_pairs": 1,
+        "input_boxes": [
+          21,
+          25,
+          23
+        ],
+        "mesh_sha256": "83fe8cb903e64333016b04654d266c2e2f5cf31bfc41c4bb8a478070fb568986",
+        "source_detections_sha256": "dc150bde96d62c2e819478b59497200b57beba7b20a19b2e583e564b5bc07258"
+      }
+    },
+    "measurements": [
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0293.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8409479232178823,
+          0.8459369413586469
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 59247.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0291.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8883586165870382,
+          0.9074687377485892
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 64967.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          6
+        ],
+        "camera": "DSC_0289.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9237006847624118,
+          0.9269659352475365
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0321.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 6,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.5546145761797777,
+          0.6208603344928575
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "all",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 6,
+        "projected_outside_audit": 10,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 5378.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0307.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 0,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 8,
+        "mode": "all",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 8,
+        "projected_outside_audit": 16,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 39796.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0300.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 4,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9041099457449142,
+          0.9104442222281516
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "all",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 12,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 25604.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          2,
+          9
+        ],
+        "camera": "DSC_0301.JPG",
+        "covered_labeled_solid_px2": 750.4567938219488,
+        "disputed_coverage": [],
+        "disputed_probe": [
+          738,
+          70
+        ],
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 8,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8663277582297957,
+          0.9658976208568116
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 1,
+        "pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          750.4567938219487
+        ],
+        "positive_boxes": 10,
+        "projected_outside_audit": 8,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 14984.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          1,
+          10
+        ],
+        "camera": "DSC_0303.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": [
+          715,
+          338
+        ],
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [
+          2.914968074533111,
+          23.683454940827808
+        ],
+        "matched_boxes": 14,
+        "matched_image_corners": 54,
+        "matched_iou_median_p90": [
+          0.8567912201106177,
+          0.9123621679333428
+        ],
+        "matched_scan_backed_corners": 50,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            5
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 16,
+        "projected_outside_audit": 2,
+        "scan_backed_corner_error_med_p90_m": [
+          0.1554444596746954,
+          0.6511996480486698
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 9638.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          8
+        ],
+        "camera": "DSC_0306.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [
+          11.317443546036957,
+          32.09480996955204
+        ],
+        "matched_boxes": 9,
+        "matched_image_corners": 30,
+        "matched_iou_median_p90": [
+          0.7239881238964164,
+          0.7698373965902945
+        ],
+        "matched_scan_backed_corners": 27,
+        "missed_boxes": 2,
+        "mode": "all",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            15,
+            3
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 11,
+        "projected_outside_audit": 6,
+        "scan_backed_corner_error_med_p90_m": [
+          0.39795255328230694,
+          0.6906971891070374
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 1
+      }
+    ]
+  },
+  "full": {
+    "detector_passes": 6,
+    "groups": {
+      "first": {
+        "accepted_openings": 2,
+        "conflicting_pairs": 0,
+        "input_boxes": [
+          2,
+          3,
+          2
+        ],
+        "mesh_sha256": "3632f0678238c1ca9d2c16eaf3d3954e0483db081e41f07ef5bec6273dfa0c15",
+        "source_detections_sha256": "41300780b0117a62052ec6f61e37c56d93afa0f8542fba671243a23f1f36d7c2"
+      },
+      "opposite": {
+        "accepted_openings": 14,
+        "conflicting_pairs": 1,
+        "input_boxes": [
+          16,
+          20,
+          20
+        ],
+        "mesh_sha256": "2ed20dbfb950051c59967156c298923f6b3623a56042fdb8ca914b087aed3586",
+        "source_detections_sha256": "9a7ab5b5433d8532029b52b79f2ad70fcfc866ee7c063b1123a2d678ccb38cab"
+      }
+    },
+    "measurements": [
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0293.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8458563072609238,
+          0.8547720326361217
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 59247.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0291.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.891542344887178,
+          0.9131994486888408
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 64967.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          6
+        ],
+        "camera": "DSC_0289.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9257016224307824,
+          0.9273661227812106
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0321.JPG",
+        "covered_labeled_solid_px2": 290.20063255162677,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 6,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.5554790339473599,
+          0.6399646471726643
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "full",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 2,
+        "pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          15.61491131590816,
+          274.5857212357186,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 6,
+        "projected_outside_audit": 8,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 5378.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0307.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 0,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 8,
+        "mode": "full",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 8,
+        "projected_outside_audit": 14,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 39796.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0300.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 4,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9043710088780172,
+          0.9385437272649065
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "full",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 10,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 25604.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          9
+        ],
+        "camera": "DSC_0301.JPG",
+        "covered_labeled_solid_px2": 498.5405181448425,
+        "disputed_coverage": [],
+        "disputed_probe": [
+          738,
+          70
+        ],
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 8,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9361411155297199,
+          0.9650380231718312
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 1,
+        "pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.03666843795860468,
+          0.0,
+          0.0,
+          0.0,
+          498.50384970688395
+        ],
+        "positive_boxes": 10,
+        "projected_outside_audit": 6,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 14984.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          10
+        ],
+        "camera": "DSC_0303.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": [
+          715,
+          338
+        ],
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [
+          3.1693597046351094,
+          20.790808357386076
+        ],
+        "matched_boxes": 14,
+        "matched_image_corners": 54,
+        "matched_iou_median_p90": [
+          0.8683686875468639,
+          0.912358513586866
+        ],
+        "matched_scan_backed_corners": 50,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 16,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [
+          0.15512178496543094,
+          0.6933658189653399
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 9638.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          8
+        ],
+        "camera": "DSC_0306.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 14,
+        "image_corner_error_med_p90_px": [
+          7.95479193535067,
+          22.19835889271555
+        ],
+        "matched_boxes": 9,
+        "matched_image_corners": 30,
+        "matched_iou_median_p90": [
+          0.7257011689328291,
+          0.7557159792924166
+        ],
+        "matched_scan_backed_corners": 27,
+        "missed_boxes": 2,
+        "mode": "full",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            13,
+            3
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 11,
+        "projected_outside_audit": 4,
+        "scan_backed_corner_error_med_p90_m": [
+          0.34087023092027297,
+          0.6613296112281962
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 1
+      }
+    ]
+  },
+  "learned": {
+    "detector_passes": 24,
+    "groups": {
+      "first": {
+        "accepted_openings": 2,
+        "conflicting_pairs": 0,
+        "input_boxes": [
+          2,
+          3,
+          2
+        ],
+        "mesh_sha256": "3632f0678238c1ca9d2c16eaf3d3954e0483db081e41f07ef5bec6273dfa0c15",
+        "source_detections_sha256": "92dba087dd782a01995f090cfe0064a5ac1b2e21e7bc6c60274717a04eb18457"
+      },
+      "opposite": {
+        "accepted_openings": 16,
+        "conflicting_pairs": 0,
+        "input_boxes": [
+          21,
+          25,
+          23
+        ],
+        "mesh_sha256": "8bca7d2e286c2e3c11ad5be4708c6826b73953c6e019c4f47681cfd9bc93fecc",
+        "source_detections_sha256": "950f3da54599ee6b81a22a854d3df18025fe3264aca92051459ed81fe17aa60a"
+      }
+    },
+    "measurements": [
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0293.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8458563072609238,
+          0.8547720326361217
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 59247.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0291.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.891542344887178,
+          0.9131994486888408
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 64967.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          6
+        ],
+        "camera": "DSC_0289.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 2,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 2,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9257016224307824,
+          0.9273661227812106
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 4,
+        "projected_outside_audit": 0,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "first",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0321.JPG",
+        "covered_labeled_solid_px2": 14.010444988504467,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 6,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.5546015948873373,
+          0.6442549291885371
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "learned",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 1,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          14.010444988504467,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 6,
+        "projected_outside_audit": 10,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 5378.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0307.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 0,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 8,
+        "mode": "learned",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 8,
+        "projected_outside_audit": 16,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 39796.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          0
+        ],
+        "camera": "DSC_0300.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 4,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.8980127040230208,
+          0.9043140240626928
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 0,
+        "mode": "learned",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 4,
+        "projected_outside_audit": 12,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 25604.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          1,
+          9
+        ],
+        "camera": "DSC_0301.JPG",
+        "covered_labeled_solid_px2": 965.2446420861254,
+        "disputed_coverage": [],
+        "disputed_probe": [
+          738,
+          70
+        ],
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [],
+        "matched_boxes": 8,
+        "matched_image_corners": 0,
+        "matched_iou_median_p90": [
+          0.9162237023477297,
+          0.9635410252823817
+        ],
+        "matched_scan_backed_corners": 0,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 5,
+        "negative_polygons_hit_gt4px2": 2,
+        "pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "per_area_spill_px2": [
+          466.74079237924144,
+          0.0,
+          0.0,
+          0.0,
+          498.50384970688395
+        ],
+        "positive_boxes": 10,
+        "projected_outside_audit": 8,
+        "scan_backed_corner_error_med_p90_m": [],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 14984.5,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          2,
+          10
+        ],
+        "camera": "DSC_0303.JPG",
+        "covered_labeled_solid_px2": 200.43221434280068,
+        "disputed_coverage": [
+          {
+            "generator_source_index": 5,
+            "matched_real_opening": 10,
+            "probe_distance_to_marked_glazing_px": 14.444255258776153,
+            "projected_probe_inside_distance_px": 0.8979532337897771
+          }
+        ],
+        "disputed_probe": [
+          715,
+          338
+        ],
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [
+          3.218088616307819,
+          24.964423901861075
+        ],
+        "matched_boxes": 14,
+        "matched_image_corners": 54,
+        "matched_iou_median_p90": [
+          0.8515667923731984,
+          0.9094218771365083
+        ],
+        "matched_scan_backed_corners": 50,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 6,
+        "negative_polygons_hit_gt4px2": 1,
+        "pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            5
+          ]
+        ],
+        "per_area_spill_px2": [
+          200.43221434280068,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_boxes": 16,
+        "projected_outside_audit": 2,
+        "scan_backed_corner_error_med_p90_m": [
+          0.17857204567999285,
+          0.6738801124296204
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 9638.0,
+        "unmatched_inside_audit": 0
+      },
+      {
+        "all_old_solid_probe_hits": [
+          0,
+          8
+        ],
+        "camera": "DSC_0306.JPG",
+        "covered_labeled_solid_px2": 0.0,
+        "disputed_coverage": [],
+        "disputed_probe": null,
+        "emitted_quads": 16,
+        "image_corner_error_med_p90_px": [
+          10.435929728446457,
+          32.19903877241365
+        ],
+        "matched_boxes": 9,
+        "matched_image_corners": 30,
+        "matched_iou_median_p90": [
+          0.7311789534608701,
+          0.7745049135488704
+        ],
+        "matched_scan_backed_corners": 27,
+        "missed_boxes": 2,
+        "mode": "learned",
+        "negative_polygons": 0,
+        "negative_polygons_hit_gt4px2": 0,
+        "pairs": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            15,
+            3
+          ]
+        ],
+        "per_area_spill_px2": [],
+        "positive_boxes": 11,
+        "projected_outside_audit": 6,
+        "scan_backed_corner_error_med_p90_m": [
+          0.39360976683440446,
+          0.7104691489421566
+        ],
+        "surface": "opposite",
+        "total_labeled_solid_px2": 0.0,
+        "unmatched_inside_audit": 1
+      }
+    ]
+  }
+}

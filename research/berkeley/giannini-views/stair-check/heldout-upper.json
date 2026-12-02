@@ -1,0 +1,21 @@
+{
+  "frame": 225,
+  "pixels_full": {
+    "upper_left_front": [
+      1122.28,
+      1141.54
+    ],
+    "upper_left_outer": [
+      1096.27,
+      1135.75
+    ],
+    "upper_right_front": [
+      2194.41,
+      1231.49
+    ],
+    "upper_right_outer": [
+      2293.43,
+      1230.16
+    ]
+  }
+}

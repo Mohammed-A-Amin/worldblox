@@ -1,0 +1,37 @@
+[
+  {
+    "id": "w24024508",
+    "name": "Bancroft Library",
+    "returns": 0
+  },
+  {
+    "id": "w24025038",
+    "name": "Haviland Hall",
+    "returns": 27,
+    "before": {
+      "hits": 0,
+      "absolute_error_sum": 382.3136709903615,
+      "missing": 0
+    },
+    "after": {
+      "hits": 24,
+      "absolute_error_sum": 4.483754911991724,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w24025048",
+    "name": "North Gate Hall",
+    "returns": 11,
+    "before": {
+      "hits": 0,
+      "absolute_error_sum": 61.96494547388534,
+      "missing": 0
+    },
+    "after": {
+      "hits": 11,
+      "absolute_error_sum": 0.36822424908196183,
+      "missing": 0
+    }
+  }
+]

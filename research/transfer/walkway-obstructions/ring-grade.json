@@ -1,0 +1,39 @@
+{
+  "w1365665765": {
+    "building": "Evans Hall",
+    "feature": "r6411209",
+    "mapped_ring_m": 169.44466515280217,
+    "access_ways": [
+      "w1365665764"
+    ],
+    "surveys": {
+      "CA_AlamedaCo_3_2021": {
+        "returns": 48427,
+        "floor_band": 1066,
+        "body_band": 423
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "returns": 969,
+        "floor_band": 0,
+        "body_band": 0
+      }
+    },
+    "applied_clearance_m": 2.65,
+    "volume": true,
+    "faces": 3500,
+    "route_checks": [
+      {
+        "way": "w1365665765",
+        "probes": 4356,
+        "before": 4356,
+        "after": 10
+      },
+      {
+        "way": "w1365665764",
+        "probes": 45,
+        "before": 45,
+        "after": 0
+      }
+    ]
+  }
+}

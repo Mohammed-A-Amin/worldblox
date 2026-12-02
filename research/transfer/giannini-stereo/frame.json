@@ -1,0 +1,173 @@
+{
+  "W09_compat": {
+    "metric_scale": 1.0,
+    "pavement_m": -8.05,
+    "span_m": 12.0,
+    "world_origin": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "calibration_sha256": {
+    "cameras.txt": "d9efd7eabb12dcd410d6187536845583bddf852e7e9f402c7d99d1fb156e5dd2",
+    "images.txt": "87a937f712de8173979fadff7b844d45f61b62927b85ebd5fbf81eb0d41718be",
+    "points3D.txt": "db140e6c6ae94e8c6e92aa9b72e0b356e96919ce644281f12d6f4b9356cb0611"
+  },
+  "camera_candidates": [
+    "DSC_0324.JPG",
+    "DSC_0327.JPG",
+    "DSC_0330.JPG",
+    "DSC_0333.JPG",
+    "DSC_0335.JPG",
+    "DSC_0338.JPG",
+    "DSC_0341.JPG",
+    "DSC_0343.JPG",
+    "DSC_0346.JPG",
+    "DSC_0349.JPG",
+    "DSC_0352.JPG",
+    "DSC_0355.JPG",
+    "DSC_0357.JPG",
+    "DSC_0360.JPG",
+    "DSC_0362.JPG",
+    "DSC_0365.JPG",
+    "DSC_0387.JPG",
+    "DSC_0389.JPG",
+    "DSC_0392.JPG",
+    "DSC_0395.JPG",
+    "DSC_0397.JPG",
+    "DSC_0400.JPG",
+    "DSC_0402.JPG",
+    "DSC_0406.JPG",
+    "DSC_0409.JPG",
+    "DSC_0411.JPG",
+    "DSC_0414.JPG",
+    "DSC_0419.JPG",
+    "DSC_0422.JPG"
+  ],
+  "f32_held_names": [
+    "DSC_0348.JPG",
+    "DSC_0328.JPG"
+  ],
+  "guard_camera_names": [
+    "DSC_0324.JPG",
+    "DSC_0325.JPG",
+    "DSC_0326.JPG",
+    "DSC_0327.JPG",
+    "DSC_0329.JPG",
+    "DSC_0330.JPG",
+    "DSC_0331.JPG",
+    "DSC_0332.JPG",
+    "DSC_0333.JPG",
+    "DSC_0334.JPG",
+    "DSC_0335.JPG",
+    "DSC_0336.JPG",
+    "DSC_0337.JPG",
+    "DSC_0338.JPG",
+    "DSC_0339.JPG",
+    "DSC_0340.JPG",
+    "DSC_0341.JPG",
+    "DSC_0342.JPG",
+    "DSC_0343.JPG",
+    "DSC_0344.JPG",
+    "DSC_0345.JPG",
+    "DSC_0346.JPG",
+    "DSC_0347.JPG",
+    "DSC_0349.JPG",
+    "DSC_0350.JPG",
+    "DSC_0351.JPG",
+    "DSC_0352.JPG",
+    "DSC_0353.JPG",
+    "DSC_0354.JPG",
+    "DSC_0355.JPG",
+    "DSC_0356.JPG",
+    "DSC_0357.JPG",
+    "DSC_0358.JPG",
+    "DSC_0359.JPG",
+    "DSC_0360.JPG",
+    "DSC_0361.JPG",
+    "DSC_0362.JPG",
+    "DSC_0363.JPG",
+    "DSC_0364.JPG",
+    "DSC_0365.JPG",
+    "DSC_0366.JPG",
+    "DSC_0386.JPG",
+    "DSC_0387.JPG",
+    "DSC_0388.JPG",
+    "DSC_0389.JPG",
+    "DSC_0390.JPG",
+    "DSC_0391.JPG",
+    "DSC_0392.JPG",
+    "DSC_0393.JPG",
+    "DSC_0394.JPG",
+    "DSC_0395.JPG",
+    "DSC_0396.JPG",
+    "DSC_0397.JPG",
+    "DSC_0398.JPG",
+    "DSC_0399.JPG",
+    "DSC_0400.JPG",
+    "DSC_0401.JPG",
+    "DSC_0402.JPG",
+    "DSC_0404.JPG",
+    "DSC_0405.JPG",
+    "DSC_0406.JPG",
+    "DSC_0407.JPG",
+    "DSC_0408.JPG",
+    "DSC_0409.JPG",
+    "DSC_0410.JPG",
+    "DSC_0411.JPG",
+    "DSC_0412.JPG",
+    "DSC_0413.JPG",
+    "DSC_0414.JPG",
+    "DSC_0415.JPG",
+    "DSC_0419.JPG",
+    "DSC_0420.JPG",
+    "DSC_0421.JPG",
+    "DSC_0422.JPG"
+  ],
+  "local_axes": [
+    [
+      0.19877024029473878,
+      -0.9800461170644837,
+      0.0
+    ],
+    [
+      0.004978150995617734,
+      0.0010096548033742413,
+      0.9999870992217064
+    ],
+    [
+      -0.98003347370681,
+      -0.19876767600393738,
+      0.005079506881297289
+    ]
+  ],
+  "local_from_source": "(xyz - point_origin) @ local_axes.T",
+  "local_x_m": [
+    -6.0,
+    6.0
+  ],
+  "local_y_m": [
+    -7.9,
+    0.1
+  ],
+  "local_z_m": [
+    -3.0,
+    3.0
+  ],
+  "point_origin": [
+    12.465618705782553,
+    -3.8660687396783056,
+    9.421882845920896
+  ],
+  "positive_depth": "toward F32 physical construction camera",
+  "protocol_sha256": "bc3e648deb2c3c11634aad5e9c96c353b66b28ef369614fc28779c565fbcc5f8",
+  "source_basename": "a-sparse.json",
+  "source_index": 1,
+  "source_sha256": "245bf528dd8d115dc1206de74935f7e374edd200f7d08ad76953162420145b30",
+  "source_to_glb": [
+    "x",
+    "z",
+    "-y"
+  ]
+}

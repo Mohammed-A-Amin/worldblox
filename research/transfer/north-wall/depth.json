@@ -1,0 +1,72 @@
+{
+  "primary": [
+    {
+      "start_m": 12.0,
+      "depth_m": -0.7526777124193104,
+      "points": 38,
+      "strips": 4
+    },
+    {
+      "start_m": 15.0,
+      "depth_m": -0.7436922944623579,
+      "points": 39,
+      "strips": 4
+    },
+    {
+      "start_m": 18.0,
+      "depth_m": -0.7247207439810766,
+      "points": 32,
+      "strips": 2
+    },
+    {
+      "start_m": 21.0,
+      "depth_m": -0.6547723765498445,
+      "points": 29,
+      "strips": 2
+    },
+    {
+      "start_m": 24.0,
+      "depth_m": 1.6540798592314907,
+      "points": 47,
+      "strips": 4
+    },
+    {
+      "start_m": 27.0,
+      "depth_m": 1.6470065418342736,
+      "points": 56,
+      "strips": 4
+    },
+    {
+      "start_m": 30.0,
+      "depth_m": 1.4593270184740668,
+      "points": 47,
+      "strips": 4
+    },
+    {
+      "start_m": 33.0,
+      "depth_m": 1.1641798661110316,
+      "points": 51,
+      "strips": 4
+    },
+    {
+      "start_m": 36.0,
+      "depth_m": 1.5558680012381672,
+      "points": 46,
+      "strips": 4
+    },
+    {
+      "start_m": 39.0,
+      "depth_m": -0.4660137068582273,
+      "points": 33,
+      "strips": 2
+    },
+    {
+      "start_m": 48.0,
+      "depth_m": 0.2557613704455264,
+      "points": 52,
+      "strips": 4
+    }
+  ],
+  "reference": [],
+  "matched": []
+}

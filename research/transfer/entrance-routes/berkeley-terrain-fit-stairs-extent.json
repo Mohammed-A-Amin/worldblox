@@ -1,0 +1,23 @@
+{
+  "inside": {
+    "samples": 76412,
+    "finite": 76412,
+    "over_1cm": 0,
+    "min_m": 0.0,
+    "max_m": 0.0
+  },
+  "outside": {
+    "samples": 128924,
+    "finite": 128924,
+    "over_1cm": 0,
+    "min_m": 0.0,
+    "max_m": 0.0
+  },
+  "seam_abs": {
+    "samples": 63690,
+    "finite": 63690,
+    "over_1cm": 0,
+    "min_m": 6.411171682429995e-08,
+    "max_m": 0.0013926011032765473
+  }
+}

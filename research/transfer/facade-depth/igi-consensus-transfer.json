@@ -1,0 +1,112 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": [
+      {
+        "depth_m": 3.577,
+        "area_m2": 139.75,
+        "measured_cells": 457,
+        "bounds": [
+          0.75,
+          68.75,
+          8.75,
+          92.75
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.8606770833333334,
+          "conflicting_fraction": 0.01171875,
+          "accepted": true
+        },
+        "modeled_area_m2": 192.0
+      }
+    ],
+    "primary_consensus": true,
+    "evaluations": {
+      "0": {
+        "spatial_votes": {
+          "602": {
+            "blocks": 1,
+            "median_gain_m": -0.5768705296525486,
+            "fraction_improved": 0.0
+          },
+          "603": {
+            "blocks": 36,
+            "median_gain_m": 0.5768702098395775,
+            "fraction_improved": 1.0
+          },
+          "608": {
+            "blocks": 1,
+            "median_gain_m": -0.5768705437637107,
+            "fraction_improved": 0.0
+          },
+          "611": {
+            "blocks": 37,
+            "median_gain_m": 0.5768702228705695,
+            "fraction_improved": 1.0
+          }
+        },
+        "common": 10983,
+        "changed": 1153,
+        "changes_by_strip": {
+          "602": 16,
+          "603": 537,
+          "608": 14,
+          "611": 586
+        },
+        "changed_mae_m": [
+          1.5349947490709903,
+          0.9919341724872185
+        ]
+      },
+      "1": {
+        "spatial_votes": {
+          "3731": {
+            "blocks": 14,
+            "median_gain_m": 0.5768704723897986,
+            "fraction_improved": 1.0
+          }
+        },
+        "common": 236,
+        "changed": 38,
+        "changes_by_strip": {
+          "3731": 38
+        },
+        "changed_mae_m": [
+          1.7660366039438584,
+          1.189165865677783
+        ]
+      }
+    },
+    "faces": [
+      1804,
+      1604
+    ]
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  },
+  "4": {
+    "projections": []
+  },
+  "5": {
+    "projections": []
+  },
+  "6": {
+    "projections": []
+  },
+  "7": {
+    "projections": []
+  },
+  "8": {
+    "projections": []
+  }
+}

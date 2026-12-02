@@ -1,0 +1,11 @@
+{
+ "image":"DSC_0288.JPG","size":[1000,666],
+ "scope":"The four visible glazed bays along the brick elevation in this photograph, including the small right-frame fragment. Assistant marked the visible bounds and center probes on the native-aspect 1000px image before drawing or computing projections for this camera. Furniture partially occludes lower edges and those bounds are approximate. The rectangular envelopes include masonry above the arched glass in two corners. The lower courtyard and unrelated objects are outside the semantic box audit.",
+ "boxes":[
+ {"box":[85,37,262,290],"clipped":false,"center_probe":[169,159]},
+ {"box":[397,39,558,282],"clipped":false,"center_probe":[478,148],"occluded_base":true},
+ {"box":[693,43,854,283],"clipped":false,"center_probe":[774,152],"occluded_base":true},
+ {"box":[965,65,1000,278],"clipped":true,"center_probe":[990,168]}
+ ],
+ "solid_probes":[[34,146],[324,151],[634,152],[914,153],[375,230],[856,235]]
+}

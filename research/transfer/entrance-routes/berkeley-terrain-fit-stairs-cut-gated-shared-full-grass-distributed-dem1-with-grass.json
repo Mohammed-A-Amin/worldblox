@@ -1,0 +1,26 @@
+{
+  "berkeley-bike-stands": {
+    "stair_ways": 388,
+    "samples": 28050,
+    "missing": 0,
+    "buried_over_2cm": 6095,
+    "above_30cm": 61,
+    "supported": 21894,
+    "minimum_m": -0.40458306515769493,
+    "median_m": 0.027999573477480055,
+    "buried_ways": 298,
+    "buried_within_15cm_of_end": 92
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-dem1": {
+    "stair_ways": 388,
+    "samples": 28050,
+    "missing": 0,
+    "buried_over_2cm": 0,
+    "above_30cm": 377,
+    "supported": 27673,
+    "minimum_m": 0.009299955580630126,
+    "median_m": 0.04000091552734375,
+    "buried_ways": 0,
+    "buried_within_15cm_of_end": 0
+  }
+}

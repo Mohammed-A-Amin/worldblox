@@ -1,0 +1,160 @@
+{
+  "year": 2014,
+  "source": "https://gis.cityofberkeley.info/arcgis3/rest/services/Imagery/ORTHOPHOTO_2014_4in/ImageServer",
+  "chip": "review-2014.jpg",
+  "size": [
+    920,
+    520
+  ],
+  "axis": "x is column from left, y is row from top; zero-based, aligned 920 x 520 pixels, sample pitch 0.05 m. The native 4-inch aerial is coarser than this resampling grid.",
+  "source_tif_sha256": "7b717eaf394b9afb8f1e4222e55284e9b8548c6fc4881d157fc605c036f246a8",
+  "review_jpeg_sha256": "a9dca926eacf51dd2f80fd98c5354e5558d11195abb9359a1d3778deb71b9026",
+  "annotation": "Independent manual reading of only the 2014 chip, nearest-neighbor enlargement with ruler and 2014-only luminance transitions. No other survey marks, fit coordinates, geographic fit results or exports consulted. Orthophoto acquisition and independent map/pose registration contribute additional uncertainty outside the per-point image intervals.",
+  "nose_definition": "Four corner estimates use the outermost contiguous pale step surface where it ends against the dark strip toward the viewer. A thin second pale line runs on the far side of that dark strip and joins the brick field markings; it is visible but its assignment as landing trim or the leading edge of another low tread is ambiguous at this resolution. These two physical boundaries must not be substituted silently.",
+  "stair_order": [
+    "left_outer_nose",
+    "left_bend",
+    "right_bend",
+    "right_outer_nose"
+  ],
+  "stairs": {
+    "left_outer_nose": {
+      "xy": [
+        297,
+        169
+      ],
+      "x_range_px": [
+        293,
+        301
+      ],
+      "y_range_px": [
+        165,
+        173
+      ],
+      "note": "Vertical left edge of the main contiguous pale surface turning diagonally toward the center. Softened rounded turn."
+    },
+    "left_bend": {
+      "xy": [
+        349,
+        199
+      ],
+      "x_range_px": [
+        344,
+        354
+      ],
+      "y_range_px": [
+        196,
+        202
+      ],
+      "note": "Angled pale foreground outline becomes the straight front edge. Transition is rounded/irregular."
+    },
+    "right_bend": {
+      "xy": [
+        553,
+        199
+      ],
+      "x_range_px": [
+        548,
+        558
+      ],
+      "y_range_px": [
+        196,
+        202
+      ],
+      "note": "Straight pale front edge begins slanting back on the right."
+    },
+    "right_outer_nose": {
+      "xy": [
+        608,
+        168
+      ],
+      "x_range_px": [
+        604,
+        612
+      ],
+      "y_range_px": [
+        164,
+        172
+      ],
+      "note": "Oblique pale edge of the main stair reaches the straight right side."
+    }
+  },
+  "alternate_parallel_pale_line": {
+    "role": "Unassigned alternate trace for physical nose identity only; ungraded secondary hypothesis, not added observations or a replacement for the selected points.",
+    "approximate_xy_in_stair_order": [
+      [
+        294,
+        180
+      ],
+      [
+        345,
+        209
+      ],
+      [
+        557,
+        210
+      ],
+      [
+        612,
+        181
+      ]
+    ],
+    "pixel_uncertainty_xy": [
+      6,
+      4
+    ]
+  },
+  "pavement_order": [
+    "left",
+    "center",
+    "right"
+  ],
+  "pavement": {
+    "left": {
+      "xy": [
+        368,
+        291
+      ],
+      "x_range_px": [
+        365,
+        371
+      ],
+      "y_range_px": [
+        288,
+        294
+      ],
+      "note": "Center of the small pale four-way knot where the doubled stripe bands cross."
+    },
+    "center": {
+      "xy": [
+        452,
+        291
+      ],
+      "x_range_px": [
+        449,
+        455
+      ],
+      "y_range_px": [
+        288,
+        294
+      ],
+      "note": "Middle small pale knot on the same transverse double band."
+    },
+    "right": {
+      "xy": [
+        536,
+        292
+      ],
+      "x_range_px": [
+        533,
+        539
+      ],
+      "y_range_px": [
+        289,
+        295
+      ],
+      "note": "Right small pale knot; trees lie farther right, not over this crossing."
+    }
+  },
+  "visibility": "All seven selected image features are visible. Exact tread identity and the rounded corner locations remain less certain than the stripe centers. Vertical position and stair rise are unobservable in this image."
+}

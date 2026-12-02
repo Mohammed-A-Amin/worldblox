@@ -1,0 +1,235 @@
+{
+  "verification": {
+    "meshes_with_topology_defects": [],
+    "paved_surface_seam_area_m2": 506.9975016073527,
+    "paved_surface_unmatched_seam_area_m2": 0.08327871470568553,
+    "physical_extents_m": [
+      1566.136605834961,
+      236.07434463500977,
+      810.2565887451173
+    ],
+    "reloaded_meshes": 1056,
+    "shared_edges_with_paved_surfaces": 109,
+    "shared_terrain_edges_checked": 115,
+    "studio_import": "requires local Roblox Studio inspection",
+    "tiles": 66,
+    "triangles": 2093550,
+    "unique_building_features": 400
+  },
+  "bank-comparison": {
+    "w109187411": {
+      "primary": {
+        "cells": 445,
+        "changed": 43,
+        "mae_changed_m": [
+          0.24197061287771654,
+          0.26189160631789793,
+          0.24280546449797702
+        ],
+        "packages": [
+          "berkeley-campus-full-joins",
+          "berkeley-campus-dry-decks",
+          "berkeley-campus-independent-water"
+        ],
+        "common_cells": 445
+      },
+      "older": {
+        "cells": 438,
+        "changed": 34,
+        "mae_changed_m": [
+          0.2278133734298665,
+          0.22398290238976665,
+          0.22465823593657905
+        ],
+        "packages": [
+          "berkeley-campus-full-joins",
+          "berkeley-campus-dry-decks",
+          "berkeley-campus-independent-water"
+        ],
+        "common_cells": 438
+      }
+    },
+    "w109187414": {
+      "primary": {
+        "cells": 400,
+        "changed": 59,
+        "mae_changed_m": [
+          0.2739445306688915,
+          0.3487902590699203,
+          0.3383488960814936
+        ],
+        "packages": [
+          "berkeley-campus-full-joins",
+          "berkeley-campus-dry-decks",
+          "berkeley-campus-independent-water"
+        ],
+        "common_cells": 400
+      },
+      "older": {
+        "cells": 294,
+        "changed": 23,
+        "mae_changed_m": [
+          0.2467658751144527,
+          0.31193717849816144,
+          0.30058503788059887
+        ],
+        "packages": [
+          "berkeley-campus-full-joins",
+          "berkeley-campus-dry-decks",
+          "berkeley-campus-independent-water"
+        ],
+        "common_cells": 294
+      }
+    }
+  },
+  "walking-joins": {
+    "w109187411": {
+      "raw_reference_bins": 2,
+      "samples_per_lane": 168,
+      "before": {
+        "max_join_interval_m": 0.5816292224125164,
+        "max_interval_m": 0.5816292224125164,
+        "missing": 0,
+        "raw_mae_m": 0.4374238592138866
+      },
+      "after": {
+        "max_join_interval_m": 0.04009561950937268,
+        "max_interval_m": 0.04009561950937268,
+        "missing": 0,
+        "raw_mae_m": 0.09981149932733757
+      }
+    },
+    "w109187414": {
+      "raw_reference_bins": 0,
+      "samples_per_lane": 140,
+      "before": {
+        "max_join_interval_m": 0.637499984847409,
+        "max_interval_m": 0.637499984847409,
+        "missing": 0,
+        "raw_mae_m": null
+      },
+      "after": {
+        "max_join_interval_m": 0.15789027057049054,
+        "max_interval_m": 0.15789027057049054,
+        "missing": 0,
+        "raw_mae_m": null
+      }
+    }
+  },
+  "deck-exposure": {
+    "w109187411": {
+      "before": {
+        "deck_samples": 953,
+        "water_samples": 304,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      },
+      "after": {
+        "deck_samples": 953,
+        "water_samples": 304,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    },
+    "w109187414": {
+      "before": {
+        "deck_samples": 892,
+        "water_samples": 302,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 22
+      },
+      "after": {
+        "deck_samples": 892,
+        "water_samples": 302,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    }
+  },
+  "deck-exposure-0.035-0.01": {
+    "w109187411": {
+      "before": {
+        "deck_samples": 11888,
+        "water_samples": 3764,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.007934272433004708,
+        "landscape_above_3cm": 0
+      },
+      "after": {
+        "deck_samples": 11888,
+        "water_samples": 3764,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    },
+    "w109187414": {
+      "before": {
+        "deck_samples": 11072,
+        "water_samples": 3800,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      },
+      "after": {
+        "deck_samples": 11072,
+        "water_samples": 3800,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    }
+  },
+  "stream-exposure": {
+    "w109187411": {
+      "berkeley-campus-dry-decks": {
+        "water_probes": 2794,
+        "above_land": 1981
+      },
+      "berkeley-campus-independent-water": {
+        "water_probes": 2794,
+        "above_land": 1579
+      },
+      "newly_hidden_m2": 4.02,
+      "newly_exposed_m2": 0.0
+    },
+    "w109187414": {
+      "berkeley-campus-dry-decks": {
+        "water_probes": 2516,
+        "above_land": 1496
+      },
+      "berkeley-campus-independent-water": {
+        "water_probes": 2516,
+        "above_land": 1625
+      },
+      "newly_hidden_m2": 0.0,
+      "newly_exposed_m2": 1.29
+    }
+  },
+  "solver": {
+    "base": "0fa798a99b0ad8469a227e4ceefa9d0bbe4904fecaac931beef5da368bae2137",
+    "margin_m": 0.015,
+    "program": "09b234404d6586d8d17455546e30225e9220ea224c0f8f52900c2d34e2c30bac",
+    "tiles": {
+      "r00_c03": {
+        "constraint_samples": 179,
+        "max_cut_m": 0.4574066698551178,
+        "posts": 2,
+        "water_constraint_samples": 0,
+        "water_max_cut_m": -0.0
+      },
+      "r02_c03": {
+        "constraint_samples": 97,
+        "max_cut_m": 0.08201884478330612,
+        "posts": 1,
+        "water_constraint_samples": 57,
+        "water_max_cut_m": 0.23303210735321045
+      }
+    },
+    "water_margin_m": 0.08
+  }
+}

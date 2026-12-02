@@ -1,0 +1,23 @@
+{
+  "0.6": [
+    208,
+    0
+  ],
+  "1.6": [
+    208,
+    0
+  ],
+  "2.2": [
+    208,
+    0
+  ],
+  "changed_shells": [
+    "r00_c01_w151179441_0_0_0_building"
+  ],
+  "length_m": 4.019707022424954,
+  "lost_roofs": 0,
+  "max_roof_change_m": 0.0,
+  "paired_roof_hits": 240,
+  "probes_per_height": 240,
+  "way": "w681114801"
+}

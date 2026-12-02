@@ -1,0 +1,5602 @@
+{
+  "r11307386": {
+    "primary": {
+      "name": "Social Sciences Building",
+      "returns": 36986,
+      "plane_cells": 250,
+      "area_m2": 296.46201219185883
+    },
+    "reference": {
+      "name": "Social Sciences Building",
+      "returns": 814,
+      "plane_cells": 225,
+      "area_m2": 296.46201219185883
+    }
+  },
+  "r11307387": {
+    "primary": {
+      "name": "Social Sciences Building",
+      "returns": 37002,
+      "plane_cells": 161,
+      "area_m2": 285.0995130398447
+    },
+    "reference": {
+      "name": "Social Sciences Building",
+      "returns": 879,
+      "plane_cells": 149,
+      "area_m2": 285.0995130398447
+    }
+  },
+  "r11307388": {
+    "primary": {
+      "name": "Social Sciences Building",
+      "returns": 368827,
+      "plane_cells": 1145,
+      "area_m2": 2273.603860371964
+    },
+    "reference": {
+      "name": "Social Sciences Building",
+      "returns": 7681,
+      "plane_cells": 1117,
+      "area_m2": 2273.603860371964
+    }
+  },
+  "r14526854.0": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 2272,
+      "plane_cells": 28,
+      "area_m2": 36.12474814426502
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 150,
+      "plane_cells": 25,
+      "area_m2": 36.12474814426502
+    }
+  },
+  "r1734951": {
+    "primary": {
+      "name": "Hearst Memorial Gymnasium",
+      "returns": 807876,
+      "plane_cells": 3166,
+      "area_m2": 5581.852434237545
+    },
+    "reference": {
+      "name": "Hearst Memorial Gymnasium",
+      "returns": 16963,
+      "plane_cells": 3010,
+      "area_m2": 5581.852434237545
+    }
+  },
+  "r1734952.0": {
+    "primary": {
+      "name": "Spieker Aquatics Complex",
+      "returns": 88844,
+      "plane_cells": 1075,
+      "area_m2": 1460.5705330507399
+    },
+    "reference": {
+      "name": "Spieker Aquatics Complex",
+      "returns": 3252,
+      "plane_cells": 760,
+      "area_m2": 1460.5705330507399
+    }
+  },
+  "r1734979.0": {
+    "primary": {
+      "name": null,
+      "returns": 3962885,
+      "plane_cells": 19784,
+      "area_m2": 22931.845433810144
+    },
+    "reference": {
+      "name": null,
+      "returns": 74360,
+      "plane_cells": 13543,
+      "area_m2": 22931.845433810144
+    }
+  },
+  "r18934": {
+    "primary": {
+      "name": "Dwinelle Hall",
+      "returns": 437522,
+      "plane_cells": 4936,
+      "area_m2": 5756.88801806136
+    },
+    "reference": {
+      "name": "Dwinelle Hall",
+      "returns": 17908,
+      "plane_cells": 4614,
+      "area_m2": 5756.88801806136
+    }
+  },
+  "r18935": {
+    "primary": {
+      "name": "Cory Hall",
+      "returns": 431838,
+      "plane_cells": 2556,
+      "area_m2": 3457.574574097873
+    },
+    "reference": {
+      "name": "Cory Hall",
+      "returns": 11506,
+      "plane_cells": 2341,
+      "area_m2": 3457.574574097873
+    }
+  },
+  "r21101300": {
+    "primary": {
+      "name": "Main Stacks",
+      "returns": 178640,
+      "plane_cells": 977,
+      "area_m2": 1384.6150979494419
+    },
+    "reference": {
+      "name": "Main Stacks",
+      "returns": 1675,
+      "plane_cells": 227,
+      "area_m2": 1384.6150979494419
+    }
+  },
+  "r21101411": {
+    "primary": {
+      "name": "Doe Memorial Library",
+      "returns": 710969,
+      "plane_cells": 3357,
+      "area_m2": 5140.583903311183
+    },
+    "reference": {
+      "name": "Doe Memorial Library",
+      "returns": 17469,
+      "plane_cells": 3120,
+      "area_m2": 5140.583903311183
+    }
+  },
+  "r21240821": {
+    "primary": {
+      "name": "2176 Kittredge Street",
+      "returns": 225060,
+      "plane_cells": 1465,
+      "area_m2": 2300.3417864426738
+    },
+    "reference": {
+      "name": "2176 Kittredge Street",
+      "returns": 2634,
+      "plane_cells": 435,
+      "area_m2": 2300.3417864426738
+    }
+  },
+  "r4202073": {
+    "primary": {
+      "name": "\u03a3\u0391\u0395",
+      "returns": 54730,
+      "plane_cells": 548,
+      "area_m2": 694.8816275083179
+    },
+    "reference": {
+      "name": "\u03a3\u0391\u0395",
+      "returns": 3763,
+      "plane_cells": 492,
+      "area_m2": 694.8816275083179
+    }
+  },
+  "r6411209": {
+    "primary": {
+      "name": "Evans Hall",
+      "returns": 387129,
+      "plane_cells": 1019,
+      "area_m2": 2026.078735940771
+    },
+    "reference": {
+      "name": "Evans Hall",
+      "returns": 7762,
+      "plane_cells": 991,
+      "area_m2": 2026.078735940771
+    }
+  },
+  "r6415953.1": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.07612889595200037
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.07612889595200037
+    }
+  },
+  "r6415953.4": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.9091991493168701
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.9091991493168701
+    }
+  },
+  "r6632461.0": {
+    "primary": {
+      "name": "David Brower Center",
+      "returns": 145442,
+      "plane_cells": 580,
+      "area_m2": 1043.6430506340528
+    },
+    "reference": {
+      "name": "David Brower Center",
+      "returns": 3209,
+      "plane_cells": 580,
+      "area_m2": 1043.6430506340528
+    }
+  },
+  "r6632462": {
+    "primary": {
+      "name": "Gaia Building",
+      "returns": 64294,
+      "plane_cells": 307,
+      "area_m2": 1164.604283377418
+    },
+    "reference": {
+      "name": "Gaia Building",
+      "returns": 1272,
+      "plane_cells": 305,
+      "area_m2": 1164.604283377418
+    }
+  },
+  "r6632463": {
+    "primary": {
+      "name": null,
+      "returns": 50576,
+      "plane_cells": 219,
+      "area_m2": 457.72298482209015
+    },
+    "reference": {
+      "name": null,
+      "returns": 1579,
+      "plane_cells": 284,
+      "area_m2": 457.72298482209015
+    }
+  },
+  "r6632464": {
+    "primary": {
+      "name": null,
+      "returns": 271000,
+      "plane_cells": 1036,
+      "area_m2": 1927.5197895631675
+    },
+    "reference": {
+      "name": null,
+      "returns": 5302,
+      "plane_cells": 1212,
+      "area_m2": 1927.5197895631675
+    }
+  },
+  "r6632465": {
+    "primary": {
+      "name": "David Brower Center",
+      "returns": 22770,
+      "plane_cells": 86,
+      "area_m2": 186.4327518230176
+    },
+    "reference": {
+      "name": "David Brower Center",
+      "returns": 572,
+      "plane_cells": 77,
+      "area_m2": 186.4327518230176
+    }
+  },
+  "r6632466": {
+    "primary": {
+      "name": "David Brower Center",
+      "returns": 21567,
+      "plane_cells": 108,
+      "area_m2": 175.81270023456844
+    },
+    "reference": {
+      "name": "David Brower Center",
+      "returns": 470,
+      "plane_cells": 101,
+      "area_m2": 175.81270023456844
+    }
+  },
+  "r6963702": {
+    "primary": {
+      "name": "The Wright Institute",
+      "returns": 42443,
+      "plane_cells": 454,
+      "area_m2": 553.6124404328157
+    },
+    "reference": {
+      "name": "The Wright Institute",
+      "returns": 2840,
+      "plane_cells": 365,
+      "area_m2": 553.6124404328157
+    }
+  },
+  "r7981332": {
+    "primary": {
+      "name": "Wheeler Hall",
+      "returns": 366928,
+      "plane_cells": 1767,
+      "area_m2": 2541.1046080147735
+    },
+    "reference": {
+      "name": "Wheeler Hall",
+      "returns": 8321,
+      "plane_cells": 1683,
+      "area_m2": 2541.1046080147735
+    }
+  },
+  "r94099": {
+    "primary": {
+      "name": "Valley Life Sciences Building",
+      "returns": 686014,
+      "plane_cells": 6060,
+      "area_m2": 8832.444499955684
+    },
+    "reference": {
+      "name": "Valley Life Sciences Building",
+      "returns": 30743,
+      "plane_cells": 5549,
+      "area_m2": 8832.444499955684
+    }
+  },
+  "r945393.0": {
+    "primary": {
+      "name": "International House",
+      "returns": 392296,
+      "plane_cells": 2805,
+      "area_m2": 3995.166505438207
+    },
+    "reference": {
+      "name": "International House",
+      "returns": 20847,
+      "plane_cells": 2398,
+      "area_m2": 3995.166505438207
+    }
+  },
+  "w1007177038": {
+    "primary": {
+      "name": "The Durant",
+      "returns": 96503,
+      "plane_cells": 183,
+      "area_m2": 618.0734887030005
+    },
+    "reference": {
+      "name": "The Durant",
+      "returns": 487,
+      "plane_cells": 109,
+      "area_m2": 618.0734887030005
+    }
+  },
+  "w1008968284": {
+    "primary": {
+      "name": "The Standard",
+      "returns": 372714,
+      "plane_cells": 1043,
+      "area_m2": 2152.264885269511
+    },
+    "reference": {
+      "name": "The Standard",
+      "returns": 6477,
+      "plane_cells": 1541,
+      "area_m2": 2152.264885269511
+    }
+  },
+  "w1013163022": {
+    "primary": {
+      "name": "Residence Inn by Marriott Berkeley",
+      "returns": 52801,
+      "plane_cells": 112,
+      "area_m2": 677.9703767289664
+    },
+    "reference": {
+      "name": "Residence Inn by Marriott Berkeley",
+      "returns": 43,
+      "plane_cells": 0,
+      "area_m2": 677.9703767289664
+    }
+  },
+  "w1013163023": {
+    "primary": {
+      "name": "Residence Inn by Marriott Berkeley",
+      "returns": 53048,
+      "plane_cells": 222,
+      "area_m2": 895.4672214769199
+    },
+    "reference": {
+      "name": "Residence Inn by Marriott Berkeley",
+      "returns": 337,
+      "plane_cells": 29,
+      "area_m2": 895.4672214769199
+    }
+  },
+  "w1013163515": {
+    "primary": {
+      "name": "The Campanile (Sather Tower)",
+      "returns": 7390,
+      "plane_cells": 0,
+      "area_m2": 44.250801051785515
+    },
+    "reference": {
+      "name": "The Campanile (Sather Tower)",
+      "returns": 185,
+      "plane_cells": 0,
+      "area_m2": 44.250801051785515
+    }
+  },
+  "w1013176542": {
+    "primary": {
+      "name": null,
+      "returns": 3453,
+      "plane_cells": 10,
+      "area_m2": 30.852613769662668
+    },
+    "reference": {
+      "name": null,
+      "returns": 118,
+      "plane_cells": 7,
+      "area_m2": 30.852613769662668
+    }
+  },
+  "w1013176579": {
+    "primary": {
+      "name": "International House",
+      "returns": 3867,
+      "plane_cells": 27,
+      "area_m2": 49.21199128003147
+    },
+    "reference": {
+      "name": "International House",
+      "returns": 240,
+      "plane_cells": 24,
+      "area_m2": 49.21199128003147
+    }
+  },
+  "w1013176600": {
+    "primary": {
+      "name": "Stadium Parking Garage",
+      "returns": 589107,
+      "plane_cells": 6668,
+      "area_m2": 6903.086829270871
+    },
+    "reference": {
+      "name": "Stadium Parking Garage",
+      "returns": 35523,
+      "plane_cells": 6580,
+      "area_m2": 6903.086829270871
+    }
+  },
+  "w1013182098": {
+    "primary": {
+      "name": null,
+      "returns": 1478,
+      "plane_cells": 12,
+      "area_m2": 24.14094662470682
+    },
+    "reference": {
+      "name": null,
+      "returns": 28,
+      "plane_cells": 0,
+      "area_m2": 24.14094662470682
+    }
+  },
+  "w1013182108": {
+    "primary": {
+      "name": null,
+      "returns": 1931,
+      "plane_cells": 21,
+      "area_m2": 33.33640718638051
+    },
+    "reference": {
+      "name": null,
+      "returns": 129,
+      "plane_cells": 21,
+      "area_m2": 33.33640718638051
+    }
+  },
+  "w1013182110": {
+    "primary": {
+      "name": null,
+      "returns": 22329,
+      "plane_cells": 216,
+      "area_m2": 294.6734973350969
+    },
+    "reference": {
+      "name": null,
+      "returns": 1111,
+      "plane_cells": 133,
+      "area_m2": 294.6734973350969
+    }
+  },
+  "w1024370045": {
+    "primary": {
+      "name": "Anchor House",
+      "returns": 469583,
+      "plane_cells": 2662,
+      "area_m2": 3662.7813606479535
+    },
+    "reference": {
+      "name": "Anchor House",
+      "returns": 8039,
+      "plane_cells": 1648,
+      "area_m2": 3662.7813606479535
+    }
+  },
+  "w1034706054": {
+    "primary": {
+      "name": null,
+      "returns": 18703,
+      "plane_cells": 89,
+      "area_m2": 144.87497720350734
+    },
+    "reference": {
+      "name": null,
+      "returns": 393,
+      "plane_cells": 74,
+      "area_m2": 144.87497720350734
+    }
+  },
+  "w1035238649": {
+    "primary": {
+      "name": null,
+      "returns": 1138,
+      "plane_cells": 11,
+      "area_m2": 21.915215361518328
+    },
+    "reference": {
+      "name": null,
+      "returns": 59,
+      "plane_cells": 5,
+      "area_m2": 21.915215361518328
+    }
+  },
+  "w1037015080": {
+    "primary": {
+      "name": null,
+      "returns": 5524,
+      "plane_cells": 43,
+      "area_m2": 73.55762976693886
+    },
+    "reference": {
+      "name": null,
+      "returns": 334,
+      "plane_cells": 14,
+      "area_m2": 73.55762976693886
+    }
+  },
+  "w1037276017": {
+    "primary": {
+      "name": null,
+      "returns": 4818,
+      "plane_cells": 23,
+      "area_m2": 52.20502411019099
+    },
+    "reference": {
+      "name": null,
+      "returns": 182,
+      "plane_cells": 15,
+      "area_m2": 52.20502411019099
+    }
+  },
+  "w1039496978": {
+    "primary": {
+      "name": null,
+      "returns": 22054,
+      "plane_cells": 127,
+      "area_m2": 179.84550140559062
+    },
+    "reference": {
+      "name": null,
+      "returns": 497,
+      "plane_cells": 110,
+      "area_m2": 179.84550140559062
+    }
+  },
+  "w1068362916": {
+    "primary": {
+      "name": null,
+      "returns": 46564,
+      "plane_cells": 428,
+      "area_m2": 666.7884967041002
+    },
+    "reference": {
+      "name": null,
+      "returns": 1496,
+      "plane_cells": 300,
+      "area_m2": 666.7884967041002
+    }
+  },
+  "w1080852429": {
+    "primary": {
+      "name": null,
+      "returns": 12260,
+      "plane_cells": 102,
+      "area_m2": 165.9446666122824
+    },
+    "reference": {
+      "name": null,
+      "returns": 766,
+      "plane_cells": 63,
+      "area_m2": 165.9446666122824
+    }
+  },
+  "w1090888144": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 71859,
+      "plane_cells": 547,
+      "area_m2": 793.1249422087853
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 4084,
+      "plane_cells": 602,
+      "area_m2": 793.1249422087853
+    }
+  },
+  "w1090888145": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 44411,
+      "plane_cells": 281,
+      "area_m2": 471.8330037724099
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 2471,
+      "plane_cells": 255,
+      "area_m2": 471.8330037724099
+    }
+  },
+  "w1090888146": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 10958,
+      "plane_cells": 129,
+      "area_m2": 168.48847113861
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 648,
+      "plane_cells": 110,
+      "area_m2": 168.48847113861
+    }
+  },
+  "w1090888147": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 8731,
+      "plane_cells": 60,
+      "area_m2": 108.42336660022032
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 442,
+      "plane_cells": 58,
+      "area_m2": 108.42336660022032
+    }
+  },
+  "w1090888165": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 69200,
+      "plane_cells": 429,
+      "area_m2": 787.4089994146361
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 4719,
+      "plane_cells": 354,
+      "area_m2": 787.4089994146361
+    }
+  },
+  "w109187417": {
+    "primary": {
+      "name": "Natural Resources Laboratory",
+      "returns": 88116,
+      "plane_cells": 384,
+      "area_m2": 671.8645330767616
+    },
+    "reference": {
+      "name": "Natural Resources Laboratory",
+      "returns": 1966,
+      "plane_cells": 419,
+      "area_m2": 671.8645330767616
+    }
+  },
+  "w109187426": {
+    "primary": {
+      "name": "Oxford Research Unit",
+      "returns": 195125,
+      "plane_cells": 211,
+      "area_m2": 3063.5677973916763
+    },
+    "reference": {
+      "name": "Oxford Research Unit",
+      "returns": 3832,
+      "plane_cells": 198,
+      "area_m2": 3063.5677973916763
+    }
+  },
+  "w109189907": {
+    "primary": {
+      "name": null,
+      "returns": 61763,
+      "plane_cells": 657,
+      "area_m2": 988.8124820670728
+    },
+    "reference": {
+      "name": null,
+      "returns": 1032,
+      "plane_cells": 126,
+      "area_m2": 988.8124820670728
+    }
+  },
+  "w109189909": {
+    "primary": {
+      "name": null,
+      "returns": 223422,
+      "plane_cells": 3497,
+      "area_m2": 3776.5277417179254
+    },
+    "reference": {
+      "name": null,
+      "returns": 7092,
+      "plane_cells": 2270,
+      "area_m2": 3776.5277417179254
+    }
+  },
+  "w109189911": {
+    "primary": {
+      "name": null,
+      "returns": 23512,
+      "plane_cells": 344,
+      "area_m2": 370.98929166230204
+    },
+    "reference": {
+      "name": null,
+      "returns": 1082,
+      "plane_cells": 321,
+      "area_m2": 370.98929166230204
+    }
+  },
+  "w109189912": {
+    "primary": {
+      "name": null,
+      "returns": 534744,
+      "plane_cells": 2721,
+      "area_m2": 3787.3979452128137
+    },
+    "reference": {
+      "name": null,
+      "returns": 11590,
+      "plane_cells": 3188,
+      "area_m2": 3787.3979452128137
+    }
+  },
+  "w109190447": {
+    "primary": {
+      "name": "O'Brien Breezeway",
+      "returns": 20702,
+      "plane_cells": 10,
+      "area_m2": 130.53819555925347
+    },
+    "reference": {
+      "name": "O'Brien Breezeway",
+      "returns": 550,
+      "plane_cells": 9,
+      "area_m2": 130.53819555925347
+    }
+  },
+  "w109191196.0": {
+    "primary": {
+      "name": "Bancroft Dance Studio",
+      "returns": 31606,
+      "plane_cells": 299,
+      "area_m2": 419.8795475322375
+    },
+    "reference": {
+      "name": "Bancroft Dance Studio",
+      "returns": 1330,
+      "plane_cells": 283,
+      "area_m2": 419.8795475322375
+    }
+  },
+  "w109191426": {
+    "primary": {
+      "name": "2251 College Building (Archaeological Research Facility)",
+      "returns": 48188,
+      "plane_cells": 531,
+      "area_m2": 584.1594812472015
+    },
+    "reference": {
+      "name": "2251 College Building (Archaeological Research Facility)",
+      "returns": 2884,
+      "plane_cells": 457,
+      "area_m2": 584.1594812472015
+    }
+  },
+  "w109191619": {
+    "primary": {
+      "name": "Architects & Engineers",
+      "returns": 22568,
+      "plane_cells": 113,
+      "area_m2": 176.56628080965265
+    },
+    "reference": {
+      "name": "Architects & Engineers",
+      "returns": 520,
+      "plane_cells": 110,
+      "area_m2": 176.56628080965265
+    }
+  },
+  "w109193724": {
+    "primary": {
+      "name": "Ida Louise Jackson Graduate House",
+      "returns": 39341,
+      "plane_cells": 405,
+      "area_m2": 1431.7907175122716
+    },
+    "reference": {
+      "name": "Ida Louise Jackson Graduate House",
+      "returns": 2618,
+      "plane_cells": 323,
+      "area_m2": 1431.7907175122716
+    }
+  },
+  "w1098756727": {
+    "primary": {
+      "name": "Press Coffee",
+      "returns": 1945,
+      "plane_cells": 9,
+      "area_m2": 31.75829722400708
+    },
+    "reference": {
+      "name": "Press Coffee",
+      "returns": 104,
+      "plane_cells": 4,
+      "area_m2": 31.75829722400708
+    }
+  },
+  "w109969437": {
+    "primary": {
+      "name": null,
+      "returns": 1594,
+      "plane_cells": 12,
+      "area_m2": 31.744283263849827
+    },
+    "reference": {
+      "name": null,
+      "returns": 93,
+      "plane_cells": 1,
+      "area_m2": 31.744283263849827
+    }
+  },
+  "w1099694530": {
+    "primary": {
+      "name": null,
+      "returns": 957,
+      "plane_cells": 7,
+      "area_m2": 24.086013805714096
+    },
+    "reference": {
+      "name": null,
+      "returns": 39,
+      "plane_cells": 2,
+      "area_m2": 24.086013805714096
+    }
+  },
+  "w1099761195": {
+    "primary": {
+      "name": null,
+      "returns": 2339,
+      "plane_cells": 0,
+      "area_m2": 28.41432914193993
+    },
+    "reference": {
+      "name": null,
+      "returns": 102,
+      "plane_cells": 0,
+      "area_m2": 28.41432914193993
+    }
+  },
+  "w118112312": {
+    "primary": {
+      "name": null,
+      "returns": 12648,
+      "plane_cells": 111,
+      "area_m2": 164.42886271006955
+    },
+    "reference": {
+      "name": null,
+      "returns": 755,
+      "plane_cells": 83,
+      "area_m2": 164.42886271006955
+    }
+  },
+  "w118112313": {
+    "primary": {
+      "name": null,
+      "returns": 26220,
+      "plane_cells": 173,
+      "area_m2": 309.4390478656492
+    },
+    "reference": {
+      "name": null,
+      "returns": 1604,
+      "plane_cells": 134,
+      "area_m2": 309.4390478656492
+    }
+  },
+  "w118112314": {
+    "primary": {
+      "name": null,
+      "returns": 18716,
+      "plane_cells": 191,
+      "area_m2": 242.2411734451268
+    },
+    "reference": {
+      "name": null,
+      "returns": 1184,
+      "plane_cells": 147,
+      "area_m2": 242.2411734451268
+    }
+  },
+  "w118112324": {
+    "primary": {
+      "name": "Berkeley Haas Entrepreneurship Hub",
+      "returns": 15753,
+      "plane_cells": 130,
+      "area_m2": 202.86191224113665
+    },
+    "reference": {
+      "name": "Berkeley Haas Entrepreneurship Hub",
+      "returns": 957,
+      "plane_cells": 132,
+      "area_m2": 202.86191224113665
+    }
+  },
+  "w118112329": {
+    "primary": {
+      "name": null,
+      "returns": 14910,
+      "plane_cells": 141,
+      "area_m2": 191.9860934163074
+    },
+    "reference": {
+      "name": null,
+      "returns": 963,
+      "plane_cells": 106,
+      "area_m2": 191.9860934163074
+    }
+  },
+  "w1226669349": {
+    "primary": {
+      "name": null,
+      "returns": 15403,
+      "plane_cells": 51,
+      "area_m2": 94.15465287232408
+    },
+    "reference": {
+      "name": null,
+      "returns": 196,
+      "plane_cells": 6,
+      "area_m2": 94.15465287232408
+    }
+  },
+  "w1228693172": {
+    "primary": {
+      "name": null,
+      "returns": 5009,
+      "plane_cells": 28,
+      "area_m2": 77.52373031616662
+    },
+    "reference": {
+      "name": null,
+      "returns": 234,
+      "plane_cells": 15,
+      "area_m2": 77.52373031616662
+    }
+  },
+  "w1240919637": {
+    "primary": {
+      "name": null,
+      "returns": 140,
+      "plane_cells": 0,
+      "area_m2": 3.24196395023199
+    },
+    "reference": {
+      "name": null,
+      "returns": 1,
+      "plane_cells": 0,
+      "area_m2": 3.24196395023199
+    }
+  },
+  "w124123321": {
+    "primary": {
+      "name": null,
+      "returns": 12447,
+      "plane_cells": 161,
+      "area_m2": 204.07448701530876
+    },
+    "reference": {
+      "name": null,
+      "returns": 567,
+      "plane_cells": 149,
+      "area_m2": 204.07448701530876
+    }
+  },
+  "w124123322": {
+    "primary": {
+      "name": null,
+      "returns": 11264,
+      "plane_cells": 135,
+      "area_m2": 178.3916128650843
+    },
+    "reference": {
+      "name": null,
+      "returns": 488,
+      "plane_cells": 123,
+      "area_m2": 178.3916128650843
+    }
+  },
+  "w124123324": {
+    "primary": {
+      "name": null,
+      "returns": 11958,
+      "plane_cells": 155,
+      "area_m2": 207.98277383956074
+    },
+    "reference": {
+      "name": null,
+      "returns": 544,
+      "plane_cells": 147,
+      "area_m2": 207.98277383956074
+    }
+  },
+  "w124123325": {
+    "primary": {
+      "name": null,
+      "returns": 3295,
+      "plane_cells": 42,
+      "area_m2": 199.351192518757
+    },
+    "reference": {
+      "name": null,
+      "returns": 149,
+      "plane_cells": 40,
+      "area_m2": 199.351192518757
+    }
+  },
+  "w124123326": {
+    "primary": {
+      "name": null,
+      "returns": 15498,
+      "plane_cells": 194,
+      "area_m2": 254.11359562743613
+    },
+    "reference": {
+      "name": null,
+      "returns": 692,
+      "plane_cells": 165,
+      "area_m2": 254.11359562743613
+    }
+  },
+  "w124123327": {
+    "primary": {
+      "name": null,
+      "returns": 27836,
+      "plane_cells": 308,
+      "area_m2": 431.10884069300823
+    },
+    "reference": {
+      "name": null,
+      "returns": 1260,
+      "plane_cells": 288,
+      "area_m2": 431.10884069300823
+    }
+  },
+  "w1248812994": {
+    "primary": {
+      "name": "Cupola of the Old Chemistry Building",
+      "returns": 251,
+      "plane_cells": 0,
+      "area_m2": 8.046217213185397
+    },
+    "reference": {
+      "name": "Cupola of the Old Chemistry Building",
+      "returns": 24,
+      "plane_cells": 0,
+      "area_m2": 8.046217213185397
+    }
+  },
+  "w1278116898": {
+    "primary": {
+      "name": "Hub Bancroft",
+      "returns": 150879,
+      "plane_cells": 829,
+      "area_m2": 1240.187151824416
+    },
+    "reference": {
+      "name": "Hub Bancroft",
+      "returns": 3518,
+      "plane_cells": 744,
+      "area_m2": 1240.187151824416
+    }
+  },
+  "w128463206": {
+    "primary": {
+      "name": null,
+      "returns": 18835,
+      "plane_cells": 142,
+      "area_m2": 202.39720502637522
+    },
+    "reference": {
+      "name": null,
+      "returns": 1007,
+      "plane_cells": 107,
+      "area_m2": 202.39720502637522
+    }
+  },
+  "w1314520871": {
+    "primary": {
+      "name": "The Law Building",
+      "returns": 1123,
+      "plane_cells": 13,
+      "area_m2": 19.769612777690575
+    },
+    "reference": {
+      "name": "The Law Building",
+      "returns": 38,
+      "plane_cells": 0,
+      "area_m2": 19.769612777690575
+    }
+  },
+  "w1314520877": {
+    "primary": {
+      "name": null,
+      "returns": 66,
+      "plane_cells": 0,
+      "area_m2": 5.084728015757644
+    },
+    "reference": {
+      "name": null,
+      "returns": 4,
+      "plane_cells": 0,
+      "area_m2": 5.084728015757644
+    }
+  },
+  "w1314520880": {
+    "primary": {
+      "name": "The Law Building",
+      "returns": 5760,
+      "plane_cells": 49,
+      "area_m2": 82.51333912250277
+    },
+    "reference": {
+      "name": "The Law Building",
+      "returns": 336,
+      "plane_cells": 36,
+      "area_m2": 82.51333912250277
+    }
+  },
+  "w1321995812": {
+    "primary": {
+      "name": null,
+      "returns": 4670,
+      "plane_cells": 37,
+      "area_m2": 70.58935333956045
+    },
+    "reference": {
+      "name": null,
+      "returns": 175,
+      "plane_cells": 43,
+      "area_m2": 70.58935333956045
+    }
+  },
+  "w1321995816": {
+    "primary": {
+      "name": null,
+      "returns": 9774,
+      "plane_cells": 112,
+      "area_m2": 158.23659141247873
+    },
+    "reference": {
+      "name": null,
+      "returns": 448,
+      "plane_cells": 116,
+      "area_m2": 158.23659141247873
+    }
+  },
+  "w1341427607": {
+    "primary": {
+      "name": null,
+      "returns": 2010,
+      "plane_cells": 8,
+      "area_m2": 25.21821577612865
+    },
+    "reference": {
+      "name": null,
+      "returns": 148,
+      "plane_cells": 3,
+      "area_m2": 25.21821577612865
+    }
+  },
+  "w1345306086": {
+    "primary": {
+      "name": "Bancroft Dance Studio",
+      "returns": 1779,
+      "plane_cells": 9,
+      "area_m2": 23.335021158546112
+    },
+    "reference": {
+      "name": "Bancroft Dance Studio",
+      "returns": 64,
+      "plane_cells": 6,
+      "area_m2": 23.335021158546112
+    }
+  },
+  "w1371942534": {
+    "primary": {
+      "name": "Earl F. Cheit Hall",
+      "returns": 66994,
+      "plane_cells": 658,
+      "area_m2": 835.5317095220028
+    },
+    "reference": {
+      "name": "Earl F. Cheit Hall",
+      "returns": 4341,
+      "plane_cells": 532,
+      "area_m2": 835.5317095220028
+    }
+  },
+  "w1373999643": {
+    "primary": {
+      "name": null,
+      "returns": 7662,
+      "plane_cells": 53,
+      "area_m2": 102.74228791569043
+    },
+    "reference": {
+      "name": null,
+      "returns": 415,
+      "plane_cells": 39,
+      "area_m2": 102.74228791569043
+    }
+  },
+  "w1375154401": {
+    "primary": {
+      "name": null,
+      "returns": 8818,
+      "plane_cells": 3,
+      "area_m2": 57.74420521226999
+    },
+    "reference": {
+      "name": null,
+      "returns": 363,
+      "plane_cells": 0,
+      "area_m2": 57.74420521226999
+    }
+  },
+  "w1377139715": {
+    "primary": {
+      "name": null,
+      "returns": 2094,
+      "plane_cells": 0,
+      "area_m2": 10.47200157859282
+    },
+    "reference": {
+      "name": null,
+      "returns": 65,
+      "plane_cells": 0,
+      "area_m2": 10.47200157859282
+    }
+  },
+  "w1379450170": {
+    "primary": {
+      "name": null,
+      "returns": 2459,
+      "plane_cells": 0,
+      "area_m2": 52.04252066470671
+    },
+    "reference": {
+      "name": null,
+      "returns": 253,
+      "plane_cells": 0,
+      "area_m2": 52.04252066470671
+    }
+  },
+  "w1389946257": {
+    "primary": {
+      "name": null,
+      "returns": 240,
+      "plane_cells": 0,
+      "area_m2": 7.383654202072954
+    },
+    "reference": {
+      "name": null,
+      "returns": 13,
+      "plane_cells": 0,
+      "area_m2": 7.383654202072954
+    }
+  },
+  "w1428117489": {
+    "primary": {
+      "name": null,
+      "returns": 7488,
+      "plane_cells": 29,
+      "area_m2": 131.8701088517617
+    },
+    "reference": {
+      "name": null,
+      "returns": 354,
+      "plane_cells": 7,
+      "area_m2": 131.8701088517617
+    }
+  },
+  "w1460048471": {
+    "primary": {
+      "name": "The Gateway",
+      "returns": 476420,
+      "plane_cells": 6118,
+      "area_m2": 6993.488032575179
+    },
+    "reference": {
+      "name": "The Gateway",
+      "returns": 17518,
+      "plane_cells": 2970,
+      "area_m2": 6993.488032575179
+    }
+  },
+  "w1460053151": {
+    "primary": {
+      "name": "Undergraduate Academic Building",
+      "returns": 43984,
+      "plane_cells": 478,
+      "area_m2": 649.9164557053049
+    },
+    "reference": {
+      "name": "Undergraduate Academic Building",
+      "returns": 743,
+      "plane_cells": 79,
+      "area_m2": 649.9164557053049
+    }
+  },
+  "w1460053152": {
+    "primary": {
+      "name": "Undergraduate Academic Building",
+      "returns": 73564,
+      "plane_cells": 402,
+      "area_m2": 820.7239217960092
+    },
+    "reference": {
+      "name": "Undergraduate Academic Building",
+      "returns": 2035,
+      "plane_cells": 82,
+      "area_m2": 820.7239217960092
+    }
+  },
+  "w1460053153": {
+    "primary": {
+      "name": "Undergraduate Academic Building",
+      "returns": 13171,
+      "plane_cells": 199,
+      "area_m2": 237.53428553558396
+    },
+    "reference": {
+      "name": "Undergraduate Academic Building",
+      "returns": 59,
+      "plane_cells": 0,
+      "area_m2": 237.53428553558396
+    }
+  },
+  "w1543112788": {
+    "primary": {
+      "name": null,
+      "returns": 20223,
+      "plane_cells": 55,
+      "area_m2": 158.72097678175814
+    },
+    "reference": {
+      "name": null,
+      "returns": 376,
+      "plane_cells": 64,
+      "area_m2": 158.72097678175814
+    }
+  },
+  "w1549191798": {
+    "primary": {
+      "name": null,
+      "returns": 1724,
+      "plane_cells": 5,
+      "area_m2": 27.035832813264683
+    },
+    "reference": {
+      "name": null,
+      "returns": 43,
+      "plane_cells": 2,
+      "area_m2": 27.035832813264683
+    }
+  },
+  "w1554386339": {
+    "primary": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 454309,
+      "plane_cells": 2398,
+      "area_m2": 3472.5632739638368
+    },
+    "reference": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 9410,
+      "plane_cells": 2245,
+      "area_m2": 3472.5632739638368
+    }
+  },
+  "w1562322753": {
+    "primary": {
+      "name": null,
+      "returns": 2525,
+      "plane_cells": 15,
+      "area_m2": 25.68140928880864
+    },
+    "reference": {
+      "name": null,
+      "returns": 45,
+      "plane_cells": 10,
+      "area_m2": 25.68140928880864
+    }
+  },
+  "w1573505055": {
+    "primary": {
+      "name": null,
+      "returns": 232,
+      "plane_cells": 0,
+      "area_m2": 5.220228968447806
+    },
+    "reference": {
+      "name": null,
+      "returns": 7,
+      "plane_cells": 0,
+      "area_m2": 5.220228968447806
+    }
+  },
+  "w184405432": {
+    "primary": {
+      "name": "The Berk",
+      "returns": 47190,
+      "plane_cells": 263,
+      "area_m2": 609.2380944216274
+    },
+    "reference": {
+      "name": "The Berk",
+      "returns": 3578,
+      "plane_cells": 205,
+      "area_m2": 609.2380944216274
+    }
+  },
+  "w184876640": {
+    "primary": {
+      "name": null,
+      "returns": 32126,
+      "plane_cells": 149,
+      "area_m2": 502.9412870306781
+    },
+    "reference": {
+      "name": null,
+      "returns": 714,
+      "plane_cells": 137,
+      "area_m2": 502.9412870306781
+    }
+  },
+  "w185769348": {
+    "primary": {
+      "name": "Sherman Hall",
+      "returns": 51379,
+      "plane_cells": 164,
+      "area_m2": 308.3279889169309
+    },
+    "reference": {
+      "name": "Sherman Hall",
+      "returns": 1625,
+      "plane_cells": 168,
+      "area_m2": 308.3279889169309
+    }
+  },
+  "w185769351": {
+    "primary": {
+      "name": "African American Theme House",
+      "returns": 55295,
+      "plane_cells": 223,
+      "area_m2": 345.57746821006117
+    },
+    "reference": {
+      "name": "African American Theme House",
+      "returns": 1752,
+      "plane_cells": 228,
+      "area_m2": 345.57746821006117
+    }
+  },
+  "w185769353": {
+    "primary": {
+      "name": "Andres Castro Arms",
+      "returns": 113351,
+      "plane_cells": 335,
+      "area_m2": 682.3041609582159
+    },
+    "reference": {
+      "name": "Andres Castro Arms",
+      "returns": 3705,
+      "plane_cells": 297,
+      "area_m2": 682.3041609582159
+    }
+  },
+  "w185769362": {
+    "primary": {
+      "name": "Wolf House",
+      "returns": 24427,
+      "plane_cells": 162,
+      "area_m2": 304.1384461162113
+    },
+    "reference": {
+      "name": "Wolf House",
+      "returns": 1643,
+      "plane_cells": 119,
+      "area_m2": 304.1384461162113
+    }
+  },
+  "w185769363": {
+    "primary": {
+      "name": "Davis House",
+      "returns": 90699,
+      "plane_cells": 387,
+      "area_m2": 558.2767492737064
+    },
+    "reference": {
+      "name": "Davis House",
+      "returns": 2924,
+      "plane_cells": 396,
+      "area_m2": 558.2767492737064
+    }
+  },
+  "w202361277": {
+    "primary": {
+      "name": "Innovative Genomics Institute",
+      "returns": 153251,
+      "plane_cells": 526,
+      "area_m2": 1986.1832527668666
+    },
+    "reference": {
+      "name": "Innovative Genomics Institute",
+      "returns": 3488,
+      "plane_cells": 504,
+      "area_m2": 1986.1832527668666
+    }
+  },
+  "w220721651": {
+    "primary": {
+      "name": null,
+      "returns": 50318,
+      "plane_cells": 178,
+      "area_m2": 327.4243451400491
+    },
+    "reference": {
+      "name": null,
+      "returns": 948,
+      "plane_cells": 194,
+      "area_m2": 327.4243451400491
+    }
+  },
+  "w233937592": {
+    "primary": {
+      "name": "Saint Mark's Episcopal Church",
+      "returns": 63,
+      "plane_cells": 0,
+      "area_m2": 1504.686663160705
+    },
+    "reference": {
+      "name": "Saint Mark's Episcopal Church",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 1504.686663160705
+    }
+  },
+  "w233937593": {
+    "primary": {
+      "name": null,
+      "returns": 3577,
+      "plane_cells": 21,
+      "area_m2": 361.4236570929449
+    },
+    "reference": {
+      "name": null,
+      "returns": 164,
+      "plane_cells": 16,
+      "area_m2": 361.4236570929449
+    }
+  },
+  "w24024292": {
+    "primary": {
+      "name": "Etcheverry Hall",
+      "returns": 25842,
+      "plane_cells": 73,
+      "area_m2": 2116.3754448175605
+    },
+    "reference": {
+      "name": "Etcheverry Hall",
+      "returns": 647,
+      "plane_cells": 74,
+      "area_m2": 2116.3754448175605
+    }
+  },
+  "w24024349": {
+    "primary": {
+      "name": "C V Starr East Asian Library",
+      "returns": 176431,
+      "plane_cells": 1263,
+      "area_m2": 1595.3256645352835
+    },
+    "reference": {
+      "name": "C V Starr East Asian Library",
+      "returns": 4908,
+      "plane_cells": 1273,
+      "area_m2": 1595.3256645352835
+    }
+  },
+  "w24024350": {
+    "primary": {
+      "name": "Sutardja Dai Hall (CITRIS)",
+      "returns": 384292,
+      "plane_cells": 1350,
+      "area_m2": 2531.355522266224
+    },
+    "reference": {
+      "name": "Sutardja Dai Hall (CITRIS)",
+      "returns": 8212,
+      "plane_cells": 1070,
+      "area_m2": 2531.355522266224
+    }
+  },
+  "w24024351": {
+    "primary": {
+      "name": "Davis Hall",
+      "returns": 314331,
+      "plane_cells": 1196,
+      "area_m2": 1959.160701430654
+    },
+    "reference": {
+      "name": "Davis Hall",
+      "returns": 6092,
+      "plane_cells": 1178,
+      "area_m2": 1959.160701430654
+    }
+  },
+  "w24024353": {
+    "primary": {
+      "name": "Hearst Memorial Mining Building",
+      "returns": 430754,
+      "plane_cells": 2337,
+      "area_m2": 3691.6676726885225
+    },
+    "reference": {
+      "name": "Hearst Memorial Mining Building",
+      "returns": 11607,
+      "plane_cells": 2177,
+      "area_m2": 3691.6676726885225
+    }
+  },
+  "w24024499.0": {
+    "primary": {
+      "name": "Campbell Hall",
+      "returns": 170998,
+      "plane_cells": 650,
+      "area_m2": 1110.3574674720287
+    },
+    "reference": {
+      "name": "Campbell Hall",
+      "returns": 3561,
+      "plane_cells": 617,
+      "area_m2": 1110.3574674720287
+    }
+  },
+  "w24024500.0": {
+    "primary": {
+      "name": "Physics North & Physics South",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.34297611467263067
+    },
+    "reference": {
+      "name": "Physics North & Physics South",
+      "returns": 0,
+      "plane_cells": 0,
+      "area_m2": 0.34297611467263067
+    }
+  },
+  "w24024501": {
+    "primary": {
+      "name": "Birge Hall",
+      "returns": 175182,
+      "plane_cells": 667,
+      "area_m2": 1131.2110390021087
+    },
+    "reference": {
+      "name": "Birge Hall",
+      "returns": 3494,
+      "plane_cells": 647,
+      "area_m2": 1131.2110390021087
+    }
+  },
+  "w24024502": {
+    "primary": {
+      "name": "Latimer Hall",
+      "returns": 168736,
+      "plane_cells": 986,
+      "area_m2": 1944.1638959611353
+    },
+    "reference": {
+      "name": "Latimer Hall",
+      "returns": 10151,
+      "plane_cells": 905,
+      "area_m2": 1944.1638959611353
+    }
+  },
+  "w24024503": {
+    "primary": {
+      "name": "Tan Hall",
+      "returns": 98166,
+      "plane_cells": 656,
+      "area_m2": 1200.1832190006564
+    },
+    "reference": {
+      "name": "Tan Hall",
+      "returns": 5484,
+      "plane_cells": 494,
+      "area_m2": 1200.1832190006564
+    }
+  },
+  "w24024504": {
+    "primary": {
+      "name": "Pimentel Hall",
+      "returns": 47905,
+      "plane_cells": 577,
+      "area_m2": 627.782290327115
+    },
+    "reference": {
+      "name": "Pimentel Hall",
+      "returns": 2963,
+      "plane_cells": 558,
+      "area_m2": 627.782290327115
+    }
+  },
+  "w24024507.0": {
+    "primary": {
+      "name": "The Campanile (Sather Tower)",
+      "returns": 15682,
+      "plane_cells": 0,
+      "area_m2": 64.02212284720052
+    },
+    "reference": {
+      "name": "The Campanile (Sather Tower)",
+      "returns": 159,
+      "plane_cells": 0,
+      "area_m2": 64.02212284720052
+    }
+  },
+  "w24024508": {
+    "primary": {
+      "name": "Bancroft Library",
+      "returns": 336182,
+      "plane_cells": 1346,
+      "area_m2": 2365.9316674588945
+    },
+    "reference": {
+      "name": "Bancroft Library",
+      "returns": 7675,
+      "plane_cells": 1355,
+      "area_m2": 2365.9316674588945
+    }
+  },
+  "w24024509": {
+    "primary": {
+      "name": "South Hall",
+      "returns": 113814,
+      "plane_cells": 492,
+      "area_m2": 767.8802609747676
+    },
+    "reference": {
+      "name": "South Hall",
+      "returns": 2648,
+      "plane_cells": 540,
+      "area_m2": 767.8802609747676
+    }
+  },
+  "w24024512": {
+    "primary": {
+      "name": "California Hall",
+      "returns": 106934,
+      "plane_cells": 971,
+      "area_m2": 1431.2573564989345
+    },
+    "reference": {
+      "name": "California Hall",
+      "returns": 4652,
+      "plane_cells": 867,
+      "area_m2": 1431.2573564989345
+    }
+  },
+  "w24024670": {
+    "primary": {
+      "name": "Morrison Hall",
+      "returns": 232712,
+      "plane_cells": 1313,
+      "area_m2": 1611.1534448985499
+    },
+    "reference": {
+      "name": "Morrison Hall",
+      "returns": 4920,
+      "plane_cells": 1235,
+      "area_m2": 1611.1534448985499
+    }
+  },
+  "w24024671": {
+    "primary": {
+      "name": "Hertz Hall",
+      "returns": 160742,
+      "plane_cells": 1861,
+      "area_m2": 1994.5670748402829
+    },
+    "reference": {
+      "name": "Hertz Hall",
+      "returns": 10014,
+      "plane_cells": 1601,
+      "area_m2": 1994.5670748402829
+    }
+  },
+  "w24024672": {
+    "primary": {
+      "name": "Minor Hall",
+      "returns": 93060,
+      "plane_cells": 718,
+      "area_m2": 1122.8132029596072
+    },
+    "reference": {
+      "name": "Minor Hall",
+      "returns": 6963,
+      "plane_cells": 423,
+      "area_m2": 1122.8132029596072
+    }
+  },
+  "w24024679": {
+    "primary": {
+      "name": "Weill Hall",
+      "returns": 219198,
+      "plane_cells": 1877,
+      "area_m2": 2902.241686708807
+    },
+    "reference": {
+      "name": "Weill Hall",
+      "returns": 9778,
+      "plane_cells": 1724,
+      "area_m2": 2902.241686708807
+    }
+  },
+  "w24024680": {
+    "primary": {
+      "name": "Morgan Hall",
+      "returns": 120996,
+      "plane_cells": 964,
+      "area_m2": 1521.9897681459063
+    },
+    "reference": {
+      "name": "Morgan Hall",
+      "returns": 5232,
+      "plane_cells": 818,
+      "area_m2": 1521.9897681459063
+    }
+  },
+  "w24024682": {
+    "primary": {
+      "name": "Koshland Hall",
+      "returns": 160867,
+      "plane_cells": 1612,
+      "area_m2": 2255.724620123358
+    },
+    "reference": {
+      "name": "Koshland Hall",
+      "returns": 7280,
+      "plane_cells": 1501,
+      "area_m2": 2255.724620123358
+    }
+  },
+  "w24024683": {
+    "primary": {
+      "name": "Barker Hall",
+      "returns": 87758,
+      "plane_cells": 678,
+      "area_m2": 1214.7839222921557
+    },
+    "reference": {
+      "name": "Barker Hall",
+      "returns": 3987,
+      "plane_cells": 587,
+      "area_m2": 1214.7839222921557
+    }
+  },
+  "w24024684": {
+    "primary": {
+      "name": "Mulford Hall",
+      "returns": 128288,
+      "plane_cells": 1583,
+      "area_m2": 1806.1312039420588
+    },
+    "reference": {
+      "name": "Mulford Hall",
+      "returns": 5202,
+      "plane_cells": 1524,
+      "area_m2": 1806.1312039420588
+    }
+  },
+  "w24024685": {
+    "primary": {
+      "name": "Genetics and Plant Biology",
+      "returns": 76096,
+      "plane_cells": 947,
+      "area_m2": 1118.2773636179734
+    },
+    "reference": {
+      "name": "Genetics and Plant Biology",
+      "returns": 3387,
+      "plane_cells": 929,
+      "area_m2": 1118.2773636179734
+    }
+  },
+  "w24025026": {
+    "primary": {
+      "name": "Durant Hall",
+      "returns": 38041,
+      "plane_cells": 376,
+      "area_m2": 529.7996746708443
+    },
+    "reference": {
+      "name": "Durant Hall",
+      "returns": 1694,
+      "plane_cells": 331,
+      "area_m2": 529.7996746708443
+    }
+  },
+  "w24025027": {
+    "primary": {
+      "name": "Moffitt Undergraduate Library",
+      "returns": 218699,
+      "plane_cells": 2268,
+      "area_m2": 2905.1729994678794
+    },
+    "reference": {
+      "name": "Moffitt Undergraduate Library",
+      "returns": 9464,
+      "plane_cells": 2259,
+      "area_m2": 2905.1729994678794
+    }
+  },
+  "w24025028": {
+    "primary": {
+      "name": "Sproul Hall",
+      "returns": 396106,
+      "plane_cells": 1793,
+      "area_m2": 2785.9195181492983
+    },
+    "reference": {
+      "name": "Sproul Hall",
+      "returns": 9020,
+      "plane_cells": 1829,
+      "area_m2": 2785.9195181492983
+    }
+  },
+  "w24025029": {
+    "primary": {
+      "name": "Old Art Gallery",
+      "returns": 72585,
+      "plane_cells": 342,
+      "area_m2": 548.9111190619291
+    },
+    "reference": {
+      "name": "Old Art Gallery",
+      "returns": 1605,
+      "plane_cells": 301,
+      "area_m2": 548.9111190619291
+    }
+  },
+  "w24025030": {
+    "primary": {
+      "name": "Anthony Hall",
+      "returns": 31713,
+      "plane_cells": 191,
+      "area_m2": 259.3677609091111
+    },
+    "reference": {
+      "name": "Anthony Hall",
+      "returns": 804,
+      "plane_cells": 181,
+      "area_m2": 259.3677609091111
+    }
+  },
+  "w24025031": {
+    "primary": {
+      "name": "Hearst Field Annex",
+      "returns": 189315,
+      "plane_cells": 1163,
+      "area_m2": 1393.2169911125357
+    },
+    "reference": {
+      "name": "Hearst Field Annex",
+      "returns": 4273,
+      "plane_cells": 1210,
+      "area_m2": 1393.2169911125357
+    }
+  },
+  "w24025032": {
+    "primary": {
+      "name": null,
+      "returns": 90232,
+      "plane_cells": 596,
+      "area_m2": 698.2287695302152
+    },
+    "reference": {
+      "name": null,
+      "returns": 2003,
+      "plane_cells": 588,
+      "area_m2": 698.2287695302152
+    }
+  },
+  "w24025033": {
+    "primary": {
+      "name": "Bakar BioEnginuity Hub",
+      "returns": 531805,
+      "plane_cells": 2170,
+      "area_m2": 3781.3700329197645
+    },
+    "reference": {
+      "name": "Bakar BioEnginuity Hub",
+      "returns": 10737,
+      "plane_cells": 2202,
+      "area_m2": 3781.3700329197645
+    }
+  },
+  "w24025034": {
+    "primary": {
+      "name": "Lewis Hall",
+      "returns": 140803,
+      "plane_cells": 1244,
+      "area_m2": 1658.0304252501362
+    },
+    "reference": {
+      "name": "Lewis Hall",
+      "returns": 8663,
+      "plane_cells": 1041,
+      "area_m2": 1658.0304252501362
+    }
+  },
+  "w24025035": {
+    "primary": {
+      "name": "Hildebrand Hall",
+      "returns": 134474,
+      "plane_cells": 1181,
+      "area_m2": 1615.0132931553392
+    },
+    "reference": {
+      "name": "Hildebrand Hall",
+      "returns": 9785,
+      "plane_cells": 944,
+      "area_m2": 1615.0132931553392
+    }
+  },
+  "w24025036": {
+    "primary": {
+      "name": "Giauque Hall",
+      "returns": 75781,
+      "plane_cells": 476,
+      "area_m2": 789.6471333075726
+    },
+    "reference": {
+      "name": "Giauque Hall",
+      "returns": 4328,
+      "plane_cells": 471,
+      "area_m2": 789.6471333075726
+    }
+  },
+  "w24025037": {
+    "primary": {
+      "name": "Gilman Hall",
+      "returns": 74094,
+      "plane_cells": 654,
+      "area_m2": 994.2229494069879
+    },
+    "reference": {
+      "name": "Gilman Hall",
+      "returns": 4936,
+      "plane_cells": 537,
+      "area_m2": 994.2229494069879
+    }
+  },
+  "w24025038": {
+    "primary": {
+      "name": "Haviland Hall",
+      "returns": 92266,
+      "plane_cells": 913,
+      "area_m2": 1164.3131637855715
+    },
+    "reference": {
+      "name": "Haviland Hall",
+      "returns": 3626,
+      "plane_cells": 792,
+      "area_m2": 1164.3131637855715
+    }
+  },
+  "w24025039": {
+    "primary": {
+      "name": "University House",
+      "returns": 35513,
+      "plane_cells": 350,
+      "area_m2": 477.3574384224347
+    },
+    "reference": {
+      "name": "University House",
+      "returns": 1456,
+      "plane_cells": 321,
+      "area_m2": 477.3574384224347
+    }
+  },
+  "w24025040": {
+    "primary": {
+      "name": "Hilgard Hall",
+      "returns": 142780,
+      "plane_cells": 1435,
+      "area_m2": 1916.176968575035
+    },
+    "reference": {
+      "name": "Hilgard Hall",
+      "returns": 6083,
+      "plane_cells": 1300,
+      "area_m2": 1916.176968575035
+    }
+  },
+  "w24025041": {
+    "primary": {
+      "name": "Wellman Hall",
+      "returns": 89008,
+      "plane_cells": 898,
+      "area_m2": 1201.3876881701328
+    },
+    "reference": {
+      "name": "Wellman Hall",
+      "returns": 3641,
+      "plane_cells": 876,
+      "area_m2": 1201.3876881701328
+    }
+  },
+  "w24025042": {
+    "primary": {
+      "name": "Giannini Hall",
+      "returns": 146376,
+      "plane_cells": 1296,
+      "area_m2": 1932.115981766114
+    },
+    "reference": {
+      "name": "Giannini Hall",
+      "returns": 5951,
+      "plane_cells": 1232,
+      "area_m2": 1932.115981766114
+    }
+  },
+  "w24025043": {
+    "primary": {
+      "name": "Anthropology and Art Practice Building",
+      "returns": 292076,
+      "plane_cells": 2537,
+      "area_m2": 3179.0801828972008
+    },
+    "reference": {
+      "name": "Anthropology and Art Practice Building",
+      "returns": 15897,
+      "plane_cells": 2254,
+      "area_m2": 3179.0801828972008
+    }
+  },
+  "w24025044": {
+    "primary": {
+      "name": "Bancroft Parking Structure",
+      "returns": 489646,
+      "plane_cells": 3308,
+      "area_m2": 3556.443780986104
+    },
+    "reference": {
+      "name": "Bancroft Parking Structure",
+      "returns": 10272,
+      "plane_cells": 3288,
+      "area_m2": 3556.443780986104
+    }
+  },
+  "w24025046": {
+    "primary": {
+      "name": "Calvin Laboratory",
+      "returns": 86863,
+      "plane_cells": 851,
+      "area_m2": 1037.7576707214184
+    },
+    "reference": {
+      "name": "Calvin Laboratory",
+      "returns": 5678,
+      "plane_cells": 613,
+      "area_m2": 1037.7576707214184
+    }
+  },
+  "w24025047": {
+    "primary": {
+      "name": "Hargrove Music Library",
+      "returns": 131822,
+      "plane_cells": 742,
+      "area_m2": 929.3405542162578
+    },
+    "reference": {
+      "name": "Hargrove Music Library",
+      "returns": 2791,
+      "plane_cells": 708,
+      "area_m2": 929.3405542162578
+    }
+  },
+  "w24025048": {
+    "primary": {
+      "name": "North Gate Hall",
+      "returns": 192273,
+      "plane_cells": 1175,
+      "area_m2": 1448.0185063852418
+    },
+    "reference": {
+      "name": "North Gate Hall",
+      "returns": 4307,
+      "plane_cells": 1074,
+      "area_m2": 1448.0185063852418
+    }
+  },
+  "w24025049": {
+    "primary": {
+      "name": "Blum Hall",
+      "returns": 65377,
+      "plane_cells": 381,
+      "area_m2": 476.25463162327236
+    },
+    "reference": {
+      "name": "Blum Hall",
+      "returns": 1455,
+      "plane_cells": 358,
+      "area_m2": 476.25463162327236
+    }
+  },
+  "w24025050.0": {
+    "primary": {
+      "name": "Hearst Greek Theatre",
+      "returns": 253257,
+      "plane_cells": 3272,
+      "area_m2": 3392.6758211315555
+    },
+    "reference": {
+      "name": "Hearst Greek Theatre",
+      "returns": 3734,
+      "plane_cells": 586,
+      "area_m2": 3392.6758211315555
+    }
+  },
+  "w24025051.0": {
+    "primary": {
+      "name": "Stanley Hall",
+      "returns": 217242,
+      "plane_cells": 1913,
+      "area_m2": 2598.889243597717
+    },
+    "reference": {
+      "name": "Stanley Hall",
+      "returns": 13663,
+      "plane_cells": 1593,
+      "area_m2": 2598.889243597717
+    }
+  },
+  "w24025052": {
+    "primary": {
+      "name": "Bowles Hall",
+      "returns": 135590,
+      "plane_cells": 767,
+      "area_m2": 1572.4865525254127
+    },
+    "reference": {
+      "name": "Bowles Hall",
+      "returns": 7410,
+      "plane_cells": 704,
+      "area_m2": 1572.4865525254127
+    }
+  },
+  "w24025422": {
+    "primary": {
+      "name": "Philosophy Hall",
+      "returns": 156878,
+      "plane_cells": 662,
+      "area_m2": 1055.079672502309
+    },
+    "reference": {
+      "name": "Philosophy Hall",
+      "returns": 3499,
+      "plane_cells": 638,
+      "area_m2": 1055.079672502309
+    }
+  },
+  "w24025424": {
+    "primary": {
+      "name": "Stephens Hall",
+      "returns": 173970,
+      "plane_cells": 647,
+      "area_m2": 1157.4921681234457
+    },
+    "reference": {
+      "name": "Stephens Hall",
+      "returns": 4192,
+      "plane_cells": 640,
+      "area_m2": 1157.4921681234457
+    }
+  },
+  "w24025425": {
+    "primary": {
+      "name": "Creekside Center",
+      "returns": 40508,
+      "plane_cells": 414,
+      "area_m2": 532.2162303233708
+    },
+    "reference": {
+      "name": "Creekside Center",
+      "returns": 1694,
+      "plane_cells": 351,
+      "area_m2": 532.2162303233708
+    }
+  },
+  "w24025426": {
+    "primary": {
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "returns": 205531,
+      "plane_cells": 2376,
+      "area_m2": 2783.7252329110975
+    },
+    "reference": {
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "returns": 8503,
+      "plane_cells": 2226,
+      "area_m2": 2783.7252329110975
+    }
+  },
+  "w24025427": {
+    "primary": {
+      "name": "Alumni House",
+      "returns": 98597,
+      "plane_cells": 947,
+      "area_m2": 1269.7671797763508
+    },
+    "reference": {
+      "name": "Alumni House",
+      "returns": 4123,
+      "plane_cells": 919,
+      "area_m2": 1269.7671797763508
+    }
+  },
+  "w24025428": {
+    "primary": {
+      "name": "Martin Luther King Jr. Student Union",
+      "returns": 287291,
+      "plane_cells": 1919,
+      "area_m2": 3339.243134014071
+    },
+    "reference": {
+      "name": "Martin Luther King Jr. Student Union",
+      "returns": 13611,
+      "plane_cells": 1885,
+      "area_m2": 3339.243134014071
+    }
+  },
+  "w24025430": {
+    "primary": {
+      "name": "Zellerbach Hall",
+      "returns": 221374,
+      "plane_cells": 2179,
+      "area_m2": 2884.702199747931
+    },
+    "reference": {
+      "name": "Zellerbach Hall",
+      "returns": 10293,
+      "plane_cells": 1905,
+      "area_m2": 2884.702199747931
+    }
+  },
+  "w24025431": {
+    "primary": {
+      "name": "Zellerbach Playhouse",
+      "returns": 114122,
+      "plane_cells": 1100,
+      "area_m2": 1502.0206881472616
+    },
+    "reference": {
+      "name": "Zellerbach Playhouse",
+      "returns": 5079,
+      "plane_cells": 957,
+      "area_m2": 1502.0206881472616
+    }
+  },
+  "w24025434": {
+    "primary": {
+      "name": "O'Brien Hall",
+      "returns": 119568,
+      "plane_cells": 537,
+      "area_m2": 792.1783887221989
+    },
+    "reference": {
+      "name": "O'Brien Hall",
+      "returns": 2527,
+      "plane_cells": 519,
+      "area_m2": 792.1783887221989
+    }
+  },
+  "w24025435": {
+    "primary": {
+      "name": "McLaughlin Hall",
+      "returns": 144700,
+      "plane_cells": 660,
+      "area_m2": 974.3067026696979
+    },
+    "reference": {
+      "name": "McLaughlin Hall",
+      "returns": 3448,
+      "plane_cells": 659,
+      "area_m2": 974.3067026696979
+    }
+  },
+  "w24025437": {
+    "primary": {
+      "name": "McCone Hall",
+      "returns": 318892,
+      "plane_cells": 1430,
+      "area_m2": 2145.907961951424
+    },
+    "reference": {
+      "name": "McCone Hall",
+      "returns": 6913,
+      "plane_cells": 1441,
+      "area_m2": 2145.907961951424
+    }
+  },
+  "w24025438": {
+    "primary": {
+      "name": "Hesse Hall",
+      "returns": 152429,
+      "plane_cells": 725,
+      "area_m2": 1151.5431150327383
+    },
+    "reference": {
+      "name": "Hesse Hall",
+      "returns": 3307,
+      "plane_cells": 777,
+      "area_m2": 1151.5431150327383
+    }
+  },
+  "w24025440": {
+    "primary": {
+      "name": "Haas Pavilion",
+      "returns": 543591,
+      "plane_cells": 6424,
+      "area_m2": 7372.863099469041
+    },
+    "reference": {
+      "name": "Haas Pavilion",
+      "returns": 23762,
+      "plane_cells": 6074,
+      "area_m2": 7372.863099469041
+    }
+  },
+  "w24025442": {
+    "primary": {
+      "name": "Recreational Sports Facility",
+      "returns": 335275,
+      "plane_cells": 3433,
+      "area_m2": 4509.398268663845
+    },
+    "reference": {
+      "name": "Recreational Sports Facility",
+      "returns": 14181,
+      "plane_cells": 3309,
+      "area_m2": 4509.398268663845
+    }
+  },
+  "w24025443": {
+    "primary": {
+      "name": "Kleeberger Field House",
+      "returns": 146354,
+      "plane_cells": 1939,
+      "area_m2": 2203.751827615518
+    },
+    "reference": {
+      "name": "Kleeberger Field House",
+      "returns": 6350,
+      "plane_cells": 1938,
+      "area_m2": 2203.751827615518
+    }
+  },
+  "w24025448": {
+    "primary": {
+      "name": "Faculty Club",
+      "returns": 152535,
+      "plane_cells": 1338,
+      "area_m2": 1842.416014112622
+    },
+    "reference": {
+      "name": "Faculty Club",
+      "returns": 9028,
+      "plane_cells": 1185,
+      "area_m2": 1842.416014112622
+    }
+  },
+  "w24025450": {
+    "primary": {
+      "name": "Women's Faculty Club",
+      "returns": 42185,
+      "plane_cells": 332,
+      "area_m2": 494.2783574065214
+    },
+    "reference": {
+      "name": "Women's Faculty Club",
+      "returns": 2453,
+      "plane_cells": 319,
+      "area_m2": 494.2783574065214
+    }
+  },
+  "w24026114": {
+    "primary": {
+      "name": "Donner Laboratory",
+      "returns": 124949,
+      "plane_cells": 1189,
+      "area_m2": 1463.5771891672484
+    },
+    "reference": {
+      "name": "Donner Laboratory",
+      "returns": 7959,
+      "plane_cells": 953,
+      "area_m2": 1463.5771891672484
+    }
+  },
+  "w246491108": {
+    "primary": {
+      "name": "Bancroft Hotel",
+      "returns": 39752,
+      "plane_cells": 274,
+      "area_m2": 474.52573719355655
+    },
+    "reference": {
+      "name": "Bancroft Hotel",
+      "returns": 2700,
+      "plane_cells": 197,
+      "area_m2": 474.52573719355655
+    }
+  },
+  "w247336859": {
+    "primary": {
+      "name": "\u03a0\u039a\u0391",
+      "returns": 25297,
+      "plane_cells": 215,
+      "area_m2": 314.9721253354612
+    },
+    "reference": {
+      "name": "\u03a0\u039a\u0391",
+      "returns": 1633,
+      "plane_cells": 166,
+      "area_m2": 314.9721253354612
+    }
+  },
+  "w24907719": {
+    "primary": {
+      "name": "Foothill Hillside 4",
+      "returns": 67599,
+      "plane_cells": 716,
+      "area_m2": 1542.4213579528398
+    },
+    "reference": {
+      "name": "Foothill Hillside 4",
+      "returns": 4576,
+      "plane_cells": 595,
+      "area_m2": 1542.4213579528398
+    }
+  },
+  "w25079275": {
+    "primary": {
+      "name": "Grimes Engineering Center",
+      "returns": 290275,
+      "plane_cells": 1219,
+      "area_m2": 1964.28356508576
+    },
+    "reference": {
+      "name": "Grimes Engineering Center",
+      "returns": 7032,
+      "plane_cells": 1417,
+      "area_m2": 1964.28356508576
+    }
+  },
+  "w25887540": {
+    "primary": {
+      "name": "Senior Hall",
+      "returns": 26875,
+      "plane_cells": 157,
+      "area_m2": 308.38624213184863
+    },
+    "reference": {
+      "name": "Senior Hall",
+      "returns": 2631,
+      "plane_cells": 103,
+      "area_m2": 308.38624213184863
+    }
+  },
+  "w263159512": {
+    "primary": {
+      "name": null,
+      "returns": 5854,
+      "plane_cells": 42,
+      "area_m2": 52.55063698011937
+    },
+    "reference": {
+      "name": null,
+      "returns": 147,
+      "plane_cells": 31,
+      "area_m2": 52.55063698011937
+    }
+  },
+  "w267565292": {
+    "primary": {
+      "name": null,
+      "returns": 485,
+      "plane_cells": 0,
+      "area_m2": 128.21036253735747
+    },
+    "reference": {
+      "name": null,
+      "returns": 17,
+      "plane_cells": 0,
+      "area_m2": 128.21036253735747
+    }
+  },
+  "w270518509": {
+    "primary": {
+      "name": "\u0394\u0394\u0394",
+      "returns": 56038,
+      "plane_cells": 472,
+      "area_m2": 601.5566799620518
+    },
+    "reference": {
+      "name": "\u0394\u0394\u0394",
+      "returns": 3049,
+      "plane_cells": 367,
+      "area_m2": 601.5566799620518
+    }
+  },
+  "w270523631": {
+    "primary": {
+      "name": null,
+      "returns": 43978,
+      "plane_cells": 416,
+      "area_m2": 505.6102895071065
+    },
+    "reference": {
+      "name": null,
+      "returns": 2584,
+      "plane_cells": 323,
+      "area_m2": 505.6102895071065
+    }
+  },
+  "w270523632": {
+    "primary": {
+      "name": "Free House",
+      "returns": 29717,
+      "plane_cells": 249,
+      "area_m2": 411.2264813821614
+    },
+    "reference": {
+      "name": "Free House",
+      "returns": 1962,
+      "plane_cells": 228,
+      "area_m2": 411.2264813821614
+    }
+  },
+  "w27293995.0": {
+    "primary": {
+      "name": "The Law Building",
+      "returns": 537766,
+      "plane_cells": 5044,
+      "area_m2": 6383.262612410052
+    },
+    "reference": {
+      "name": "The Law Building",
+      "returns": 33647,
+      "plane_cells": 4422,
+      "area_m2": 6383.262612410052
+    }
+  },
+  "w27293997.0": {
+    "primary": {
+      "name": "Simon Hall",
+      "returns": 61298,
+      "plane_cells": 430,
+      "area_m2": 753.9770335561278
+    },
+    "reference": {
+      "name": "Simon Hall",
+      "returns": 4374,
+      "plane_cells": 226,
+      "area_m2": 753.9770335561278
+    }
+  },
+  "w278068099": {
+    "primary": {
+      "name": null,
+      "returns": 93519,
+      "plane_cells": 398,
+      "area_m2": 520.7111500070936
+    },
+    "reference": {
+      "name": null,
+      "returns": 2999,
+      "plane_cells": 362,
+      "area_m2": 520.7111500070936
+    }
+  },
+  "w278068100": {
+    "primary": {
+      "name": "\u0394\u03a3",
+      "returns": 115303,
+      "plane_cells": 258,
+      "area_m2": 663.6875513488673
+    },
+    "reference": {
+      "name": "\u0394\u03a3",
+      "returns": 3768,
+      "plane_cells": 271,
+      "area_m2": 663.6875513488673
+    }
+  },
+  "w278589018": {
+    "primary": {
+      "name": null,
+      "returns": 22533,
+      "plane_cells": 94,
+      "area_m2": 146.0618190429846
+    },
+    "reference": {
+      "name": null,
+      "returns": 699,
+      "plane_cells": 73,
+      "area_m2": 146.0618190429846
+    }
+  },
+  "w278589021": {
+    "primary": {
+      "name": null,
+      "returns": 52933,
+      "plane_cells": 166,
+      "area_m2": 324.34717961237
+    },
+    "reference": {
+      "name": null,
+      "returns": 1789,
+      "plane_cells": 149,
+      "area_m2": 324.34717961237
+    }
+  },
+  "w278589024": {
+    "primary": {
+      "name": null,
+      "returns": 21763,
+      "plane_cells": 89,
+      "area_m2": 147.52957507091497
+    },
+    "reference": {
+      "name": null,
+      "returns": 718,
+      "plane_cells": 68,
+      "area_m2": 147.52957507091497
+    }
+  },
+  "w278589027": {
+    "primary": {
+      "name": null,
+      "returns": 32468,
+      "plane_cells": 118,
+      "area_m2": 181.1212123519838
+    },
+    "reference": {
+      "name": null,
+      "returns": 1086,
+      "plane_cells": 87,
+      "area_m2": 181.1212123519838
+    }
+  },
+  "w278589028": {
+    "primary": {
+      "name": null,
+      "returns": 26195,
+      "plane_cells": 35,
+      "area_m2": 172.29426551025563
+    },
+    "reference": {
+      "name": null,
+      "returns": 891,
+      "plane_cells": 41,
+      "area_m2": 172.29426551025563
+    }
+  },
+  "w28134905": {
+    "primary": {
+      "name": "Central Heating Plant",
+      "returns": 95959,
+      "plane_cells": 818,
+      "area_m2": 1315.3266025634787
+    },
+    "reference": {
+      "name": "Central Heating Plant",
+      "returns": 4609,
+      "plane_cells": 709,
+      "area_m2": 1315.3266025634787
+    }
+  },
+  "w28134907": {
+    "primary": {
+      "name": "Hazardous Materials Facility",
+      "returns": 90812,
+      "plane_cells": 1100,
+      "area_m2": 1323.2092419876242
+    },
+    "reference": {
+      "name": "Hazardous Materials Facility",
+      "returns": 4135,
+      "plane_cells": 1092,
+      "area_m2": 1323.2092419876242
+    }
+  },
+  "w28997603": {
+    "primary": {
+      "name": "Lower Hearst Structure",
+      "returns": 357030,
+      "plane_cells": 3947,
+      "area_m2": 4304.539145585182
+    },
+    "reference": {
+      "name": "Lower Hearst Structure",
+      "returns": 12647,
+      "plane_cells": 2168,
+      "area_m2": 4304.539145585182
+    }
+  },
+  "w28997604": {
+    "primary": {
+      "name": null,
+      "returns": 70908,
+      "plane_cells": 413,
+      "area_m2": 571.6187830389808
+    },
+    "reference": {
+      "name": null,
+      "returns": 1730,
+      "plane_cells": 392,
+      "area_m2": 571.6187830389808
+    }
+  },
+  "w28997605": {
+    "primary": {
+      "name": null,
+      "returns": 59271,
+      "plane_cells": 379,
+      "area_m2": 520.654898819499
+    },
+    "reference": {
+      "name": null,
+      "returns": 1367,
+      "plane_cells": 344,
+      "area_m2": 520.654898819499
+    }
+  },
+  "w28997615": {
+    "primary": {
+      "name": null,
+      "returns": 6552,
+      "plane_cells": 68,
+      "area_m2": 259.00159094868417
+    },
+    "reference": {
+      "name": null,
+      "returns": 213,
+      "plane_cells": 67,
+      "area_m2": 259.00159094868417
+    }
+  },
+  "w28997617": {
+    "primary": {
+      "name": null,
+      "returns": 10712,
+      "plane_cells": 81,
+      "area_m2": 93.19013024791985
+    },
+    "reference": {
+      "name": null,
+      "returns": 255,
+      "plane_cells": 75,
+      "area_m2": 93.19013024791985
+    }
+  },
+  "w28997619": {
+    "primary": {
+      "name": null,
+      "returns": 57641,
+      "plane_cells": 263,
+      "area_m2": 611.774672176655
+    },
+    "reference": {
+      "name": null,
+      "returns": 1364,
+      "plane_cells": 246,
+      "area_m2": 611.774672176655
+    }
+  },
+  "w28997626": {
+    "primary": {
+      "name": null,
+      "returns": 88299,
+      "plane_cells": 544,
+      "area_m2": 693.9080715460544
+    },
+    "reference": {
+      "name": null,
+      "returns": 1916,
+      "plane_cells": 534,
+      "area_m2": 693.9080715460544
+    }
+  },
+  "w28997627": {
+    "primary": {
+      "name": null,
+      "returns": 126806,
+      "plane_cells": 883,
+      "area_m2": 1019.5752500953234
+    },
+    "reference": {
+      "name": null,
+      "returns": 2893,
+      "plane_cells": 769,
+      "area_m2": 1019.5752500953234
+    }
+  },
+  "w29123466": {
+    "primary": {
+      "name": null,
+      "returns": 30781,
+      "plane_cells": 361,
+      "area_m2": 911.2527646338187
+    },
+    "reference": {
+      "name": null,
+      "returns": 1275,
+      "plane_cells": 356,
+      "area_m2": 911.2527646338187
+    }
+  },
+  "w308186254": {
+    "primary": {
+      "name": null,
+      "returns": 13804,
+      "plane_cells": 76,
+      "area_m2": 126.86619316983024
+    },
+    "reference": {
+      "name": null,
+      "returns": 924,
+      "plane_cells": 61,
+      "area_m2": 126.86619316983024
+    }
+  },
+  "w308186255": {
+    "primary": {
+      "name": null,
+      "returns": 3513,
+      "plane_cells": 20,
+      "area_m2": 55.74718980657047
+    },
+    "reference": {
+      "name": null,
+      "returns": 368,
+      "plane_cells": 16,
+      "area_m2": 55.74718980657047
+    }
+  },
+  "w309025791": {
+    "primary": {
+      "name": null,
+      "returns": 15133,
+      "plane_cells": 63,
+      "area_m2": 119.21475979070198
+    },
+    "reference": {
+      "name": null,
+      "returns": 330,
+      "plane_cells": 15,
+      "area_m2": 119.21475979070198
+    }
+  },
+  "w311941949": {
+    "primary": {
+      "name": "Doc Hudson Field House",
+      "returns": 3915,
+      "plane_cells": 0,
+      "area_m2": 80.83512938794203
+    },
+    "reference": {
+      "name": "Doc Hudson Field House",
+      "returns": 72,
+      "plane_cells": 0,
+      "area_m2": 80.83512938794203
+    }
+  },
+  "w312023663": {
+    "primary": {
+      "name": "Wesley House",
+      "returns": 40891,
+      "plane_cells": 341,
+      "area_m2": 599.4570256578739
+    },
+    "reference": {
+      "name": "Wesley House",
+      "returns": 1719,
+      "plane_cells": 316,
+      "area_m2": 599.4570256578739
+    }
+  },
+  "w312023664": {
+    "primary": {
+      "name": "Trinity United Methodist Church",
+      "returns": 2069,
+      "plane_cells": 30,
+      "area_m2": 249.96746189673
+    },
+    "reference": {
+      "name": "Trinity United Methodist Church",
+      "returns": 87,
+      "plane_cells": 29,
+      "area_m2": 249.96746189673
+    }
+  },
+  "w312023665": {
+    "primary": {
+      "name": null,
+      "returns": 17827,
+      "plane_cells": 213,
+      "area_m2": 769.3718456542232
+    },
+    "reference": {
+      "name": null,
+      "returns": 791,
+      "plane_cells": 189,
+      "area_m2": 769.3718456542232
+    }
+  },
+  "w312181848": {
+    "primary": {
+      "name": "\u0394\u039a\u0395",
+      "returns": 35561,
+      "plane_cells": 268,
+      "area_m2": 435.3081493864649
+    },
+    "reference": {
+      "name": "\u0394\u039a\u0395",
+      "returns": 2232,
+      "plane_cells": 234,
+      "area_m2": 435.3081493864649
+    }
+  },
+  "w312354278": {
+    "primary": {
+      "name": null,
+      "returns": 17676,
+      "plane_cells": 144,
+      "area_m2": 157.87842947497197
+    },
+    "reference": {
+      "name": null,
+      "returns": 451,
+      "plane_cells": 122,
+      "area_m2": 157.87842947497197
+    }
+  },
+  "w313188630": {
+    "primary": {
+      "name": "\u03a3\u039d",
+      "returns": 28540,
+      "plane_cells": 262,
+      "area_m2": 389.24192859344686
+    },
+    "reference": {
+      "name": "\u03a3\u039d",
+      "returns": 2108,
+      "plane_cells": 218,
+      "area_m2": 389.24192859344686
+    }
+  },
+  "w313188874": {
+    "primary": {
+      "name": null,
+      "returns": 85945,
+      "plane_cells": 874,
+      "area_m2": 1040.559049052612
+    },
+    "reference": {
+      "name": null,
+      "returns": 5788,
+      "plane_cells": 754,
+      "area_m2": 1040.559049052612
+    }
+  },
+  "w313188875": {
+    "primary": {
+      "name": "Berkeley Hillel Reutlinger Center",
+      "returns": 48534,
+      "plane_cells": 483,
+      "area_m2": 598.1334133144587
+    },
+    "reference": {
+      "name": "Berkeley Hillel Reutlinger Center",
+      "returns": 3106,
+      "plane_cells": 402,
+      "area_m2": 598.1334133144587
+    }
+  },
+  "w313189108": {
+    "primary": {
+      "name": null,
+      "returns": 165460,
+      "plane_cells": 782,
+      "area_m2": 1093.983679319138
+    },
+    "reference": {
+      "name": null,
+      "returns": 3924,
+      "plane_cells": 707,
+      "area_m2": 1093.983679319138
+    }
+  },
+  "w314522129": {
+    "primary": {
+      "name": null,
+      "returns": 69321,
+      "plane_cells": 493,
+      "area_m2": 542.9894101994412
+    },
+    "reference": {
+      "name": null,
+      "returns": 1576,
+      "plane_cells": 475,
+      "area_m2": 542.9894101994412
+    }
+  },
+  "w314522130": {
+    "primary": {
+      "name": null,
+      "returns": 114057,
+      "plane_cells": 648,
+      "area_m2": 759.0795354069376
+    },
+    "reference": {
+      "name": null,
+      "returns": 2589,
+      "plane_cells": 688,
+      "area_m2": 759.0795354069376
+    }
+  },
+  "w314724579": {
+    "primary": {
+      "name": "The Law Building South",
+      "returns": 96630,
+      "plane_cells": 659,
+      "area_m2": 1164.526937876693
+    },
+    "reference": {
+      "name": "The Law Building South",
+      "returns": 4804,
+      "plane_cells": 551,
+      "area_m2": 1164.526937876693
+    }
+  },
+  "w31780609": {
+    "primary": {
+      "name": null,
+      "returns": 10124,
+      "plane_cells": 33,
+      "area_m2": 583.1927613727662
+    },
+    "reference": {
+      "name": null,
+      "returns": 315,
+      "plane_cells": 28,
+      "area_m2": 583.1927613727662
+    }
+  },
+  "w31871980": {
+    "primary": {
+      "name": "Earl Warren Hall",
+      "returns": 137535,
+      "plane_cells": 439,
+      "area_m2": 1999.1333835731762
+    },
+    "reference": {
+      "name": "Earl Warren Hall",
+      "returns": 3424,
+      "plane_cells": 517,
+      "area_m2": 1999.1333835731762
+    }
+  },
+  "w319200451": {
+    "primary": {
+      "name": "National Energy Research Scientific Computing Center (NERSC)",
+      "returns": 94217,
+      "plane_cells": 435,
+      "area_m2": 3924.9544550622686
+    },
+    "reference": {
+      "name": "National Energy Research Scientific Computing Center (NERSC)",
+      "returns": 3116,
+      "plane_cells": 310,
+      "area_m2": 3924.9544550622686
+    }
+  },
+  "w319352572": {
+    "primary": {
+      "name": "Ticket Office",
+      "returns": 4018,
+      "plane_cells": 22,
+      "area_m2": 31.18133174788954
+    },
+    "reference": {
+      "name": "Ticket Office",
+      "returns": 126,
+      "plane_cells": 17,
+      "area_m2": 31.18133174788954
+    }
+  },
+  "w32224838": {
+    "primary": {
+      "name": "Student Services Building",
+      "returns": 169079,
+      "plane_cells": 1759,
+      "area_m2": 2029.751568546865
+    },
+    "reference": {
+      "name": "Student Services Building",
+      "returns": 10999,
+      "plane_cells": 1512,
+      "area_m2": 2029.751568546865
+    }
+  },
+  "w32224854": {
+    "primary": {
+      "name": "Gerson Bakar Faculty Building",
+      "returns": 219620,
+      "plane_cells": 2269,
+      "area_m2": 2628.851018111592
+    },
+    "reference": {
+      "name": "Gerson Bakar Faculty Building",
+      "returns": 13618,
+      "plane_cells": 1840,
+      "area_m2": 2628.851018111592
+    }
+  },
+  "w35894521": {
+    "primary": {
+      "name": "Foothill Hillside 5",
+      "returns": 25341,
+      "plane_cells": 188,
+      "area_m2": 256.2639834760034
+    },
+    "reference": {
+      "name": "Foothill Hillside 5",
+      "returns": 1448,
+      "plane_cells": 156,
+      "area_m2": 256.2639834760034
+    }
+  },
+  "w37060577": {
+    "primary": {
+      "name": "Oxford Hall",
+      "returns": 143737,
+      "plane_cells": 823,
+      "area_m2": 1080.5458427510914
+    },
+    "reference": {
+      "name": "Oxford Hall",
+      "returns": 3128,
+      "plane_cells": 830,
+      "area_m2": 1080.5458427510914
+    }
+  },
+  "w37060579": {
+    "primary": {
+      "name": "Magnes Collection of Jewish Art and Life",
+      "returns": 148775,
+      "plane_cells": 1069,
+      "area_m2": 1629.1285368030703
+    },
+    "reference": {
+      "name": "Magnes Collection of Jewish Art and Life",
+      "returns": 3742,
+      "plane_cells": 1034,
+      "area_m2": 1629.1285368030703
+    }
+  },
+  "w37060599": {
+    "primary": {
+      "name": "Allston Place",
+      "returns": 125417,
+      "plane_cells": 555,
+      "area_m2": 894.9835197710735
+    },
+    "reference": {
+      "name": "Allston Place",
+      "returns": 2539,
+      "plane_cells": 575,
+      "area_m2": 894.9835197710735
+    }
+  },
+  "w37060630": {
+    "primary": {
+      "name": "Longfellow Building",
+      "returns": 69557,
+      "plane_cells": 382,
+      "area_m2": 1232.12096350084
+    },
+    "reference": {
+      "name": "Longfellow Building",
+      "returns": 1435,
+      "plane_cells": 393,
+      "area_m2": 1232.12096350084
+    }
+  },
+  "w37061251": {
+    "primary": {
+      "name": null,
+      "returns": 30355,
+      "plane_cells": 268,
+      "area_m2": 1130.3947129450214
+    },
+    "reference": {
+      "name": null,
+      "returns": 1412,
+      "plane_cells": 223,
+      "area_m2": 1130.3947129450214
+    }
+  },
+  "w37061256": {
+    "primary": {
+      "name": null,
+      "returns": 68835,
+      "plane_cells": 868,
+      "area_m2": 985.9804389669441
+    },
+    "reference": {
+      "name": null,
+      "returns": 2825,
+      "plane_cells": 837,
+      "area_m2": 985.9804389669441
+    }
+  },
+  "w37061257": {
+    "primary": {
+      "name": null,
+      "returns": 27082,
+      "plane_cells": 320,
+      "area_m2": 396.7163074060175
+    },
+    "reference": {
+      "name": null,
+      "returns": 1181,
+      "plane_cells": 277,
+      "area_m2": 396.7163074060175
+    }
+  },
+  "w37061262": {
+    "primary": {
+      "name": "Durant Food Court",
+      "returns": 105579,
+      "plane_cells": 586,
+      "area_m2": 957.3996511682743
+    },
+    "reference": {
+      "name": "Durant Food Court",
+      "returns": 2530,
+      "plane_cells": 567,
+      "area_m2": 957.3996511682743
+    }
+  },
+  "w376127948.0": {
+    "primary": {
+      "name": null,
+      "returns": 23776,
+      "plane_cells": 208,
+      "area_m2": 275.00081706051697
+    },
+    "reference": {
+      "name": null,
+      "returns": 691,
+      "plane_cells": 178,
+      "area_m2": 275.00081706051697
+    }
+  },
+  "w38896119": {
+    "primary": {
+      "name": null,
+      "returns": 228300,
+      "plane_cells": 1474,
+      "area_m2": 2390.780930163374
+    },
+    "reference": {
+      "name": null,
+      "returns": 7886,
+      "plane_cells": 1330,
+      "area_m2": 2390.780930163374
+    }
+  },
+  "w396383943.0": {
+    "primary": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 3440,
+      "plane_cells": 0,
+      "area_m2": 27.574369745227916
+    },
+    "reference": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 33,
+      "plane_cells": 10,
+      "area_m2": 27.574369745227916
+    }
+  },
+  "w40413745": {
+    "primary": {
+      "name": "Freeborn Hall",
+      "returns": 14486,
+      "plane_cells": 95,
+      "area_m2": 516.0316552177683
+    },
+    "reference": {
+      "name": "Freeborn Hall",
+      "returns": 1173,
+      "plane_cells": 63,
+      "area_m2": 516.0316552177683
+    }
+  },
+  "w40413757": {
+    "primary": {
+      "name": "Cheney Hall",
+      "returns": 16214,
+      "plane_cells": 16,
+      "area_m2": 533.3168886726968
+    },
+    "reference": {
+      "name": "Cheney Hall",
+      "returns": 288,
+      "plane_cells": 8,
+      "area_m2": 533.3168886726968
+    }
+  },
+  "w410353241": {
+    "primary": {
+      "name": null,
+      "returns": 39264,
+      "plane_cells": 231,
+      "area_m2": 306.3526536510464
+    },
+    "reference": {
+      "name": null,
+      "returns": 893,
+      "plane_cells": 221,
+      "area_m2": 306.3526536510464
+    }
+  },
+  "w410353247": {
+    "primary": {
+      "name": "Theta Xi Fraternity",
+      "returns": 28811,
+      "plane_cells": 91,
+      "area_m2": 212.7820465173711
+    },
+    "reference": {
+      "name": "Theta Xi Fraternity",
+      "returns": 1047,
+      "plane_cells": 100,
+      "area_m2": 212.7820465173711
+    }
+  },
+  "w410353248": {
+    "primary": {
+      "name": null,
+      "returns": 22908,
+      "plane_cells": 172,
+      "area_m2": 187.3743247381495
+    },
+    "reference": {
+      "name": null,
+      "returns": 508,
+      "plane_cells": 145,
+      "area_m2": 187.3743247381495
+    }
+  },
+  "w410353251": {
+    "primary": {
+      "name": null,
+      "returns": 6304,
+      "plane_cells": 59,
+      "area_m2": 97.649454256508
+    },
+    "reference": {
+      "name": null,
+      "returns": 440,
+      "plane_cells": 47,
+      "area_m2": 97.649454256508
+    }
+  },
+  "w410353255": {
+    "primary": {
+      "name": "\u0398\u0394\u03a7",
+      "returns": 25131,
+      "plane_cells": 190,
+      "area_m2": 331.4378099325103
+    },
+    "reference": {
+      "name": "\u0398\u0394\u03a7",
+      "returns": 1712,
+      "plane_cells": 147,
+      "area_m2": 331.4378099325103
+    }
+  },
+  "w41746134": {
+    "primary": {
+      "name": "United States Post Office",
+      "returns": 37441,
+      "plane_cells": 279,
+      "area_m2": 348.20638190674697
+    },
+    "reference": {
+      "name": "United States Post Office",
+      "returns": 951,
+      "plane_cells": 279,
+      "area_m2": 348.20638190674697
+    }
+  },
+  "w41746138": {
+    "primary": {
+      "name": null,
+      "returns": 61966,
+      "plane_cells": 334,
+      "area_m2": 630.1891290102101
+    },
+    "reference": {
+      "name": null,
+      "returns": 1460,
+      "plane_cells": 324,
+      "area_m2": 630.1891290102101
+    }
+  },
+  "w41746141": {
+    "primary": {
+      "name": null,
+      "returns": 808,
+      "plane_cells": 0,
+      "area_m2": 224.88176849743863
+    },
+    "reference": {
+      "name": null,
+      "returns": 13,
+      "plane_cells": 0,
+      "area_m2": 224.88176849743863
+    }
+  },
+  "w41746152": {
+    "primary": {
+      "name": null,
+      "returns": 182953,
+      "plane_cells": 1239,
+      "area_m2": 1453.8520785964436
+    },
+    "reference": {
+      "name": null,
+      "returns": 4395,
+      "plane_cells": 1214,
+      "area_m2": 1453.8520785964436
+    }
+  },
+  "w417682505": {
+    "primary": {
+      "name": "Spieker Aquatics Complex",
+      "returns": 7720,
+      "plane_cells": 84,
+      "area_m2": 119.80461614290907
+    },
+    "reference": {
+      "name": "Spieker Aquatics Complex",
+      "returns": 279,
+      "plane_cells": 77,
+      "area_m2": 119.80461614290907
+    }
+  },
+  "w417682513": {
+    "primary": {
+      "name": "Eshleman Hall",
+      "returns": 97689,
+      "plane_cells": 938,
+      "area_m2": 1283.3208391087664
+    },
+    "reference": {
+      "name": "Eshleman Hall",
+      "returns": 4468,
+      "plane_cells": 799,
+      "area_m2": 1283.3208391087664
+    }
+  },
+  "w42638919": {
+    "primary": {
+      "name": "Berkleyan Apartments",
+      "returns": 146963,
+      "plane_cells": 712,
+      "area_m2": 1017.6291146798795
+    },
+    "reference": {
+      "name": "Berkleyan Apartments",
+      "returns": 2827,
+      "plane_cells": 739,
+      "area_m2": 1017.6291146798795
+    }
+  },
+  "w431122954": {
+    "primary": {
+      "name": "Hearst Greek Theatre",
+      "returns": 17283,
+      "plane_cells": 100,
+      "area_m2": 256.460667361176
+    },
+    "reference": {
+      "name": "Hearst Greek Theatre",
+      "returns": 1929,
+      "plane_cells": 1,
+      "area_m2": 256.460667361176
+    }
+  },
+  "w431122964": {
+    "primary": {
+      "name": null,
+      "returns": 10626,
+      "plane_cells": 50,
+      "area_m2": 102.23690599366256
+    },
+    "reference": {
+      "name": null,
+      "returns": 473,
+      "plane_cells": 34,
+      "area_m2": 102.23690599366256
+    }
+  },
+  "w431122967": {
+    "primary": {
+      "name": "Hearst Greek Theatre",
+      "returns": 27355,
+      "plane_cells": 370,
+      "area_m2": 455.9813459413877
+    },
+    "reference": {
+      "name": "Hearst Greek Theatre",
+      "returns": 580,
+      "plane_cells": 88,
+      "area_m2": 455.9813459413877
+    }
+  },
+  "w431122982": {
+    "primary": {
+      "name": null,
+      "returns": 13305,
+      "plane_cells": 35,
+      "area_m2": 108.03746967361425
+    },
+    "reference": {
+      "name": null,
+      "returns": 800,
+      "plane_cells": 32,
+      "area_m2": 108.03746967361425
+    }
+  },
+  "w431328514": {
+    "primary": {
+      "name": "Li Ka Shing Center",
+      "returns": 260494,
+      "plane_cells": 928,
+      "area_m2": 3055.6196291459837
+    },
+    "reference": {
+      "name": "Li Ka Shing Center",
+      "returns": 13643,
+      "plane_cells": 978,
+      "area_m2": 3055.6196291459837
+    }
+  },
+  "w431328517": {
+    "primary": {
+      "name": null,
+      "returns": 121607,
+      "plane_cells": 839,
+      "area_m2": 1010.1796876455984
+    },
+    "reference": {
+      "name": null,
+      "returns": 1588,
+      "plane_cells": 411,
+      "area_m2": 1010.1796876455984
+    }
+  },
+  "w431329067": {
+    "primary": {
+      "name": "Simon Hall",
+      "returns": 24905,
+      "plane_cells": 204,
+      "area_m2": 311.2422603045749
+    },
+    "reference": {
+      "name": "Simon Hall",
+      "returns": 1631,
+      "plane_cells": 95,
+      "area_m2": 311.2422603045749
+    }
+  },
+  "w431329069": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 106321,
+      "plane_cells": 718,
+      "area_m2": 1197.9735037289572
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 7039,
+      "plane_cells": 581,
+      "area_m2": 1197.9735037289572
+    }
+  },
+  "w431329071": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 112713,
+      "plane_cells": 1154,
+      "area_m2": 1335.466975203396
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 7044,
+      "plane_cells": 1065,
+      "area_m2": 1335.466975203396
+    }
+  },
+  "w431329214": {
+    "primary": {
+      "name": "Chou Hall (North Academic Building)",
+      "returns": 102532,
+      "plane_cells": 782,
+      "area_m2": 1185.8329117897415
+    },
+    "reference": {
+      "name": "Chou Hall (North Academic Building)",
+      "returns": 7218,
+      "plane_cells": 579,
+      "area_m2": 1185.8329117897415
+    }
+  },
+  "w431330064": {
+    "primary": {
+      "name": null,
+      "returns": 64193,
+      "plane_cells": 415,
+      "area_m2": 492.1351474822553
+    },
+    "reference": {
+      "name": null,
+      "returns": 1481,
+      "plane_cells": 380,
+      "area_m2": 492.1351474822553
+    }
+  },
+  "w431330065": {
+    "primary": {
+      "name": null,
+      "returns": 81741,
+      "plane_cells": 368,
+      "area_m2": 576.0294732125409
+    },
+    "reference": {
+      "name": null,
+      "returns": 1776,
+      "plane_cells": 376,
+      "area_m2": 576.0294732125409
+    }
+  },
+  "w431330066": {
+    "primary": {
+      "name": "The Fred Turner Building",
+      "returns": 41951,
+      "plane_cells": 233,
+      "area_m2": 386.5134521902172
+    },
+    "reference": {
+      "name": "The Fred Turner Building",
+      "returns": 1161,
+      "plane_cells": 216,
+      "area_m2": 386.5134521902172
+    }
+  },
+  "w431330068": {
+    "primary": {
+      "name": null,
+      "returns": 40355,
+      "plane_cells": 201,
+      "area_m2": 289.55366113911634
+    },
+    "reference": {
+      "name": null,
+      "returns": 915,
+      "plane_cells": 189,
+      "area_m2": 289.55366113911634
+    }
+  },
+  "w431330069.0": {
+    "primary": {
+      "name": "The Standard",
+      "returns": 1897,
+      "plane_cells": 3,
+      "area_m2": 112.05523144184839
+    },
+    "reference": {
+      "name": "The Standard",
+      "returns": 278,
+      "plane_cells": 75,
+      "area_m2": 112.05523144184839
+    }
+  },
+  "w431330555": {
+    "primary": {
+      "name": null,
+      "returns": 53070,
+      "plane_cells": 204,
+      "area_m2": 420.6555407039521
+    },
+    "reference": {
+      "name": null,
+      "returns": 1186,
+      "plane_cells": 204,
+      "area_m2": 420.6555407039521
+    }
+  },
+  "w431330556": {
+    "primary": {
+      "name": null,
+      "returns": 813,
+      "plane_cells": 8,
+      "area_m2": 57.61295241517888
+    },
+    "reference": {
+      "name": null,
+      "returns": 31,
+      "plane_cells": 7,
+      "area_m2": 57.61295241517888
+    }
+  },
+  "w431330557": {
+    "primary": {
+      "name": null,
+      "returns": 22114,
+      "plane_cells": 206,
+      "area_m2": 287.10385281969474
+    },
+    "reference": {
+      "name": null,
+      "returns": 1455,
+      "plane_cells": 181,
+      "area_m2": 287.10385281969474
+    }
+  },
+  "w431330563": {
+    "primary": {
+      "name": null,
+      "returns": 16904,
+      "plane_cells": 194,
+      "area_m2": 701.2871358106977
+    },
+    "reference": {
+      "name": null,
+      "returns": 718,
+      "plane_cells": 174,
+      "area_m2": 701.2871358106977
+    }
+  },
+  "w431330568": {
+    "primary": {
+      "name": null,
+      "returns": 29693,
+      "plane_cells": 333,
+      "area_m2": 422.54166510005575
+    },
+    "reference": {
+      "name": null,
+      "returns": 1294,
+      "plane_cells": 329,
+      "area_m2": 422.54166510005575
+    }
+  },
+  "w431330570": {
+    "primary": {
+      "name": null,
+      "returns": 49280,
+      "plane_cells": 381,
+      "area_m2": 610.4618999270214
+    },
+    "reference": {
+      "name": null,
+      "returns": 3230,
+      "plane_cells": 364,
+      "area_m2": 610.4618999270214
+    }
+  },
+  "w431330571": {
+    "primary": {
+      "name": null,
+      "returns": 34768,
+      "plane_cells": 306,
+      "area_m2": 447.08525710748296
+    },
+    "reference": {
+      "name": null,
+      "returns": 1391,
+      "plane_cells": 279,
+      "area_m2": 447.08525710748296
+    }
+  },
+  "w431330574": {
+    "primary": {
+      "name": null,
+      "returns": 42393,
+      "plane_cells": 485,
+      "area_m2": 603.499201990961
+    },
+    "reference": {
+      "name": null,
+      "returns": 1665,
+      "plane_cells": 505,
+      "area_m2": 603.499201990961
+    }
+  },
+  "w431330575": {
+    "primary": {
+      "name": "The Edge",
+      "returns": 34771,
+      "plane_cells": 415,
+      "area_m2": 522.5477615131383
+    },
+    "reference": {
+      "name": "The Edge",
+      "returns": 1487,
+      "plane_cells": 399,
+      "area_m2": 522.5477615131383
+    }
+  },
+  "w431330579": {
+    "primary": {
+      "name": null,
+      "returns": 76629,
+      "plane_cells": 825,
+      "area_m2": 1032.7436961437602
+    },
+    "reference": {
+      "name": null,
+      "returns": 3236,
+      "plane_cells": 761,
+      "area_m2": 1032.7436961437602
+    }
+  },
+  "w431330580": {
+    "primary": {
+      "name": null,
+      "returns": 19772,
+      "plane_cells": 204,
+      "area_m2": 285.51368205708985
+    },
+    "reference": {
+      "name": null,
+      "returns": 758,
+      "plane_cells": 197,
+      "area_m2": 285.51368205708985
+    }
+  },
+  "w431330584": {
+    "primary": {
+      "name": "Sather Lane Shops",
+      "returns": 13812,
+      "plane_cells": 133,
+      "area_m2": 1106.9567110247153
+    },
+    "reference": {
+      "name": "Sather Lane Shops",
+      "returns": 611,
+      "plane_cells": 102,
+      "area_m2": 1106.9567110247153
+    }
+  },
+  "w431330588": {
+    "primary": {
+      "name": null,
+      "returns": 14862,
+      "plane_cells": 53,
+      "area_m2": 120.76430468529632
+    },
+    "reference": {
+      "name": null,
+      "returns": 357,
+      "plane_cells": 62,
+      "area_m2": 120.76430468529632
+    }
+  },
+  "w431330592": {
+    "primary": {
+      "name": null,
+      "returns": 2909,
+      "plane_cells": 29,
+      "area_m2": 50.026559507785876
+    },
+    "reference": {
+      "name": null,
+      "returns": 65,
+      "plane_cells": 4,
+      "area_m2": 50.026559507785876
+    }
+  },
+  "w43178178": {
+    "primary": {
+      "name": null,
+      "returns": 23146,
+      "plane_cells": 131,
+      "area_m2": 237.33320700469488
+    },
+    "reference": {
+      "name": null,
+      "returns": 569,
+      "plane_cells": 127,
+      "area_m2": 237.33320700469488
+    }
+  },
+  "w473598394": {
+    "primary": {
+      "name": null,
+      "returns": 6528,
+      "plane_cells": 5,
+      "area_m2": 31.997950797008116
+    },
+    "reference": {
+      "name": null,
+      "returns": 208,
+      "plane_cells": 5,
+      "area_m2": 31.997950797008116
+    }
+  },
+  "w473598398": {
+    "primary": {
+      "name": "Stanley Hall",
+      "returns": 177847,
+      "plane_cells": 613,
+      "area_m2": 1773.9385712808157
+    },
+    "reference": {
+      "name": "Stanley Hall",
+      "returns": 12152,
+      "plane_cells": 352,
+      "area_m2": 1773.9385712808157
+    }
+  },
+  "w473598403": {
+    "primary": {
+      "name": null,
+      "returns": 10211,
+      "plane_cells": 81,
+      "area_m2": 124.96292974786704
+    },
+    "reference": {
+      "name": null,
+      "returns": 551,
+      "plane_cells": 79,
+      "area_m2": 124.96292974786704
+    }
+  },
+  "w473598407": {
+    "primary": {
+      "name": null,
+      "returns": 5831,
+      "plane_cells": 50,
+      "area_m2": 82.67686801046855
+    },
+    "reference": {
+      "name": null,
+      "returns": 388,
+      "plane_cells": 31,
+      "area_m2": 82.67686801046855
+    }
+  },
+  "w473598409": {
+    "primary": {
+      "name": "\u0391\u03a4\u03a9",
+      "returns": 114549,
+      "plane_cells": 480,
+      "area_m2": 694.5933889486281
+    },
+    "reference": {
+      "name": "\u0391\u03a4\u03a9",
+      "returns": 3575,
+      "plane_cells": 413,
+      "area_m2": 694.5933889486281
+    }
+  },
+  "w473598413": {
+    "primary": {
+      "name": null,
+      "returns": 45935,
+      "plane_cells": 391,
+      "area_m2": 564.645928638543
+    },
+    "reference": {
+      "name": null,
+      "returns": 3035,
+      "plane_cells": 293,
+      "area_m2": 564.645928638543
+    }
+  },
+  "w473598415": {
+    "primary": {
+      "name": null,
+      "returns": 9470,
+      "plane_cells": 33,
+      "area_m2": 206.50027140427565
+    },
+    "reference": {
+      "name": null,
+      "returns": 239,
+      "plane_cells": 16,
+      "area_m2": 206.50027140427565
+    }
+  },
+  "w473598416": {
+    "primary": {
+      "name": null,
+      "returns": 28334,
+      "plane_cells": 248,
+      "area_m2": 343.8657127994327
+    },
+    "reference": {
+      "name": null,
+      "returns": 1673,
+      "plane_cells": 207,
+      "area_m2": 343.8657127994327
+    }
+  },
+  "w473598417": {
+    "primary": {
+      "name": null,
+      "returns": 18154,
+      "plane_cells": 51,
+      "area_m2": 191.93931507019698
+    },
+    "reference": {
+      "name": null,
+      "returns": 512,
+      "plane_cells": 53,
+      "area_m2": 191.93931507019698
+    }
+  },
+  "w473598418": {
+    "primary": {
+      "name": null,
+      "returns": 36336,
+      "plane_cells": 153,
+      "area_m2": 225.25614177359847
+    },
+    "reference": {
+      "name": null,
+      "returns": 1151,
+      "plane_cells": 133,
+      "area_m2": 225.25614177359847
+    }
+  },
+  "w473598421": {
+    "primary": {
+      "name": "Durant Residence Hall",
+      "returns": 18057,
+      "plane_cells": 161,
+      "area_m2": 224.82820292727212
+    },
+    "reference": {
+      "name": "Durant Residence Hall",
+      "returns": 1213,
+      "plane_cells": 128,
+      "area_m2": 224.82820292727212
+    }
+  },
+  "w473598423": {
+    "primary": {
+      "name": null,
+      "returns": 9573,
+      "plane_cells": 57,
+      "area_m2": 116.58862932654151
+    },
+    "reference": {
+      "name": null,
+      "returns": 456,
+      "plane_cells": 27,
+      "area_m2": 116.58862932654151
+    }
+  },
+  "w473598428": {
+    "primary": {
+      "name": null,
+      "returns": 28216,
+      "plane_cells": 64,
+      "area_m2": 161.20892069914044
+    },
+    "reference": {
+      "name": null,
+      "returns": 938,
+      "plane_cells": 62,
+      "area_m2": 161.20892069914044
+    }
+  },
+  "w473598433": {
+    "primary": {
+      "name": "Casa Joaquin Murieta",
+      "returns": 17875,
+      "plane_cells": 148,
+      "area_m2": 231.43112750552712
+    },
+    "reference": {
+      "name": "Casa Joaquin Murieta",
+      "returns": 1137,
+      "plane_cells": 120,
+      "area_m2": 231.43112750552712
+    }
+  },
+  "w473598447": {
+    "primary": {
+      "name": "\u039b",
+      "returns": 57533,
+      "plane_cells": 518,
+      "area_m2": 641.8332748164875
+    },
+    "reference": {
+      "name": "\u039b",
+      "returns": 2835,
+      "plane_cells": 437,
+      "area_m2": 641.8332748164875
+    }
+  },
+  "w473598450": {
+    "primary": {
+      "name": null,
+      "returns": 4176,
+      "plane_cells": 10,
+      "area_m2": 89.1784720737906
+    },
+    "reference": {
+      "name": null,
+      "returns": 143,
+      "plane_cells": 4,
+      "area_m2": 89.1784720737906
+    }
+  },
+  "w473598451": {
+    "primary": {
+      "name": null,
+      "returns": 1579,
+      "plane_cells": 14,
+      "area_m2": 30.572969107670026
+    },
+    "reference": {
+      "name": null,
+      "returns": 111,
+      "plane_cells": 18,
+      "area_m2": 30.572969107670026
+    }
+  },
+  "w473598453": {
+    "primary": {
+      "name": null,
+      "returns": 27007,
+      "plane_cells": 102,
+      "area_m2": 178.7697459621638
+    },
+    "reference": {
+      "name": null,
+      "returns": 920,
+      "plane_cells": 95,
+      "area_m2": 178.7697459621638
+    }
+  },
+  "w473598457": {
+    "primary": {
+      "name": null,
+      "returns": 2675,
+      "plane_cells": 25,
+      "area_m2": 40.571181248041725
+    },
+    "reference": {
+      "name": null,
+      "returns": 140,
+      "plane_cells": 18,
+      "area_m2": 40.571181248041725
+    }
+  },
+  "w473598462": {
+    "primary": {
+      "name": "Alpha Phi",
+      "returns": 96753,
+      "plane_cells": 394,
+      "area_m2": 582.180532619471
+    },
+    "reference": {
+      "name": "Alpha Phi",
+      "returns": 3144,
+      "plane_cells": 348,
+      "area_m2": 582.180532619471
+    }
+  },
+  "w473598465": {
+    "primary": {
+      "name": "\u039a\u0391\u0398",
+      "returns": 61923,
+      "plane_cells": 493,
+      "area_m2": 746.6226280242288
+    },
+    "reference": {
+      "name": "\u039a\u0391\u0398",
+      "returns": 3839,
+      "plane_cells": 376,
+      "area_m2": 746.6226280242288
+    }
+  },
+  "w473598467": {
+    "primary": {
+      "name": null,
+      "returns": 4778,
+      "plane_cells": 38,
+      "area_m2": 194.7154975750327
+    },
+    "reference": {
+      "name": null,
+      "returns": 290,
+      "plane_cells": 27,
+      "area_m2": 194.7154975750327
+    }
+  },
+  "w473598477": {
+    "primary": {
+      "name": null,
+      "returns": 10731,
+      "plane_cells": 117,
+      "area_m2": 144.6750705781032
+    },
+    "reference": {
+      "name": null,
+      "returns": 700,
+      "plane_cells": 99,
+      "area_m2": 144.6750705781032
+    }
+  },
+  "w473598479": {
+    "primary": {
+      "name": null,
+      "returns": 34385,
+      "plane_cells": 292,
+      "area_m2": 407.8975038229078
+    },
+    "reference": {
+      "name": null,
+      "returns": 2093,
+      "plane_cells": 237,
+      "area_m2": 407.8975038229078
+    }
+  },
+  "w473598483": {
+    "primary": {
+      "name": "\u03a7\u03a6",
+      "returns": 25688,
+      "plane_cells": 245,
+      "area_m2": 412.27528313259126
+    },
+    "reference": {
+      "name": "\u03a7\u03a6",
+      "returns": 1689,
+      "plane_cells": 217,
+      "area_m2": 412.27528313259126
+    }
+  },
+  "w473598485": {
+    "primary": {
+      "name": "Alpha Chi Omega",
+      "returns": 133717,
+      "plane_cells": 605,
+      "area_m2": 807.3090837873968
+    },
+    "reference": {
+      "name": "Alpha Chi Omega",
+      "returns": 4301,
+      "plane_cells": 501,
+      "area_m2": 807.3090837873968
+    }
+  },
+  "w473598490": {
+    "primary": {
+      "name": null,
+      "returns": 34855,
+      "plane_cells": 155,
+      "area_m2": 224.90300920182284
+    },
+    "reference": {
+      "name": null,
+      "returns": 1092,
+      "plane_cells": 134,
+      "area_m2": 224.90300920182284
+    }
+  },
+  "w473598491": {
+    "primary": {
+      "name": null,
+      "returns": 48774,
+      "plane_cells": 272,
+      "area_m2": 589.1355155532366
+    },
+    "reference": {
+      "name": null,
+      "returns": 2791,
+      "plane_cells": 223,
+      "area_m2": 589.1355155532366
+    }
+  },
+  "w473598493": {
+    "primary": {
+      "name": null,
+      "returns": 28500,
+      "plane_cells": 123,
+      "area_m2": 180.23237494345642
+    },
+    "reference": {
+      "name": null,
+      "returns": 886,
+      "plane_cells": 106,
+      "area_m2": 180.23237494345642
+    }
+  },
+  "w473598497": {
+    "primary": {
+      "name": null,
+      "returns": 20062,
+      "plane_cells": 159,
+      "area_m2": 270.766344797197
+    },
+    "reference": {
+      "name": null,
+      "returns": 1166,
+      "plane_cells": 123,
+      "area_m2": 270.766344797197
+    }
+  },
+  "w473598503": {
+    "primary": {
+      "name": null,
+      "returns": 49047,
+      "plane_cells": 141,
+      "area_m2": 298.52152895895233
+    },
+    "reference": {
+      "name": null,
+      "returns": 1550,
+      "plane_cells": 130,
+      "area_m2": 298.52152895895233
+    }
+  },
+  "w473598508": {
+    "primary": {
+      "name": null,
+      "returns": 52158,
+      "plane_cells": 480,
+      "area_m2": 647.2098059327739
+    },
+    "reference": {
+      "name": null,
+      "returns": 3435,
+      "plane_cells": 428,
+      "area_m2": 647.2098059327739
+    }
+  },
+  "w473598509": {
+    "primary": {
+      "name": null,
+      "returns": 10849,
+      "plane_cells": 30,
+      "area_m2": 76.85140147709846
+    },
+    "reference": {
+      "name": null,
+      "returns": 381,
+      "plane_cells": 22,
+      "area_m2": 76.85140147709846
+    }
+  },
+  "w473598522": {
+    "primary": {
+      "name": null,
+      "returns": 84000,
+      "plane_cells": 834,
+      "area_m2": 999.5117345546215
+    },
+    "reference": {
+      "name": null,
+      "returns": 3795,
+      "plane_cells": 469,
+      "area_m2": 999.5117345546215
+    }
+  },
+  "w473598526": {
+    "primary": {
+      "name": "\u03a3\u0391\u039c",
+      "returns": 18452,
+      "plane_cells": 165,
+      "area_m2": 253.89664760617447
+    },
+    "reference": {
+      "name": "\u03a3\u0391\u039c",
+      "returns": 1301,
+      "plane_cells": 126,
+      "area_m2": 253.89664760617447
+    }
+  },
+  "w473598528": {
+    "primary": {
+      "name": null,
+      "returns": 40883,
+      "plane_cells": 160,
+      "area_m2": 259.8515114704446
+    },
+    "reference": {
+      "name": null,
+      "returns": 1317,
+      "plane_cells": 128,
+      "area_m2": 259.8515114704446
+    }
+  },
+  "w473598529": {
+    "primary": {
+      "name": null,
+      "returns": 20213,
+      "plane_cells": 103,
+      "area_m2": 229.5496418992822
+    },
+    "reference": {
+      "name": null,
+      "returns": 605,
+      "plane_cells": 77,
+      "area_m2": 229.5496418992822
+    }
+  },
+  "w473598532": {
+    "primary": {
+      "name": null,
+      "returns": 15721,
+      "plane_cells": 138,
+      "area_m2": 200.154530045083
+    },
+    "reference": {
+      "name": null,
+      "returns": 1024,
+      "plane_cells": 95,
+      "area_m2": 200.154530045083
+    }
+  },
+  "w473598536": {
+    "primary": {
+      "name": null,
+      "returns": 65676,
+      "plane_cells": 277,
+      "area_m2": 402.2922568383324
+    },
+    "reference": {
+      "name": null,
+      "returns": 2240,
+      "plane_cells": 243,
+      "area_m2": 402.2922568383324
+    }
+  },
+  "w473598541": {
+    "primary": {
+      "name": "Howard Hall Apartments",
+      "returns": 17667,
+      "plane_cells": 126,
+      "area_m2": 309.08542704905676
+    },
+    "reference": {
+      "name": "Howard Hall Apartments",
+      "returns": 1106,
+      "plane_cells": 108,
+      "area_m2": 309.08542704905676
+    }
+  },
+  "w473598546": {
+    "primary": {
+      "name": null,
+      "returns": 12706,
+      "plane_cells": 16,
+      "area_m2": 72.9611326355363
+    },
+    "reference": {
+      "name": null,
+      "returns": 381,
+      "plane_cells": 21,
+      "area_m2": 72.9611326355363
+    }
+  },
+  "w473598552": {
+    "primary": {
+      "name": null,
+      "returns": 12509,
+      "plane_cells": 112,
+      "area_m2": 343.5619953588634
+    },
+    "reference": {
+      "name": null,
+      "returns": 850,
+      "plane_cells": 95,
+      "area_m2": 343.5619953588634
+    }
+  },
+  "w473598566": {
+    "primary": {
+      "name": "\u03a6\u039a\u03a3",
+      "returns": 49978,
+      "plane_cells": 379,
+      "area_m2": 591.9023228259719
+    },
+    "reference": {
+      "name": "\u03a6\u039a\u03a3",
+      "returns": 2907,
+      "plane_cells": 356,
+      "area_m2": 591.9023228259719
+    }
+  },
+  "w473598568": {
+    "primary": {
+      "name": null,
+      "returns": 61444,
+      "plane_cells": 111,
+      "area_m2": 326.2839886824115
+    },
+    "reference": {
+      "name": null,
+      "returns": 1830,
+      "plane_cells": 103,
+      "area_m2": 326.2839886824115
+    }
+  },
+  "w473598572": {
+    "primary": {
+      "name": null,
+      "returns": 16002,
+      "plane_cells": 151,
+      "area_m2": 439.8218690869901
+    },
+    "reference": {
+      "name": null,
+      "returns": 975,
+      "plane_cells": 132,
+      "area_m2": 439.8218690869901
+    }
+  },
+  "w473598580": {
+    "primary": {
+      "name": null,
+      "returns": 15952,
+      "plane_cells": 4,
+      "area_m2": 84.23256538248577
+    },
+    "reference": {
+      "name": null,
+      "returns": 510,
+      "plane_cells": 3,
+      "area_m2": 84.23256538248577
+    }
+  },
+  "w473598583": {
+    "primary": {
+      "name": null,
+      "returns": 10199,
+      "plane_cells": 78,
+      "area_m2": 150.50307625265253
+    },
+    "reference": {
+      "name": null,
+      "returns": 671,
+      "plane_cells": 62,
+      "area_m2": 150.50307625265253
+    }
+  },
+  "w473599691": {
+    "primary": {
+      "name": "Foothill Hillside 6 - 8",
+      "returns": 168725,
+      "plane_cells": 1664,
+      "area_m2": 2539.561313137641
+    },
+    "reference": {
+      "name": "Foothill Hillside 6 - 8",
+      "returns": 11010,
+      "plane_cells": 1294,
+      "area_m2": 2539.561313137641
+    }
+  },
+  "w473599692": {
+    "primary": {
+      "name": "Foothill Hillside 9",
+      "returns": 26032,
+      "plane_cells": 276,
+      "area_m2": 327.6120444432746
+    },
+    "reference": {
+      "name": "Foothill Hillside 9",
+      "returns": 1675,
+      "plane_cells": 224,
+      "area_m2": 327.6120444432746
+    }
+  },
+  "w473599694": {
+    "primary": {
+      "name": "Stern Hall",
+      "returns": 216425,
+      "plane_cells": 2093,
+      "area_m2": 2592.835110144205
+    },
+    "reference": {
+      "name": "Stern Hall",
+      "returns": 13484,
+      "plane_cells": 1656,
+      "area_m2": 2592.835110144205
+    }
+  },
+  "w473599697": {
+    "primary": {
+      "name": null,
+      "returns": 19535,
+      "plane_cells": 219,
+      "area_m2": 252.4660017421769
+    },
+    "reference": {
+      "name": null,
+      "returns": 1158,
+      "plane_cells": 213,
+      "area_m2": 252.4660017421769
+    }
+  },
+  "w482840642": {
+    "primary": {
+      "name": "David Blackwell Hall",
+      "returns": 104897,
+      "plane_cells": 1076,
+      "area_m2": 2598.4713636134993
+    },
+    "reference": {
+      "name": "David Blackwell Hall",
+      "returns": 4776,
+      "plane_cells": 1039,
+      "area_m2": 2598.4713636134993
+    }
+  },
+  "w487897361": {
+    "primary": {
+      "name": "The Berk on Arch",
+      "returns": 26255,
+      "plane_cells": 178,
+      "area_m2": 377.1256046946348
+    },
+    "reference": {
+      "name": "The Berk on Arch",
+      "returns": 1111,
+      "plane_cells": 159,
+      "area_m2": 377.1256046946348
+    }
+  },
+  "w558624075": {
+    "primary": {
+      "name": "Wheeler Hall",
+      "returns": 107223,
+      "plane_cells": 694,
+      "area_m2": 831.4433407692288
+    },
+    "reference": {
+      "name": "Wheeler Hall",
+      "returns": 2486,
+      "plane_cells": 701,
+      "area_m2": 831.4433407692288
+    }
+  },
+  "w60117887": {
+    "primary": {
+      "name": "Graduate Theological Union Hewlett Library",
+      "returns": 21191,
+      "plane_cells": 23,
+      "area_m2": 1961.9833205131465
+    },
+    "reference": {
+      "name": "Graduate Theological Union Hewlett Library",
+      "returns": 933,
+      "plane_cells": 64,
+      "area_m2": 1961.9833205131465
+    }
+  },
+  "w621412774": {
+    "primary": {
+      "name": "California Memorial Stadium Press Box",
+      "returns": 333892,
+      "plane_cells": 980,
+      "area_m2": 2097.351844182589
+    },
+    "reference": {
+      "name": "California Memorial Stadium Press Box",
+      "returns": 13635,
+      "plane_cells": 672,
+      "area_m2": 2097.351844182589
+    }
+  },
+  "w62200983": {
+    "primary": {
+      "name": "Christian Hall",
+      "returns": 67449,
+      "plane_cells": 224,
+      "area_m2": 934.1902186383613
+    },
+    "reference": {
+      "name": "Christian Hall",
+      "returns": 2335,
+      "plane_cells": 252,
+      "area_m2": 934.1902186383613
+    }
+  },
+  "w669491478": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 47894,
+      "plane_cells": 488,
+      "area_m2": 614.2689150341863
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 3227,
+      "plane_cells": 457,
+      "area_m2": 614.2689150341863
+    }
+  },
+  "w669491481": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 105312,
+      "plane_cells": 1244,
+      "area_m2": 1376.820985726596
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 6455,
+      "plane_cells": 1109,
+      "area_m2": 1376.820985726596
+    }
+  },
+  "w669491483": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 11121,
+      "plane_cells": 126,
+      "area_m2": 156.66648945154537
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 681,
+      "plane_cells": 104,
+      "area_m2": 156.66648945154537
+    }
+  },
+  "w669491486": {
+    "primary": {
+      "name": "Li Ka Shing Center",
+      "returns": 55241,
+      "plane_cells": 406,
+      "area_m2": 712.0674447374406
+    },
+    "reference": {
+      "name": "Li Ka Shing Center",
+      "returns": 2530,
+      "plane_cells": 436,
+      "area_m2": 712.0674447374406
+    }
+  },
+  "w822311894": {
+    "primary": {
+      "name": null,
+      "returns": 378,
+      "plane_cells": 0,
+      "area_m2": 15.032548454967404
+    },
+    "reference": {
+      "name": null,
+      "returns": 25,
+      "plane_cells": 0,
+      "area_m2": 15.032548454967404
+    }
+  },
+  "w826209199": {
+    "primary": {
+      "name": "The Church of Jesus Christ of Latter-day Saints",
+      "returns": 13988,
+      "plane_cells": 134,
+      "area_m2": 859.3626397198992
+    },
+    "reference": {
+      "name": "The Church of Jesus Christ of Latter-day Saints",
+      "returns": 512,
+      "plane_cells": 147,
+      "area_m2": 859.3626397198992
+    }
+  },
+  "w826209243": {
+    "primary": {
+      "name": null,
+      "returns": 22751,
+      "plane_cells": 146,
+      "area_m2": 362.5610838448028
+    },
+    "reference": {
+      "name": null,
+      "returns": 942,
+      "plane_cells": 138,
+      "area_m2": 362.5610838448028
+    }
+  },
+  "w826209246": {
+    "primary": {
+      "name": null,
+      "returns": 6825,
+      "plane_cells": 42,
+      "area_m2": 120.528557442646
+    },
+    "reference": {
+      "name": null,
+      "returns": 317,
+      "plane_cells": 33,
+      "area_m2": 120.528557442646
+    }
+  },
+  "w826209250": {
+    "primary": {
+      "name": null,
+      "returns": 4517,
+      "plane_cells": 22,
+      "area_m2": 81.36375395914294
+    },
+    "reference": {
+      "name": null,
+      "returns": 202,
+      "plane_cells": 26,
+      "area_m2": 81.36375395914294
+    }
+  },
+  "w826209251": {
+    "primary": {
+      "name": null,
+      "returns": 6466,
+      "plane_cells": 47,
+      "area_m2": 107.51621826560209
+    },
+    "reference": {
+      "name": null,
+      "returns": 281,
+      "plane_cells": 43,
+      "area_m2": 107.51621826560209
+    }
+  },
+  "w826209253": {
+    "primary": {
+      "name": null,
+      "returns": 51632,
+      "plane_cells": 631,
+      "area_m2": 781.1484649899177
+    },
+    "reference": {
+      "name": null,
+      "returns": 2299,
+      "plane_cells": 578,
+      "area_m2": 781.1484649899177
+    }
+  },
+  "w826209254": {
+    "primary": {
+      "name": null,
+      "returns": 13665,
+      "plane_cells": 136,
+      "area_m2": 215.1802912409443
+    },
+    "reference": {
+      "name": null,
+      "returns": 623,
+      "plane_cells": 134,
+      "area_m2": 215.1802912409443
+    }
+  },
+  "w826209256": {
+    "primary": {
+      "name": null,
+      "returns": 2785,
+      "plane_cells": 28,
+      "area_m2": 43.03578479993165
+    },
+    "reference": {
+      "name": null,
+      "returns": 124,
+      "plane_cells": 24,
+      "area_m2": 43.03578479993165
+    }
+  },
+  "w826209257": {
+    "primary": {
+      "name": null,
+      "returns": 39322,
+      "plane_cells": 357,
+      "area_m2": 554.3377489169786
+    },
+    "reference": {
+      "name": null,
+      "returns": 1594,
+      "plane_cells": 340,
+      "area_m2": 554.3377489169786
+    }
+  },
+  "w826209258": {
+    "primary": {
+      "name": null,
+      "returns": 24078,
+      "plane_cells": 283,
+      "area_m2": 383.02231296435195
+    },
+    "reference": {
+      "name": null,
+      "returns": 1150,
+      "plane_cells": 253,
+      "area_m2": 383.02231296435195
+    }
+  },
+  "w826209260": {
+    "primary": {
+      "name": null,
+      "returns": 13084,
+      "plane_cells": 107,
+      "area_m2": 215.98343343305146
+    },
+    "reference": {
+      "name": null,
+      "returns": 581,
+      "plane_cells": 94,
+      "area_m2": 215.98343343305146
+    }
+  },
+  "w826209261": {
+    "primary": {
+      "name": null,
+      "returns": 13421,
+      "plane_cells": 147,
+      "area_m2": 228.20566782653032
+    },
+    "reference": {
+      "name": null,
+      "returns": 562,
+      "plane_cells": 132,
+      "area_m2": 228.20566782653032
+    }
+  },
+  "w826209262": {
+    "primary": {
+      "name": null,
+      "returns": 43710,
+      "plane_cells": 590,
+      "area_m2": 1055.4562430668752
+    },
+    "reference": {
+      "name": null,
+      "returns": 1916,
+      "plane_cells": 549,
+      "area_m2": 1055.4562430668752
+    }
+  },
+  "w826209263": {
+    "primary": {
+      "name": null,
+      "returns": 43768,
+      "plane_cells": 568,
+      "area_m2": 683.5029658967414
+    },
+    "reference": {
+      "name": null,
+      "returns": 1904,
+      "plane_cells": 503,
+      "area_m2": 683.5029658967414
+    }
+  },
+  "w826209265": {
+    "primary": {
+      "name": null,
+      "returns": 20199,
+      "plane_cells": 256,
+      "area_m2": 314.7557632927279
+    },
+    "reference": {
+      "name": null,
+      "returns": 867,
+      "plane_cells": 241,
+      "area_m2": 314.7557632927279
+    }
+  },
+  "w826209266": {
+    "primary": {
+      "name": null,
+      "returns": 26096,
+      "plane_cells": 318,
+      "area_m2": 399.1017100278124
+    },
+    "reference": {
+      "name": null,
+      "returns": 1187,
+      "plane_cells": 291,
+      "area_m2": 399.1017100278124
+    }
+  },
+  "w826209281": {
+    "primary": {
+      "name": null,
+      "returns": 5828,
+      "plane_cells": 48,
+      "area_m2": 204.29060494354593
+    },
+    "reference": {
+      "name": null,
+      "returns": 240,
+      "plane_cells": 41,
+      "area_m2": 204.29060494354593
+    }
+  },
+  "w826209316": {
+    "primary": {
+      "name": null,
+      "returns": 16183,
+      "plane_cells": 128,
+      "area_m2": 269.6149041197645
+    },
+    "reference": {
+      "name": null,
+      "returns": 697,
+      "plane_cells": 116,
+      "area_m2": 269.6149041197645
+    }
+  },
+  "w826209317": {
+    "primary": {
+      "name": null,
+      "returns": 12456,
+      "plane_cells": 123,
+      "area_m2": 175.3729935552166
+    },
+    "reference": {
+      "name": null,
+      "returns": 521,
+      "plane_cells": 126,
+      "area_m2": 175.3729935552166
+    }
+  },
+  "w826209320": {
+    "primary": {
+      "name": null,
+      "returns": 14469,
+      "plane_cells": 133,
+      "area_m2": 202.7681114145776
+    },
+    "reference": {
+      "name": null,
+      "returns": 617,
+      "plane_cells": 124,
+      "area_m2": 202.7681114145776
+    }
+  },
+  "w826209321": {
+    "primary": {
+      "name": null,
+      "returns": 12358,
+      "plane_cells": 59,
+      "area_m2": 154.20134877056418
+    },
+    "reference": {
+      "name": null,
+      "returns": 551,
+      "plane_cells": 46,
+      "area_m2": 154.20134877056418
+    }
+  },
+  "w826209323": {
+    "primary": {
+      "name": null,
+      "returns": 38955,
+      "plane_cells": 383,
+      "area_m2": 513.8837088772293
+    },
+    "reference": {
+      "name": null,
+      "returns": 1526,
+      "plane_cells": 399,
+      "area_m2": 513.8837088772293
+    }
+  },
+  "w826209324": {
+    "primary": {
+      "name": null,
+      "returns": 8995,
+      "plane_cells": 111,
+      "area_m2": 136.42338019560543
+    },
+    "reference": {
+      "name": null,
+      "returns": 378,
+      "plane_cells": 104,
+      "area_m2": 136.42338019560543
+    }
+  },
+  "w826209325": {
+    "primary": {
+      "name": null,
+      "returns": 9703,
+      "plane_cells": 108,
+      "area_m2": 139.7768211579771
+    },
+    "reference": {
+      "name": null,
+      "returns": 416,
+      "plane_cells": 92,
+      "area_m2": 139.7768211579771
+    }
+  },
+  "w826209326": {
+    "primary": {
+      "name": null,
+      "returns": 6658,
+      "plane_cells": 70,
+      "area_m2": 103.20225870337772
+    },
+    "reference": {
+      "name": null,
+      "returns": 316,
+      "plane_cells": 57,
+      "area_m2": 103.20225870337772
+    }
+  },
+  "w826209328": {
+    "primary": {
+      "name": null,
+      "returns": 10794,
+      "plane_cells": 96,
+      "area_m2": 159.26210167698952
+    },
+    "reference": {
+      "name": null,
+      "returns": 460,
+      "plane_cells": 81,
+      "area_m2": 159.26210167698952
+    }
+  },
+  "w826209329": {
+    "primary": {
+      "name": null,
+      "returns": 6351,
+      "plane_cells": 62,
+      "area_m2": 99.06110557401475
+    },
+    "reference": {
+      "name": null,
+      "returns": 284,
+      "plane_cells": 52,
+      "area_m2": 99.06110557401475
+    }
+  },
+  "w826209330": {
+    "primary": {
+      "name": null,
+      "returns": 1920,
+      "plane_cells": 16,
+      "area_m2": 186.89662896869442
+    },
+    "reference": {
+      "name": null,
+      "returns": 87,
+      "plane_cells": 6,
+      "area_m2": 186.89662896869442
+    }
+  },
+  "w826209337": {
+    "primary": {
+      "name": null,
+      "returns": 15859,
+      "plane_cells": 122,
+      "area_m2": 265.43029300910644
+    },
+    "reference": {
+      "name": null,
+      "returns": 618,
+      "plane_cells": 128,
+      "area_m2": 265.43029300910644
+    }
+  },
+  "w826209338": {
+    "primary": {
+      "name": null,
+      "returns": 1052,
+      "plane_cells": 8,
+      "area_m2": 315.5724799987675
+    },
+    "reference": {
+      "name": null,
+      "returns": 43,
+      "plane_cells": 8,
+      "area_m2": 315.5724799987675
+    }
+  },
+  "w826209351": {
+    "primary": {
+      "name": null,
+      "returns": 9512,
+      "plane_cells": 87,
+      "area_m2": 134.67969053722376
+    },
+    "reference": {
+      "name": null,
+      "returns": 468,
+      "plane_cells": 66,
+      "area_m2": 134.67969053722376
+    }
+  },
+  "w826209365": {
+    "primary": {
+      "name": null,
+      "returns": 10914,
+      "plane_cells": 71,
+      "area_m2": 183.1856119965088
+    },
+    "reference": {
+      "name": null,
+      "returns": 445,
+      "plane_cells": 64,
+      "area_m2": 183.1856119965088
+    }
+  },
+  "w826209383": {
+    "primary": {
+      "name": null,
+      "returns": 11109,
+      "plane_cells": 97,
+      "area_m2": 187.15679076968317
+    },
+    "reference": {
+      "name": null,
+      "returns": 495,
+      "plane_cells": 91,
+      "area_m2": 187.15679076968317
+    }
+  },
+  "w826209388": {
+    "primary": {
+      "name": null,
+      "returns": 20818,
+      "plane_cells": 241,
+      "area_m2": 327.67771969089847
+    },
+    "reference": {
+      "name": null,
+      "returns": 898,
+      "plane_cells": 237,
+      "area_m2": 327.67771969089847
+    }
+  },
+  "w826209389": {
+    "primary": {
+      "name": null,
+      "returns": 37885,
+      "plane_cells": 420,
+      "area_m2": 581.3545872199011
+    },
+    "reference": {
+      "name": null,
+      "returns": 1564,
+      "plane_cells": 408,
+      "area_m2": 581.3545872199011
+    }
+  },
+  "w826209390": {
+    "primary": {
+      "name": null,
+      "returns": 9057,
+      "plane_cells": 98,
+      "area_m2": 138.5662483689133
+    },
+    "reference": {
+      "name": null,
+      "returns": 410,
+      "plane_cells": 90,
+      "area_m2": 138.5662483689133
+    }
+  },
+  "w826209391": {
+    "primary": {
+      "name": null,
+      "returns": 6526,
+      "plane_cells": 71,
+      "area_m2": 105.39791119582627
+    },
+    "reference": {
+      "name": null,
+      "returns": 289,
+      "plane_cells": 59,
+      "area_m2": 105.39791119582627
+    }
+  },
+  "w826209393": {
+    "primary": {
+      "name": "Grace Garden",
+      "returns": 39921,
+      "plane_cells": 336,
+      "area_m2": 538.4394104508946
+    },
+    "reference": {
+      "name": "Grace Garden",
+      "returns": 1582,
+      "plane_cells": 324,
+      "area_m2": 538.4394104508946
+    }
+  },
+  "w826209394": {
+    "primary": {
+      "name": null,
+      "returns": 34884,
+      "plane_cells": 332,
+      "area_m2": 507.94217540324007
+    },
+    "reference": {
+      "name": null,
+      "returns": 1553,
+      "plane_cells": 285,
+      "area_m2": 507.94217540324007
+    }
+  },
+  "w826209396": {
+    "primary": {
+      "name": null,
+      "returns": 10228,
+      "plane_cells": 125,
+      "area_m2": 167.34323177623807
+    },
+    "reference": {
+      "name": null,
+      "returns": 421,
+      "plane_cells": 107,
+      "area_m2": 167.34323177623807
+    }
+  },
+  "w826209397": {
+    "primary": {
+      "name": null,
+      "returns": 20901,
+      "plane_cells": 246,
+      "area_m2": 316.79999651618414
+    },
+    "reference": {
+      "name": null,
+      "returns": 838,
+      "plane_cells": 253,
+      "area_m2": 316.79999651618414
+    }
+  },
+  "w826209453": {
+    "primary": {
+      "name": null,
+      "returns": 27896,
+      "plane_cells": 276,
+      "area_m2": 425.02687452419394
+    },
+    "reference": {
+      "name": null,
+      "returns": 1231,
+      "plane_cells": 260,
+      "area_m2": 425.02687452419394
+    }
+  },
+  "w833401028": {
+    "primary": {
+      "name": "Blackberry Canyon Gate",
+      "returns": 732,
+      "plane_cells": 0,
+      "area_m2": 10.258911080842623
+    },
+    "reference": {
+      "name": "Blackberry Canyon Gate",
+      "returns": 21,
+      "plane_cells": 0,
+      "area_m2": 10.258911080842623
+    }
+  },
+  "w874446647": {
+    "primary": {
+      "name": "Physics North",
+      "returns": 244969,
+      "plane_cells": 1201,
+      "area_m2": 1725.5980341565437
+    },
+    "reference": {
+      "name": "Physics North",
+      "returns": 4916,
+      "plane_cells": 1177,
+      "area_m2": 1725.5980341565437
+    }
+  },
+  "w874446648": {
+    "primary": {
+      "name": "Physics South",
+      "returns": 251690,
+      "plane_cells": 1024,
+      "area_m2": 1696.2336847280749
+    },
+    "reference": {
+      "name": "Physics South",
+      "returns": 4786,
+      "plane_cells": 1056,
+      "area_m2": 1696.2336847280749
+    }
+  },
+  "w903602692": {
+    "primary": {
+      "name": "Campbell Hall",
+      "returns": 1645,
+      "plane_cells": 3,
+      "area_m2": 15.641985335499927
+    },
+    "reference": {
+      "name": "Campbell Hall",
+      "returns": 39,
+      "plane_cells": 2,
+      "area_m2": 15.641985335499927
+    }
+  }
+}

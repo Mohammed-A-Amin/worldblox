@@ -1,0 +1,74 @@
+[
+ {
+  "camera_or_device": null,
+  "errors": [],
+  "exif_focal_mm": null,
+  "fieldOfView": "0",
+  "frame_sha256": "ae421846afd6346ae68e5836fdfbd1433020d1601f506e7c1f182c4427dae5f5",
+  "gpsAccuracy": "12.3000",
+  "heading": "161",
+  "id": "332134429",
+  "metadata": "https://api.kartaview.org/2.0/photo/332134429",
+  "sequence": "1309465",
+  "shotDate": "2018-11-16 19:07:42.000",
+  "size": [
+   3072,
+   1728
+  ],
+  "source": "imageProcUrl"
+ },
+ {
+  "camera_or_device": null,
+  "errors": [],
+  "exif_focal_mm": null,
+  "fieldOfView": "0",
+  "frame_sha256": "61748894a75504f29bedacffcd2390d8d3dbe15958744b567c47a85bce509f70",
+  "gpsAccuracy": "12.3000",
+  "heading": "165",
+  "id": "332134443",
+  "metadata": "https://api.kartaview.org/2.0/photo/332134443",
+  "sequence": "1309465",
+  "shotDate": "2018-11-16 19:07:46.000",
+  "size": [
+   3072,
+   1728
+  ],
+  "source": "imageProcUrl"
+ },
+ {
+  "camera_or_device": null,
+  "errors": [],
+  "exif_focal_mm": null,
+  "fieldOfView": "0",
+  "frame_sha256": "804c7afcffe724c34faafdf5a16cd30b58fcfa679ab221cad9aabd9e2bba17c0",
+  "gpsAccuracy": "9.5000",
+  "heading": "346",
+  "id": "332129537",
+  "metadata": "https://api.kartaview.org/2.0/photo/332129537",
+  "sequence": "1309457",
+  "shotDate": "2018-11-16 19:30:08.000",
+  "size": [
+   3072,
+   1728
+  ],
+  "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzExLzI2L3Byb2MvMTMwOTQ1N19jNmM5N18yMjMuanBn"
+ },
+ {
+  "camera_or_device": null,
+  "errors": [],
+  "exif_focal_mm": null,
+  "fieldOfView": "0",
+  "frame_sha256": "e83a1a390f900239b2168ee51efcc57f51c2c297fcd78666cfc298dc4a6e3f4f",
+  "gpsAccuracy": "9.5000",
+  "heading": "357",
+  "id": "332129551",
+  "metadata": "https://api.kartaview.org/2.0/photo/332129551",
+  "sequence": "1309457",
+  "shotDate": "2018-11-16 19:30:15.000",
+  "size": [
+   3072,
+   1728
+  ],
+  "source": "imageProcUrl"
+ }
+]

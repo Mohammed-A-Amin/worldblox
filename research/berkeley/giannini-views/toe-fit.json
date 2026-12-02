@@ -1,0 +1,109 @@
+{
+  "corrected_meters_per_local_unit": 3.3618394330028103,
+  "exports": {
+    "map-flat": "76e031feb0e73d6721fdab87b79739adf056190725bd2492620a36114d87f34d",
+    "native-relief": "35e508fb035a0b3e7e5aca24b5b93c5380efb60977681c31e4b17a94a276b6e0",
+    "support-flat": "75778901f3a93052826175763d8992616421b2f64d699905fbbb0731b0ee7aec"
+  },
+  "previous": "f02c455c0609c74117f2dbda1941bbee270cdce460c5d8d86f7cb666d0240ef5",
+  "provenance": "Uniform-scale horizontal camera-to-orthophoto fit with triangulated same-height step corners. The classified construction ground sets absolute vertical offset.",
+  "source_controls": {
+    "low_left_front": {
+      "ground_m": 81.03044128417969,
+      "residual_horizontal_m": 0.07123984944996274,
+      "target_east_south": [
+        430.92223286010466,
+        244.6662054626005
+      ],
+      "xyz_source": [
+        -1.7742382682253253,
+        0.12428130948288724,
+        -1.7807368367640424
+      ],
+      "xyz_world": [
+        430.88204939760476,
+        81.02901511715113,
+        244.7250306739573
+      ]
+    },
+    "low_left_outer": {
+      "ground_m": 81.02799987792969,
+      "residual_horizontal_m": 0.046011264256496084,
+      "target_east_south": [
+        428.368191239128,
+        246.36012736113037
+      ],
+      "xyz_source": [
+        -2.222816022498041,
+        0.10718024750145232,
+        -2.5356943489996717
+      ],
+      "xyz_world": [
+        428.4068906318948,
+        81.03046808294164,
+        246.33523974497365
+      ]
+    },
+    "low_right_front": {
+      "ground_m": 81.03321075439453,
+      "residual_horizontal_m": 0.1081222848185056,
+      "target_east_south": [
+        435.8554117359389,
+        235.6808704004549
+      ],
+      "xyz_source": [
+        -1.6601538808097256,
+        0.2922988106120697,
+        1.3005530150705176
+      ],
+      "xyz_world": [
+        435.8049656695058,
+        81.03077189254104,
+        235.58523765054252
+      ]
+    },
+    "low_right_outer": {
+      "ground_m": 81.02933502197266,
+      "residual_horizontal_m": 0.08064137373081762,
+      "target_east_south": [
+        435.76576441048593,
+        232.5688833572558
+      ],
+      "xyz_source": [
+        -2.0439217628176576,
+        0.36000607451517547,
+        2.088325508188984
+      ],
+      "xyz_world": [
+        435.817694546652,
+        81.02929751967088,
+        232.63057851196805
+      ]
+    }
+  },
+  "source_plane_rms_m": 0.0007463835536237189,
+  "toe_marks": "184f3348d153e5822f76d19bd4f0b687a339e7e6d522a4ba825577da893ce875",
+  "world_refit_rotation": [
+    [
+      0.9916679303245771,
+      -0.0522816625958959,
+      0.11773420795154853
+    ],
+    [
+      0.0635942280002154,
+      0.9934940433456887,
+      -0.09447412345024347
+    ],
+    [
+      -0.11202897005161741,
+      0.10117417453502713,
+      0.9885409937257683
+    ]
+  ],
+  "world_refit_scale": 1.019507745033449,
+  "world_refit_translation": [
+    16.764326945381924,
+    -2.0044724034090535,
+    -41.81686383925208
+  ]
+}

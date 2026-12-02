@@ -1,0 +1,40 @@
+{
+  "berkeley-seating-confined": {
+    "closed_covered_paths": [
+      "w1365665765"
+    ],
+    "bounds": [
+      -122.267,
+      37.8681,
+      -122.2492,
+      37.8754
+    ]
+  },
+  "cambridge-fence-rails": {
+    "closed_covered_paths": [],
+    "bounds": [
+      0.1145,
+      52.2033,
+      0.1199,
+      52.2075
+    ]
+  },
+  "global-feature-inventory/nairobi": {
+    "closed_covered_paths": [],
+    "bounds": [
+      36.821,
+      -1.2878,
+      36.823,
+      -1.2862
+    ]
+  },
+  "oakland-curb-joins": {
+    "closed_covered_paths": [],
+    "bounds": [
+      -122.264,
+      37.82,
+      -122.255,
+      37.827
+    ]
+  }
+}

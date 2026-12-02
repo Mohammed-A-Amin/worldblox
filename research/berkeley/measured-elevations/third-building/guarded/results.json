@@ -1,0 +1,688 @@
+{
+  "candidate_families_evaluated": 6,
+  "candidate_families_qualified": 0,
+  "data_split": "New north and west elevations of the F29 house, same drafter and subject",
+  "effort": {
+    "calibration_bar_endpoints": 2,
+    "detector_forwards": 6,
+    "elevation_regions": 2,
+    "paid_agent_calls": 0,
+    "zero_one_oracle_opening_annotations": [
+      0,
+      0,
+      7
+    ]
+  },
+  "newly_authorized_aperture_outlines": 0,
+  "one_sha256": "f1315197314eb3ea371039c658c99f95c9a109cc645c7d42a63a54cb89e75013",
+  "oracle_sha256": "726de43bcb958954fc4bd58195699e271aacd874a09a5491abef11d8ad3829d3",
+  "per_strategy": {
+    "guarded": {
+      "all": [
+        {
+          "count": 14,
+          "false_positive": 8,
+          "matched": 6,
+          "matched_width_mae_m": 0.034763043600415426,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 1,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 2,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 3,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 5,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 6,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 8,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.42857142857142855,
+          "recall": 0.8571428571428571,
+          "threshold": 0.5,
+          "truth_count": 7
+        },
+        {
+          "count": 14,
+          "false_positive": 8,
+          "matched": 6,
+          "matched_width_mae_m": 0.034763043600415426,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 1,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 2,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 3,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 5,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 6,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 8,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.42857142857142855,
+          "recall": 0.8571428571428571,
+          "threshold": 0.75,
+          "truth_count": 7
+        }
+      ],
+      "per_elevation_at_iou_050": {
+        "north": {
+          "count": 8,
+          "false_positive": 4,
+          "matched": 4,
+          "matched_width_mae_m": 0.03800441705612909,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 1,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 2,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 3,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 5,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.5,
+          "recall": 0.8,
+          "threshold": 0.5,
+          "truth_count": 5
+        },
+        "west": {
+          "count": 6,
+          "false_positive": 4,
+          "matched": 2,
+          "matched_width_mae_m": 0.028280296688988092,
+          "matched_width_max_absolute_m": 0.03576821172805059,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 0,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 1,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 2
+        }
+      }
+    },
+    "oracle": {
+      "all": [
+        {
+          "count": 7,
+          "false_positive": 0,
+          "matched": 7,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.869714285714286,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_second_floor_strip"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6086666666666667,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 2.9875238095238092,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.426857142857143,
+              "predicted_width_m": 4.426857142857143,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_first_floor_fernery"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6207619047619046,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.644952380952381,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.895047619047619,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_wood_slab_entrance"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 7
+        },
+        {
+          "count": 7,
+          "false_positive": 0,
+          "matched": 7,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.869714285714286,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_second_floor_strip"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6086666666666667,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 2.9875238095238092,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.426857142857143,
+              "predicted_width_m": 4.426857142857143,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_first_floor_fernery"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6207619047619046,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.644952380952381,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.895047619047619,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_wood_slab_entrance"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.75,
+          "truth_count": 7
+        }
+      ],
+      "per_elevation_at_iou_050": {
+        "north": {
+          "count": 5,
+          "false_positive": 0,
+          "matched": 5,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.869714285714286,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_second_floor_strip"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6086666666666667,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 2.9875238095238092,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.426857142857143,
+              "predicted_width_m": 4.426857142857143,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_first_floor_fernery"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6207619047619046,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "n_lower_east_casement"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 5
+        },
+        "west": {
+          "count": 2,
+          "false_positive": 0,
+          "matched": 2,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.644952380952381,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.895047619047619,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "w_wood_slab_entrance"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 2
+        }
+      }
+    },
+    "zero": {
+      "all": [
+        {
+          "count": 14,
+          "false_positive": 8,
+          "matched": 6,
+          "matched_width_mae_m": 0.034763043600415426,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 1,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 2,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 3,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 5,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 6,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 8,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.42857142857142855,
+          "recall": 0.8571428571428571,
+          "threshold": 0.5,
+          "truth_count": 7
+        },
+        {
+          "count": 14,
+          "false_positive": 8,
+          "matched": 6,
+          "matched_width_mae_m": 0.034763043600415426,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 1,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 2,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            },
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 3,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 5,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 6,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 8,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.42857142857142855,
+          "recall": 0.8571428571428571,
+          "threshold": 0.75,
+          "truth_count": 7
+        }
+      ],
+      "per_elevation_at_iou_050": {
+        "north": {
+          "count": 8,
+          "false_positive": 4,
+          "matched": 4,
+          "matched_width_mae_m": 0.03800441705612909,
+          "matched_width_max_absolute_m": 0.10176602899460566,
+          "matches": [
+            {
+              "iou": 0.9761823197296006,
+              "oracle_width_m": 1.6086666666666667,
+              "predicted_width_m": 1.6332284749348958,
+              "prediction": 1,
+              "signed_width_delta_m": 0.024561808268229166,
+              "truth": "n_upper_center_casement"
+            },
+            {
+              "iou": 0.9721903616285624,
+              "oracle_width_m": 1.6207619047619046,
+              "predicted_width_m": 1.6299573567708332,
+              "prediction": 2,
+              "signed_width_delta_m": 0.009195452008928571,
+              "truth": "n_lower_east_casement"
+            },
+            {
+              "iou": 0.9822295648387844,
+              "oracle_width_m": 2.9875238095238092,
+              "predicted_width_m": 3.004018188476562,
+              "prediction": 3,
+              "signed_width_delta_m": 0.016494378952752974,
+              "truth": "n_upper_east_casements"
+            },
+            {
+              "iou": 0.9625494472801254,
+              "oracle_width_m": 9.869714285714286,
+              "predicted_width_m": 9.971480314708892,
+              "prediction": 5,
+              "signed_width_delta_m": 0.10176602899460566,
+              "truth": "n_second_floor_strip"
+            }
+          ],
+          "missed": 1,
+          "missed_ids": [
+            "n_first_floor_fernery"
+          ],
+          "precision": 0.5,
+          "recall": 0.8,
+          "threshold": 0.5,
+          "truth_count": 5
+        },
+        "west": {
+          "count": 6,
+          "false_positive": 4,
+          "matched": 2,
+          "matched_width_mae_m": 0.028280296688988092,
+          "matched_width_max_absolute_m": 0.03576821172805059,
+          "matches": [
+            {
+              "iou": 0.956086002592926,
+              "oracle_width_m": 0.895047619047619,
+              "predicted_width_m": 0.9158400006975446,
+              "prediction": 0,
+              "signed_width_delta_m": 0.020792381649925595,
+              "truth": "w_wood_slab_entrance"
+            },
+            {
+              "iou": 0.9608298594880903,
+              "oracle_width_m": 1.644952380952381,
+              "predicted_width_m": 1.6807205926804314,
+              "prediction": 1,
+              "signed_width_delta_m": 0.03576821172805059,
+              "truth": "w_fixed_stair_glazing"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 2
+        }
+      }
+    }
+  },
+  "request_sha256": "b35ae79d7fde4e7783f7023da428202189605040ca15c44921da1255151ee12a"
+}

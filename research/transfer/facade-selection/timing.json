@@ -1,0 +1,18 @@
+{
+ "first-blank": 0.013532749959267676,
+ "first-single": 0.008953874988947064,
+ "first-single-b": 0.00810741598252207,
+ "first-single-c": 0.006753916968591511,
+ "first-consensus": 0.00785870902473107,
+ "first-noedit": 0.00721770798554644,
+ "first-fixed": 0.008148458029609174,
+ "first-core": 0.010870624973904341,
+ "opposite-blank": 0.006858541979454458,
+ "opposite-single": 0.007426625001244247,
+ "opposite-single-b": 0.00794520799536258,
+ "opposite-single-c": 0.0075304999481886625,
+ "opposite-consensus": 0.010472125024534762,
+ "opposite-noedit": 0.008199790958315134,
+ "opposite-fixed": 0.0073665830423124135,
+ "opposite-core": 0.030134541972074658
+}

@@ -1,0 +1,15 @@
+# W03 · Can the airborne flights resolve window-height surface relief?
+
+## Source-only registration
+
+Start with every isolated ordinary exterior or courtyard run in W01. Record abstentions for every run without a measured 2021 upright plane. For each accepted plane, preselect one physical 6 × 3 m patch using only its 2021 data. Use the W01 per-flight nonvegetation-proxy first returns, exterior ground and interior-top test in the 1.5–8.5 m height band. Use orthonormal axes along the source plane, vertical, and inward. Retain F37's depth range −0.20 to +0.60 m relative to that plane. Clip both flights to exactly the same metric rectangle and absolute NAVD88 heights.
+
+Search 0.5 m increments of horizontal patch starts within the plane's measured span, including the last valid start, and lower heights 1.5 to 5.5 m above the primary exterior ground at the patch center in 0.5 m increments. Rank by the count of occupied 0.5 m cells, then raw returns. Break ties by proximity to the measured horizontal midpoint and then by candidate enumeration order. This deliberately gives the airborne source its best supported patch on each eligible run. Every run is independent of building name, photos and 2018 observations. Save the patch coordinates, source-path fingerprints and a digest of the registration before evaluating the second flight. Report the 75 W01 two-flight-confirmed ordinary edges only as a separate post-construction stratum.
+
+## Candidate and endpoints
+
+Use the existing F37 grid and triangulate functions, unchanged, at 4, 8 and 12 cm. Every cell requires at least three returns and a 10th–90th depth span ≤8 cm. Every triangle needs three adjacent supported centers with total depth range ≤12 cm. Reproduce F39b's measured hierarchy on a 4 cm grid by filling only from the triangulated 8 cm then 12 cm surfaces. A fixed 50 cm grid using identical thresholds is a separate coarse diagnostic. No beam-based fill is justified by these W01 crops, which omit scanner origins. Predeclare a complete planar comparator on the identical physical evaluation sites. The surfaces are anonymous scattering measurements without semantic labels.
+
+On every patch and method count raw returns, occupied cells, robust cells, exported physical triangles, their projected area, and abstentions. Compare reopened geometry to 2018 returns at independent 4 cm robust cells and, separately, independent robust 50 cm cells. Report individual held-out returns as a density diagnostic with their own denominator. Report independently graded sites, 5 cm correctness, paired error vs the plane and gains/harm ≥5 cm; if numbers are insufficient to characterize detail, state the limitation. No method is promoted into the campus build.
+
+Sources: [2021 Alameda County flight](https://www.fisheries.noaa.gov/inport/item/71712), [2018 San Francisco Bay flight](https://www.fisheries.noaa.gov/inport/item/58957), [W01 plane protocol](../wall-observability/protocol.json), [F37 grid and triangulation](../../transfer/facade-view-coverage/relief.py), [F39 hierarchy](../../transfer/facade-view-coverage/fill.py).

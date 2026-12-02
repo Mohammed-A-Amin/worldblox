@@ -1,0 +1,38 @@
+[
+  {
+    "feature": "w24024512",
+    "name": "California Hall",
+    "edge": "w24024512-e0002",
+    "score": 49
+  },
+  {
+    "feature": "w37060577",
+    "name": "Oxford Hall",
+    "edge": "w37060577-e0011",
+    "score": 48
+  },
+  {
+    "feature": "w24025434",
+    "name": "O'Brien Hall",
+    "edge": "w24025434-e0002",
+    "score": 40
+  },
+  {
+    "feature": "w431330065",
+    "name": null,
+    "edge": "w431330065-e0004",
+    "score": 39
+  },
+  {
+    "feature": "w31871980",
+    "name": "Earl Warren Hall",
+    "edge": "w31871980-e0001",
+    "score": 37
+  },
+  {
+    "feature": "w24025026",
+    "name": "Durant Hall",
+    "edge": "w24025026-e0001",
+    "score": 36
+  }
+]

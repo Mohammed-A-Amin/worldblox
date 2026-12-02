@@ -1,0 +1,801 @@
+{
+ "comparisons": [
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332134443"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332129537"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332129551"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332129541"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332129543"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134429",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 4
+   },
+   "ids": [
+    "332134429",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 1
+   },
+   "ids": [
+    "332134429",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 2
+   },
+   "ids": [
+    "332134429",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332129537"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332129551"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332129541"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332129543"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 1
+   },
+   "ids": [
+    "332134443",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332134443",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 1
+   },
+   "ids": [
+    "332134443",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332129551"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332129541"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332129543"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129537",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129551",
+    "332129541"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129551",
+    "332129543"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "destination_xy_span_px": [
+     130.096435546875,
+     211.9373779296875
+    ],
+    "inlier_uv_pairs": [
+     [
+      [
+       1124.1588134765625,
+       480.0892639160156
+      ],
+      [
+       1013.842041015625,
+       551.9454956054688
+      ]
+     ],
+     [
+      [
+       1226.8623046875,
+       463.6676025390625
+      ],
+      [
+       1084.5797119140625,
+       546.6768188476562
+      ]
+     ],
+     [
+      [
+       1246.4501953125,
+       476.43096923828125
+      ],
+      [
+       1097.922119140625,
+       557.6066284179688
+      ]
+     ],
+     [
+      [
+       1264.65625,
+       486.7364196777344
+      ],
+      [
+       1111.6295166015625,
+       566.90478515625
+      ]
+     ],
+     [
+      [
+       1278.3458251953125,
+       281.66583251953125
+      ],
+      [
+       1143.9384765625,
+       399.930908203125
+      ]
+     ],
+     [
+      [
+       1281.9200439453125,
+       505.28961181640625
+      ],
+      [
+       1125.1248779296875,
+       581.2119750976562
+      ]
+     ],
+     [
+      [
+       1282.731689453125,
+       545.383544921875
+      ],
+      [
+       1124.179931640625,
+       611.8682861328125
+      ]
+     ],
+     [
+      [
+       1284.4366455078125,
+       533.4721069335938
+      ],
+      [
+       1125.8671875,
+       602.5278930664062
+      ]
+     ],
+     [
+      [
+       1285.3834228515625,
+       524.0352783203125
+      ],
+      [
+       1127.4747314453125,
+       595.5703125
+      ]
+     ],
+     [
+      [
+       1295.963134765625,
+       517.2330322265625
+      ],
+      [
+       1138.3348388671875,
+       590.9087524414062
+      ]
+     ]
+    ],
+    "inliers": 10,
+    "matched_descriptor_pairs": 15,
+    "source_xy_span_px": [
+     171.8043212890625,
+     263.71771240234375
+    ]
+   },
+   "ids": [
+    "332129551",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129551",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129551",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129551",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129541",
+    "332129543"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129541",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129541",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129541",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129541",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "destination_xy_span_px": [
+     8.0162353515625,
+     41.83795166015625
+    ],
+    "inlier_uv_pairs": [
+     [
+      [
+       965.3687744140625,
+       628.3209838867188
+      ],
+      [
+       1055.7127685546875,
+       621.191650390625
+      ]
+     ],
+     [
+      [
+       967.3673095703125,
+       604.3065795898438
+      ],
+      [
+       1057.4752197265625,
+       586.1920776367188
+      ]
+     ],
+     [
+      [
+       968.8284301757812,
+       633.1718139648438
+      ],
+      [
+       1059.3759765625,
+       628.030029296875
+      ]
+     ],
+     [
+      [
+       971.8118896484375,
+       616.1458740234375
+      ],
+      [
+       1063.72900390625,
+       602.4653930664062
+      ]
+     ]
+    ],
+    "inliers": 4,
+    "matched_descriptor_pairs": 6,
+    "source_xy_span_px": [
+     6.443115234375,
+     28.865234375
+    ]
+   },
+   "ids": [
+    "332129543",
+    "332129547"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 2
+   },
+   "ids": [
+    "332129543",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129543",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129543",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 1
+   },
+   "ids": [
+    "332129547",
+    "332134431"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 1
+   },
+   "ids": [
+    "332129547",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 0
+   },
+   "ids": [
+    "332129547",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": false
+  },
+  {
+   "architectural_homography": {
+    "destination_xy_span_px": [
+     95.13847351074219,
+     18.125579833984375
+    ],
+    "inlier_uv_pairs": [
+     [
+      [
+       342.369140625,
+       489.9830627441406
+      ],
+      [
+       217.4293975830078,
+       457.0599060058594
+      ]
+     ],
+     [
+      [
+       358.6568298339844,
+       502.2734375
+      ],
+      [
+       238.20179748535156,
+       469.43084716796875
+      ]
+     ],
+     [
+      [
+       364.350341796875,
+       493.23779296875
+      ],
+      [
+       245.04937744140625,
+       460.97705078125
+      ]
+     ],
+     [
+      [
+       369.1361389160156,
+       490.7378845214844
+      ],
+      [
+       251.6510009765625,
+       456.61773681640625
+      ]
+     ],
+     [
+      [
+       401.982421875,
+       504.8449401855469
+      ],
+      [
+       293.26153564453125,
+       474.7433166503906
+      ]
+     ],
+     [
+      [
+       417.62353515625,
+       501.98040771484375
+      ],
+      [
+       312.56787109375,
+       471.31292724609375
+      ]
+     ]
+    ],
+    "inliers": 6,
+    "matched_descriptor_pairs": 6,
+    "source_xy_span_px": [
+     75.25439453125,
+     14.86187744140625
+    ]
+   },
+   "ids": [
+    "332134431",
+    "332134435"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 2
+   },
+   "ids": [
+    "332134431",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  },
+  {
+   "architectural_homography": {
+    "inliers": 0,
+    "matched_descriptor_pairs": 4
+   },
+   "ids": [
+    "332134435",
+    "332134439"
+   ],
+   "numeric_same_surface_gate": false,
+   "same_drive": true
+  }
+ ],
+ "scope": "The masks include adjacent faces of the documented building. A passing correspondence alone cannot associate a face with the metric scan.",
+ "whole_image_db": {
+  "colmap-bridge-model": [
+   {
+    "config": 1,
+    "database_pairs": 25,
+    "largest_verified_match_count": 0
+   },
+   {
+    "config": 3,
+    "database_pairs": 20,
+    "largest_verified_match_count": 1493
+   }
+  ],
+  "colmap-model": [
+   {
+    "config": 1,
+    "database_pairs": 4,
+    "largest_verified_match_count": 0
+   },
+   {
+    "config": 3,
+    "database_pairs": 2,
+    "largest_verified_match_count": 33
+   }
+  ]
+ }
+}

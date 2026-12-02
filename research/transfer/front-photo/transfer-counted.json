@@ -1,0 +1,130 @@
+{
+  "base": "berkeley-campus-valley-entries",
+  "outcomes": {
+    "incomplete profile": 11,
+    "fit": 15,
+    "unsupported rise": 47,
+    "curved centerline": 5,
+    "mapped rise count disagrees": 1,
+    "approach mismatch": 5
+  },
+  "retained": 10,
+  "graded": 10,
+  "pairs": 211,
+  "mae_m": [
+    0.12221907221415085,
+    0.09489327525652137
+  ],
+  "rows": [
+    {
+      "id": "w1023479351",
+      "reference_returns": 5,
+      "paired": 5,
+      "overlay_mae_m": 0.23111816325069867,
+      "buried_over_5cm": 3,
+      "mae_m": [
+        0.23111816325069867,
+        0.09400091552743106
+      ]
+    },
+    {
+      "id": "w1309152872",
+      "reference_returns": 34,
+      "paired": 34,
+      "overlay_mae_m": 0.13861342486223507,
+      "buried_over_5cm": 5,
+      "mae_m": [
+        0.1068456851735926,
+        0.11441253662119646
+      ]
+    },
+    {
+      "id": "w1316040014",
+      "reference_returns": 12,
+      "paired": 12,
+      "overlay_mae_m": 0.1144850095114028,
+      "buried_over_5cm": 3,
+      "mae_m": [
+        0.10317347844450826,
+        0.10604197184253887
+      ]
+    },
+    {
+      "id": "w184900410",
+      "reference_returns": 16,
+      "paired": 16,
+      "overlay_mae_m": 0.06238125801098704,
+      "buried_over_5cm": 1,
+      "mae_m": [
+        0.07785921573633914,
+        0.050937786102394966
+      ]
+    },
+    {
+      "id": "w224673580",
+      "reference_returns": 44,
+      "paired": 44,
+      "overlay_mae_m": 0.2204687444074396,
+      "buried_over_5cm": 34,
+      "mae_m": [
+        0.21426694830921764,
+        0.09249991677039691
+      ]
+    },
+    {
+      "id": "w231529326",
+      "reference_returns": 21,
+      "paired": 21,
+      "overlay_mae_m": 0.11377332233262548,
+      "buried_over_5cm": 1,
+      "mae_m": [
+        0.10859745933911265,
+        0.10237999325718625
+      ]
+    },
+    {
+      "id": "w234529338",
+      "reference_returns": 16,
+      "paired": 16,
+      "overlay_mae_m": 0.07541776657109267,
+      "buried_over_5cm": 0,
+      "mae_m": [
+        0.07032037734990126,
+        0.07156063079838759
+      ]
+    },
+    {
+      "id": "w407995253",
+      "reference_returns": 12,
+      "paired": 12,
+      "overlay_mae_m": 0.1040377553304855,
+      "buried_over_5cm": 0,
+      "mae_m": [
+        0.062452389399292464,
+        0.10353993733732143
+      ]
+    },
+    {
+      "id": "w407995263",
+      "reference_returns": 26,
+      "paired": 26,
+      "overlay_mae_m": 0.1231797629137383,
+      "buried_over_5cm": 2,
+      "mae_m": [
+        0.11744487909181071,
+        0.09278964702910414
+      ]
+    },
+    {
+      "id": "w467678463",
+      "reference_returns": 25,
+      "paired": 25,
+      "overlay_mae_m": 0.10326418457047111,
+      "buried_over_5cm": 0,
+      "mae_m": [
+        0.07518547973642853,
+        0.10219942626968986
+      ]
+    }
+  ]
+}

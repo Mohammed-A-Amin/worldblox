@@ -1,0 +1,26 @@
+[
+  {
+    "way": "w1363267897",
+    "building": "w24025426",
+    "name": "C\u00e9sar E. Chavez Student Center",
+    "interior_m": 50.36826771812943,
+    "fit": {
+      "floor_m": 80.06999999999994,
+      "station_support": [
+        3,
+        17,
+        25
+      ],
+      "station_totals": [
+        25,
+        101,
+        27
+      ]
+    },
+    "older_within_25cm": [
+      19,
+      15,
+      25
+    ]
+  }
+]

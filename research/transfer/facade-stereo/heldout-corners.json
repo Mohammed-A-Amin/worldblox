@@ -1,0 +1,21 @@
+{
+ "provenance":"Assistant marked outer frame corners on 1000px original-aspect evaluation images, after all construction fits and before seeing their overlays or scores. Corner order top-left, top-right, bottom-right, bottom-left. Frame-edge clipped or occluded corners marked false and excluded from pixel/3D corner errors. Bounds are observer estimates at this resizing, not surveyed semantic points.",
+ "DSC_0306.JPG":{
+  "scope":"Front gray wall on the LEFT of the vertical building corner. Only openings on this particular elevation, including clipped left-edge windows. Right-hand adjoining elevation outside audit.",
+  "audit_polygons":[[[0,12],[447,165],[452,430],[0,419]],[[0,433],[450,448],[453,577],[0,607]]],
+  "quads":[[[0,38],[114,78],[93,168],[0,145]],[[147,93],[249,126],[239,207],[129,178]],[[276,134],[357,163],[352,239],[266,214]],[[378,171],[443,194],[444,264],[375,246]],[[0,210],[80,226],[46,365],[0,359]],[[116,236],[232,262],[215,382],[88,370]],[[263,267],[351,286],[346,396],[249,386]],[[374,292],[446,309],[446,406],[371,399]],[[0,440],[207,448],[192,580],[0,594]],[[241,450],[344,454],[339,569],[228,578]],[[369,454],[449,457],[450,558],[366,565]]],
+  "ignore_corners":{"0":[0,3],"4":[0,3],"8":[0,3]},
+  "solids":[[120,206],[250,244],[362,266],[351,411],[224,411],[363,512],[214,520],[60,408]]
+ },
+ "DSC_0303.JPG":{
+  "scope":"Same gray window-row audit as the earlier ETH3D pilot. Bounds enclose outer frame and sill line. Bottom-right bay is clipped by the image; vent hides two left-side corners of the second lower bay.",
+  "quads":[[[294,171],[369,167],[363,242],[284,246]],[[392,165],[469,161],[470,236],[388,241]],[[493,160],[570,156],[578,232],[493,235]],[[593,155],[673,150],[686,226],[601,231]],[[696,150],[774,146],[793,221],[712,226]],[[800,146],[880,140],[907,216],[820,221]],[[278,292],[361,289],[354,397],[265,401]],[[386,287],[469,283],[471,392],[379,395]],[[496,282],[581,278],[592,389],[498,392]],[[606,278],[694,273],[711,383],[618,388]],[[719,273],[809,269],[834,379],[737,383]],[[830,268],[920,264],[959,375],[863,378]],[[499,451],[595,447],[605,561],[502,565]],[[621,447],[722,443],[742,558],[629,561]],[[751,442],[850,438],[877,554],[773,558]],[[878,437],[980,433],[1000,550],[912,554]]],
+  "ignore_corners":{"13":[0,3],"15":[2]}
+ },
+ "DSC_0287.JPG":{
+  "scope":"Three complete glazed arches right of the foreground obstruction. Rectangular envelopes only; no physical top-corner grade on arches.",
+  "audit_polygons":[[[120,15],[966,13],[956,310],[130,310]]],
+  "rectangles":[[168,46,342,291],[476,45,636,280],[777,45,935,285]],
+  "solids":[[118,153],[414,156],[711,144],[969,218],[369,185],[666,88]]
+ }
+}

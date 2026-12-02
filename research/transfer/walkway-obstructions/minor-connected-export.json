@@ -1,0 +1,42 @@
+[
+  {
+    "approach": 0,
+    "area_m2": 146.8592124999998,
+    "inferred_path_area_m2": 9.49058849999973,
+    "training_cells": 458,
+    "slope": [
+      -0.01944435920700048,
+      0.0011765164242473962
+    ],
+    "older_near_level": {
+      "n": 535,
+      "mae_m": 0.06365006024719001,
+      "within_25cm": 534
+    },
+    "older_classified_ground": {
+      "n": 0,
+      "mae_m": null,
+      "within_25cm": 0
+    }
+  },
+  {
+    "approach": 1,
+    "area_m2": 60.47017349999952,
+    "inferred_path_area_m2": 1.1937439999999953,
+    "training_cells": 221,
+    "slope": [
+      -0.006983675805204296,
+      0.0019059482200878884
+    ],
+    "older_near_level": {
+      "n": 205,
+      "mae_m": 0.07675361553493128,
+      "within_25cm": 204
+    },
+    "older_classified_ground": {
+      "n": 0,
+      "mae_m": null,
+      "within_25cm": 0
+    }
+  }
+]

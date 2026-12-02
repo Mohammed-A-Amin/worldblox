@@ -1,0 +1,2410 @@
+{
+  "acquisition_end_year": 2021,
+  "features": [
+    {
+      "id": "r11307386",
+      "name": "Social Sciences Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r11307387",
+      "name": "Social Sciences Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r11307388",
+      "name": "Social Sciences Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r14526854.0",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r1734951",
+      "name": "Hearst Memorial Gymnasium",
+      "start_date": "1927",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r1734952.0",
+      "name": "Spieker Aquatics Complex",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r1734979.0",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r18934",
+      "name": "Dwinelle Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r18935",
+      "name": "Cory Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r21101300",
+      "name": "Main Stacks",
+      "start_date": "1994",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r21101411",
+      "name": "Doe Memorial Library",
+      "start_date": "1911",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r21240821",
+      "name": "2176 Kittredge Street",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6411209",
+      "name": "Evans Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6415953.1",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r6415953.4",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r6632461.0",
+      "name": "David Brower Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6632462",
+      "name": "Gaia Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6632463",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6632464",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6632465",
+      "name": "David Brower Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6632466",
+      "name": "David Brower Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r6963702",
+      "name": "The Wright Institute",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r7981332",
+      "name": "Wheeler Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "r94099",
+      "name": "Valley Life Sciences Building",
+      "start_date": "1930",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "r945393.0",
+      "name": "International House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1007177038",
+      "name": "The Durant",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1008968284",
+      "name": "The Standard",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013163022",
+      "name": "Residence Inn by Marriott Berkeley",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013163023",
+      "name": "Residence Inn by Marriott Berkeley",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013163515",
+      "name": "The Campanile (Sather Tower)",
+      "start_date": "1914",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w1013176542",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013176579",
+      "name": "International House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013176600",
+      "name": "Stadium Parking Garage",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013182098",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013182108",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1013182110",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1024370045",
+      "name": "Anchor House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1034706054",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1035238649",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1037015080",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1037276017",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1039496978",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1068362916",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1080852429",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1090888144",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1090888145",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1090888146",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1090888147",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1090888165",
+      "name": "Minor Hall Addition",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109187417",
+      "name": "Natural Resources Laboratory",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109187426",
+      "name": "Oxford Research Unit",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109189907",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109189909",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109189911",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109189912",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109190447",
+      "name": "O'Brien Breezeway",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109191196.0",
+      "name": "Bancroft Dance Studio",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109191426",
+      "name": "2251 College Building (Archaeological Research Facility)",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109191619",
+      "name": "Architects & Engineers",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109193724",
+      "name": "Ida Louise Jackson Graduate House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1098756727",
+      "name": "Press Coffee",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w109969437",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1099694530",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1099761195",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w118112312",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w118112313",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w118112314",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w118112324",
+      "name": "Berkeley Haas Entrepreneurship Hub",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w118112329",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1226669349",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1228693172",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1240919637",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123321",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123322",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123324",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123325",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123326",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w124123327",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1248812994",
+      "name": "Cupola of the Old Chemistry Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1278116898",
+      "name": "Hub Bancroft",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w128463206",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1314520871",
+      "name": "The Law Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1314520877",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1314520880",
+      "name": "The Law Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1321995812",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1321995816",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1341427607",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1345306086",
+      "name": "Bancroft Dance Studio",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1371942534",
+      "name": "Earl F. Cheit Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1373999643",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1375154401",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1377139715",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1379450170",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1389946257",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1428117489",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1460048471",
+      "name": "The Gateway",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1460053151",
+      "name": "Undergraduate Academic Building",
+      "start_date": "2026",
+      "status": "check_newer_source"
+    },
+    {
+      "id": "w1460053152",
+      "name": "Undergraduate Academic Building",
+      "start_date": "2026",
+      "status": "check_newer_source"
+    },
+    {
+      "id": "w1460053153",
+      "name": "Undergraduate Academic Building",
+      "start_date": "2026",
+      "status": "check_newer_source"
+    },
+    {
+      "id": "w1543112788",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1549191798",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1554386339",
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1562322753",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w1573505055",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w184405432",
+      "name": "The Berk",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w184876640",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w185769348",
+      "name": "Sherman Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w185769351",
+      "name": "African American Theme House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w185769353",
+      "name": "Andres Castro Arms",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w185769362",
+      "name": "Wolf House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w185769363",
+      "name": "Davis House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w202361277",
+      "name": "Innovative Genomics Institute",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w220721651",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w233937592",
+      "name": "Saint Mark's Episcopal Church",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w233937593",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024292",
+      "name": "Etcheverry Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024349",
+      "name": "C V Starr East Asian Library",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024350",
+      "name": "Sutardja Dai Hall (CITRIS)",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024351",
+      "name": "Davis Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024353",
+      "name": "Hearst Memorial Mining Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024499.0",
+      "name": "Campbell Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024500.0",
+      "name": "Physics North & Physics South",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024501",
+      "name": "Birge Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024502",
+      "name": "Latimer Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024503",
+      "name": "Tan Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024504",
+      "name": "Pimentel Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024507.0",
+      "name": "The Campanile (Sather Tower)",
+      "start_date": "1914",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24024508",
+      "name": "Bancroft Library",
+      "start_date": "1949",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24024509",
+      "name": "South Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024512",
+      "name": "California Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024670",
+      "name": "Morrison Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024671",
+      "name": "Hertz Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024672",
+      "name": "Minor Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024679",
+      "name": "Weill Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024680",
+      "name": "Morgan Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024682",
+      "name": "Koshland Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024683",
+      "name": "Barker Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024684",
+      "name": "Mulford Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24024685",
+      "name": "Genetics and Plant Biology",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025026",
+      "name": "Durant Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025027",
+      "name": "Moffitt Undergraduate Library",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025028",
+      "name": "Sproul Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025029",
+      "name": "Old Art Gallery",
+      "start_date": "1904",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025030",
+      "name": "Anthony Hall",
+      "start_date": "1957",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025031",
+      "name": "Hearst Field Annex",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025032",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025033",
+      "name": "Bakar BioEnginuity Hub",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025034",
+      "name": "Lewis Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025035",
+      "name": "Hildebrand Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025036",
+      "name": "Giauque Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025037",
+      "name": "Gilman Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025038",
+      "name": "Haviland Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025039",
+      "name": "University House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025040",
+      "name": "Hilgard Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025041",
+      "name": "Wellman Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025042",
+      "name": "Giannini Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025044",
+      "name": "Bancroft Parking Structure",
+      "start_date": "2026-09",
+      "status": "check_newer_source"
+    },
+    {
+      "id": "w24025046",
+      "name": "Calvin Laboratory",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025047",
+      "name": "Hargrove Music Library",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025048",
+      "name": "North Gate Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025049",
+      "name": "Blum Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025050.0",
+      "name": "Hearst Greek Theatre",
+      "start_date": "1903",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025051.0",
+      "name": "Stanley Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025052",
+      "name": "Bowles Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025422",
+      "name": "Philosophy Hall",
+      "start_date": "1931",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025424",
+      "name": "Stephens Hall",
+      "start_date": "1923",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025425",
+      "name": "Creekside Center",
+      "start_date": "1920",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025426",
+      "name": "C\u00e9sar E. Chavez Student Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025427",
+      "name": "Alumni House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025428",
+      "name": "Martin Luther King Jr. Student Union",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025430",
+      "name": "Zellerbach Hall",
+      "start_date": "1968",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025431",
+      "name": "Zellerbach Playhouse",
+      "start_date": "1968",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025434",
+      "name": "O'Brien Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025435",
+      "name": "McLaughlin Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025437",
+      "name": "McCone Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025438",
+      "name": "Hesse Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025440",
+      "name": "Haas Pavilion",
+      "start_date": "1933",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w24025442",
+      "name": "Recreational Sports Facility",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025443",
+      "name": "Kleeberger Field House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025448",
+      "name": "Faculty Club",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24025450",
+      "name": "Women's Faculty Club",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24026114",
+      "name": "Donner Laboratory",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w246491108",
+      "name": "Bancroft Hotel",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w247336859",
+      "name": "\u03a0\u039a\u0391",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w24907719",
+      "name": "Foothill Hillside 4",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w25079275",
+      "name": "Grimes Engineering Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w25887540",
+      "name": "Senior Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w263159512",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w267565292",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w270518509",
+      "name": "\u0394\u0394\u0394",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w270523631",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w270523632",
+      "name": "Free House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w27293995.0",
+      "name": "The Law Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w27293997.0",
+      "name": "Simon Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278068099",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278068100",
+      "name": "\u0394\u03a3",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278589018",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278589021",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278589024",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278589027",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w278589028",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28134905",
+      "name": "Central Heating Plant",
+      "start_date": "1987-06",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w28134907",
+      "name": "Hazardous Materials Facility",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997603",
+      "name": "Lower Hearst Structure",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997604",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997605",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997615",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997617",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997619",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997626",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w28997627",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w29123466",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w308186254",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w308186255",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w309025791",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w311941949",
+      "name": "Doc Hudson Field House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w312023663",
+      "name": "Wesley House",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w312023664",
+      "name": "Trinity United Methodist Church",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w312023665",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w312181848",
+      "name": "\u0394\u039a\u0395",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w312354278",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w313188630",
+      "name": "\u03a3\u039d",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w313188874",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w313188875",
+      "name": "Berkeley Hillel Reutlinger Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w313189108",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w314522129",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w314522130",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w314724579",
+      "name": "The Law Building South",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w31780609",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w31871980",
+      "name": "Earl Warren Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w319200451",
+      "name": "National Energy Research Scientific Computing Center (NERSC)",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w319352572",
+      "name": "Ticket Office",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w32224838",
+      "name": "Student Services Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w32224854",
+      "name": "Gerson Bakar Faculty Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w35894521",
+      "name": "Foothill Hillside 5",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37060577",
+      "name": "Oxford Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37060579",
+      "name": "Magnes Collection of Jewish Art and Life",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37060599",
+      "name": "Allston Place",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37060630",
+      "name": "Longfellow Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37061251",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37061256",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37061257",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w37061262",
+      "name": "Durant Food Court",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w376127948.0",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w38896119",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w396383943.0",
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w40413745",
+      "name": "Freeborn Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w40413757",
+      "name": "Cheney Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w410353241",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w410353247",
+      "name": "Theta Xi Fraternity",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w410353248",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w410353251",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w410353255",
+      "name": "\u0398\u0394\u03a7",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w41746134",
+      "name": "United States Post Office",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w41746138",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w41746141",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w41746152",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w417682505",
+      "name": "Spieker Aquatics Complex",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w417682513",
+      "name": "Eshleman Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w42638919",
+      "name": "Berkleyan Apartments",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431122954",
+      "name": "Hearst Greek Theatre",
+      "start_date": "1903",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w431122964",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431122967",
+      "name": "Hearst Greek Theatre",
+      "start_date": "1903",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w431122982",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431328514",
+      "name": "Li Ka Shing Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431328517",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431329067",
+      "name": "Simon Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431329069",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w431329071",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w431329214",
+      "name": "Chou Hall (North Academic Building)",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330064",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330065",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330066",
+      "name": "The Fred Turner Building",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330068",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330069.0",
+      "name": "The Standard",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330555",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330556",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330557",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330563",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330568",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330570",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330571",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330574",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330575",
+      "name": "The Edge",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330579",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330580",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330584",
+      "name": "Sather Lane Shops",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330588",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w431330592",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w43178178",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598394",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598398",
+      "name": "Stanley Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598403",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598407",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598409",
+      "name": "\u0391\u03a4\u03a9",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598413",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598415",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598416",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598417",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598418",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598421",
+      "name": "Durant Residence Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598423",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598428",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598433",
+      "name": "Casa Joaquin Murieta",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598447",
+      "name": "\u039b",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598450",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598451",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598453",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598457",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598462",
+      "name": "Alpha Phi",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598465",
+      "name": "\u039a\u0391\u0398",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598467",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598477",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598479",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598483",
+      "name": "\u03a7\u03a6",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598485",
+      "name": "Alpha Chi Omega",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598490",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598491",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598493",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598497",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598503",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598508",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598509",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598522",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598526",
+      "name": "\u03a3\u0391\u039c",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598528",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598529",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598532",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598536",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598541",
+      "name": "Howard Hall Apartments",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598546",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598552",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598566",
+      "name": "\u03a6\u039a\u03a3",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598568",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598572",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598580",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473598583",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473599691",
+      "name": "Foothill Hillside 6 - 8",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473599692",
+      "name": "Foothill Hillside 9",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473599694",
+      "name": "Stern Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w473599697",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w482840642",
+      "name": "David Blackwell Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w487897361",
+      "name": "The Berk on Arch",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w558624075",
+      "name": "Wheeler Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w60117887",
+      "name": "Graduate Theological Union Hewlett Library",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w621412774",
+      "name": "California Memorial Stadium Press Box",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w62200983",
+      "name": "Christian Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w669491478",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w669491481",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w669491483",
+      "name": "Bauer Wurster Hall",
+      "start_date": "1964",
+      "status": "no_later_map_date"
+    },
+    {
+      "id": "w669491486",
+      "name": "Li Ka Shing Center",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w822311894",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209199",
+      "name": "The Church of Jesus Christ of Latter-day Saints",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209243",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209246",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209250",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209251",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209253",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209254",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209256",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209257",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209258",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209260",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209261",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209262",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209263",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209265",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209266",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209281",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209316",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209317",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209320",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209321",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209323",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209324",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209325",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209326",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209328",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209329",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209330",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209337",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209338",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209351",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209365",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209383",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209388",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209389",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209390",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209391",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209393",
+      "name": "Grace Garden",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209394",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209396",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209397",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w826209453",
+      "name": null,
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w833401028",
+      "name": "Blackberry Canyon Gate",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w874446647",
+      "name": "Physics North",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w874446648",
+      "name": "Physics South",
+      "start_date": null,
+      "status": "unknown_start_date"
+    },
+    {
+      "id": "w903602692",
+      "name": "Campbell Hall",
+      "start_date": null,
+      "status": "unknown_start_date"
+    }
+  ],
+  "osm_response_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "source_work_unit": "CA_AlamedaCo_3_2021"
+}

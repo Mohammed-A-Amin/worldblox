@@ -1,0 +1,7 @@
+{
+  "construction": [
+    "DSC_0307.JPG",
+    "DSC_0308.JPG"
+  ],
+  "use": "Independent single-image model forwards. Separate fold builder refuses the reserved name in every source packet."
+}

@@ -1,0 +1,403 @@
+[
+  {
+    "node": 12233615942,
+    "name": null,
+    "returns": 84,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 2334715048,
+    "name": "Haviland Hall",
+    "returns": 153,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 76,
+        "original_mae_m": 0.01330413015266997,
+        "candidate_mae_m": 0.009289153815731354
+      },
+      {
+        "strip": 611,
+        "sites": 77,
+        "original_mae_m": 0.01274897191434887,
+        "candidate_mae_m": 0.007445510906061875
+      }
+    ]
+  },
+  {
+    "node": 12233615938,
+    "name": "Haviland Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12752956755,
+    "name": "Haviland Hall",
+    "returns": 140,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 58,
+        "original_mae_m": 0.06765051552494558,
+        "candidate_mae_m": 0.027199720037339198
+      },
+      {
+        "strip": 611,
+        "sites": 58,
+        "original_mae_m": 0.05182927897439477,
+        "candidate_mae_m": 0.016165503504068063
+      }
+    ]
+  },
+  {
+    "node": 12737847174,
+    "name": "Mulford Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12737847190,
+    "name": "Mulford Hall",
+    "returns": 125,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12882576590,
+    "name": "Bancroft Library",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12648598723,
+    "name": "Gilman Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12251571619,
+    "name": "Faculty Club",
+    "returns": 176,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 604,
+        "sites": 80,
+        "original_mae_m": 0.16712768432046038,
+        "candidate_mae_m": 0.009769666988442971
+      },
+      {
+        "strip": 612,
+        "sites": 91,
+        "original_mae_m": 0.16371765521139414,
+        "candidate_mae_m": 0.010948908751237491
+      }
+    ]
+  },
+  {
+    "node": 8436435884,
+    "name": "Physics South",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 8436435886,
+    "name": "Physics South",
+    "returns": 175,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 604,
+        "sites": 83,
+        "original_mae_m": 0.01803957761376176,
+        "candidate_mae_m": 0.007522686519561648
+      },
+      {
+        "strip": 612,
+        "sites": 92,
+        "original_mae_m": 0.01923676963758974,
+        "candidate_mae_m": 0.0077551387867817725
+      }
+    ]
+  },
+  {
+    "node": 12773351559,
+    "name": "Earl F. Cheit Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12773351544,
+    "name": null,
+    "returns": 177,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 604,
+        "sites": 91,
+        "original_mae_m": 0.011384243445584792,
+        "candidate_mae_m": 0.008300537716918514
+      },
+      {
+        "strip": 612,
+        "sites": 86,
+        "original_mae_m": 0.009833339861544438,
+        "candidate_mae_m": 0.008753646163922947
+      }
+    ]
+  },
+  {
+    "node": 12251571601,
+    "name": "Senior Hall",
+    "returns": 173,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 604,
+        "sites": 92,
+        "original_mae_m": 0.015656390677955424,
+        "candidate_mae_m": 0.012229198863763705
+      },
+      {
+        "strip": 612,
+        "sites": 81,
+        "original_mae_m": 0.01423096436332818,
+        "candidate_mae_m": 0.008548067550287967
+      }
+    ]
+  },
+  {
+    "node": 1419647326,
+    "name": "Valley Life Sciences Building",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12313157283,
+    "name": "Valley Life Sciences Building",
+    "returns": 13,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12629801918,
+    "name": "Valley Life Sciences Building",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12385509505,
+    "name": "Dwinelle Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12669301685,
+    "name": "Dwinelle Hall",
+    "returns": 76,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12796525854,
+    "name": "Dwinelle Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 8451378160,
+    "name": "Wheeler Hall",
+    "returns": 161,
+    "strips": 4,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 26,
+        "original_mae_m": 0.024057716447737985,
+        "candidate_mae_m": 0.015428042973953145
+      },
+      {
+        "strip": 604,
+        "sites": 55,
+        "original_mae_m": 0.04625603662248456,
+        "candidate_mae_m": 0.014827474112992822
+      },
+      {
+        "strip": 611,
+        "sites": 27,
+        "original_mae_m": 0.03143972637770242,
+        "candidate_mae_m": 0.014125411463536108
+      },
+      {
+        "strip": 612,
+        "sites": 53,
+        "original_mae_m": 0.03695201895552498,
+        "candidate_mae_m": 0.011851769090629126
+      }
+    ]
+  },
+  {
+    "node": 12632518271,
+    "name": "Wheeler Hall",
+    "returns": 104,
+    "strips": 4,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 25,
+        "original_mae_m": 0.049081670490162425,
+        "candidate_mae_m": 0.009135243159907986
+      },
+      {
+        "strip": 604,
+        "sites": 28,
+        "original_mae_m": 0.061752492374531745,
+        "candidate_mae_m": 0.014055904832248802
+      }
+    ]
+  },
+  {
+    "node": 12632518269,
+    "name": "South Hall",
+    "returns": 37,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12634724190,
+    "name": "Philosophy Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12198049645,
+    "name": "Morrison Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12198049646,
+    "name": "Hertz Hall",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12865714320,
+    "name": "Magnes Collection of Jewish Art and Life",
+    "returns": 64,
+    "strips": 4,
+    "tests": [
+      {
+        "strip": 602,
+        "sites": 27,
+        "original_mae_m": 0.06719231924822927,
+        "candidate_mae_m": 0.04517275867078831
+      }
+    ]
+  },
+  {
+    "node": 12865714328,
+    "name": "Magnes Collection of Jewish Art and Life",
+    "returns": 75,
+    "strips": 4,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 6,
+        "original_mae_m": 0.05478051443125528,
+        "candidate_mae_m": 0.016190976609853653
+      },
+      {
+        "strip": 608,
+        "sites": 33,
+        "original_mae_m": 0.03854682558633274,
+        "candidate_mae_m": 0.017186566565194003
+      }
+    ]
+  },
+  {
+    "node": 12650939052,
+    "name": "C\u00e9sar E. Chavez Student Center",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 12374918480,
+    "name": "Anthropology and Art Practice Building",
+    "returns": 81,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12333503601,
+    "name": null,
+    "returns": 46,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12597161459,
+    "name": "\u03a3\u039d",
+    "returns": 174,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12597161462,
+    "name": "\u03a3\u0391\u0395",
+    "returns": 0,
+    "strips": 0,
+    "tests": []
+  },
+  {
+    "node": 1419619773,
+    "name": "Recreational Sports Facility",
+    "returns": 165,
+    "strips": 2,
+    "tests": [
+      {
+        "strip": 603,
+        "sites": 82,
+        "original_mae_m": 0.015165698766484586,
+        "candidate_mae_m": 0.008775557982873541
+      },
+      {
+        "strip": 611,
+        "sites": 83,
+        "original_mae_m": 0.01743751000307708,
+        "candidate_mae_m": 0.009168278658295328
+      }
+    ]
+  },
+  {
+    "node": 12900768289,
+    "name": "Spieker Aquatics Complex",
+    "returns": 70,
+    "strips": 2,
+    "tests": []
+  },
+  {
+    "node": 12717371068,
+    "name": "Bakar BioEnginuity Hub",
+    "returns": 44,
+    "strips": 2,
+    "tests": []
+  }
+]

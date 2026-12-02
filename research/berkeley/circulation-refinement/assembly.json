@@ -1,0 +1,19 @@
+{
+  "assembly_sha256": "dc0b18712483b9763434944a1de0e1a93660d7b30df8e4dd66a029c5aff6c593",
+  "candidate_largest_solid_tile": 6328,
+  "candidate_solid_ground_triangles": 290992,
+  "compacted_candidate_top_triangles": 136624,
+  "explicit_tangent_primitives_after": 12,
+  "explicit_tangent_primitives_before": 12,
+  "nodes": 1066,
+  "nonterrain_signature_table_sha256": "3bff95af2c11ec70d13d36c7e7312d709c522b5ff0db3e0a3072469723babe55",
+  "original_binary_prefix_preserved_bytes": 65685084,
+  "original_candidate_top_triangles": 190026,
+  "original_images_preserved": 166,
+  "original_materials_preserved": 169,
+  "patch_evaluation_sha256": "0b2b5a6ace384c47d68fdcc5b8c82282f021ce18ee9e6aa8c236743723eef0d1",
+  "rebuilt_closed_textured_tiles": 66,
+  "released_solid_ground_triangles": 271260,
+  "source_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "unchanged_nonterrain_recursive_node_signatures": 1000
+}

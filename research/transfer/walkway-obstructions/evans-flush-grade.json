@@ -1,0 +1,297 @@
+{
+  "w1365665765": {
+    "building": "Evans Hall",
+    "feature": "r6411209",
+    "mapped_ring_m": 169.44466515280217,
+    "access_ways": [
+      "w1365665764",
+      "w910274512"
+    ],
+    "surveys": {
+      "CA_AlamedaCo_3_2021": {
+        "returns": 50749,
+        "floor_band": 4002,
+        "body_band": 21
+      },
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+        "returns": 982,
+        "floor_band": 57,
+        "body_band": 3
+      }
+    },
+    "applied_clearance_m": 2.65,
+    "volume": true,
+    "faces": 6164,
+    "terrace_consensus": {
+      "elevation_m": 103.19999999999993,
+      "cells": 128,
+      "supporting_cells": 127,
+      "sectors": [
+        16,
+        13,
+        12,
+        10,
+        0,
+        4,
+        22,
+        20,
+        19,
+        11,
+        0,
+        0
+      ],
+      "range_m": [
+        103.15999999999997,
+        103.25
+      ]
+    },
+    "floor_strip_grade": {
+      "603": {
+        "n": 13,
+        "baseline_median_m": 0.056727492327098616,
+        "fitted_median_m": 0.056727492327098616,
+        "baseline_mae_m": 0.06845671208338135,
+        "fitted_mae_m": 0.06845671208338135
+      },
+      "604": {
+        "n": 1420,
+        "baseline_median_m": 0.02892156137619395,
+        "fitted_median_m": 0.009999999999990905,
+        "baseline_mae_m": 0.34490815704156275,
+        "fitted_mae_m": 0.013208607435516804
+      },
+      "611": {
+        "n": 19,
+        "baseline_median_m": 0.04288304930919651,
+        "fitted_median_m": 0.04288304930919651,
+        "baseline_mae_m": 0.07192917746888539,
+        "fitted_mae_m": 0.07192917746888539
+      },
+      "612": {
+        "n": 1491,
+        "baseline_median_m": 0.02673882667909311,
+        "fitted_median_m": 0.009999999999990905,
+        "baseline_mae_m": 0.329382219718497,
+        "fitted_mae_m": 0.011905380139447055
+      }
+    },
+    "openings": [
+      {
+        "side": 0,
+        "length_m": 3.2,
+        "floor_m": 103.18999999999994,
+        "midpoint": [
+          828.7375649147203,
+          214.55977652254992
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 2.064168823508548
+      },
+      {
+        "side": 0,
+        "length_m": 5.200000000000001,
+        "floor_m": 103.19999999999993,
+        "midpoint": [
+          825.5833957167525,
+          204.02169241439293
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 2.032485513864242
+      },
+      {
+        "side": 0,
+        "length_m": 4.399999999999999,
+        "floor_m": 103.18999999999994,
+        "midpoint": [
+          823.8629397905883,
+          198.2736465372164
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 3.630898432743926
+      },
+      {
+        "side": 0,
+        "length_m": 4.800000000000001,
+        "floor_m": 103.19999999999993,
+        "midpoint": [
+          822.0851353335519,
+          192.3339991308006
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 1.9975051947567375
+      },
+      {
+        "side": 0,
+        "length_m": 4.800000000000001,
+        "floor_m": 103.18999999999994,
+        "midpoint": [
+          820.3646794073876,
+          186.58595325362407
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 3.596386119517469
+      },
+      {
+        "side": 0,
+        "length_m": 5.200000000000003,
+        "floor_m": 103.18999999999994,
+        "midpoint": [
+          818.5868749503512,
+          180.6463058472083
+        ],
+        "outward": [
+          0.9580076461960912,
+          -0.2867426543607083
+        ],
+        "outer_m": 1.9652476742619873
+      },
+      {
+        "side": 2,
+        "length_m": 4.800000000000001,
+        "floor_m": 103.21000000000004,
+        "midpoint": [
+          785.8282899875592,
+          190.74202411696393
+        ],
+        "outward": [
+          -0.9579597224133319,
+          0.2869027191118485
+        ],
+        "outer_m": 2.119315892815036
+      },
+      {
+        "side": 2,
+        "length_m": 4.399999999999999,
+        "floor_m": 103.19999999999993,
+        "midpoint": [
+          787.4923257584079,
+          196.29819050696125
+        ],
+        "outward": [
+          -0.9579597224133319,
+          0.2869027191118485
+        ],
+        "outer_m": 3.721653777926906
+      },
+      {
+        "side": 2,
+        "length_m": 4.400000000000002,
+        "floor_m": 103.22000000000003,
+        "midpoint": [
+          789.0989809854342,
+          201.66276495247592
+        ],
+        "outward": [
+          -0.9579597224133319,
+          0.2869027191118485
+        ],
+        "outer_m": 2.0883771707255887
+      },
+      {
+        "side": 2,
+        "length_m": 1.6000000000000014,
+        "floor_m": 103.23000000000002,
+        "midpoint": [
+          793.0582385091777,
+          214.8826091217799
+        ],
+        "outward": [
+          -0.9579597224133319,
+          0.2869027191118485
+        ],
+        "outer_m": 2.044194992423978
+      }
+    ],
+    "shell_floor_readback": {
+      "reference": 3286,
+      "shell_hits": 3255,
+      "mae_m": 0.01812419201080467
+    },
+    "visible_bays": 10,
+    "composed": {
+      "w1365665765": {
+        "large_changes": [],
+        "samples": 1452,
+        "supported": 1452,
+        "unresolved_floor_hits": 0,
+        "measured_body_hits": [
+          0,
+          0,
+          0
+        ],
+        "prediction_conflicts": [],
+        "headroom_under_2m": 0,
+        "min_headroom_m": 2.629663931772356,
+        "height_changes_over_20cm": 0,
+        "max_adjacent_change_m": 0.006895446238999625
+      },
+      "w1365665764": {
+        "large_changes": [],
+        "samples": 15,
+        "supported": 15,
+        "unresolved_floor_hits": 0,
+        "measured_body_hits": [
+          0,
+          0,
+          0
+        ],
+        "prediction_conflicts": [],
+        "headroom_under_2m": 0,
+        "min_headroom_m": 2.7668265511051686,
+        "height_changes_over_20cm": 0,
+        "max_adjacent_change_m": 0.003177721355768881
+      },
+      "w910274512": {
+        "large_changes": [],
+        "samples": 33,
+        "supported": 33,
+        "unresolved_floor_hits": 0,
+        "measured_body_hits": [
+          0,
+          0,
+          0
+        ],
+        "prediction_conflicts": [],
+        "headroom_under_2m": 0,
+        "min_headroom_m": 2.638612648950314,
+        "height_changes_over_20cm": 0,
+        "max_adjacent_change_m": 0.01138887692859214
+      }
+    },
+    "route_checks": [
+      {
+        "way": "w1365665765",
+        "probes": 4356,
+        "before": 4356,
+        "after": 0
+      },
+      {
+        "way": "w1365665764",
+        "probes": 45,
+        "before": 45,
+        "after": 0
+      },
+      {
+        "way": "w910274512",
+        "probes": 99,
+        "before": 99,
+        "after": 0
+      }
+    ]
+  }
+}

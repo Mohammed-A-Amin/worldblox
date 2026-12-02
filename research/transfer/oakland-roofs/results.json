@@ -1,0 +1,2639 @@
+{
+  "baseline_sha256": "139b43af971b4eb69455e7a33c2a17260e6313e17bc9d6d4026fc3632300ccf6",
+  "binary": "roofer 1.0.0 (bb2a85a)",
+  "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+  "construction_wall_seconds": 17.114951041992754,
+  "frozen_decisions_sha256": "0691d3323027a9339e064d4e64e169e98792c3b063dd1d4babf1eb3bfbec778a",
+  "groups": {
+    "all": {
+      "features": 36,
+      "independent_sites": 1114,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 19,
+        "mean_building_median_m": 0.08693554117934676,
+        "mean_building_p90_m": 0.6514300989619044,
+        "over_2m": 2,
+        "total_triangles": 4578,
+        "worse_than_original_over_5cm": 1
+      },
+      "native_with_fallback_hits": 1092,
+      "original_hits": 1114,
+      "paired": 1092,
+      "scored": 21,
+      "selector": {
+        "better_than_original_over_5cm": 8,
+        "mean_building_median_m": 0.17506130943752912,
+        "mean_building_p90_m": 0.9315731868652396,
+        "over_2m": 3,
+        "total_triangles": 10650,
+        "worse_than_original_over_5cm": 0
+      },
+      "selector_hits": 1114,
+      "source_selection": {
+        "insufficient_primary_evidence": 11,
+        "no_usable_native": 1,
+        "retain": 11,
+        "use_native": 13
+      },
+      "strategies": {
+        "all_valid_native": {
+          "better_over_5cm": 19,
+          "features": 36,
+          "hits": 1092,
+          "mean_per_building_p90_m": 0.6514300989619044,
+          "measured": 21,
+          "over_2m": 2,
+          "select_native": 35,
+          "triangles": 4578,
+          "worse_over_5cm": 1
+        },
+        "construction_gate": {
+          "better_over_5cm": 8,
+          "features": 36,
+          "hits": 1114,
+          "mean_per_building_p90_m": 0.9315731868652396,
+          "measured": 21,
+          "over_2m": 3,
+          "select_native": 13,
+          "triangles": 10650,
+          "worse_over_5cm": 0
+        },
+        "frozen_berkeley_ridge": {
+          "better_over_5cm": 13,
+          "features": 36,
+          "hits": 1114,
+          "mean_per_building_p90_m": 0.8218112336029618,
+          "measured": 21,
+          "over_2m": 4,
+          "select_native": 23,
+          "triangles": 7488,
+          "worse_over_5cm": 1
+        },
+        "worldblox": {
+          "better_over_5cm": 0,
+          "features": 36,
+          "hits": 1114,
+          "mean_per_building_p90_m": 1.2080841160116167,
+          "measured": 21,
+          "over_2m": 3,
+          "select_native": 0,
+          "triangles": 14724,
+          "worse_over_5cm": 0
+        }
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.1993618974535145,
+        "mean_building_p90_m": 1.2080841160116167,
+        "over_2m": 3,
+        "total_triangles": 14724,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "clipped": {
+      "features": 14,
+      "independent_sites": 206,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 4,
+        "mean_building_median_m": 0.10584603367338596,
+        "mean_building_p90_m": 0.99179327511724,
+        "over_2m": 1,
+        "total_triangles": 1368,
+        "worse_than_original_over_5cm": 0
+      },
+      "native_with_fallback_hits": 205,
+      "original_hits": 206,
+      "paired": 205,
+      "scored": 4,
+      "selector": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.24277895930208548,
+        "mean_building_p90_m": 1.8576429923538065,
+        "over_2m": 2,
+        "total_triangles": 2460,
+        "worse_than_original_over_5cm": 0
+      },
+      "selector_hits": 206,
+      "source_selection": {
+        "insufficient_primary_evidence": 5,
+        "retain": 5,
+        "use_native": 4
+      },
+      "strategies": {
+        "all_valid_native": {
+          "better_over_5cm": 4,
+          "features": 14,
+          "hits": 205,
+          "mean_per_building_p90_m": 0.99179327511724,
+          "measured": 4,
+          "over_2m": 1,
+          "select_native": 14,
+          "triangles": 1368,
+          "worse_over_5cm": 0
+        },
+        "construction_gate": {
+          "better_over_5cm": 0,
+          "features": 14,
+          "hits": 206,
+          "mean_per_building_p90_m": 1.8576429923538065,
+          "measured": 4,
+          "over_2m": 2,
+          "select_native": 4,
+          "triangles": 2460,
+          "worse_over_5cm": 0
+        },
+        "frozen_berkeley_ridge": {
+          "better_over_5cm": 2,
+          "features": 14,
+          "hits": 206,
+          "mean_per_building_p90_m": 1.384133358343714,
+          "measured": 4,
+          "over_2m": 2,
+          "select_native": 8,
+          "triangles": 1790,
+          "worse_over_5cm": 0
+        },
+        "worldblox": {
+          "better_over_5cm": 0,
+          "features": 14,
+          "hits": 206,
+          "mean_per_building_p90_m": 1.8576429923538065,
+          "measured": 4,
+          "over_2m": 2,
+          "select_native": 0,
+          "triangles": 3128,
+          "worse_over_5cm": 0
+        }
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.24277895930208548,
+        "mean_building_p90_m": 1.8576429923538065,
+        "over_2m": 2,
+        "total_triangles": 3128,
+        "worse_than_original_over_5cm": 0
+      }
+    },
+    "full_footprint": {
+      "features": 22,
+      "independent_sites": 908,
+      "native_with_fallback": {
+        "better_than_original_over_5cm": 15,
+        "mean_building_median_m": 0.08248601353369048,
+        "mean_building_p90_m": 0.5713446457488844,
+        "over_2m": 1,
+        "total_triangles": 3210,
+        "worse_than_original_over_5cm": 1
+      },
+      "native_with_fallback_hits": 887,
+      "original_hits": 908,
+      "paired": 887,
+      "scored": 17,
+      "selector": {
+        "better_than_original_over_5cm": 8,
+        "mean_building_median_m": 0.15912774476351585,
+        "mean_building_p90_m": 0.7136744091032238,
+        "over_2m": 1,
+        "total_triangles": 8190,
+        "worse_than_original_over_5cm": 0
+      },
+      "selector_hits": 908,
+      "source_selection": {
+        "insufficient_primary_evidence": 6,
+        "no_usable_native": 1,
+        "retain": 6,
+        "use_native": 9
+      },
+      "strategies": {
+        "all_valid_native": {
+          "better_over_5cm": 15,
+          "features": 22,
+          "hits": 887,
+          "mean_per_building_p90_m": 0.5713446457488844,
+          "measured": 17,
+          "over_2m": 1,
+          "select_native": 21,
+          "triangles": 3210,
+          "worse_over_5cm": 1
+        },
+        "construction_gate": {
+          "better_over_5cm": 8,
+          "features": 22,
+          "hits": 908,
+          "mean_per_building_p90_m": 0.7136744091032238,
+          "measured": 17,
+          "over_2m": 1,
+          "select_native": 9,
+          "triangles": 8190,
+          "worse_over_5cm": 0
+        },
+        "frozen_berkeley_ridge": {
+          "better_over_5cm": 11,
+          "features": 22,
+          "hits": 908,
+          "mean_per_building_p90_m": 0.6895001454286671,
+          "measured": 17,
+          "over_2m": 2,
+          "select_native": 15,
+          "triangles": 5698,
+          "worse_over_5cm": 1
+        },
+        "worldblox": {
+          "better_over_5cm": 0,
+          "features": 22,
+          "hits": 908,
+          "mean_per_building_p90_m": 1.0552467333428661,
+          "measured": 17,
+          "over_2m": 1,
+          "select_native": 0,
+          "triangles": 11596,
+          "worse_over_5cm": 0
+        }
+      },
+      "worldblox": {
+        "better_than_original_over_5cm": 0,
+        "mean_building_median_m": 0.18914611819502725,
+        "mean_building_p90_m": 1.0552467333428661,
+        "over_2m": 1,
+        "total_triangles": 11596,
+        "worse_than_original_over_5cm": 0
+      }
+    }
+  },
+  "learned_checkpoint_sha256": "c940fa2a066944867b613287725ff307caf7e9ee5a737c80c2a6a0d8d925ba96",
+  "native_wall_seconds_including_solid_export": 5.039559957280289,
+  "protocol_sha256": "3daa5c86a4c72c6e43527ef57c9d1c3694da99634cfa5bfb987a0c294c201e8d",
+  "records": [
+    {
+      "baseline_primary_hits": 201,
+      "clipped": false,
+      "common_primary": 201,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.17701050328491874,
+          "p90": 1.3390584711932916
+        },
+        "selector": {
+          "median": 0.17701050328491874,
+          "p90": 1.3390584711932916
+        },
+        "worldblox": {
+          "median": 0.3036306911248481,
+          "p90": 1.605780761193601
+        }
+      },
+      "id": "w315842366",
+      "independent_sites": 30,
+      "input": {
+        "ept_nodes": 12,
+        "inferred_class_6_returns": 7820,
+        "returns": 25667,
+        "source_classes": {
+          "1": 23713,
+          "2": 1954
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.008287292905151844,
+        "primary_rmse_m": 0.53113853931427,
+        "sha256": "4364cd5a83f829990e9c0241fdaa6f1e9332eaf58bd81c1fe08e2054e78606f7",
+        "status": "exported",
+        "triangles": 126
+      },
+      "native_primary_p90_m": 0.36701737685021385,
+      "native_seconds_including_solid_export": 0.15051674999995157,
+      "native_with_fallback_hits": 30,
+      "original_hits": 30,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.45491101856782734,
+      "paired": 30,
+      "registration": {
+        "datum_ground_pairs": 30,
+        "ground_mad_m": 0.027380943298339844,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11600017547607422,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6207381524877432,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.37494474312988807,
+        0.31263126932906227,
+        0.4260116020096267,
+        0.008287292905151844,
+        0.8938178760220965,
+        5.308267697401205
+      ],
+      "route": "use_native",
+      "selector_hits": 30,
+      "triangles": {
+        "native_with_fallback": 126,
+        "selector": 126,
+        "worldblox": 308
+      },
+      "wall_seconds": 0.43912620801711455
+    },
+    {
+      "baseline_primary_hits": 399,
+      "clipped": false,
+      "common_primary": 399,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.06821261263794298,
+          "p90": 0.29172688639176136
+        },
+        "selector": {
+          "median": 0.1845736664931863,
+          "p90": 0.4075631790457138
+        },
+        "worldblox": {
+          "median": 0.1845736664931863,
+          "p90": 0.4075631790457138
+        }
+      },
+      "id": "w315842367",
+      "independent_sites": 63,
+      "input": {
+        "ept_nodes": 17,
+        "inferred_class_6_returns": 14835,
+        "returns": 41500,
+        "source_classes": {
+          "1": 39469,
+          "2": 2031
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.02359437756240368,
+        "primary_rmse_m": 0.2694432735443115,
+        "sha256": "0631f16cbac6ea37d9cc73c6ac21a90667ddf9086af09a0d17f6565afd941dfe",
+        "status": "exported",
+        "triangles": 178
+      },
+      "native_primary_p90_m": 0.3580817664153882,
+      "native_seconds_including_solid_export": 0.230733375006821,
+      "native_with_fallback_hits": 63,
+      "original_hits": 63,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.2502619873177693,
+      "paired": 63,
+      "registration": {
+        "datum_ground_pairs": 43,
+        "ground_mad_m": 0.03933143615722656,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.1100006103515625,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.4938886428778618,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.22335311920754014,
+        0.3060732382336118,
+        0.23857843707152768,
+        0.02359437756240368,
+        1.4826254700583228,
+        5.991464547107982
+      ],
+      "route": "retain",
+      "selector_hits": 63,
+      "triangles": {
+        "native_with_fallback": 178,
+        "selector": 784,
+        "worldblox": 784
+      },
+      "wall_seconds": 0.6421520000440069
+    },
+    {
+      "baseline_primary_hits": 130,
+      "clipped": true,
+      "common_primary": 129,
+      "id": "w336954684",
+      "independent_sites": 19,
+      "input": {
+        "ept_nodes": 13,
+        "inferred_class_6_returns": 5050,
+        "returns": 19372,
+        "source_classes": {
+          "1": 17766,
+          "2": 1606
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.03901170194149017,
+        "primary_rmse_m": 0.2883561849594116,
+        "sha256": "97f7adab9ec37a755a25319a9e1f76a12d7e9b489fb394b48e578fa28d6d86d3",
+        "status": "exported",
+        "triangles": 140
+      },
+      "native_primary_p90_m": 0.38015357806446276,
+      "native_seconds_including_solid_export": 0.10198533302173018,
+      "native_with_fallback_hits": 19,
+      "original_hits": 19,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.5135255916532765,
+      "paired": 19,
+      "registration": {
+        "datum_ground_pairs": 26,
+        "ground_mad_m": 0.03800010681152344,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11950016021728516,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.5299995482332508,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.41444175825856944,
+        0.3221947814295221,
+        0.2533671305692707,
+        0.03901170194149017,
+        0.6787584431078457,
+        4.867534450455582
+      ],
+      "route": "use_native",
+      "selector_hits": 19,
+      "triangles": {
+        "native_with_fallback": 140,
+        "selector": 140,
+        "worldblox": 276
+      },
+      "wall_seconds": 0.38092979200882837
+    },
+    {
+      "baseline_primary_hits": 407,
+      "clipped": false,
+      "common_primary": 407,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.024234569935707384,
+          "p90": 0.07106024340970121
+        },
+        "selector": {
+          "median": 0.024234569935707384,
+          "p90": 0.07106024340970121
+        },
+        "worldblox": {
+          "median": 0.058564211840412383,
+          "p90": 0.2698892847143309
+        }
+      },
+      "id": "w336955020",
+      "independent_sites": 57,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 14842,
+        "returns": 34093,
+        "source_classes": {
+          "1": 31517,
+          "2": 2576
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.015197568573057652,
+        "primary_rmse_m": 0.7209411263465881,
+        "sha256": "3e74d77c62a42f11c6ee8fd4f3e6086bca3aa15f3ca960d4e2fd212b999ce415",
+        "status": "exported",
+        "triangles": 20
+      },
+      "native_primary_p90_m": 0.15299796762321638,
+      "native_seconds_including_solid_export": 0.23499604198150337,
+      "native_with_fallback_hits": 57,
+      "original_hits": 57,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.2535188427897731,
+      "paired": 57,
+      "registration": {
+        "datum_ground_pairs": 35,
+        "ground_mad_m": 0.037000179290771484,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12299990653991699,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.31088157482896017,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.2259546706450509,
+        0.14236547859951967,
+        0.5428713076649406,
+        0.015197568573057652,
+        3.3603753871419,
+        6.0112671744041615
+      ],
+      "route": "use_native",
+      "selector_hits": 57,
+      "triangles": {
+        "native_with_fallback": 20,
+        "selector": 20,
+        "worldblox": 576
+      },
+      "wall_seconds": 0.5574430840206333
+    },
+    {
+      "baseline_primary_hits": 305,
+      "clipped": false,
+      "common_primary": 305,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.026998130144889387,
+          "p90": 0.11094272516111126
+        },
+        "selector": {
+          "median": 0.026998130144889387,
+          "p90": 0.11094272516111126
+        },
+        "worldblox": {
+          "median": 0.09972006225099861,
+          "p90": 1.6267962717816866
+        }
+      },
+      "id": "w336955022",
+      "independent_sites": 43,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 10757,
+        "returns": 32507,
+        "source_classes": {
+          "1": 30666,
+          "2": 1841
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.039692699909210205,
+        "primary_rmse_m": 0.287504643201828,
+        "sha256": "ab677c51894502c0498d2196d4996b724e75fa11a7fe67e46402e8b38924ed04",
+        "status": "exported",
+        "triangles": 136
+      },
+      "native_primary_p90_m": 0.7531405134448204,
+      "native_seconds_including_solid_export": 0.1697836249950342,
+      "native_with_fallback_hits": 43,
+      "original_hits": 43,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 1.2540674740919144,
+      "paired": 43,
+      "registration": {
+        "datum_ground_pairs": 24,
+        "ground_mad_m": 0.043485403060913086,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.13598692417144775,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6487140999753729,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.8127363504365762,
+        0.5614087587135551,
+        0.25270595991960304,
+        0.039692699909210205,
+        1.1831696766961728,
+        5.723585101952381
+      ],
+      "route": "use_native",
+      "selector_hits": 43,
+      "triangles": {
+        "native_with_fallback": 136,
+        "selector": 136,
+        "worldblox": 444
+      },
+      "wall_seconds": 0.49322479096008465
+    },
+    {
+      "baseline_primary_hits": 76,
+      "clipped": true,
+      "common_primary": 76,
+      "id": "w336955024",
+      "independent_sites": 14,
+      "input": {
+        "ept_nodes": 11,
+        "inferred_class_6_returns": 3380,
+        "returns": 14940,
+        "source_classes": {
+          "1": 13163,
+          "2": 1777
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.04862579330801964,
+        "primary_rmse_m": 0.11894474178552628,
+        "sha256": "969d2d75f7b06e356ddd8001e565551e6e64a598a5b67138be7f634a9b94a857",
+        "status": "exported",
+        "triangles": 82
+      },
+      "native_primary_p90_m": 0.32851441569972195,
+      "native_seconds_including_solid_export": 0.08162554202135652,
+      "native_with_fallback_hits": 14,
+      "original_hits": 14,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.21884172659638335,
+      "paired": 14,
+      "registration": {
+        "datum_ground_pairs": 30,
+        "ground_mad_m": 0.0356595516204834,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.13137364387512207,
+        "status": "sparse"
+      },
+      "ridge_gain_m": 0.39057772686725034,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.19790100334612834,
+        0.28406133726892374,
+        0.1123860463280963,
+        0.04862579330801964,
+        0.6171612735820233,
+        4.343805421853684
+      ],
+      "route": "retain",
+      "selector_hits": 14,
+      "triangles": {
+        "native_with_fallback": 82,
+        "selector": 152,
+        "worldblox": 152
+      },
+      "wall_seconds": 0.31182145804632455
+    },
+    {
+      "baseline_primary_hits": 12,
+      "clipped": true,
+      "common_primary": 12,
+      "id": "w336955026",
+      "independent_sites": 2,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 1525,
+        "returns": 9239,
+        "source_classes": {
+          "1": 8506,
+          "2": 733
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.062176164239645004,
+        "primary_rmse_m": 1.5899513959884644,
+        "sha256": "8b2eec104f5d57b7f9b1b784d0efb464a21c4339dca9253ce18fad54d46a07f2",
+        "status": "exported",
+        "triangles": 22
+      },
+      "native_seconds_including_solid_export": 0.048292541003320366,
+      "native_with_fallback_hits": 2,
+      "original_hits": 2,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 2,
+      "registration": {
+        "datum_ground_pairs": 23,
+        "ground_mad_m": 0.021602392196655273,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12416672706604004,
+        "status": "sparse"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 2,
+      "triangles": {
+        "native_with_fallback": 22,
+        "selector": 108,
+        "worldblox": 108
+      },
+      "wall_seconds": 0.3523960000020452
+    },
+    {
+      "baseline_primary_hits": 102,
+      "clipped": false,
+      "common_primary": 102,
+      "id": "w431587482",
+      "independent_sites": 17,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 4225,
+        "returns": 16190,
+        "source_classes": {
+          "1": 15140,
+          "2": 1050
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.048986487090587616,
+        "primary_rmse_m": 0.7581908702850342,
+        "sha256": "16c1d6f780d783c9589cc507e0d117bf3ddcd369c58cce63837b6230348b54b4",
+        "status": "exported",
+        "triangles": 20
+      },
+      "native_primary_p90_m": 0.23325891505294225,
+      "native_seconds_including_solid_export": 0.0783322500064969,
+      "native_with_fallback_hits": 17,
+      "original_hits": 17,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.9281349744328012,
+      "paired": 17,
+      "registration": {
+        "datum_ground_pairs": 26,
+        "ground_mad_m": 0.06630802154541016,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.1659097671508789,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.42457583928123777,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.656553201223837,
+        0.20966019001532651,
+        0.5642853657727471,
+        0.048986487090587616,
+        2.0794415416798357,
+        4.634728988229636
+      ],
+      "route": "use_native",
+      "selector_hits": 17,
+      "triangles": {
+        "native_with_fallback": 20,
+        "selector": 20,
+        "worldblox": 160
+      },
+      "wall_seconds": 0.3783588339574635
+    },
+    {
+      "baseline_primary_hits": 102,
+      "clipped": true,
+      "common_primary": 102,
+      "id": "w431587484",
+      "independent_sites": 16,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 4437,
+        "returns": 21017,
+        "source_classes": {
+          "1": 19480,
+          "2": 1537
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.054961830377578735,
+        "primary_rmse_m": 1.3256409168243408,
+        "sha256": "4d553bcdc58f95d19964aeaec529c7db101a0ed84b1fa6637ce1602fd12e1548",
+        "status": "exported",
+        "triangles": 92
+      },
+      "native_primary_p90_m": 0.7160212260494427,
+      "native_seconds_including_solid_export": 0.09114299999782816,
+      "native_with_fallback_hits": 16,
+      "original_hits": 16,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.9534614663920334,
+      "paired": 16,
+      "registration": {
+        "datum_ground_pairs": 24,
+        "ground_mad_m": 0.0778341293334961,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.1067495346069336,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.7064456601520599,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.6696029098984413,
+        0.5400083704819513,
+        0.8439956642014687,
+        0.054961830377578735,
+        1.16857087727502,
+        4.634728988229636
+      ],
+      "route": "use_native",
+      "selector_hits": 16,
+      "triangles": {
+        "native_with_fallback": 92,
+        "selector": 92,
+        "worldblox": 296
+      },
+      "wall_seconds": 0.39082420902559534
+    },
+    {
+      "baseline_primary_hits": 443,
+      "clipped": false,
+      "common_primary": 443,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.04592879805868222,
+          "p90": 0.31414653793333436
+        },
+        "selector": {
+          "median": 0.04592879805868222,
+          "p90": 0.31414653793333436
+        },
+        "worldblox": {
+          "median": 0.13053106391178382,
+          "p90": 1.6150058323888228
+        }
+      },
+      "id": "w431587487",
+      "independent_sites": 66,
+      "input": {
+        "ept_nodes": 13,
+        "inferred_class_6_returns": 14901,
+        "returns": 38119,
+        "source_classes": {
+          "1": 36450,
+          "2": 1669
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.08200455456972122,
+        "primary_rmse_m": 0.4949396550655365,
+        "sha256": "9a0a2f85d9a8fcd452abb5e99c466805527d1445006348ed316c86c0a5c9749a",
+        "status": "exported",
+        "triangles": 190
+      },
+      "native_primary_p90_m": 0.911068575525426,
+      "native_seconds_including_solid_export": 0.23259533301461488,
+      "native_with_fallback_hits": 66,
+      "original_hits": 66,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 1.472954217197679,
+      "paired": 66,
+      "registration": {
+        "datum_ground_pairs": 40,
+        "ground_mad_m": 0.05904674530029297,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12416744232177734,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6938748999085655,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.9054134753059123,
+        0.6476625492429878,
+        0.40208584152332333,
+        0.08200455456972122,
+        1.370378905813991,
+        6.095824562432225
+      ],
+      "route": "use_native",
+      "selector_hits": 66,
+      "triangles": {
+        "native_with_fallback": 190,
+        "selector": 190,
+        "worldblox": 748
+      },
+      "wall_seconds": 0.5171971250092611
+    },
+    {
+      "baseline_primary_hits": 232,
+      "clipped": false,
+      "common_primary": 223,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.08821773360199714,
+          "p90": 0.1227147646317409
+        },
+        "selector": {
+          "median": 0.12380817118335585,
+          "p90": 0.6511745750215153
+        },
+        "worldblox": {
+          "median": 0.12380817118335585,
+          "p90": 0.6511745750215153
+        }
+      },
+      "id": "w431587490",
+      "independent_sites": 31,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 8684,
+        "returns": 28532,
+        "source_classes": {
+          "1": 26416,
+          "2": 2116
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.019736841320991516,
+        "primary_rmse_m": 0.664129376411438,
+        "sha256": "d28df5b532e2b722fb12046b15fc90c629bcb45ededb2ac0b55d45a53c68b238",
+        "status": "exported",
+        "triangles": 32
+      },
+      "native_seconds_including_solid_export": 0.14581104199169204,
+      "native_with_fallback_hits": 30,
+      "original_hits": 31,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 30,
+      "registration": {
+        "datum_ground_pairs": 13,
+        "ground_mad_m": 0.09099006652832031,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.04558849334716797,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 31,
+      "triangles": {
+        "native_with_fallback": 32,
+        "selector": 496,
+        "worldblox": 496
+      },
+      "wall_seconds": 0.4222268749726936
+    },
+    {
+      "baseline_primary_hits": 380,
+      "clipped": false,
+      "common_primary": 380,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.031004695368592294,
+          "p90": 0.1059246022183043
+        },
+        "selector": {
+          "median": 0.031004695368592294,
+          "p90": 0.1059246022183043
+        },
+        "worldblox": {
+          "median": 0.056210313477604856,
+          "p90": 0.5596725320856812
+        }
+      },
+      "id": "w431587509",
+      "independent_sites": 60,
+      "input": {
+        "ept_nodes": 24,
+        "inferred_class_6_returns": 13699,
+        "returns": 38626,
+        "source_classes": {
+          "1": 37421,
+          "2": 1205
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.023872679099440575,
+        "primary_rmse_m": 0.6142598390579224,
+        "sha256": "d63183c56e4959eb74b168cc5af5c05da7e22d80787fa0a1e8e1f6ee9e30cc9d",
+        "status": "exported",
+        "triangles": 68
+      },
+      "native_primary_p90_m": 0.24813266436526502,
+      "native_seconds_including_solid_export": 0.20360704202903435,
+      "native_with_fallback_hits": 60,
+      "original_hits": 60,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.5518782111491296,
+      "paired": 60,
+      "registration": {
+        "datum_ground_pairs": 37,
+        "ground_mad_m": 0.049999237060546875,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.125,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.4405953306486965,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.43946594648419723,
+        0.22164856587235549,
+        0.4788765476323454,
+        0.023872679099440575,
+        2.5420650636279487,
+        5.942799375126701
+      ],
+      "route": "use_native",
+      "selector_hits": 60,
+      "triangles": {
+        "native_with_fallback": 68,
+        "selector": 68,
+        "worldblox": 864
+      },
+      "wall_seconds": 0.7551302500069141
+    },
+    {
+      "clipped": false,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.3633525746429065,
+          "p90": 1.5140089014934859
+        },
+        "selector": {
+          "median": 0.3633525746429065,
+          "p90": 1.5140089014934859
+        },
+        "worldblox": {
+          "median": 0.3633525746429065,
+          "p90": 1.5140089014934859
+        }
+      },
+      "id": "w431587513",
+      "independent_sites": 58,
+      "input": {
+        "ept_nodes": 22,
+        "inferred_class_6_returns": 12984,
+        "returns": 39112,
+        "source_classes": {
+          "1": 36301,
+          "2": 2811
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.011911207810044289,
+        "primary_rmse_m": 0.5437452793121338,
+        "reason": "The resulting model lacks a closed, correctly wound solid",
+        "status": "unusable_solid"
+      },
+      "native_seconds_including_solid_export": 0.21572945802472532,
+      "native_with_fallback_hits": 58,
+      "original_hits": 58,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 58,
+      "registration": {
+        "datum_ground_pairs": 46,
+        "ground_mad_m": 0.03634071350097656,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.13031387329101562,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "no_usable_native",
+      "selector_hits": 58,
+      "triangles": {
+        "native_with_fallback": 712,
+        "selector": 712,
+        "worldblox": 712
+      },
+      "wall_seconds": 0.7077557079610415
+    },
+    {
+      "baseline_primary_hits": 278,
+      "clipped": false,
+      "common_primary": 252,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.07040947915114071,
+          "p90": 1.4272075389089232
+        },
+        "selector": {
+          "median": 0.6341618895771015,
+          "p90": 1.4871121236094573
+        },
+        "worldblox": {
+          "median": 0.6341618895771015,
+          "p90": 1.4871121236094573
+        }
+      },
+      "id": "w431587517",
+      "independent_sites": 44,
+      "input": {
+        "ept_nodes": 18,
+        "inferred_class_6_returns": 8234,
+        "returns": 31694,
+        "source_classes": {
+          "1": 29686,
+          "2": 2008
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.1259259283542633,
+        "primary_rmse_m": 1.3168895244598389,
+        "sha256": "2cbb313ea2d82aca8800ee3eb94b05ad0534e5369521883ab550ddc6560772f0",
+        "status": "exported",
+        "triangles": 252
+      },
+      "native_seconds_including_solid_export": 0.16985412500798702,
+      "native_with_fallback_hits": 40,
+      "original_hits": 44,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 40,
+      "registration": {
+        "datum_ground_pairs": 42,
+        "ground_mad_m": 0.02620112895965576,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11477267742156982,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 44,
+      "triangles": {
+        "native_with_fallback": 252,
+        "selector": 656,
+        "worldblox": 656
+      },
+      "wall_seconds": 0.5564437500433996
+    },
+    {
+      "baseline_primary_hits": 240,
+      "clipped": false,
+      "common_primary": 240,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.1351060291324515,
+          "p90": 0.3935192925493256
+        },
+        "selector": {
+          "median": 0.1351060291324515,
+          "p90": 0.3935192925493256
+        },
+        "worldblox": {
+          "median": 0.21954352373744968,
+          "p90": 1.682814685970358
+        }
+      },
+      "id": "w431587519",
+      "independent_sites": 39,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 8698,
+        "returns": 30067,
+        "source_classes": {
+          "1": 26580,
+          "2": 3487
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.027559055015444756,
+        "primary_rmse_m": 0.3317744731903076,
+        "sha256": "8aed91058c81427abd21be95fa4c244d12d87bb21378b647fd7004ab1729ba4a",
+        "status": "exported",
+        "triangles": 278
+      },
+      "native_primary_p90_m": 0.5090352750013912,
+      "native_seconds_including_solid_export": 0.16557991702575237,
+      "native_with_fallback_hits": 39,
+      "original_hits": 39,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.7064947740010823,
+      "paired": 39,
+      "registration": {
+        "datum_ground_pairs": 51,
+        "ground_mad_m": 0.0536346435546875,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.08727264404296875,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6658937018134253,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.5344414269521314,
+        0.4114705559216272,
+        0.28651224336120157,
+        0.027559055015444756,
+        0.537796740540783,
+        5.484796933490655
+      ],
+      "route": "use_native",
+      "selector_hits": 39,
+      "triangles": {
+        "native_with_fallback": 278,
+        "selector": 278,
+        "worldblox": 476
+      },
+      "wall_seconds": 0.5096547090215608
+    },
+    {
+      "baseline_primary_hits": 626,
+      "clipped": false,
+      "common_primary": 622,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.033869406071190156,
+          "p90": 0.14612914467253216
+        },
+        "selector": {
+          "median": 0.08850083335736869,
+          "p90": 0.853330486818487
+        },
+        "worldblox": {
+          "median": 0.08850083335736869,
+          "p90": 0.853330486818487
+        }
+      },
+      "id": "w431587522",
+      "independent_sites": 98,
+      "input": {
+        "ept_nodes": 19,
+        "inferred_class_6_returns": 22507,
+        "returns": 51394,
+        "source_classes": {
+          "1": 46505,
+          "2": 4889
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.012808197177946568,
+        "primary_rmse_m": 0.3936203420162201,
+        "sha256": "49df74e655a83d55de54c56d4e8b2c15a48b01a17d6523ace1fff9ec215858bf",
+        "status": "exported",
+        "triangles": 200
+      },
+      "native_primary_p90_m": 0.9800106805263545,
+      "native_seconds_including_solid_export": 0.33228645799681544,
+      "native_with_fallback_hits": 98,
+      "original_hits": 98,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.559523332791684,
+      "paired": 98,
+      "registration": {
+        "datum_ground_pairs": 61,
+        "ground_mad_m": 0.05071830749511719,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.1061553955078125,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.660369495167578,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.4443802186669626,
+        0.6831022388971247,
+        0.3319049237491079,
+        0.012808197177946568,
+        1.6714733033535532,
+        6.434546518787453
+      ],
+      "route": "retain",
+      "selector_hits": 98,
+      "triangles": {
+        "native_with_fallback": 200,
+        "selector": 1064,
+        "worldblox": 1064
+      },
+      "wall_seconds": 0.769594874989707
+    },
+    {
+      "baseline_primary_hits": 394,
+      "clipped": false,
+      "common_primary": 366,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.03623587928553551,
+          "p90": 0.07052998115294518
+        },
+        "selector": {
+          "median": 0.06556135876143365,
+          "p90": 0.20351337612986597
+        },
+        "worldblox": {
+          "median": 0.06556135876143365,
+          "p90": 0.20351337612986597
+        }
+      },
+      "id": "w431587530",
+      "independent_sites": 59,
+      "input": {
+        "ept_nodes": 18,
+        "inferred_class_6_returns": 13086,
+        "returns": 34442,
+        "source_classes": {
+          "1": 31723,
+          "2": 2719
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.0505097322165966,
+        "primary_rmse_m": 0.4480117857456207,
+        "sha256": "29c462bcaca9ec062aede6e1abb7dcca995f7d3b41b4a6ddc479a7605626064c",
+        "status": "exported",
+        "triangles": 92
+      },
+      "native_seconds_including_solid_export": 0.20959783298894763,
+      "native_with_fallback_hits": 56,
+      "original_hits": 59,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 56,
+      "registration": {
+        "datum_ground_pairs": 38,
+        "ground_mad_m": 0.025889158248901367,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.114967942237854,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 59,
+      "triangles": {
+        "native_with_fallback": 92,
+        "selector": 864,
+        "worldblox": 864
+      },
+      "wall_seconds": 0.6189029589877464
+    },
+    {
+      "baseline_primary_hits": 298,
+      "clipped": true,
+      "common_primary": 298,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.05007066364477275,
+          "p90": 0.6443338595284418
+        },
+        "selector": {
+          "median": 0.23593888056258994,
+          "p90": 1.2244203837501715
+        },
+        "worldblox": {
+          "median": 0.23593888056258994,
+          "p90": 1.2244203837501715
+        }
+      },
+      "id": "w431587545",
+      "independent_sites": 46,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 9954,
+        "returns": 28366,
+        "source_classes": {
+          "1": 26977,
+          "2": 1389
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.05342019721865654,
+        "primary_rmse_m": 0.5206695795059204,
+        "sha256": "0379547eeb434bb9d7725ae9582465fc7f66cb85a37ae1cb29365a20a7178962",
+        "status": "exported",
+        "triangles": 192
+      },
+      "native_primary_p90_m": 1.0457940229674347,
+      "native_seconds_including_solid_export": 0.18731416703667492,
+      "native_with_fallback_hits": 46,
+      "original_hits": 46,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 1.0897898182750905,
+      "paired": 46,
+      "registration": {
+        "datum_ground_pairs": 35,
+        "ground_mad_m": 0.029666900634765625,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12199974060058594,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.7524856019219528,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.7370634955010619,
+        0.7157859894251201,
+        0.4191507506937341,
+        0.05342019721865654,
+        0.8472978603872037,
+        5.700443573390687
+      ],
+      "route": "retain",
+      "selector_hits": 46,
+      "triangles": {
+        "native_with_fallback": 192,
+        "selector": 448,
+        "worldblox": 448
+      },
+      "wall_seconds": 0.5128331250161864
+    },
+    {
+      "baseline_primary_hits": 221,
+      "clipped": false,
+      "common_primary": 221,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.054610016155496766,
+          "p90": 2.6956512908878922
+        },
+        "selector": {
+          "median": 0.15207321116582406,
+          "p90": 1.9918458144388582
+        },
+        "worldblox": {
+          "median": 0.15207321116582406,
+          "p90": 1.9918458144388582
+        }
+      },
+      "id": "w431587553",
+      "independent_sites": 34,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 8187,
+        "returns": 31116,
+        "source_classes": {
+          "1": 29432,
+          "2": 1684
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.02606429159641266,
+        "primary_rmse_m": 0.6352450251579285,
+        "sha256": "26a382fe058225ed51010e420935d5e303fe6f2593d5bc11e154c7a7b24a7b33",
+        "status": "exported",
+        "triangles": 68
+      },
+      "native_primary_p90_m": 2.9520727710759775,
+      "native_seconds_including_solid_export": 0.13820508401840925,
+      "native_with_fallback_hits": 34,
+      "original_hits": 34,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 2.026119407084849,
+      "paired": 34,
+      "registration": {
+        "datum_ground_pairs": 30,
+        "ground_mad_m": 0.04600834846496582,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.10249996185302734,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.8512375607071884,
+      "ridge_use_native": true,
+      "ridge_x": [
+        1.1072810749593522,
+        1.3742401934498907,
+        0.49179265560287017,
+        0.02606429159641266,
+        1.6885752329928243,
+        5.402677381872279
+      ],
+      "route": "retain",
+      "selector_hits": 34,
+      "triangles": {
+        "native_with_fallback": 68,
+        "selector": 368,
+        "worldblox": 368
+      },
+      "wall_seconds": 0.4645376249682158
+    },
+    {
+      "baseline_primary_hits": 119,
+      "clipped": false,
+      "common_primary": 119,
+      "id": "w431587558",
+      "independent_sites": 19,
+      "input": {
+        "ept_nodes": 16,
+        "inferred_class_6_returns": 5290,
+        "returns": 18148,
+        "source_classes": {
+          "1": 16722,
+          "2": 1426
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.0029325513169169426,
+        "primary_rmse_m": 1.1990387439727783,
+        "sha256": "a5f7fddf447d589c78c4ec6f54af279dea991394cd69c98c5ef93622aa29899a",
+        "status": "exported",
+        "triangles": 68
+      },
+      "native_primary_p90_m": 0.5877799946871366,
+      "native_seconds_including_solid_export": 0.0931149169919081,
+      "native_with_fallback_hits": 19,
+      "original_hits": 19,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.2998417294211805,
+      "paired": 19,
+      "registration": {
+        "datum_ground_pairs": 33,
+        "ground_mad_m": 0.052913665771484375,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.14249801635742188,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6689612259243807,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.26224251045668034,
+        0.4623368108386078,
+        0.7880203303227238,
+        0.0029325513169169426,
+        1.192138346678933,
+        4.787491742782046
+      ],
+      "route": "retain",
+      "selector_hits": 19,
+      "triangles": {
+        "native_with_fallback": 68,
+        "selector": 224,
+        "worldblox": 224
+      },
+      "wall_seconds": 0.46077745797811076
+    },
+    {
+      "baseline_primary_hits": 69,
+      "clipped": false,
+      "common_primary": 69,
+      "id": "w431587566",
+      "independent_sites": 11,
+      "input": {
+        "ept_nodes": 12,
+        "inferred_class_6_returns": 3139,
+        "returns": 12641,
+        "source_classes": {
+          "1": 11780,
+          "2": 861
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.027027027681469917,
+        "primary_rmse_m": 0.1662740707397461,
+        "sha256": "9331602e0b2503a0705a297c8f716ce3ce07f3208bd663fdd5ea5e9f080fea98",
+        "status": "exported",
+        "triangles": 82
+      },
+      "native_primary_p90_m": 0.39920846461468257,
+      "native_seconds_including_solid_export": 0.07189162500435486,
+      "native_with_fallback_hits": 11,
+      "original_hits": 11,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.23635666431651084,
+      "paired": 11,
+      "registration": {
+        "datum_ground_pairs": 22,
+        "ground_mad_m": 0.017142772674560547,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11340224742889404,
+        "status": "sparse"
+      },
+      "ridge_gain_m": 0.4203309565061165,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.21216888077197238,
+        0.33590669431422127,
+        0.15381411240029225,
+        0.027027027681469917,
+        0.6931471805599453,
+        4.248495242049359
+      ],
+      "route": "retain",
+      "selector_hits": 11,
+      "triangles": {
+        "native_with_fallback": 82,
+        "selector": 164,
+        "worldblox": 164
+      },
+      "wall_seconds": 0.3002359580132179
+    },
+    {
+      "baseline_primary_hits": 42,
+      "clipped": true,
+      "common_primary": 42,
+      "id": "w431587567",
+      "independent_sites": 11,
+      "input": {
+        "ept_nodes": 13,
+        "inferred_class_6_returns": 2580,
+        "returns": 15685,
+        "source_classes": {
+          "1": 14446,
+          "2": 1239
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.03418803587555885,
+        "primary_rmse_m": 0.23736602067947388,
+        "sha256": "831fefa3e87b337c64bc3f6c9831a7a7917b7034e82983ad19c737296becd9a1",
+        "status": "exported",
+        "triangles": 68
+      },
+      "native_primary_p90_m": 0.44717696704226806,
+      "native_seconds_including_solid_export": 0.06985804199939594,
+      "native_with_fallback_hits": 11,
+      "original_hits": 11,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.692399532601937,
+      "paired": 11,
+      "registration": {
+        "datum_ground_pairs": 28,
+        "ground_mad_m": 0.04540061950683594,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12769126892089844,
+        "status": "sparse"
+      },
+      "ridge_gain_m": 0.370812255629797,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.5261473636890368,
+        0.3696147394404182,
+        0.2129849434819123,
+        0.03418803587555885,
+        1.2443240998495033,
+        3.7612001156935624
+      ],
+      "route": "use_native",
+      "selector_hits": 11,
+      "triangles": {
+        "native_with_fallback": 68,
+        "selector": 68,
+        "worldblox": 236
+      },
+      "wall_seconds": 0.3577876249910332
+    },
+    {
+      "baseline_primary_hits": 460,
+      "clipped": false,
+      "common_primary": 376,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.0673628842004419,
+          "p90": 0.7239276151415661
+        },
+        "selector": {
+          "median": 0.3825223371555069,
+          "p90": 2.011223319630642
+        },
+        "worldblox": {
+          "median": 0.3825223371555069,
+          "p90": 2.011223319630642
+        }
+      },
+      "id": "w454050500",
+      "independent_sites": 66,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 14377,
+        "returns": 43774,
+        "source_classes": {
+          "1": 37451,
+          "2": 6323
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.11407291144132614,
+        "primary_rmse_m": 1.1267549991607666,
+        "sha256": "6378bdba8b563f51d7a9368cff6a91c10e95b96ada53dab68cef75e666f6de67",
+        "status": "exported",
+        "triangles": 228
+      },
+      "native_seconds_including_solid_export": 0.26064483396476135,
+      "native_with_fallback_hits": 53,
+      "original_hits": 66,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 53,
+      "registration": {
+        "datum_ground_pairs": 61,
+        "ground_mad_m": 0.03316688537597656,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11733245849609375,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 66,
+      "triangles": {
+        "native_with_fallback": 228,
+        "selector": 856,
+        "worldblox": 856
+      },
+      "wall_seconds": 0.6098514579934999
+    },
+    {
+      "baseline_primary_hits": 193,
+      "clipped": false,
+      "common_primary": 193,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.04320933009448069,
+          "p90": 0.10658250050463351
+        },
+        "selector": {
+          "median": 0.04320933009448069,
+          "p90": 0.10658250050463351
+        },
+        "worldblox": {
+          "median": 0.09768667357010585,
+          "p90": 0.627668188594771
+        }
+      },
+      "id": "w454050501",
+      "independent_sites": 28,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 7537,
+        "returns": 23556,
+        "source_classes": {
+          "1": 22234,
+          "2": 1322
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.03481624647974968,
+        "primary_rmse_m": 0.78092360496521,
+        "sha256": "dce5436578a92faacaf0ec25e98d4d80b9cc04df5208d1a2e556d5c7342fa90f",
+        "status": "exported",
+        "triangles": 72
+      },
+      "native_primary_p90_m": 0.3300501547111622,
+      "native_seconds_including_solid_export": 0.12843724997946993,
+      "native_with_fallback_hits": 28,
+      "original_hits": 28,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.5820397605569939,
+      "paired": 28,
+      "registration": {
+        "datum_ground_pairs": 30,
+        "ground_mad_m": 0.031948089599609375,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12552547454833984,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.5237443727333783,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.45871500212507615,
+        0.28521665183179107,
+        0.5771321089266718,
+        0.03481624647974968,
+        1.7824570765657415,
+        5.267858159063328
+      ],
+      "route": "use_native",
+      "selector_hits": 28,
+      "triangles": {
+        "native_with_fallback": 72,
+        "selector": 72,
+        "worldblox": 428
+      },
+      "wall_seconds": 0.45554854202782735
+    },
+    {
+      "baseline_primary_hits": 178,
+      "clipped": false,
+      "common_primary": 178,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.041422454853503154,
+          "p90": 0.09360931125185701
+        },
+        "selector": {
+          "median": 0.041422454853503154,
+          "p90": 0.09360931125185701
+        },
+        "worldblox": {
+          "median": 0.0693403192957156,
+          "p90": 0.35394563956622704
+        }
+      },
+      "id": "w454050502",
+      "independent_sites": 26,
+      "input": {
+        "ept_nodes": 11,
+        "inferred_class_6_returns": 7501,
+        "returns": 25189,
+        "source_classes": {
+          "1": 24088,
+          "2": 1101
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.02666666731238365,
+        "primary_rmse_m": 0.26750123500823975,
+        "sha256": "ac509a8b7775b73ae6e4c8065f69764e8b8e582491c23294e41ddbb7e8bd99be",
+        "status": "exported",
+        "triangles": 80
+      },
+      "native_primary_p90_m": 0.13481315811949135,
+      "native_seconds_including_solid_export": 0.12893020804040134,
+      "native_with_fallback_hits": 26,
+      "original_hits": 26,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.2714203934075897,
+      "paired": 26,
+      "registration": {
+        "datum_ground_pairs": 27,
+        "ground_mad_m": 0.03285408020019531,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.13000106811523438,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.37077215319095386,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.24013469551076055,
+        0.12646801898534657,
+        0.23704743084820162,
+        0.02666666731238365,
+        1.589235205116581,
+        5.187385805840755
+      ],
+      "route": "use_native",
+      "selector_hits": 26,
+      "triangles": {
+        "native_with_fallback": 80,
+        "selector": 80,
+        "worldblox": 392
+      },
+      "wall_seconds": 0.373210082994774
+    },
+    {
+      "baseline_primary_hits": 20,
+      "clipped": true,
+      "common_primary": 20,
+      "id": "w475509343",
+      "independent_sites": 3,
+      "input": {
+        "ept_nodes": 19,
+        "inferred_class_6_returns": 1314,
+        "returns": 11663,
+        "source_classes": {
+          "1": 10958,
+          "2": 705
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.10572687536478043,
+        "primary_rmse_m": 0.4662453234195709,
+        "sha256": "5f07139e70f40b7821ccb93f87e30f78666781abbadfebde8131aa1407de9a0c",
+        "status": "exported",
+        "triangles": 48
+      },
+      "native_primary_p90_m": 2.236575042250859,
+      "native_seconds_including_solid_export": 0.05004266602918506,
+      "native_with_fallback_hits": 3,
+      "original_hits": 3,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 1.437968072443878,
+      "paired": 3,
+      "registration": {
+        "datum_ground_pairs": 23,
+        "ground_mad_m": 0.04166603088378906,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.07166671752929688,
+        "status": "sparse"
+      },
+      "ridge_gain_m": 0.5755351600020447,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.8911649351750838,
+        1.1745156849700271,
+        0.38270493149679313,
+        0.10572687536478043,
+        0.9162907318741551,
+        3.044522437723423
+      ],
+      "route": "retain",
+      "selector_hits": 3,
+      "triangles": {
+        "native_with_fallback": 48,
+        "selector": 120,
+        "worldblox": 120
+      },
+      "wall_seconds": 0.44699758396018296
+    },
+    {
+      "baseline_primary_hits": 144,
+      "clipped": true,
+      "common_primary": 144,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.08076799325660389,
+          "p90": 2.3634816303230117
+        },
+        "selector": {
+          "median": 0.21296466457048524,
+          "p90": 3.6774336421416516
+        },
+        "worldblox": {
+          "median": 0.21296466457048524,
+          "p90": 3.6774336421416516
+        }
+      },
+      "id": "w475509344",
+      "independent_sites": 23,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 5213,
+        "returns": 24579,
+        "source_classes": {
+          "1": 23084,
+          "2": 1495
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.10095012187957764,
+        "primary_rmse_m": 0.8685142993927002,
+        "sha256": "f652b7caa3eecafa2f0c96f8c94408520c59e3aabcd606bd00a6c8152fdcea18",
+        "status": "exported",
+        "triangles": 116
+      },
+      "native_primary_p90_m": 5.343987750512714,
+      "native_seconds_including_solid_export": 0.10702387505443767,
+      "native_with_fallback_hits": 23,
+      "original_hits": 23,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 1.9102825213083947,
+      "paired": 23,
+      "registration": {
+        "datum_ground_pairs": 15,
+        "ground_mad_m": 0.08875083923339844,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.049999237060546875,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.9325301938483943,
+      "ridge_use_native": true,
+      "ridge_x": [
+        1.0682501628310985,
+        1.8475075534531156,
+        0.6251436227868507,
+        0.10095012187957764,
+        1.2074151485169087,
+        4.976733742420574
+      ],
+      "route": "retain",
+      "selector_hits": 23,
+      "triangles": {
+        "native_with_fallback": 116,
+        "selector": 388,
+        "worldblox": 388
+      },
+      "wall_seconds": 0.4493299999739975
+    },
+    {
+      "baseline_primary_hits": 96,
+      "clipped": false,
+      "common_primary": 94,
+      "id": "w475509345",
+      "independent_sites": 12,
+      "input": {
+        "ept_nodes": 13,
+        "inferred_class_6_returns": 3943,
+        "returns": 17438,
+        "source_classes": {
+          "1": 16135,
+          "2": 1303
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.06521739065647125,
+        "primary_rmse_m": 0.3709213137626648,
+        "sha256": "6e343ff40ef4ab0fcb9357a5084bae48736bb47223ad36c0ec879bf0ee47b184",
+        "status": "exported",
+        "triangles": 52
+      },
+      "native_seconds_including_solid_export": 0.08119891601381823,
+      "native_with_fallback_hits": 12,
+      "original_hits": 12,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 12,
+      "registration": {
+        "datum_ground_pairs": 33,
+        "ground_mad_m": 0.0611114501953125,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.06999969482421875,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 12,
+      "triangles": {
+        "native_with_fallback": 52,
+        "selector": 212,
+        "worldblox": 212
+      },
+      "wall_seconds": 0.36018408299423754
+    },
+    {
+      "baseline_primary_hits": 300,
+      "clipped": false,
+      "common_primary": 300,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.09507713345286106,
+          "p90": 0.18611917022862914
+        },
+        "selector": {
+          "median": 0.18570310776986076,
+          "p90": 0.4778494943452202
+        },
+        "worldblox": {
+          "median": 0.18570310776986076,
+          "p90": 0.4778494943452202
+        }
+      },
+      "id": "w475509346",
+      "independent_sites": 39,
+      "input": {
+        "ept_nodes": 13,
+        "inferred_class_6_returns": 11423,
+        "returns": 34545,
+        "source_classes": {
+          "1": 31031,
+          "2": 3514
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.033822592347860336,
+        "primary_rmse_m": 0.7633659243583679,
+        "sha256": "27c0c3e5386142b7f3c97142c8af8e7cd32e52fb1d0b7a3ec2332c7f8e56249f",
+        "status": "exported",
+        "triangles": 180
+      },
+      "native_primary_p90_m": 0.3935353353404801,
+      "native_seconds_including_solid_export": 0.18344120896654204,
+      "native_with_fallback_hits": 39,
+      "original_hits": 39,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.3806742947924358,
+      "paired": 39,
+      "registration": {
+        "datum_ground_pairs": 43,
+        "ground_mad_m": 0.04335212707519531,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11772727966308594,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.6141403819946765,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.32257199924832713,
+        0.3318439248774216,
+        0.5672244396541897,
+        0.033822592347860336,
+        1.3053252985862236,
+        5.707110264748875
+      ],
+      "route": "retain",
+      "selector_hits": 39,
+      "triangles": {
+        "native_with_fallback": 180,
+        "selector": 664,
+        "worldblox": 664
+      },
+      "wall_seconds": 0.49330400000326335
+    },
+    {
+      "baseline_primary_hits": 61,
+      "clipped": true,
+      "common_primary": 59,
+      "id": "w475509347",
+      "independent_sites": 7,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 2625,
+        "returns": 13116,
+        "source_classes": {
+          "1": 12025,
+          "2": 1091
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.018421052023768425,
+        "primary_rmse_m": 0.3226430118083954,
+        "sha256": "fee6c9ef861d7a70c34dcb364f2a5e612a1cb5032739ddbee84aebf2ef8f0508",
+        "status": "exported",
+        "triangles": 56
+      },
+      "native_seconds_including_solid_export": 0.07007962500210851,
+      "native_with_fallback_hits": 7,
+      "original_hits": 7,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 7,
+      "registration": {
+        "datum_ground_pairs": 11,
+        "ground_mad_m": 0.05750083923339844,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.11249923706054688,
+        "status": "sparse"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 7,
+      "triangles": {
+        "native_with_fallback": 56,
+        "selector": 96,
+        "worldblox": 96
+      },
+      "wall_seconds": 0.4028647919767536
+    },
+    {
+      "baseline_primary_hits": 21,
+      "clipped": true,
+      "common_primary": 20,
+      "id": "w475509348",
+      "independent_sites": 3,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 1161,
+        "returns": 9352,
+        "source_classes": {
+          "1": 8461,
+          "2": 891
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.0,
+        "primary_rmse_m": 0.12981800734996796,
+        "sha256": "2b7c8c0c73e445ab6b8c5013b488de4886cd99177d36000602362ff453d1bbd2",
+        "status": "exported",
+        "triangles": 36
+      },
+      "native_seconds_including_solid_export": 0.047712083032820374,
+      "native_with_fallback_hits": 3,
+      "original_hits": 3,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 3,
+      "registration": {
+        "datum_ground_pairs": 36,
+        "ground_mad_m": 0.057346343994140625,
+        "ground_search_radius_m": 20,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.0870828628540039,
+        "status": "sparse"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 3,
+      "triangles": {
+        "native_with_fallback": 36,
+        "selector": 68,
+        "worldblox": 68
+      },
+      "wall_seconds": 0.37665120902238414
+    },
+    {
+      "baseline_primary_hits": 142,
+      "clipped": true,
+      "common_primary": 129,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.12603621768802498,
+          "p90": 0.280857589938563
+        },
+        "selector": {
+          "median": 0.10459877582461985,
+          "p90": 0.5086061678155502
+        },
+        "worldblox": {
+          "median": 0.10459877582461985,
+          "p90": 0.5086061678155502
+        }
+      },
+      "id": "w475509350",
+      "independent_sites": 21,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 5324,
+        "returns": 20268,
+        "source_classes": {
+          "1": 17485,
+          "2": 2783
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.04779874160885811,
+        "primary_rmse_m": 0.08230054378509521,
+        "sha256": "a14e253d9ae000494e95ecc8cabd79c9516f3075556b2333c87994bdf38dc8c4",
+        "status": "exported",
+        "triangles": 96
+      },
+      "native_seconds_including_solid_export": 0.10590958304237574,
+      "native_with_fallback_hits": 21,
+      "original_hits": 21,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 21,
+      "registration": {
+        "datum_ground_pairs": 42,
+        "ground_mad_m": 0.025316238403320312,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.12557601928710938,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 21,
+      "triangles": {
+        "native_with_fallback": 96,
+        "selector": 352,
+        "worldblox": 352
+      },
+      "wall_seconds": 0.41601383296074346
+    },
+    {
+      "baseline_primary_hits": 157,
+      "clipped": true,
+      "common_primary": 157,
+      "errors_m": {
+        "native_with_fallback": {
+          "median": 0.16650926010414224,
+          "p90": 0.6785000206789433
+        },
+        "selector": {
+          "median": 0.4176135162506469,
+          "p90": 2.0201117757078526
+        },
+        "worldblox": {
+          "median": 0.4176135162506469,
+          "p90": 2.0201117757078526
+        }
+      },
+      "id": "w475509351",
+      "independent_sites": 23,
+      "input": {
+        "ept_nodes": 14,
+        "inferred_class_6_returns": 6836,
+        "returns": 24305,
+        "source_classes": {
+          "1": 23130,
+          "2": 1175
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.012790697626769543,
+        "primary_rmse_m": 0.3902227282524109,
+        "sha256": "51243c5a386c63182e0c20432f570349d189e406d9b37d4d6b6759dff872f72e",
+        "status": "exported",
+        "triangles": 368
+      },
+      "native_primary_p90_m": 0.8420611548089076,
+      "native_seconds_including_solid_export": 0.24870737496530637,
+      "native_with_fallback_hits": 23,
+      "original_hits": 23,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.8248428450817897,
+      "paired": 23,
+      "registration": {
+        "datum_ground_pairs": 22,
+        "ground_mad_m": 0.04239654541015625,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.13511276245117188,
+        "status": "measured"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "retain",
+      "selector_hits": 23,
+      "triangles": {
+        "native_with_fallback": 368,
+        "selector": 308,
+        "worldblox": 308
+      },
+      "wall_seconds": 0.5650487499660812
+    },
+    {
+      "baseline_primary_hits": 25,
+      "clipped": true,
+      "common_primary": 18,
+      "id": "w475509357",
+      "independent_sites": 1,
+      "input": {
+        "ept_nodes": 11,
+        "inferred_class_6_returns": 1198,
+        "returns": 11031,
+        "source_classes": {
+          "1": 9750,
+          "2": 1281
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.04977375641465187,
+        "primary_rmse_m": 1.3351845741271973,
+        "sha256": "0264369a7f425930e2faaf6a0ad4c4b7ebac6e74e654471f06a7c4eaa28402e6",
+        "status": "exported",
+        "triangles": 12
+      },
+      "native_seconds_including_solid_export": 0.048530332976952195,
+      "native_with_fallback_hits": 0,
+      "original_hits": 1,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 0,
+      "registration": {
+        "datum_ground_pairs": 14,
+        "ground_mad_m": 0.05532550811767578,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.08267498016357422,
+        "status": "sparse"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 1,
+      "triangles": {
+        "native_with_fallback": 12,
+        "selector": 80,
+        "worldblox": 80
+      },
+      "wall_seconds": 0.27503020799485967
+    },
+    {
+      "baseline_primary_hits": 52,
+      "clipped": false,
+      "common_primary": 49,
+      "id": "w475509358",
+      "independent_sites": 8,
+      "input": {
+        "ept_nodes": 15,
+        "inferred_class_6_returns": 2214,
+        "returns": 14207,
+        "source_classes": {
+          "1": 12556,
+          "2": 1651
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.0028409091755747795,
+        "primary_rmse_m": 0.3205500841140747,
+        "sha256": "bc098bd92d6d44d998b568f902b44057df766ed1403b9cae4a3ac0b3a18351b5",
+        "status": "exported",
+        "triangles": 76
+      },
+      "native_seconds_including_solid_export": 0.06963258300675079,
+      "native_with_fallback_hits": 8,
+      "original_hits": 8,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "paired": 8,
+      "registration": {
+        "datum_ground_pairs": 20,
+        "ground_mad_m": 0.04757118225097656,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.0912637710571289,
+        "status": "sparse"
+      },
+      "ridge_gain_m": null,
+      "ridge_use_native": false,
+      "ridge_x": null,
+      "route": "insufficient_primary_evidence",
+      "selector_hits": 8,
+      "triangles": {
+        "native_with_fallback": 76,
+        "selector": 136,
+        "worldblox": 136
+      },
+      "wall_seconds": 0.40516829199623317
+    },
+    {
+      "baseline_primary_hits": 108,
+      "clipped": true,
+      "common_primary": 107,
+      "id": "w475509359",
+      "independent_sites": 17,
+      "input": {
+        "ept_nodes": 12,
+        "inferred_class_6_returns": 4285,
+        "returns": 19494,
+        "source_classes": {
+          "1": 17945,
+          "2": 1549
+        }
+      },
+      "native": {
+        "mode": "standard",
+        "primary_nodata_fraction": 0.03189792484045029,
+        "primary_rmse_m": 0.22612273693084717,
+        "sha256": "11bfd73a738b4035b716b1c47ffe82621a315ac3fd3a0bfa3e648d007bde0eab",
+        "status": "exported",
+        "triangles": 40
+      },
+      "native_primary_p90_m": 0.2720209979520547,
+      "native_seconds_including_solid_export": 0.0864159160410054,
+      "native_with_fallback_hits": 17,
+      "original_hits": 17,
+      "original_method": [
+        "airborne surface reconstruction"
+      ],
+      "original_primary_p90_m": 0.408059502020237,
+      "paired": 17,
+      "registration": {
+        "datum_ground_pairs": 14,
+        "ground_mad_m": 0.07338809967041016,
+        "ground_search_radius_m": 10,
+        "lattice_spacing_m": 2.5,
+        "older_minus_primary_ground_m": -0.10070991516113281,
+        "status": "measured"
+      },
+      "ridge_gain_m": 0.3454375579457938,
+      "ridge_use_native": true,
+      "ridge_x": [
+        0.3422125168004785,
+        0.24060697260562014,
+        0.20385694419228756,
+        0.03189792484045029,
+        1.6094379124341003,
+        4.68213122712422
+      ],
+      "route": "use_native",
+      "selector_hits": 17,
+      "triangles": {
+        "native_with_fallback": 40,
+        "selector": 40,
+        "worldblox": 200
+      },
+      "wall_seconds": 0.35532074997900054
+    }
+  ],
+  "source_map": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2520,37.804750,-122.247150,37.808050": "a31a7dd6f949b5fe8449c36ade4e84a50c368a58c47d38a7a8737aa6f1de3d4f",
+    "https://api.openstreetmap.org/api/0.6/relation/34513/full.json": "82a47e312cd500dfbd994a33990fcd64595814d9105b64f3677c3d3b9c0f9aca"
+  },
+  "source_snapshots": {
+    "evaluation_only_lidar": {
+      "cells_with_ground_fraction": 0.34382231552830594,
+      "cells_with_surface_fraction": 0.775484886800105,
+      "classes_with_halo": {
+        "1": 96034,
+        "10": 126,
+        "2": 37208,
+        "7": 46,
+        "9": 3826
+      },
+      "dataset": "ARRA-CA_SanFranCoast_2010",
+      "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/ARRA-CA_SanFranCoast_2010/ept.json",
+      "ground_estimator": "mean of LAS class 2 within 1 m cells",
+      "horizontal": "EPSG:3857 (reprojected to build frame)",
+      "nodes": 15,
+      "points_with_halo": 137240,
+      "raster_sha256": "0db41ba67456ead8ecdbcb641e9552adba501bb2e8ef1aa141aa2aa1756fc3c2",
+      "snapshot_manifest_sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+      "surface_estimator": "second highest nonnoise first return per 1 m cell; highest if single",
+      "vertical": "NAVD88 metres"
+    },
+    "naip": {
+      "bands": [
+        "red",
+        "green",
+        "blue",
+        "near-infrared"
+      ],
+      "credit": "USDA NAIP via California Department of Fish and Wildlife",
+      "dataset": "California USDA NAIP 2022 60 cm four-band",
+      "download_url": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022_4Band/ImageServer/exportImage?bbox=-122.25136337678553%2C37.80536169305309%2C-122.24778662321447%2C37.80743830694691&bboxSR=4326&imageSR=4326&size=525%2C385&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&bandIds=0%2C1%2C2%2C3&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "pixels": [
+        525,
+        385
+      ],
+      "sha256": "9cb82901805fbd116f87df1c83fb9fd52cdd8605c23ff116d771493f09c0450f",
+      "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022_4Band/ImageServer",
+      "source_images": [
+        "m_3712214_se_10_060_20220518_20220908",
+        "m_3712215_sw_10_060_20220518_20220908"
+      ]
+    },
+    "observed_ground_comparison": {
+      "both_flights_measured_cells": 21061
+    },
+    "primary_lidar": {
+      "cells_with_ground_fraction": 0.4782785027554453,
+      "cells_with_surface_fraction": 0.8085025168785934,
+      "classes_with_halo": {
+        "1": 1618053,
+        "2": 336436,
+        "20": 3011,
+        "9": 1526
+      },
+      "dataset": "CA_AlamedaCo_2_2021",
+      "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_AlamedaCo_2_2021/ept.json",
+      "ground_estimator": "mean of LAS class 2 within 1 m cells",
+      "horizontal": "EPSG:3857 (reprojected to build frame)",
+      "nodes": 65,
+      "points_with_halo": 1959026,
+      "raster_sha256": "0529331282a7ae7f4a391f3abd88fc4d3602bcf63a844262d38e85d610095458",
+      "snapshot_manifest_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3",
+      "surface_estimator": "second highest nonnoise first return per 1 m cell; highest if single",
+      "vertical": "NAVD88 metres"
+    }
+  }
+}

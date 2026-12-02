@@ -1,0 +1,207 @@
+[
+  {
+    "status": "candidate",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {
+      "cells": 228,
+      "coherent_upper": 153,
+      "near_walking_level": 0,
+      "known_fraction": 0.9891678624339876,
+      "upper_fraction": 0.6715390356082213
+    },
+    "anchored_profile": {
+      "endpoint_m": [
+        59.860000000000014,
+        60.34000000000003
+      ],
+      "station_m": [
+        8.25,
+        19.25
+      ],
+      "support": [
+        13,
+        1,
+        5
+      ],
+      "mean_truncated_loss_m": 0.16091718818621026
+    },
+    "way": "w1010268842",
+    "name": "Allston Place",
+    "building": "w37060599",
+    "exterior_ways": [
+      "w1010268844",
+      "w1010268845"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "status": "candidate",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {
+      "cells": 228,
+      "coherent_upper": 153,
+      "near_walking_level": 0,
+      "known_fraction": 0.9891678624339876,
+      "upper_fraction": 0.6715390356082213
+    },
+    "anchored_profile": null,
+    "way": "w1010268843",
+    "name": "Allston Place",
+    "building": "w37060599",
+    "exterior_ways": [
+      "w1554386347",
+      "w1010268844"
+    ],
+    "floor_model": {
+      "floor_m": 59.89999999999998,
+      "station_support": [
+        3,
+        8,
+        9
+      ],
+      "station_totals": [
+        8,
+        21,
+        16
+      ]
+    },
+    "support": {
+      "CA_AlamedaCo_3_2021": [
+        3,
+        8,
+        9
+      ],
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+        2,
+        2,
+        11
+      ]
+    }
+  },
+  {
+    "status": "candidate",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {
+      "cells": 26,
+      "coherent_upper": 16,
+      "near_walking_level": 0,
+      "known_fraction": 0.9485163313780893,
+      "upper_fraction": 0.6589396485620211
+    },
+    "anchored_profile": {
+      "endpoint_m": [
+        105.00999999999999,
+        105.05999999999995
+      ],
+      "station_m": [
+        8.25,
+        21.25
+      ],
+      "support": [
+        7,
+        0,
+        6
+      ],
+      "mean_truncated_loss_m": 0.18534722222221942
+    },
+    "way": "w1090888150",
+    "name": "Minor Hall Addition",
+    "building": "w1090888147",
+    "exterior_ways": [
+      "w1090888163",
+      "w1090888149"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "status": "unresolved",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {},
+    "anchored_profile": null,
+    "way": "w1345304265",
+    "name": "Recreational Sports Facility",
+    "building": "w24025442",
+    "exterior_ways": [
+      "w1345304261",
+      "w1345304263"
+    ],
+    "floor_model": null,
+    "support": {}
+  },
+  {
+    "status": "host_absent_or_level_unresolved",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {
+      "cells": 63,
+      "coherent_upper": 0,
+      "near_walking_level": 56,
+      "known_fraction": 0.9935716647042215,
+      "upper_fraction": 0.0
+    },
+    "anchored_profile": {
+      "endpoint_m": [
+        72.68999999999994,
+        73.07999999999998
+      ],
+      "station_m": [
+        8.25,
+        24.25
+      ],
+      "support": [
+        14,
+        33,
+        10
+      ],
+      "mean_truncated_loss_m": 0.13079861111112795
+    },
+    "way": "w1460053150",
+    "name": "Undergraduate Academic Building",
+    "building": "w1460053153",
+    "exterior_ways": [
+      "w128463533",
+      "w279331059"
+    ],
+    "floor_model": {
+      "floor_m": 72.94999999999999,
+      "station_support": [
+        6,
+        19,
+        5
+      ],
+      "station_totals": [
+        16,
+        33,
+        16
+      ]
+    },
+    "support": {
+      "CA_AlamedaCo_3_2021": [
+        6,
+        33,
+        10
+      ],
+      "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": [
+        2,
+        33,
+        5
+      ]
+    }
+  },
+  {
+    "status": "unresolved",
+    "training_flight": "CA_AlamedaCo_3_2021",
+    "host_evidence": {},
+    "anchored_profile": null,
+    "way": "w669491504",
+    "name": null,
+    "building": "w1428117489",
+    "exterior_ways": [
+      "w1428117490",
+      "w428833982"
+    ],
+    "floor_model": null,
+    "support": {}
+  }
+]

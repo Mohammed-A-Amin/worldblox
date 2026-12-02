@@ -1,0 +1,18 @@
+{
+  "CA_AlamedaCo_3_2021": {
+    "body_returns": 2413,
+    "model": {
+      "pitch_m": 6.35999999999995,
+      "right_phase_m": 2.3000000000001535,
+      "width_m": 0.36,
+      "face_depth_m": 4.432566116298387,
+      "sites": []
+    },
+    "existing_piers": 11
+  },
+  "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+    "body_returns": 81,
+    "model": null,
+    "existing_piers": 11
+  }
+}

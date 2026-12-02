@@ -1,0 +1,153 @@
+{
+  "0": {
+    "projections": []
+  },
+  "1": {
+    "projections": []
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": [
+      {
+        "depth_m": 3.414,
+        "area_m2": 125.75,
+        "measured_cells": 250,
+        "bounds": [
+          1.75,
+          69.25,
+          11.25,
+          89.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7881578947368421,
+          "conflicting_fraction": 0.035526315789473684,
+          "accepted": true
+        },
+        "modeled_area_m2": 190.0
+      },
+      {
+        "depth_m": 3.414,
+        "area_m2": 28.5,
+        "measured_cells": 58,
+        "bounds": [
+          13.25,
+          73.25,
+          21.25,
+          87.75
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.47629310344827586,
+          "conflicting_fraction": 0.125,
+          "accepted": false
+        },
+        "modeled_area_m2": 28.5
+      }
+    ],
+    "layered_regions": [
+      {
+        "depth_m": 3.414,
+        "area_m2": 125.75,
+        "measured_cells": 250,
+        "bounds": [
+          1.75,
+          69.25,
+          11.25,
+          89.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.7881578947368421,
+          "conflicting_fraction": 0.035526315789473684,
+          "accepted": true
+        },
+        "modeled_area_m2": 190.0
+      },
+      {
+        "depth_m": 3.414,
+        "area_m2": 28.5,
+        "measured_cells": 58,
+        "bounds": [
+          13.25,
+          73.25,
+          21.25,
+          87.75
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.47629310344827586,
+          "conflicting_fraction": 0.125,
+          "accepted": false
+        },
+        "modeled_area_m2": 28.5
+      }
+    ],
+    "primary_consensus": true,
+    "evaluations": {
+      "0": {
+        "spatial_votes": {
+          "603": {
+            "blocks": 40,
+            "median_gain_m": 0.41311221197774306,
+            "fraction_improved": 0.775
+          },
+          "611": {
+            "blocks": 41,
+            "median_gain_m": 0.36602071859107443,
+            "fraction_improved": 0.7317073170731707
+          }
+        },
+        "common": 27359,
+        "changed": 1859,
+        "changes_by_strip": {
+          "603": 885,
+          "611": 974
+        },
+        "changed_mae_m": [
+          1.140017884405044,
+          0.8541728801935822,
+          0.8541728801935822
+        ]
+      },
+      "1": {
+        "spatial_votes": {
+          "3731": {
+            "blocks": 15,
+            "median_gain_m": 0.41449326479045157,
+            "fraction_improved": 1.0
+          }
+        },
+        "common": 949,
+        "changed": 68,
+        "changes_by_strip": {
+          "3731": 68
+        },
+        "changed_mae_m": [
+          1.4863450604214732,
+          1.1233612640856305,
+          1.1233612640856305
+        ]
+      }
+    },
+    "faces": [
+      1604,
+      1330,
+      1330
+    ]
+  }
+}

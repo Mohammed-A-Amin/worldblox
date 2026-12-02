@@ -1,0 +1,200 @@
+[
+  {
+    "state": "incomplete asphalt",
+    "inside": 0,
+    "ring": 3,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 1,
+    "ring": 6,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 1,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 1,
+    "ring": 1,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 4,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 2,
+    "ring": 3,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 2,
+    "ring": 7,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 0,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 2,
+    "ring": 0,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 2,
+    "ring": 4,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 3,
+    "ring": 3,
+    "paired_median_contrast": 13194.0
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 0,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 7,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 3,
+    "ring": 3,
+    "paired_median_contrast": 13610.0
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 3,
+    "ring": 6,
+    "paired_median_contrast": 12790.0
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 1,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 0,
+    "ring": 4,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 3,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 3,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 2,
+    "ring": 2,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 3,
+    "ring": 3,
+    "paired_median_contrast": 11600.0
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 2,
+    "ring": 4,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 1,
+    "ring": 6,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 2,
+    "ring": 7,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 1,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 0,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 1,
+    "ring": 3,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "existing paint",
+    "inside": 0,
+    "ring": 5,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "placed",
+    "inside": 1,
+    "ring": 6,
+    "paired_median_contrast": null
+  },
+  {
+    "state": "incomplete asphalt",
+    "inside": 1,
+    "ring": 4,
+    "paired_median_contrast": null
+  }
+]

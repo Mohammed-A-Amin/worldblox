@@ -1,0 +1,40 @@
+{
+  "automated_mesh_sha256": {
+    "local": "19491cc972d183d88f4fd07b93b8a5438e2fb6b2b718038f91e099a4c7a51b18",
+    "registered": "95534b9d6e7ebf786756b3591cb369a4437e69a2ff1e8ed30c0b7efcb0e89886"
+  },
+  "campus_changed": false,
+  "drawing_input_sha256": {
+    ".cache/measured-elevations/muir-east.tif": "63ec6b8d2560dfe394421c4ee1b10b98c01a1df1a838e22153cfd269a56b159f",
+    ".cache/measured-elevations/muir-north.tif": "2bd1580bf8e9f07bad97a3743d3acd8c9b9edd16a8c4bad15e81f0ecbc148c9d",
+    "build/measured-elevations/detail-308.png": "80c21d8671bedd28c5226b20423a04937182228b48bf8f371dcfb23101468f25",
+    "build/measured-elevations/native-000.png": "b23ab9ebdeff80d1fc709b75ee9d6312fc2c40cbf7fd7b065317b3fea192d91d"
+  },
+  "example_boxes_provided_per_building": 1,
+  "frozen_model_runs": 2,
+  "frozen_raster_method_sha256": "fac83f3468c10ec35635b66464ac79ac5dc9b2c1df7a3af76e284d59bc1b543d",
+  "khronos_gltf": {
+    "greek-stage-local": {
+      "errors": 0,
+      "infos": 0,
+      "warnings": 0
+    },
+    "greek-stage-registered": {
+      "errors": 0,
+      "infos": 0,
+      "warnings": 0
+    }
+  },
+  "paid_api_calls": 0,
+  "panel_outputs_exactly_equal": 5,
+  "trial_ids": [
+    "F26",
+    "F27",
+    "F28"
+  ],
+  "unchanged_default_meshes_after_replay_sha256": {
+    "local": "e5d1aee2b9d0e067d08939a90918ea68913982a51c792ac6b8f3631a10ff4995",
+    "registered": "e3a2f2b899751b7568cc8b4c1ea291cc99943df1508b5bdfd7829b9999957f55"
+  },
+  "whole_sheet_outputs_exactly_equal": 4
+}

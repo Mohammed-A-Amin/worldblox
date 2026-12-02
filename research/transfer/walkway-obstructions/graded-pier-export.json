@@ -1,0 +1,8 @@
+{
+  "node": "r01_c05_r6411209_0_0_0_building",
+  "collapsed_triangles": 0,
+  "prior_faces": 6252,
+  "gallery_faces": 2404,
+  "max_retained_roof_uv_fit_error": 6.812280073376087e-08,
+  "method": "fitted_pier_bays"
+}

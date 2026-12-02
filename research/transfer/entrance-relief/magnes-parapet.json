@@ -1,0 +1,10 @@
+{
+  "stations": 34,
+  "cap_width_m": 0.19765922641556796,
+  "cap_height_m": 67.53999999999996,
+  "deck_mode_m": 66.79999999999995,
+  "evaluation_upper_returns": 35,
+  "hits_on_cap": 15,
+  "median_vertical_error_on_hits_m": 0.09999996185342752,
+  "faces": 32
+}

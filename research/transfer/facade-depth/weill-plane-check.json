@@ -1,0 +1,60 @@
+{
+  "0": {
+    "ledges": [],
+    "older_returns": 450,
+    "recesses": [],
+    "projections": []
+  },
+  "1": {
+    "ledges": [],
+    "older_returns": 344,
+    "recesses": [],
+    "projections": []
+  },
+  "2": {
+    "ledges": [],
+    "older_returns": 2324,
+    "recesses": [],
+    "projections": [
+      {
+        "depth_m": 4.005,
+        "area_m2": 14.0,
+        "measured_cells": 33,
+        "bounds": [
+          65.25,
+          94.75,
+          79.25,
+          97.25
+        ],
+        "strips": [
+          603,
+          611
+        ]
+      }
+    ],
+    "changed_rays": 32,
+    "finite_rays": 2324,
+    "changed_mae_m": [
+      0.945735375706978,
+      0.12799451877015566
+    ]
+  },
+  "3": {
+    "ledges": [],
+    "older_returns": 568,
+    "recesses": [],
+    "projections": []
+  },
+  "4": {
+    "ledges": [],
+    "older_returns": 385,
+    "recesses": [],
+    "projections": []
+  },
+  "5": {
+    "ledges": [],
+    "older_returns": 1792,
+    "recesses": [],
+    "projections": []
+  }
+}

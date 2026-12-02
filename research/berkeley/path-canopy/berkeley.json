@@ -1,0 +1,1250 @@
+{
+  "bounds": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "context_glb_sha256": "1f77645c41f6ab417960d5b30997353538f5a448219ba95a3eaa4f48ae697b50",
+  "inventory": {
+    "in_rectangle": 286,
+    "returned": 305,
+    "sha256": "7fc23ee3baeb76d7ca8531675e8b72d95a3eaae2d6c86b9bd2be7e77d145444e",
+    "url": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/9/query?geometry=-122.267%2C37.8681%2C-122.2492%2C37.8754&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&where=ICON_TYPE%3D%27T%27+AND+Date_Removed+IS+NULL&outFields=OBJECTID%2CICON_TYPE%2CDate_Removed%2CSPREAD_FT%2CHorz_Prec%2CGPS_Date&orderByFields=OBJECTID&returnGeometry=true&f=geojson"
+  },
+  "methods": {
+    "observed": {
+      "city_tree_center_matches_survey_crowns_only": {
+        "within_3m": {
+          "median_distance_m": 1.2174501810565346,
+          "one_to_one_matches": 2
+        },
+        "within_5m": {
+          "median_distance_m": 1.3105708937804323,
+          "one_to_one_matches": 3
+        },
+        "within_8m": {
+          "median_distance_m": 2.4493348936564665,
+          "one_to_one_matches": 4
+        }
+      },
+      "clearance": {
+        "changed_crowns": 22,
+        "minimum_emitted_crown_to_other_blockers_m": 0.12383546976311986,
+        "minimum_emitted_trunk_to_paths_m": 0.09224929136686029,
+        "minimum_over_rendered_surface_m": 3.208507907050034,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 212,
+        "sites_with_paved_or_ground_surface": 212,
+        "under_2_5m": 0
+      },
+      "crowns": 266,
+      "decisions": {
+        "added": 8,
+        "expanded": 14,
+        "sparse_path": 30,
+        "sparse_vegetation": 5,
+        "trunk_setback": 23,
+        "walking_clearance": 16
+      },
+      "nonvolume_meshes": [],
+      "paired": {
+        "buffer": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.7009174832795078,
+            "n": 583,
+            "p90_abs_m": 3.7077977687907144
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 67,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 1,
+            "sites": 68
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 10,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 10
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 67,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 1,
+            "sites": 68
+          },
+          "previous_hits_lost": 0
+        },
+        "east": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.9003625348191249,
+            "n": 2983,
+            "p90_abs_m": 3.798585728557527
+          },
+          "new": {
+            "earlier_low": 6,
+            "earlier_tall": 237,
+            "earlier_tall_and_green": 61,
+            "earlier_unmeasured": 4,
+            "sites": 247
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 1,
+            "earlier_tall": 57,
+            "earlier_tall_and_green": 10,
+            "earlier_unmeasured": 0,
+            "sites": 58
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 6,
+            "earlier_tall": 237,
+            "earlier_tall_and_green": 61,
+            "earlier_unmeasured": 4,
+            "sites": 247
+          },
+          "previous_hits_lost": 0
+        },
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.8903017636335644,
+            "n": 5282,
+            "p90_abs_m": 3.967762316110884
+          },
+          "new": {
+            "earlier_low": 26,
+            "earlier_tall": 843,
+            "earlier_tall_and_green": 189,
+            "earlier_unmeasured": 9,
+            "sites": 878
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 8,
+            "earlier_tall": 203,
+            "earlier_tall_and_green": 40,
+            "earlier_unmeasured": 1,
+            "sites": 212
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 26,
+            "earlier_tall": 843,
+            "earlier_tall_and_green": 189,
+            "earlier_unmeasured": 9,
+            "sites": 878
+          },
+          "previous_hits_lost": 0
+        },
+        "west": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.9371547677127539,
+            "n": 1716,
+            "p90_abs_m": 4.384572190069619
+          },
+          "new": {
+            "earlier_low": 20,
+            "earlier_tall": 539,
+            "earlier_tall_and_green": 128,
+            "earlier_unmeasured": 4,
+            "sites": 563
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 7,
+            "earlier_tall": 136,
+            "earlier_tall_and_green": 30,
+            "earlier_unmeasured": 1,
+            "sites": 144
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 20,
+            "earlier_tall": 539,
+            "earlier_tall_and_green": 128,
+            "earlier_unmeasured": 4,
+            "sites": 563
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [
+        {
+          "new": 5.0,
+          "old": 3.4125,
+          "xz": [
+            1392.5,
+            173.5
+          ]
+        },
+        {
+          "new": 3.4555,
+          "old": 1.5545,
+          "xz": [
+            507.5,
+            216.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.1525,
+          "xz": [
+            225.5,
+            544.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.3755,
+          "xz": [
+            477.5,
+            377.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 1.6915,
+          "xz": [
+            1273.5,
+            467.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.1825,
+          "xz": [
+            499.5,
+            443.5
+          ]
+        },
+        {
+          "new": 4.8375,
+          "old": 3.388,
+          "xz": [
+            764.5,
+            561.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.8155,
+          "xz": [
+            266.5,
+            292.5
+          ]
+        },
+        {
+          "new": 4.3545,
+          "old": 1.333,
+          "xz": [
+            510.5,
+            206.5
+          ]
+        },
+        {
+          "new": 4.0475,
+          "old": 2.1935,
+          "xz": [
+            775.5,
+            555.5
+          ]
+        },
+        {
+          "new": 4.472,
+          "old": 1.6265,
+          "xz": [
+            529.5,
+            573.5
+          ]
+        },
+        {
+          "new": 4.123,
+          "old": 2.4365,
+          "xz": [
+            938.5,
+            672.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.1545,
+          "xz": [
+            131.5,
+            181.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.41,
+          "xz": [
+            1048.5,
+            158.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            523.5,
+            241.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            1101.5,
+            22.5
+          ]
+        },
+        {
+          "new": 2.9865,
+          "old": null,
+          "xz": [
+            327.5,
+            514.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": null,
+          "xz": [
+            145.5,
+            180.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": null,
+          "xz": [
+            206.5,
+            106.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            1051.5,
+            585.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            332.5,
+            247.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            954.5,
+            443.5
+          ]
+        }
+      ],
+      "sha256": "ab6f2e4bfb5d72bf6b58c6d85aee9d0f9407a323507da861e8e387702ff1dc11",
+      "triangles": 29792
+    },
+    "setback": {
+      "city_tree_center_matches_survey_crowns_only": {
+        "within_3m": {
+          "median_distance_m": 1.2174501810565346,
+          "one_to_one_matches": 2
+        },
+        "within_5m": {
+          "median_distance_m": 1.3105708937804323,
+          "one_to_one_matches": 3
+        },
+        "within_8m": {
+          "median_distance_m": 2.4493348936564665,
+          "one_to_one_matches": 4
+        }
+      },
+      "clearance": {
+        "changed_crowns": 0,
+        "minimum_emitted_crown_to_other_blockers_m": null,
+        "minimum_emitted_trunk_to_paths_m": null,
+        "minimum_over_rendered_surface_m": null,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 0,
+        "sites_with_paved_or_ground_surface": 0,
+        "under_2_5m": 0
+      },
+      "crowns": 258,
+      "decisions": {},
+      "nonvolume_meshes": [],
+      "paired": {
+        "buffer": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.7133227305617953,
+            "n": 583,
+            "p90_abs_m": 3.7077977687907144
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        },
+        "east": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.9061091366459462,
+            "n": 2983,
+            "p90_abs_m": 3.798585728557527
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        },
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.8888011441785704,
+            "n": 5282,
+            "p90_abs_m": 3.949506324808044
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        },
+        "west": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.9183315483792682,
+            "n": 1716,
+            "p90_abs_m": 4.290091481012624
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [],
+      "sha256": "a624e2ac5cd876d3911eb3aab2995b965ec79235b83003a25e967881eed12d5b",
+      "triangles": 28896
+    },
+    "trunk_only": {
+      "city_tree_center_matches_survey_crowns_only": {
+        "within_3m": {
+          "median_distance_m": 1.2174501810565346,
+          "one_to_one_matches": 2
+        },
+        "within_5m": {
+          "median_distance_m": 1.3105708937804323,
+          "one_to_one_matches": 3
+        },
+        "within_8m": {
+          "median_distance_m": 2.4493348936564665,
+          "one_to_one_matches": 4
+        }
+      },
+      "clearance": {
+        "changed_crowns": 73,
+        "minimum_emitted_crown_to_other_blockers_m": 0.0536250011253302,
+        "minimum_emitted_trunk_to_paths_m": 0.09224929136686029,
+        "minimum_over_rendered_surface_m": 1.1914206350456595,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 349,
+        "sites_with_paved_or_ground_surface": 349,
+        "under_2_5m": 35
+      },
+      "crowns": 283,
+      "decisions": {
+        "added": 25,
+        "expanded": 48,
+        "trunk_setback": 23
+      },
+      "nonvolume_meshes": [],
+      "paired": {
+        "buffer": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.7033577971011222,
+            "n": 583,
+            "p90_abs_m": 3.7081469646185714
+          },
+          "new": {
+            "earlier_low": 15,
+            "earlier_tall": 230,
+            "earlier_tall_and_green": 4,
+            "earlier_unmeasured": 1,
+            "sites": 246
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 1,
+            "earlier_tall": 43,
+            "earlier_tall_and_green": 1,
+            "earlier_unmeasured": 0,
+            "sites": 44
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 15,
+            "earlier_tall": 230,
+            "earlier_tall_and_green": 4,
+            "earlier_unmeasured": 1,
+            "sites": 246
+          },
+          "previous_hits_lost": 0
+        },
+        "east": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.9027824666292448,
+            "n": 2983,
+            "p90_abs_m": 3.798585728557527
+          },
+          "new": {
+            "earlier_low": 28,
+            "earlier_tall": 540,
+            "earlier_tall_and_green": 133,
+            "earlier_unmeasured": 5,
+            "sites": 573
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 7,
+            "earlier_tall": 113,
+            "earlier_tall_and_green": 24,
+            "earlier_unmeasured": 0,
+            "sites": 120
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 28,
+            "earlier_tall": 540,
+            "earlier_tall_and_green": 133,
+            "earlier_unmeasured": 5,
+            "sites": 573
+          },
+          "previous_hits_lost": 0
+        },
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.894880743667665,
+            "n": 5282,
+            "p90_abs_m": 3.977524805644666
+          },
+          "new": {
+            "earlier_low": 89,
+            "earlier_tall": 1508,
+            "earlier_tall_and_green": 285,
+            "earlier_unmeasured": 12,
+            "sites": 1609
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 19,
+            "earlier_tall": 329,
+            "earlier_tall_and_green": 60,
+            "earlier_unmeasured": 1,
+            "sites": 349
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 89,
+            "earlier_tall": 1508,
+            "earlier_tall_and_green": 285,
+            "earlier_unmeasured": 12,
+            "sites": 1609
+          },
+          "previous_hits_lost": 0
+        },
+        "west": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.946213516542899,
+            "n": 1716,
+            "p90_abs_m": 4.384572190069619
+          },
+          "new": {
+            "earlier_low": 46,
+            "earlier_tall": 738,
+            "earlier_tall_and_green": 148,
+            "earlier_unmeasured": 6,
+            "sites": 790
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 11,
+            "earlier_tall": 173,
+            "earlier_tall_and_green": 35,
+            "earlier_unmeasured": 1,
+            "sites": 185
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 46,
+            "earlier_tall": 738,
+            "earlier_tall_and_green": 148,
+            "earlier_unmeasured": 6,
+            "sites": 790
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [
+        {
+          "new": 5.0,
+          "old": 3.4125,
+          "xz": [
+            1392.5,
+            173.5
+          ]
+        },
+        {
+          "new": 3.4555,
+          "old": 1.5545,
+          "xz": [
+            507.5,
+            216.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 4.494,
+          "xz": [
+            377.5,
+            391.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.1525,
+          "xz": [
+            225.5,
+            544.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.3755,
+          "xz": [
+            477.5,
+            377.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 4.3025,
+          "xz": [
+            498.5,
+            176.5
+          ]
+        },
+        {
+          "new": 4.8655,
+          "old": 4.712,
+          "xz": [
+            8.5,
+            128.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 1.6915,
+          "xz": [
+            1273.5,
+            467.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.1825,
+          "xz": [
+            499.5,
+            443.5
+          ]
+        },
+        {
+          "new": 4.8375,
+          "old": 3.388,
+          "xz": [
+            764.5,
+            561.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.8155,
+          "xz": [
+            266.5,
+            292.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 3.1775,
+          "xz": [
+            761.5,
+            670.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 3.825,
+          "xz": [
+            1060.5,
+            51.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.468,
+          "xz": [
+            537.5,
+            157.5
+          ]
+        },
+        {
+          "new": 4.3545,
+          "old": 1.333,
+          "xz": [
+            510.5,
+            206.5
+          ]
+        },
+        {
+          "new": 4.472,
+          "old": 4.024,
+          "xz": [
+            1164.5,
+            299.5
+          ]
+        },
+        {
+          "new": 4.0475,
+          "old": 2.1935,
+          "xz": [
+            775.5,
+            555.5
+          ]
+        },
+        {
+          "new": 4.472,
+          "old": 1.6265,
+          "xz": [
+            529.5,
+            573.5
+          ]
+        },
+        {
+          "new": 4.123,
+          "old": 3.53,
+          "xz": [
+            504.5,
+            64.5
+          ]
+        },
+        {
+          "new": 4.123,
+          "old": 2.4365,
+          "xz": [
+            938.5,
+            672.5
+          ]
+        },
+        {
+          "new": 2.955,
+          "old": 1.942,
+          "xz": [
+            756.5,
+            627.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.8925,
+          "xz": [
+            1206.5,
+            367.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.1545,
+          "xz": [
+            131.5,
+            181.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.41,
+          "xz": [
+            1048.5,
+            158.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": 3.148,
+          "xz": [
+            1242.5,
+            436.5
+          ]
+        },
+        {
+          "new": 3.1835,
+          "old": 2.24,
+          "xz": [
+            766.5,
+            683.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": 2.487,
+          "xz": [
+            1295.5,
+            387.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": 2.866,
+          "xz": [
+            1280.5,
+            511.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": 2.4995,
+          "xz": [
+            941.5,
+            220.5
+          ]
+        },
+        {
+          "new": 2.1565,
+          "old": 1.987,
+          "xz": [
+            867.5,
+            11.5
+          ]
+        },
+        {
+          "new": 3.162,
+          "old": 2.7935,
+          "xz": [
+            882.5,
+            494.5
+          ]
+        },
+        {
+          "new": 3.162,
+          "old": 1.635,
+          "xz": [
+            1274.5,
+            442.5
+          ]
+        },
+        {
+          "new": 3.0,
+          "old": 1.258,
+          "xz": [
+            251.5,
+            36.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 1.873,
+          "xz": [
+            851.5,
+            249.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 1.776,
+          "xz": [
+            553.5,
+            183.5
+          ]
+        },
+        {
+          "new": 2.554,
+          "old": 2.4705,
+          "xz": [
+            1421.5,
+            663.5
+          ]
+        },
+        {
+          "new": 2.685,
+          "old": 1.889,
+          "xz": [
+            800.5,
+            713.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 2.3205,
+          "xz": [
+            1095.5,
+            112.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 1.5275,
+          "xz": [
+            560.5,
+            232.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 2.494,
+          "xz": [
+            759.5,
+            647.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": 1.5435,
+          "xz": [
+            1215.5,
+            509.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": 1.941,
+          "xz": [
+            830.5,
+            260.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": 1.64,
+          "xz": [
+            1281.5,
+            418.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": 1.847,
+          "xz": [
+            1142.5,
+            390.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": 1.7765,
+          "xz": [
+            1095.5,
+            759.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": 1.31,
+          "xz": [
+            1006.5,
+            506.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": 1.7455,
+          "xz": [
+            537.5,
+            133.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": 1.3515,
+          "xz": [
+            839.5,
+            252.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            523.5,
+            241.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            1101.5,
+            22.5
+          ]
+        },
+        {
+          "new": 2.9865,
+          "old": null,
+          "xz": [
+            327.5,
+            514.5
+          ]
+        },
+        {
+          "new": 3.9795,
+          "old": null,
+          "xz": [
+            933.5,
+            222.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": null,
+          "xz": [
+            145.5,
+            180.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": null,
+          "xz": [
+            831.5,
+            331.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": null,
+          "xz": [
+            206.5,
+            106.5
+          ]
+        },
+        {
+          "new": 3.6055,
+          "old": null,
+          "xz": [
+            850.5,
+            182.5
+          ]
+        },
+        {
+          "new": 3.162,
+          "old": null,
+          "xz": [
+            979.5,
+            46.5
+          ]
+        },
+        {
+          "new": 1.897,
+          "old": null,
+          "xz": [
+            1418.5,
+            653.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            1051.5,
+            585.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            346.5,
+            193.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            332.5,
+            247.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            1247.5,
+            489.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            355.5,
+            572.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": null,
+          "xz": [
+            109.5,
+            486.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            1238.5,
+            429.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            1249.5,
+            499.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            954.5,
+            443.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            513.5,
+            60.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": null,
+          "xz": [
+            552.5,
+            229.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": null,
+          "xz": [
+            1304.5,
+            415.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": null,
+          "xz": [
+            928.5,
+            677.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": null,
+          "xz": [
+            1227.5,
+            504.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": null,
+          "xz": [
+            908.5,
+            251.5
+          ]
+        }
+      ],
+      "sha256": "6c33d39dc35bfcbe00f19e579582d3405513aff3fc9157fd495671b7f3bbd096",
+      "triangles": 31696
+    }
+  },
+  "region": "berkeley",
+  "source_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "survey": {
+    "evaluation_only_lidar": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+    "naip": "fcb830e8cda45b8d6d760349252e815e47417919a54175cd438cb68c44db633f",
+    "primary_lidar": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+  }
+}

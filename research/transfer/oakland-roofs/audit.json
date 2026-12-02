@@ -1,0 +1,278 @@
+{
+  "construction": {
+    "dataset": "CA_AlamedaCo_2_2021",
+    "non_withheld_points_inside_grid": 1225736,
+    "recorded_point_gps_time_range_raw": [
+      249828620.78890792,
+      249828626.13228709
+    ],
+    "snapshot_manifest_sha256": "b5e41393efc6e330261e491456f378c1b245a55ef300bee2cd98d54fb0f77af3",
+    "source_laz_count": 65
+  },
+  "decision_sha256": "0691d3323027a9339e064d4e64e169e98792c3b063dd1d4babf1eb3bfbec778a",
+  "in_grid_raw_gps_time_ranges_disjoint": true,
+  "native_states": {
+    "exported": 35,
+    "unusable_solid": 1
+  },
+  "protocol_sha256": "3daa5c86a4c72c6e43527ef57c9d1c3694da99634cfa5bfb987a0c294c201e8d",
+  "reference": {
+    "dataset": "ARRA-CA_SanFranCoast_2010",
+    "non_withheld_points_inside_grid": 79336,
+    "recorded_point_gps_time_range_raw": [
+      -39618279.899468064,
+      -39616760.93091762
+    ],
+    "snapshot_manifest_sha256": "309a717a5eceacfa7bec5c8139905718df9272e5a582125e138532d6b6175ea5",
+    "source_laz_count": 15
+  },
+  "shared_raw_laz_hashes": 0,
+  "validator": "2.0.0-dev.3.10",
+  "verified_models": {
+    "w315842366": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0015716496454842854,
+      "triangles": 126,
+      "warnings": 0
+    },
+    "w315842367": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 4.839248909361342e-05,
+      "triangles": 178,
+      "warnings": 0
+    },
+    "w336954684": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00014865099674629738,
+      "triangles": 140,
+      "warnings": 0
+    },
+    "w336955020": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 1.6799341240590373,
+      "triangles": 20,
+      "warnings": 0
+    },
+    "w336955022": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0007859754479067066,
+      "triangles": 136,
+      "warnings": 0
+    },
+    "w336955024": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0003566590021364391,
+      "triangles": 82,
+      "warnings": 0
+    },
+    "w336955026": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.005041204523877241,
+      "triangles": 22,
+      "warnings": 0
+    },
+    "w431587482": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 20.75399615815134,
+      "triangles": 20,
+      "warnings": 0
+    },
+    "w431587484": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0002585485599411186,
+      "triangles": 92,
+      "warnings": 0
+    },
+    "w431587487": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0012356453342181226,
+      "triangles": 190,
+      "warnings": 0
+    },
+    "w431587490": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 1.1599864155059885,
+      "triangles": 32,
+      "warnings": 0
+    },
+    "w431587509": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0023081684180397133,
+      "triangles": 68,
+      "warnings": 0
+    },
+    "w431587517": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00013999294319854287,
+      "triangles": 252,
+      "warnings": 0
+    },
+    "w431587519": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0002155610164784928,
+      "triangles": 278,
+      "warnings": 0
+    },
+    "w431587522": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 1.3057288015261292e-06,
+      "triangles": 200,
+      "warnings": 0
+    },
+    "w431587530": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0010891843630815856,
+      "triangles": 92,
+      "warnings": 0
+    },
+    "w431587545": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.03642495464183932,
+      "triangles": 192,
+      "warnings": 0
+    },
+    "w431587553": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00016059874135621044,
+      "triangles": 68,
+      "warnings": 0
+    },
+    "w431587558": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00046893322723917663,
+      "triangles": 68,
+      "warnings": 0
+    },
+    "w431587566": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00028912537070953435,
+      "triangles": 82,
+      "warnings": 0
+    },
+    "w431587567": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.00043675018241629004,
+      "triangles": 68,
+      "warnings": 0
+    },
+    "w454050500": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0013693542121931998,
+      "triangles": 228,
+      "warnings": 0
+    },
+    "w454050501": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0020438446299522184,
+      "triangles": 72,
+      "warnings": 0
+    },
+    "w454050502": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.07747384963723708,
+      "triangles": 80,
+      "warnings": 0
+    },
+    "w475509343": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.10481814306310719,
+      "triangles": 48,
+      "warnings": 0
+    },
+    "w475509344": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0013002809125088933,
+      "triangles": 116,
+      "warnings": 0
+    },
+    "w475509345": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.2598689536971506,
+      "triangles": 52,
+      "warnings": 0
+    },
+    "w475509346": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0070554137346334755,
+      "triangles": 180,
+      "warnings": 0
+    },
+    "w475509347": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.004083505844033887,
+      "triangles": 56,
+      "warnings": 0
+    },
+    "w475509348": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.000848740222863853,
+      "triangles": 36,
+      "warnings": 0
+    },
+    "w475509350": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.004263412947456281,
+      "triangles": 96,
+      "warnings": 0
+    },
+    "w475509351": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 2.9047694077989844e-05,
+      "triangles": 368,
+      "warnings": 0
+    },
+    "w475509357": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 4.270477603806422,
+      "triangles": 12,
+      "warnings": 0
+    },
+    "w475509358": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.014603616141366849,
+      "triangles": 76,
+      "warnings": 0
+    },
+    "w475509359": {
+      "closed_positive_volume": true,
+      "errors": 0,
+      "minimum_face_area_m2": 0.0009270115219951212,
+      "triangles": 40,
+      "warnings": 0
+    }
+  }
+}

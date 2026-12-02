@@ -1,0 +1,47 @@
+[
+  {
+    "feature": "w1090888145",
+    "training_cells": 4,
+    "held_cells": 21,
+    "patches": [
+      {
+        "training_cells": 2,
+        "held_cells": 0,
+        "height_above_deck_m": 2.178329651879892,
+        "xy": [
+          [
+            1020.5,
+            439.5
+          ],
+          [
+            1021.5,
+            439.5
+          ]
+        ],
+        "median_grade": 0.042688927675620325
+      },
+      {
+        "training_cells": 2,
+        "held_cells": 1,
+        "height_above_deck_m": 5.3470984985713415,
+        "xy": [
+          [
+            1023.5,
+            469.5
+          ],
+          [
+            1024.5,
+            470.5
+          ]
+        ],
+        "median_grade": 0.5781032164303964
+      }
+    ]
+  },
+  {
+    "feature": "r14526854.0",
+    "training_cells": 0,
+    "held_cells": 0,
+    "patches": []
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "treads": 32,
+  "probes": 800,
+  "air_over_1cm": 155,
+  "air_over_5cm": 125,
+  "max_air_m": 0.3897880929399804,
+  "max_tread_top_error_m": 0.0,
+  "landscape_above_1cm": 0
+}

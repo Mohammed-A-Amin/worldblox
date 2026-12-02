@@ -1,0 +1,116 @@
+[
+  [
+    {
+      "host": "w24025026",
+      "name": "Durant Hall",
+      "node": "r03_c04_w24025026_0_0_0_building",
+      "wall_rays": 508,
+      "median_distance_m": 16.381354488822833,
+      "world_sample_m": [
+        616.4518942636466,
+        84.49007657326125,
+        467.1782580419042
+      ]
+    },
+    {
+      "host": "r18934",
+      "name": "Dwinelle Hall",
+      "node": "r03_c03_r18934_0_0_0_building",
+      "wall_rays": 353,
+      "median_distance_m": 45.45218824360721,
+      "world_sample_m": [
+        597.8327594356579,
+        84.37274501096493,
+        493.94858799000315
+      ]
+    }
+  ],
+  [
+    {
+      "host": "w473598462",
+      "name": "Alpha Phi",
+      "node": "r04_c10_w473598462_0_0_0_building",
+      "wall_rays": 805,
+      "median_distance_m": 11.74207541061802,
+      "world_sample_m": [
+        1459.0033459640817,
+        132.2986812475272,
+        667.301446681204
+      ]
+    },
+    {
+      "host": "w185769363",
+      "name": "Davis House",
+      "node": "r04_c10_w185769363_0_0_0_building",
+      "wall_rays": 448,
+      "median_distance_m": 17.75223271173976,
+      "world_sample_m": [
+        1451.1432877118227,
+        131.87928316097253,
+        656.7660748853752
+      ]
+    },
+    {
+      "host": "w473598479",
+      "name": null,
+      "node": "r04_c09_w473598479_0_0_0_building",
+      "wall_rays": 6,
+      "median_distance_m": 142.6290017453329,
+      "world_sample_m": [
+        1331.1022720560854,
+        117.3867889246594,
+        696.448672178456
+      ]
+    },
+    {
+      "host": "w473598403",
+      "name": null,
+      "node": "r04_c09_w473598403_0_0_0_building",
+      "wall_rays": 3,
+      "median_distance_m": 122.4617427056599,
+      "world_sample_m": [
+        1351.867403396369,
+        118.99117360462584,
+        695.4378745813649
+      ]
+    }
+  ],
+  [
+    {
+      "host": "w24024508",
+      "name": "Bancroft Library",
+      "node": "r02_c04_w24024508_0_0_0_building",
+      "wall_rays": 475,
+      "median_distance_m": 52.3396789279063,
+      "world_sample_m": [
+        735.2120908438312,
+        98.19627182584111,
+        343.16162219653006
+      ]
+    },
+    {
+      "host": "r7981332",
+      "name": "Wheeler Hall",
+      "node": "r03_c04_r7981332_0_0_0_building",
+      "wall_rays": 64,
+      "median_distance_m": 123.79301143809299,
+      "world_sample_m": [
+        700.5256225984956,
+        95.93385470576506,
+        421.51083089804786
+      ]
+    },
+    {
+      "host": "r21101300",
+      "name": "Main Stacks",
+      "node": "r02_c04_r21101300_0_0_0_building",
+      "wall_rays": 28,
+      "median_distance_m": 59.67874790673976,
+      "world_sample_m": [
+        726.224029360623,
+        95.56789718423553,
+        313.14053046479063
+      ]
+    }
+  ]
+]

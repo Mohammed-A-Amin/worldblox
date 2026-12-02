@@ -1,0 +1,84 @@
+{
+  "assembly_sha256": "dc0b18712483b9763434944a1de0e1a93660d7b30df8e4dd66a029c5aff6c593",
+  "maximum_compaction_and_glb_roundtrip_delta_on_probe_m": 4.787605320188959e-05,
+  "results": {
+    "fresh_offset_points": {
+      "bridge": {
+        "base_buried": 20,
+        "base_buried_over_50cm": 8,
+        "candidate_buried": 18,
+        "candidate_buried_over_50cm": 7,
+        "expected_material_present": 522,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 522
+      },
+      "road": {
+        "base_buried": 0,
+        "base_buried_over_50cm": 0,
+        "candidate_buried": 0,
+        "candidate_buried_over_50cm": 0,
+        "expected_material_present": 78146,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 78146
+      },
+      "steps": {
+        "base_buried": 330,
+        "base_buried_over_50cm": 41,
+        "candidate_buried": 266,
+        "candidate_buried_over_50cm": 31,
+        "expected_material_present": 3340,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 3340
+      }
+    },
+    "previous_centerline": {
+      "bridge": {
+        "base_buried": 6,
+        "base_buried_over_50cm": 1,
+        "candidate_buried": 6,
+        "candidate_buried_over_50cm": 1,
+        "expected_material_present": 122,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 122
+      },
+      "road": {
+        "base_buried": 0,
+        "base_buried_over_50cm": 0,
+        "candidate_buried": 0,
+        "candidate_buried_over_50cm": 0,
+        "expected_material_present": 18281,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 18281
+      },
+      "steps": {
+        "base_buried": 84,
+        "base_buried_over_50cm": 11,
+        "candidate_buried": 65,
+        "candidate_buried_over_50cm": 11,
+        "expected_material_present": 860,
+        "new_burial": 0,
+        "new_burial_over_50cm": 0,
+        "new_gap_over_30cm": 0,
+        "new_gap_over_50cm": 0,
+        "sampled": 860
+      }
+    }
+  },
+  "source_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+  "unchanged_nonterrain_object_geometry": 1000
+}

@@ -1,0 +1,236 @@
+{
+  "berkeley_graded": 22,
+  "better": 14,
+  "buildings": [
+    {
+      "estimated_height_m": 4.141967296600342,
+      "id": "w309025791",
+      "median_error_m": [
+        4.930000152587894,
+        1.071967926025394
+      ],
+      "name": null,
+      "reference_sites": 5
+    },
+    {
+      "estimated_height_m": 9.766143798828125,
+      "id": "w826209243",
+      "median_error_m": [
+        2.130000686645502,
+        3.896144485473627
+      ],
+      "name": null,
+      "reference_sites": 10
+    },
+    {
+      "estimated_height_m": 4.146800994873047,
+      "id": "w1013182110",
+      "median_error_m": [
+        4.8749974060058605,
+        1.0392926025390636
+      ],
+      "name": null,
+      "reference_sites": 12
+    },
+    {
+      "estimated_height_m": 17.266374588012695,
+      "id": "w24025037",
+      "median_error_m": [
+        7.501667785644528,
+        1.7647087097167997
+      ],
+      "name": "Gilman Hall",
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 10.183920860290527,
+      "id": "w1037015080",
+      "median_error_m": [
+        1.13749603271485,
+        1.0464257812499937
+      ],
+      "name": null,
+      "reference_sites": 8
+    },
+    {
+      "estimated_height_m": 12.384542465209961,
+      "id": "w37060599",
+      "median_error_m": [
+        11.69999729156494,
+        7.3154538726806635
+      ],
+      "name": "Allston Place",
+      "reference_sites": 5
+    },
+    {
+      "estimated_height_m": 11.838079452514648,
+      "id": "r1734951",
+      "median_error_m": [
+        1.0049963378906313,
+        3.7580786132812563
+      ],
+      "name": "Hearst Memorial Gymnasium",
+      "reference_sites": 51
+    },
+    {
+      "estimated_height_m": 8.34256649017334,
+      "id": "w312181848",
+      "median_error_m": [
+        1.233335113525385,
+        0.8907676696777287
+      ],
+      "name": "\u0394\u039a\u0395",
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 8.419915199279785,
+      "id": "w313188875",
+      "median_error_m": [
+        1.6316630554199207,
+        1.211748809814452
+      ],
+      "name": "Berkeley Hillel Reutlinger Center",
+      "reference_sites": 10
+    },
+    {
+      "estimated_height_m": 9.003734588623047,
+      "id": "w270518509",
+      "median_error_m": [
+        2.4200027465820284,
+        1.4162719726562472
+      ],
+      "name": "\u0394\u0394\u0394",
+      "reference_sites": 11
+    },
+    {
+      "estimated_height_m": 9.598895072937012,
+      "id": "w185769353",
+      "median_error_m": [
+        3.395003967285163,
+        1.801101379394538
+      ],
+      "name": "Andres Castro Arms",
+      "reference_sites": 7
+    },
+    {
+      "estimated_height_m": 8.963851928710938,
+      "id": "w473598462",
+      "median_error_m": [
+        3.9400073242187545,
+        2.976155395507817
+      ],
+      "name": "Alpha Phi",
+      "reference_sites": 8
+    },
+    {
+      "estimated_height_m": 8.56399154663086,
+      "id": "w473598508",
+      "median_error_m": [
+        2.595001373291012,
+        2.031009826660153
+      ],
+      "name": null,
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 7.473754405975342,
+      "id": "w473598532",
+      "median_error_m": [
+        0.8100047302246054,
+        0.4037556457519571
+      ],
+      "name": null,
+      "reference_sites": 5
+    },
+    {
+      "estimated_height_m": 9.359271049499512,
+      "id": "w473598447",
+      "median_error_m": [
+        1.5449943542480469,
+        2.4142649841308526
+      ],
+      "name": "\u039b",
+      "reference_sites": 12
+    },
+    {
+      "estimated_height_m": 6.892664909362793,
+      "id": "w473598491",
+      "median_error_m": [
+        2.7700019836425724,
+        3.6375045776367188
+      ],
+      "name": null,
+      "reference_sites": 8
+    },
+    {
+      "estimated_height_m": 7.020176887512207,
+      "id": "w473598522",
+      "median_error_m": [
+        1.0724992370605406,
+        0.2881784057617125
+      ],
+      "name": null,
+      "reference_sites": 26
+    },
+    {
+      "estimated_height_m": 7.192138671875,
+      "id": "w473598566",
+      "median_error_m": [
+        2.1399993896484375,
+        1.5071406555175741
+      ],
+      "name": "\u03a6\u039a\u03a3",
+      "reference_sites": 6
+    },
+    {
+      "estimated_height_m": 5.893679141998291,
+      "id": "w185769351",
+      "median_error_m": [
+        0.7700009155273335,
+        2.351315002441396
+      ],
+      "name": "African American Theme House",
+      "reference_sites": 7
+    },
+    {
+      "estimated_height_m": 6.169200897216797,
+      "id": "w278589018",
+      "median_error_m": [
+        0.6450073242187386,
+        2.475802612304676
+      ],
+      "name": null,
+      "reference_sites": 5
+    },
+    {
+      "estimated_height_m": 6.920691967010498,
+      "id": "w473598409",
+      "median_error_m": [
+        3.5200009155273477,
+        4.599316101074223
+      ],
+      "name": "\u0391\u03a4\u03a9",
+      "reference_sites": 9
+    },
+    {
+      "estimated_height_m": 7.828824996948242,
+      "id": "w473598485",
+      "median_error_m": [
+        1.5299949645996094,
+        1.5299949645996094
+      ],
+      "name": "Alpha Chi Omega",
+      "reference_sites": 6
+    }
+  ],
+  "median_building_error_m": [
+    2.13500003814697,
+    1.782905044555669
+  ],
+  "p90_building_error_m": [
+    4.924499877929691,
+    3.88233789825439
+  ],
+  "reference_sites": 229,
+  "worse": 7
+}

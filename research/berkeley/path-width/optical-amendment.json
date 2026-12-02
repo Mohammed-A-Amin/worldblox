@@ -1,0 +1,5 @@
+{
+ "timing":"Source-only diagnostics, before fetching or inspecting any 2020 evaluation photo. The fixed >=0.30 NDVI gate accepted just 1/517 campus and 0/13 park candidates. Keep both original policies. The campus has 123 broad contrast acceptances and the park 3. Add a relative shoulder proposal and an agreement gate for the weaker local vegetation response.",
+ "relative":"Use center NDVI <=0.16 and luminance >=48, transition to an outside median above max(0.10,center+0.09), first transition above center+0.055 and outside/inside median difference >=0.045. Use the same four-of-seven, geometry spread/offset/range gates. Final agreement arm accepts the relative estimate only when both broad RGB and relative-NDVI policies independently accepted endpoints within 0.8m on each side. Otherwise use defaults. No evaluation data influenced these cutoffs.",
+ "sample":"Keep original random and vegetation-confirmed strata. Add disjoint sets of up to 10 accepted agreement and then 10 accepted contrast per region in the same hash ordering to study changed cases. No altered random sample or substitution of occluded stations."
+}

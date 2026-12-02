@@ -1,0 +1,146 @@
+{
+  "direct-0": {
+    "nodes": 5723,
+    "two_strip_supported": 4195,
+    "nodes_recessed_over_10cm": 3599,
+    "old_faces": 6310,
+    "new_faces": 17692,
+    "older_total": 0,
+    "older_common": 0,
+    "changed_over_5cm": 0,
+    "all": [
+      null,
+      null
+    ],
+    "changed": [
+      null,
+      null
+    ]
+  },
+  "direct-1": {
+    "nodes": 3835,
+    "two_strip_supported": 760,
+    "nodes_recessed_over_10cm": 547,
+    "old_faces": 6310,
+    "new_faces": 8628,
+    "older_total": 574,
+    "older_common": 574,
+    "changed_over_5cm": 69,
+    "all": [
+      1.5288771429064965,
+      1.4962003237152712
+    ],
+    "changed": [
+      1.0745860248312826,
+      0.802996981728829
+    ]
+  },
+  "direct-2": {
+    "nodes": 5723,
+    "two_strip_supported": 4314,
+    "nodes_recessed_over_10cm": 3715,
+    "old_faces": 6310,
+    "new_faces": 15874,
+    "older_total": 795,
+    "older_common": 795,
+    "changed_over_5cm": 649,
+    "all": [
+      1.0832497824819536,
+      0.4342596885637803
+    ],
+    "changed": [
+      1.0692361047496044,
+      0.27465642639761517
+    ]
+  },
+  "direct-3": {
+    "nodes": 3835,
+    "two_strip_supported": 1222,
+    "nodes_recessed_over_10cm": 966,
+    "old_faces": 6310,
+    "new_faces": 10920,
+    "older_total": 134,
+    "older_common": 134,
+    "changed_over_5cm": 65,
+    "all": [
+      1.2102825001892537,
+      0.9717263208110695
+    ],
+    "changed": [
+      0.8472675188140363,
+      0.35585621532636286
+    ]
+  },
+  "period": {
+    "nodes": 5723,
+    "two_strip_supported": 4314,
+    "nodes_recessed_over_10cm": 4158,
+    "old_faces": 6310,
+    "new_faces": 16082,
+    "older_total": 795,
+    "older_common": 795,
+    "changed_over_5cm": 715,
+    "all": [
+      1.0832497824819536,
+      0.34240453407597876
+    ],
+    "changed": [
+      1.080291790654346,
+      0.25679160172216337
+    ]
+  },
+  "bay-2": {
+    "nodes": 5723,
+    "two_strip_supported": 4314,
+    "nodes_recessed_over_10cm": 5244,
+    "old_faces": 6310,
+    "new_faces": 14196,
+    "older_total": 795,
+    "older_common": 795,
+    "changed_over_5cm": 764,
+    "all": [
+      1.0832497824819536,
+      0.24607600830113244
+    ],
+    "changed": [
+      1.0789259685141956,
+      0.20777970748348837
+    ]
+  },
+  "bay-1": {
+    "nodes": 3835,
+    "two_strip_supported": 760,
+    "nodes_recessed_over_10cm": 596,
+    "old_faces": 6310,
+    "new_faces": 7508,
+    "older_total": 574,
+    "older_common": 574,
+    "changed_over_5cm": 100,
+    "all": [
+      1.5288771429064965,
+      1.5111267192519375
+    ],
+    "changed": [
+      1.1837908818251295,
+      1.0823707324275587
+    ]
+  },
+  "bay-3": {
+    "nodes": 3835,
+    "two_strip_supported": 1222,
+    "nodes_recessed_over_10cm": 2271,
+    "old_faces": 6310,
+    "new_faces": 9756,
+    "older_total": 134,
+    "older_common": 134,
+    "changed_over_5cm": 106,
+    "all": [
+      1.2102825001892537,
+      0.82347761987053
+    ],
+    "changed": [
+      1.1010429062773532,
+      0.6120415872035921
+    ]
+  }
+}

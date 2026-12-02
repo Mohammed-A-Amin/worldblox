@@ -1,0 +1,29 @@
+{
+  "train": 292,
+  "calibration": 73,
+  "held_out": 86,
+  "grid_parameters": [
+    4,
+    0.7,
+    0.45
+  ],
+  "training_archive_sha256": "5cff59b2156dad44e00777ee43960357b44c1522bd2f8701e52bc6026305a29a",
+  "fixed_grid": {
+    "matches": 1,
+    "proposed": 858,
+    "annotated": 2659,
+    "f1": 0.0005686664771111743
+  },
+  "calibrated_grid": {
+    "matches": 29,
+    "proposed": 2192,
+    "annotated": 2659,
+    "f1": 0.011956297670583385
+  },
+  "nearest_layout": {
+    "matches": 55,
+    "proposed": 2659,
+    "annotated": 2659,
+    "f1": 0.02068446784505453
+  }
+}

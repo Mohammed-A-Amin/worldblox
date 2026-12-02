@@ -1,0 +1,138 @@
+{
+  "verification": {
+    "meshes_with_topology_defects": [],
+    "paved_surface_seam_area_m2": 506.9975016073527,
+    "paved_surface_unmatched_seam_area_m2": 0.08327871470568553,
+    "physical_extents_m": [
+      1566.136605834961,
+      236.07434463500977,
+      810.2565887451173
+    ],
+    "reloaded_meshes": 1056,
+    "shared_edges_with_paved_surfaces": 109,
+    "shared_terrain_edges_checked": 115,
+    "studio_import": "requires local Roblox Studio inspection",
+    "tiles": 66,
+    "triangles": 2093622,
+    "unique_building_features": 400
+  },
+  "walking-joins": {
+    "w109187411": {
+      "raw_reference_bins": 2,
+      "samples_per_lane": 168,
+      "before": {
+        "max_join_interval_m": 0.5816292224125164,
+        "max_interval_m": 0.5816292224125164,
+        "missing": 0,
+        "raw_mae_m": 0.4374238592138866
+      },
+      "after": {
+        "max_join_interval_m": 0.04009561950937268,
+        "max_interval_m": 0.04009561950937268,
+        "missing": 0,
+        "raw_mae_m": 0.09981149932733757
+      }
+    },
+    "w109187414": {
+      "raw_reference_bins": 0,
+      "samples_per_lane": 140,
+      "before": {
+        "max_join_interval_m": 0.637499984847409,
+        "max_interval_m": 0.637499984847409,
+        "missing": 0,
+        "raw_mae_m": null
+      },
+      "after": {
+        "max_join_interval_m": 0.15789027057049054,
+        "max_interval_m": 0.15789027057049054,
+        "missing": 0,
+        "raw_mae_m": null
+      }
+    }
+  },
+  "deck-exposure-0.035-0.01": {
+    "w109187411": {
+      "before": {
+        "deck_samples": 11888,
+        "water_samples": 3764,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.007934272433004708,
+        "landscape_above_3cm": 0
+      },
+      "after": {
+        "deck_samples": 11888,
+        "water_samples": 3764,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    },
+    "w109187414": {
+      "before": {
+        "deck_samples": 11072,
+        "water_samples": 3800,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      },
+      "after": {
+        "deck_samples": 11072,
+        "water_samples": 3800,
+        "water_above_1cm": 0,
+        "max_water_above_m": 0.0,
+        "landscape_above_3cm": 0
+      }
+    }
+  },
+  "stream-exposure": {
+    "w109187411": {
+      "berkeley-campus-dry-decks": {
+        "water_probes": 2794,
+        "above_land": 1981
+      },
+      "berkeley-campus-outline-water": {
+        "water_probes": 2794,
+        "above_land": 1976
+      },
+      "newly_hidden_m2": 0.36,
+      "newly_exposed_m2": 0.31
+    },
+    "w109187414": {
+      "berkeley-campus-dry-decks": {
+        "water_probes": 2516,
+        "above_land": 1496
+      },
+      "berkeley-campus-outline-water": {
+        "water_probes": 2516,
+        "above_land": 1625
+      },
+      "newly_hidden_m2": 0.0,
+      "newly_exposed_m2": 1.29
+    }
+  },
+  "outside-water": {
+    "w109187411": {
+      "probes": 2793,
+      "missing_or_added": 0,
+      "max_elevation_difference_m": 8.137507876426753e-07
+    },
+    "w109187414": {
+      "probes": 2510,
+      "missing_or_added": 0,
+      "max_elevation_difference_m": 0.0
+    }
+  },
+  "cuts": {
+    "cuts": {
+      "w109187411": [
+        {
+          "drop_m": 0.15059481074796963,
+          "node": "r02_c03_water_7"
+        }
+      ]
+    },
+    "landscape": "6c05a307c24d638ac70ffc16270b763d5cf9f8ae286783bff0ff0262e5e843d8",
+    "program": "79b5937e2e15f15c949cf2920d89017a28f85af4c4181aff07d406bab1390d71",
+    "source": "0fa798a99b0ad8469a227e4ceefa9d0bbe4904fecaac931beef5da368bae2137"
+  }
+}

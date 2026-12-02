@@ -1,0 +1,22 @@
+{
+  "4": {
+    "records": 50,
+    "intersected_tiles": 14,
+    "url": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/4"
+  },
+  "13": {
+    "records": 221,
+    "intersected_tiles": 44,
+    "url": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/13"
+  },
+  "14": {
+    "records": 163,
+    "intersected_tiles": 44,
+    "url": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/14"
+  },
+  "26": {
+    "records": 189,
+    "intersected_tiles": 28,
+    "url": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/26"
+  }
+}

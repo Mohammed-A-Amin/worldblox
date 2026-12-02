@@ -1,0 +1,123 @@
+{
+  "build/kinderdijk-static-coverage": {
+    "bounds_wsen": [
+      4.635,
+      51.882,
+      4.641,
+      51.887
+    ],
+    "source_responses": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=4.6337,51.8811,4.6423,51.8879": "6c1201eb97740a9d3cdd9fda875bf09ef21d60c661a1f6e2e39286cb8ac69e60",
+      "https://api.openstreetmap.org/api/0.6/relation/14453587/full.json": "6779ac58728cf5c221f72cc17dfc0aa991f075210331c02ea8d1fbd79e7a7995",
+      "https://api.openstreetmap.org/api/0.6/relation/1788662/full.json": "0e695135ab292c49ce73d20cfd85ad58bf4475ccdf550dc3974caa55c3c86286",
+      "https://api.openstreetmap.org/api/0.6/relation/1788663/full.json": "1c67475b45cc81491e7f103f9a7142fdedbaefc3c0604d4866fa40854f8e7b79",
+      "https://api.openstreetmap.org/api/0.6/relation/1788718/full.json": "c5985cf9fe6b45bfd3799557bdd90a9018b9be2a4b174251fff55707d53b2006",
+      "https://api.openstreetmap.org/api/0.6/relation/1797625/full.json": "f131ac790557da1ede8a3f1405e9178002d43bbb6b58b9d9dd3636392fc04a0c"
+    },
+    "values_by_attribute_and_element_type": {
+      "backrest": {
+        "node": {
+          "no": 1,
+          "yes": 1
+        }
+      },
+      "barrier": {
+        "node": {
+          "gate": 1
+        }
+      },
+      "bench:material": {},
+      "bicycle_parking": {},
+      "bridge": {
+        "way": {
+          "yes": 2
+        }
+      },
+      "building:colour": {},
+      "building:levels": {},
+      "building:material": {},
+      "circumference": {},
+      "colour": {},
+      "covered": {
+        "node": {
+          "no": 2
+        }
+      },
+      "crossing:island": {},
+      "crossing:markings": {},
+      "crossing:signals": {},
+      "cutting": {},
+      "diameter_crown": {},
+      "door": {},
+      "embankment": {
+        "way": {
+          "yes": 1
+        }
+      },
+      "entrance": {},
+      "est_width": {},
+      "fence_type": {},
+      "ford": {},
+      "handrail": {},
+      "handrail:left": {},
+      "handrail:right": {},
+      "height": {},
+      "incline": {},
+      "intermittent": {},
+      "kerb": {},
+      "kerb:height": {},
+      "lanes": {},
+      "layer": {
+        "way": {
+          "1": 2
+        }
+      },
+      "leaf_cycle": {},
+      "leaf_type": {
+        "way": {
+          "broadleaved": 1
+        }
+      },
+      "lit": {
+        "way": {
+          "no": 3
+        }
+      },
+      "material": {},
+      "min_height": {},
+      "ramp": {},
+      "ramp:wheelchair": {},
+      "roof:colour": {},
+      "roof:direction": {},
+      "roof:height": {},
+      "roof:material": {},
+      "roof:orientation": {},
+      "roof:shape": {},
+      "seasonal": {},
+      "sidewalk": {},
+      "sidewalk:left": {},
+      "sidewalk:right": {},
+      "smoothness": {},
+      "species": {},
+      "step_count": {},
+      "support": {},
+      "surface": {
+        "way": {
+          "asphalt": 5,
+          "paving_stones": 2,
+          "wood": 2
+        }
+      },
+      "tactile_paving": {},
+      "tidal": {},
+      "tracktype": {},
+      "tunnel": {},
+      "wall": {},
+      "width": {
+        "way": {
+          "2.3": 1
+        }
+      }
+    }
+  }
+}

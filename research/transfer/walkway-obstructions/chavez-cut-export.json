@@ -1,0 +1,24 @@
+{
+  "node": "r04_c04_w24025426_0_0_0_building",
+  "collapsed_triangles": 0,
+  "prior_faces": 4736,
+  "gallery_faces": 4884,
+  "max_retained_roof_uv_fit_error": 6.839525557023052e-08,
+  "method": "two_portal_passage",
+  "profile": {
+    "floor_m": 80.06999999999994,
+    "station_support": [
+      3,
+      17,
+      25
+    ],
+    "station_totals": [
+      25,
+      101,
+      27
+    ],
+    "way": "w1363267897",
+    "width_m": 1.6929302046392736,
+    "assumed_headroom_m": 2.65
+  }
+}

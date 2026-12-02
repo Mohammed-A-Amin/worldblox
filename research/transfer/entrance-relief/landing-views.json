@@ -1,0 +1,39 @@
+[
+  {
+    "node": 12752956755,
+    "in_view": 0,
+    "unblocked_by_footprints": 0,
+    "nearest": []
+  },
+  {
+    "node": 12632518271,
+    "in_view": 0,
+    "unblocked_by_footprints": 0,
+    "nearest": []
+  },
+  {
+    "node": 12865714328,
+    "in_view": 3,
+    "unblocked_by_footprints": 3,
+    "nearest": [
+      {
+        "camera": "513464765",
+        "sequence": "1966425",
+        "distance_m": 8.817200745189142,
+        "angle_deg": -44.14856075391816
+      },
+      {
+        "camera": "513464705",
+        "sequence": "1966425",
+        "distance_m": 10.132842482605547,
+        "angle_deg": 4.581965477290169
+      },
+      {
+        "camera": "513464625",
+        "sequence": "1966425",
+        "distance_m": 14.094186552505924,
+        "angle_deg": 33.40835949231564
+      }
+    ]
+  }
+]

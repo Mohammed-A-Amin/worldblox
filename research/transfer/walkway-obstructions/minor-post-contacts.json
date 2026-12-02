@@ -1,0 +1,37 @@
+[
+  {
+    "run": 0,
+    "corners": 14,
+    "corners_with_deck": 14
+  },
+  {
+    "run": 1,
+    "corners": 14,
+    "corners_with_deck": 0
+  },
+  {
+    "run": 2,
+    "corners": 20,
+    "corners_with_deck": 0
+  },
+  {
+    "run": 3,
+    "corners": 26,
+    "corners_with_deck": 26
+  },
+  {
+    "run": 4,
+    "corners": 30,
+    "corners_with_deck": 0
+  },
+  {
+    "run": 5,
+    "corners": 22,
+    "corners_with_deck": 22
+  },
+  {
+    "run": 6,
+    "corners": 52,
+    "corners_with_deck": 0
+  }
+]

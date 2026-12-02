@@ -1,0 +1,84 @@
+[
+  {
+    "package": "campus-surveyed-bridge-joined",
+    "grades": {
+      "support": {
+        "cells": 60,
+        "walk_mean_m": 0.9942400524730156,
+        "walk_median_m": 0.4035406361360643,
+        "walk_within25cm": 2,
+        "paved_cells": 54,
+        "paved_within25cm": 0
+      },
+      "surface": {
+        "cells": 48,
+        "walk_mean_m": 2.1829590791573055,
+        "walk_median_m": 0.8762104704692391,
+        "walk_within25cm": 8,
+        "paved_cells": 31,
+        "paved_within25cm": 8
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 0.46521254605961815,
+        "station_m": 5.521127855174541,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.6028566968743547,
+        "station_m": 5.521127855174541,
+        "changes_over15cm": 2
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.8925361137101078,
+        "station_m": 5.521127855174541,
+        "changes_over15cm": 3
+      }
+    ]
+  },
+  {
+    "package": "campus-shared-crossings",
+    "grades": {
+      "support": {
+        "cells": 60,
+        "walk_mean_m": 0.8031881870870208,
+        "walk_median_m": 0.10504187603553561,
+        "walk_within25cm": 38,
+        "paved_cells": 60,
+        "paved_within25cm": 38
+      },
+      "surface": {
+        "cells": 48,
+        "walk_mean_m": 1.5929896429428123,
+        "walk_median_m": 0.31825364252186716,
+        "walk_within25cm": 17,
+        "paved_cells": 48,
+        "paved_within25cm": 17
+      }
+    },
+    "lanes": [
+      {
+        "lateral_m": -1,
+        "max_step_m": 0.02197591531663079,
+        "station_m": -8.051644788796205,
+        "changes_over15cm": 0
+      },
+      {
+        "lateral_m": 0,
+        "max_step_m": 0.008226093316110905,
+        "station_m": -8.166668285779009,
+        "changes_over15cm": 0
+      },
+      {
+        "lateral_m": 1,
+        "max_step_m": 0.008226093316110905,
+        "station_m": -8.396715279744614,
+        "changes_over15cm": 0
+      }
+    ]
+  }
+]

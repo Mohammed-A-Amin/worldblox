@@ -1,0 +1,79 @@
+{
+  "closest_stair_end": "w1377094039",
+  "closest_stair_xy": [
+    323.6183749716461,
+    231.63348531906436
+  ],
+  "colmap_pair_overlap": [],
+  "illustrative_scales": [
+    {
+      "candidate_height_span_m": 7.600919999999999,
+      "candidate_window_median_width_m": 1.5696800000000009,
+      "height_span_below_measured_surface": true,
+      "horizontal_extent_m": 23.56504,
+      "illustrative_m_per_px": 0.04,
+      "inside_available_horizontal_span": true
+    },
+    {
+      "candidate_height_span_m": 10.451264999999998,
+      "candidate_window_median_width_m": 2.158310000000001,
+      "height_span_below_measured_surface": true,
+      "horizontal_extent_m": 32.40193,
+      "illustrative_m_per_px": 0.055,
+      "inside_available_horizontal_span": true
+    }
+  ],
+  "mapped_entrances": 0,
+  "midwall_primary_dsm_minus_ground_m": 15.266700744628906,
+  "named_west_reference": {
+    "matches": {
+      "hilgard-3": {
+        "inliers": 5,
+        "p90_px": 1.254694938659668,
+        "points": 23,
+        "source_has_gps_coordinates": false,
+        "source_span_px": [
+          665.5433349609375,
+          128.68698120117188
+        ],
+        "usable_west_view": false
+      },
+      "hilgard-4": {
+        "inliers": 12,
+        "p90_px": 0.19347243010997772,
+        "points": 55,
+        "source_has_gps_coordinates": false,
+        "source_span_px": [
+          805.519775390625,
+          235.5181884765625
+        ],
+        "usable_west_view": false
+      }
+    },
+    "sha256": "c4bd7f0c76088defa4de547e6a29819484821b84c78cdd69c42efc752a7687ea",
+    "url": "https://odac.berkeley.edu/sites/default/files/styles/openberkeley_widgets_spotlight_full/public/buildings-1_0/buildings-1/Hilgard-Building.jpg?itok=GiemoM6A"
+  },
+  "nearby_stairs": [
+    "w1377094037",
+    "w1377094039"
+  ],
+  "previously_selected_street_frames_mentioning_hilgard": 0,
+  "primary_flight_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+  "source_osm_hashes": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  },
+  "station_of_stairs_m": 19.28045883624416,
+  "step_endpoint_to_wall_m": 0.0007876943870827872,
+  "wall_length_m": 37.8139354652788,
+  "wall_segment_endpoints": [
+    [
+      325.47486275371136,
+      250.82435676023687
+    ],
+    [
+      321.83227535026293,
+      213.18627401973973
+    ]
+  ]
+}

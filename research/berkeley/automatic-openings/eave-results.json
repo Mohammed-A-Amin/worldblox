@@ -1,0 +1,470 @@
+{
+  "city_query_sha256": "5dfea174d8d19389f14d1a76ccf3d688693eee08c957ee957d44d8e3960cfecc",
+  "flights": {
+    "CA_AlamedaCo_3_2021": {
+      "eligible_stations": 41,
+      "nodes": 26,
+      "probed_stations": 41,
+      "q10_q50_q90_outer_offset_m": [
+        1.2694479786022421,
+        1.4098755914062548,
+        1.4418092958591933
+      ],
+      "stations": [
+        {
+          "returns": 267,
+          "roof_return_outer_q95_offset_m": 1.3927073172417508,
+          "station_m": 3.0
+        },
+        {
+          "returns": 314,
+          "roof_return_outer_q95_offset_m": 1.3776532194430784,
+          "station_m": 4.0
+        },
+        {
+          "returns": 254,
+          "roof_return_outer_q95_offset_m": 1.4098755914062548,
+          "station_m": 5.0
+        },
+        {
+          "returns": 254,
+          "roof_return_outer_q95_offset_m": 1.4365524372205998,
+          "station_m": 6.0
+        },
+        {
+          "returns": 250,
+          "roof_return_outer_q95_offset_m": 1.4271594395202407,
+          "station_m": 7.0
+        },
+        {
+          "returns": 249,
+          "roof_return_outer_q95_offset_m": 1.4764662189542275,
+          "station_m": 8.0
+        },
+        {
+          "returns": 262,
+          "roof_return_outer_q95_offset_m": 1.4118683086138186,
+          "station_m": 9.0
+        },
+        {
+          "returns": 260,
+          "roof_return_outer_q95_offset_m": 1.4160645651100703,
+          "station_m": 10.0
+        },
+        {
+          "returns": 253,
+          "roof_return_outer_q95_offset_m": 1.4215043383797508,
+          "station_m": 11.0
+        },
+        {
+          "returns": 253,
+          "roof_return_outer_q95_offset_m": 1.4418092958591933,
+          "station_m": 12.0
+        },
+        {
+          "returns": 257,
+          "roof_return_outer_q95_offset_m": 1.412035557531393,
+          "station_m": 13.0
+        },
+        {
+          "returns": 261,
+          "roof_return_outer_q95_offset_m": 1.4058665876640613,
+          "station_m": 14.0
+        },
+        {
+          "returns": 250,
+          "roof_return_outer_q95_offset_m": 1.4748589562049323,
+          "station_m": 15.0
+        },
+        {
+          "returns": 250,
+          "roof_return_outer_q95_offset_m": 1.4232077032801969,
+          "station_m": 16.0
+        },
+        {
+          "returns": 259,
+          "roof_return_outer_q95_offset_m": 1.442963609689161,
+          "station_m": 17.0
+        },
+        {
+          "returns": 283,
+          "roof_return_outer_q95_offset_m": 1.3876215021734275,
+          "station_m": 18.0
+        },
+        {
+          "returns": 348,
+          "roof_return_outer_q95_offset_m": 1.338699700410228,
+          "station_m": 19.0
+        },
+        {
+          "returns": 489,
+          "roof_return_outer_q95_offset_m": 1.2983456379388603,
+          "station_m": 20.0
+        },
+        {
+          "returns": 583,
+          "roof_return_outer_q95_offset_m": 1.181814215571065,
+          "station_m": 21.0
+        },
+        {
+          "returns": 558,
+          "roof_return_outer_q95_offset_m": 1.2407662512952027,
+          "station_m": 22.0
+        },
+        {
+          "returns": 568,
+          "roof_return_outer_q95_offset_m": 1.2076529839244337,
+          "station_m": 23.0
+        },
+        {
+          "returns": 516,
+          "roof_return_outer_q95_offset_m": 1.2694479786022421,
+          "station_m": 24.0
+        },
+        {
+          "returns": 597,
+          "roof_return_outer_q95_offset_m": 1.2053522400096848,
+          "station_m": 25.0
+        },
+        {
+          "returns": 368,
+          "roof_return_outer_q95_offset_m": 1.399636586242337,
+          "station_m": 26.0
+        },
+        {
+          "returns": 300,
+          "roof_return_outer_q95_offset_m": 1.391655162566841,
+          "station_m": 27.0
+        },
+        {
+          "returns": 285,
+          "roof_return_outer_q95_offset_m": 1.4077992211150085,
+          "station_m": 28.0
+        },
+        {
+          "returns": 261,
+          "roof_return_outer_q95_offset_m": 1.4244547211292575,
+          "station_m": 29.0
+        },
+        {
+          "returns": 247,
+          "roof_return_outer_q95_offset_m": 1.4321088467596297,
+          "station_m": 30.0
+        },
+        {
+          "returns": 254,
+          "roof_return_outer_q95_offset_m": 1.4382017184638733,
+          "station_m": 31.0
+        },
+        {
+          "returns": 257,
+          "roof_return_outer_q95_offset_m": 1.4224457382440276,
+          "station_m": 32.0
+        },
+        {
+          "returns": 248,
+          "roof_return_outer_q95_offset_m": 1.4392507206656469,
+          "station_m": 33.0
+        },
+        {
+          "returns": 256,
+          "roof_return_outer_q95_offset_m": 1.48915223195666,
+          "station_m": 34.0
+        },
+        {
+          "returns": 259,
+          "roof_return_outer_q95_offset_m": 1.434905766005484,
+          "station_m": 35.0
+        },
+        {
+          "returns": 285,
+          "roof_return_outer_q95_offset_m": 1.4082458149319692,
+          "station_m": 36.0
+        },
+        {
+          "returns": 245,
+          "roof_return_outer_q95_offset_m": 1.4141165751006486,
+          "station_m": 37.0
+        },
+        {
+          "returns": 257,
+          "roof_return_outer_q95_offset_m": 1.4042910288989146,
+          "station_m": 38.0
+        },
+        {
+          "returns": 258,
+          "roof_return_outer_q95_offset_m": 1.3916170101387217,
+          "station_m": 39.0
+        },
+        {
+          "returns": 263,
+          "roof_return_outer_q95_offset_m": 1.4255868602689266,
+          "station_m": 40.0
+        },
+        {
+          "returns": 334,
+          "roof_return_outer_q95_offset_m": 1.3524404108339574,
+          "station_m": 41.0
+        },
+        {
+          "returns": 342,
+          "roof_return_outer_q95_offset_m": 1.4030152942774385,
+          "station_m": 42.0
+        },
+        {
+          "returns": 322,
+          "roof_return_outer_q95_offset_m": 1.3694322600120372,
+          "station_m": 43.0
+        }
+      ]
+    },
+    "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+      "eligible_stations": 41,
+      "nodes": 12,
+      "probed_stations": 41,
+      "q10_q50_q90_outer_offset_m": [
+        1.0560319234291344,
+        1.2618493529854602,
+        1.4532967763019893
+      ],
+      "stations": [
+        {
+          "returns": 11,
+          "roof_return_outer_q95_offset_m": 1.326733932061825,
+          "station_m": 3.0
+        },
+        {
+          "returns": 20,
+          "roof_return_outer_q95_offset_m": 1.4532967763019893,
+          "station_m": 4.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.3151781883022433,
+          "station_m": 5.0
+        },
+        {
+          "returns": 10,
+          "roof_return_outer_q95_offset_m": 1.0560319234291344,
+          "station_m": 6.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.2756512409184075,
+          "station_m": 7.0
+        },
+        {
+          "returns": 11,
+          "roof_return_outer_q95_offset_m": 1.1426646940715761,
+          "station_m": 8.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.33093829631689,
+          "station_m": 9.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.322141127273517,
+          "station_m": 10.0
+        },
+        {
+          "returns": 10,
+          "roof_return_outer_q95_offset_m": 1.244632209985614,
+          "station_m": 11.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.2071650665026454,
+          "station_m": 12.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.4024701158076822,
+          "station_m": 13.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.2182269732943143,
+          "station_m": 14.0
+        },
+        {
+          "returns": 9,
+          "roof_return_outer_q95_offset_m": 1.113259653290435,
+          "station_m": 15.0
+        },
+        {
+          "returns": 16,
+          "roof_return_outer_q95_offset_m": 1.5838822562006754,
+          "station_m": 16.0
+        },
+        {
+          "returns": 12,
+          "roof_return_outer_q95_offset_m": 1.2305371041879065,
+          "station_m": 17.0
+        },
+        {
+          "returns": 10,
+          "roof_return_outer_q95_offset_m": 1.41407744535096,
+          "station_m": 18.0
+        },
+        {
+          "returns": 15,
+          "roof_return_outer_q95_offset_m": 1.02507171061349,
+          "station_m": 19.0
+        },
+        {
+          "returns": 30,
+          "roof_return_outer_q95_offset_m": 1.388032499440914,
+          "station_m": 20.0
+        },
+        {
+          "returns": 21,
+          "roof_return_outer_q95_offset_m": 1.20199962951262,
+          "station_m": 21.0
+        },
+        {
+          "returns": 21,
+          "roof_return_outer_q95_offset_m": 1.057856485345495,
+          "station_m": 22.0
+        },
+        {
+          "returns": 30,
+          "roof_return_outer_q95_offset_m": 0.24997704050401093,
+          "station_m": 23.0
+        },
+        {
+          "returns": 26,
+          "roof_return_outer_q95_offset_m": 1.2189844357593307,
+          "station_m": 24.0
+        },
+        {
+          "returns": 25,
+          "roof_return_outer_q95_offset_m": 1.5361031360159034,
+          "station_m": 25.0
+        },
+        {
+          "returns": 17,
+          "roof_return_outer_q95_offset_m": 1.2989898896381968,
+          "station_m": 26.0
+        },
+        {
+          "returns": 18,
+          "roof_return_outer_q95_offset_m": 1.149503946546893,
+          "station_m": 27.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.4062176727791864,
+          "station_m": 28.0
+        },
+        {
+          "returns": 11,
+          "roof_return_outer_q95_offset_m": 1.3085959492579962,
+          "station_m": 29.0
+        },
+        {
+          "returns": 12,
+          "roof_return_outer_q95_offset_m": 1.387061615405706,
+          "station_m": 30.0
+        },
+        {
+          "returns": 8,
+          "roof_return_outer_q95_offset_m": 1.149470953635942,
+          "station_m": 31.0
+        },
+        {
+          "returns": 12,
+          "roof_return_outer_q95_offset_m": 1.3511252609187776,
+          "station_m": 32.0
+        },
+        {
+          "returns": 11,
+          "roof_return_outer_q95_offset_m": 1.2196797162872448,
+          "station_m": 33.0
+        },
+        {
+          "returns": 12,
+          "roof_return_outer_q95_offset_m": 1.2618493529854602,
+          "station_m": 34.0
+        },
+        {
+          "returns": 9,
+          "roof_return_outer_q95_offset_m": 0.9668876725641393,
+          "station_m": 35.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.1463446280549587,
+          "station_m": 36.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.2757068518042765,
+          "station_m": 37.0
+        },
+        {
+          "returns": 13,
+          "roof_return_outer_q95_offset_m": 1.4721719556766788,
+          "station_m": 38.0
+        },
+        {
+          "returns": 7,
+          "roof_return_outer_q95_offset_m": 1.4954401499011292,
+          "station_m": 39.0
+        },
+        {
+          "returns": 11,
+          "roof_return_outer_q95_offset_m": 0.9368624164073021,
+          "station_m": 40.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.383708834646501,
+          "station_m": 41.0
+        },
+        {
+          "returns": 18,
+          "roof_return_outer_q95_offset_m": 1.1401693126740293,
+          "station_m": 42.0
+        },
+        {
+          "returns": 14,
+          "roof_return_outer_q95_offset_m": 1.2300980963655352,
+          "station_m": 43.0
+        }
+      ]
+    }
+  },
+  "footprint_iou_city_vs_osm": 0.8396362367141941,
+  "interflight_absolute_edge_difference_median_p90_m": [
+    0.15150819860183318,
+    0.36159930291449727
+  ],
+  "long_west_city_segment": {
+    "endpoints_m": [
+      [
+        301.913695650022,
+        212.70684366946085
+      ],
+      [
+        306.09782116412947,
+        259.04642112024555
+      ]
+    ],
+    "length_m": 46.52809199435411,
+    "outward_normal": [
+      -0.9959483715001192,
+      0.08992686643190026
+    ]
+  },
+  "municipal_object_id": 18214,
+  "municipal_source": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/34",
+  "overlapping_stations": 41,
+  "signed_approx_archival_colonnade_outer_pier_edge_vs_city_roof_m": [
+    0.190505836155264,
+    1.067345347692799
+  ],
+  "source_describes": "Pictometry visible roof edges from 2017 imagery, 2018 QA, two-dimensional",
+  "window_plane_grade": "Roof eaves, column edges and glazing are distinct physical surfaces. All points in the high elevation band can include vegetation. No georeferenced contemporary glass or sill was recovered."
+}

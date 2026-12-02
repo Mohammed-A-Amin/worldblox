@@ -1,0 +1,122 @@
+{
+  "w109190991": {
+    "sites": 97,
+    "tag": "roof",
+    "water": 97,
+    "exposed": 90,
+    "water_elevation_quantiles_m": [
+      91.94438206464676,
+      92.46352567225719,
+      92.55249742064915
+    ],
+    "other_elevation_quantiles_m": [
+      91.91008798142535,
+      92.35573398201555,
+      92.43081360845034
+    ],
+    "newer_elevation_quantiles_m": [
+      92.39900131225586,
+      92.61000061035156,
+      92.62000274658203
+    ],
+    "newer_pairs": 20,
+    "newer_water_mae_m": 0.19096392287754896,
+    "older_elevation_quantiles_m": [
+      92.41499938964844,
+      92.48999786376953,
+      92.51000213623047
+    ],
+    "older_pairs": 18,
+    "older_water_mae_m": 0.14066370364566833
+  },
+  "w109190994": {
+    "sites": 418,
+    "tag": "roof",
+    "water": 418,
+    "exposed": 387,
+    "water_elevation_quantiles_m": [
+      92.64220123286371,
+      92.68030931139504,
+      92.7373843542055
+    ],
+    "other_elevation_quantiles_m": [
+      92.57948128332102,
+      92.63366167011168,
+      92.67943897074358
+    ],
+    "newer_elevation_quantiles_m": [
+      95.98099822998047,
+      96.14500045776367,
+      99.78699798583988
+    ],
+    "newer_pairs": 38,
+    "newer_water_mae_m": 4.42154433618074,
+    "older_elevation_quantiles_m": [
+      95.87999725341797,
+      95.87999725341797,
+      95.9000015258789
+    ],
+    "older_pairs": 417,
+    "older_water_mae_m": 3.2087554178983932
+  },
+  "w109190995": {
+    "sites": 95,
+    "tag": "roof",
+    "water": 95,
+    "exposed": 95,
+    "water_elevation_quantiles_m": [
+      92.45581178629581,
+      92.4913975047235,
+      92.52027366521219
+    ],
+    "other_elevation_quantiles_m": [
+      92.3091879479842,
+      92.37124096015835,
+      92.42126650038705
+    ],
+    "newer_elevation_quantiles_m": [
+      92.4000015258789,
+      92.59499740600586,
+      92.87000274658203
+    ],
+    "newer_pairs": 16,
+    "newer_water_mae_m": 0.13990344020186196,
+    "older_elevation_quantiles_m": [
+      92.36000061035156,
+      92.37000274658203,
+      92.37999725341797
+    ],
+    "older_pairs": 93,
+    "older_water_mae_m": 0.12108402649957933
+  },
+  "w109191201": {
+    "sites": 1097,
+    "tag": "outdoor",
+    "water": 1097,
+    "exposed": 1095,
+    "water_elevation_quantiles_m": [
+      73.29665171109775,
+      73.30853621091428,
+      73.43637850804623
+    ],
+    "other_elevation_quantiles_m": [
+      73.21910351176626,
+      73.23449917883656,
+      73.30880322533571
+    ],
+    "newer_elevation_quantiles_m": [
+      73.2699966430664,
+      73.29000091552734,
+      75.05999755859375
+    ],
+    "newer_pairs": 1000,
+    "newer_water_mae_m": 0.2872548204309378,
+    "older_elevation_quantiles_m": [
+      73.16000366210938,
+      73.16999816894531,
+      73.19999694824219
+    ],
+    "older_pairs": 1091,
+    "older_water_mae_m": 0.1531726342284042
+  }
+}

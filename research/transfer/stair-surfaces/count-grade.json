@@ -1,0 +1,843 @@
+{
+  "summary": {
+    "all_tagged": {
+      "baseline": {
+        "sites": 85,
+        "mae": 7.105882352941176,
+        "exact": 11,
+        "within_one": 31
+      },
+      "constant_riser": {
+        "sites": 85,
+        "mae": 2.6941176470588237,
+        "exact": 18,
+        "within_one": 43
+      },
+      "repeated_riser": {
+        "sites": 85,
+        "mae": 2.6,
+        "exact": 18,
+        "within_one": 45
+      }
+    },
+    "supported": {
+      "baseline": {
+        "sites": 56,
+        "mae": 9.196428571428571,
+        "exact": 5,
+        "within_one": 14
+      },
+      "constant_riser": {
+        "sites": 56,
+        "mae": 2.5,
+        "exact": 12,
+        "within_one": 26
+      },
+      "repeated_riser": {
+        "sites": 56,
+        "mae": 2.357142857142857,
+        "exact": 12,
+        "within_one": 28
+      }
+    },
+    "repetition_supported": {
+      "baseline": {
+        "sites": 23,
+        "mae": 5.130434782608695,
+        "exact": 5,
+        "within_one": 9
+      },
+      "constant_riser": {
+        "sites": 23,
+        "mae": 1.8695652173913044,
+        "exact": 7,
+        "within_one": 12
+      },
+      "repeated_riser": {
+        "sites": 23,
+        "mae": 1.5217391304347827,
+        "exact": 7,
+        "within_one": 14
+      }
+    }
+  },
+  "rows": [
+    {
+      "feature": "w1013176531",
+      "baseline": 7,
+      "reason": "estimated",
+      "rise_m": 0.6049467018601753,
+      "cells": 24,
+      "constant_riser": 4,
+      "repeated_riser": 4,
+      "measured_riser_m": null,
+      "coherence": 0.4019087958304447
+    },
+    {
+      "feature": "w1013176568",
+      "baseline": 35,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1023479351",
+      "baseline": 4,
+      "reason": "estimated",
+      "rise_m": 0.3813959553168606,
+      "cells": 15,
+      "constant_riser": 2,
+      "repeated_riser": 2,
+      "measured_riser_m": null,
+      "coherence": 0.5538746345900302
+    },
+    {
+      "feature": "w1034707651",
+      "baseline": 13,
+      "reason": "estimated",
+      "rise_m": 1.1793945729091826,
+      "cells": 34,
+      "constant_riser": 7,
+      "repeated_riser": 10,
+      "measured_riser_m": 0.12400000000000001,
+      "coherence": 0.7423189443153839
+    },
+    {
+      "feature": "w1034707655",
+      "baseline": 9,
+      "reason": "estimated",
+      "rise_m": 0.7458731701534228,
+      "cells": 22,
+      "constant_riser": 5,
+      "repeated_riser": 6,
+      "measured_riser_m": 0.126,
+      "coherence": 0.6205302452670958
+    },
+    {
+      "feature": "w109190452",
+      "baseline": 81,
+      "reason": "estimated",
+      "rise_m": 4.916457030848467,
+      "cells": 174,
+      "constant_riser": 30,
+      "repeated_riser": 30,
+      "measured_riser_m": null,
+      "coherence": 0.43775416017793584
+    },
+    {
+      "feature": "w1168068594",
+      "baseline": 6,
+      "reason": "estimated",
+      "rise_m": 0.4914877344346739,
+      "cells": 18,
+      "constant_riser": 3,
+      "repeated_riser": 3,
+      "measured_riser_m": null,
+      "coherence": 0.6197934361153468
+    },
+    {
+      "feature": "w1226669340",
+      "baseline": 49,
+      "reason": "estimated",
+      "rise_m": 3.43873361837966,
+      "cells": 58,
+      "constant_riser": 21,
+      "repeated_riser": 21,
+      "measured_riser_m": null,
+      "coherence": 0.3766570074712877
+    },
+    {
+      "feature": "w128463519",
+      "baseline": 35,
+      "reason": "estimated",
+      "rise_m": 4.320610792250179,
+      "cells": 63,
+      "constant_riser": 26,
+      "repeated_riser": 26,
+      "measured_riser_m": null,
+      "coherence": 0.28933569451920405
+    },
+    {
+      "feature": "w128463535",
+      "baseline": 39,
+      "reason": "estimated",
+      "rise_m": 2.731892842648902,
+      "cells": 72,
+      "constant_riser": 17,
+      "repeated_riser": 17,
+      "measured_riser_m": null,
+      "coherence": 0.41453663336794466
+    },
+    {
+      "feature": "w128479439",
+      "baseline": 47,
+      "reason": "estimated",
+      "rise_m": 2.6869606708539897,
+      "cells": 149,
+      "constant_riser": 16,
+      "repeated_riser": 16,
+      "measured_riser_m": null,
+      "coherence": 0.4163919769732482
+    },
+    {
+      "feature": "w1304745479",
+      "baseline": 26,
+      "reason": "estimated",
+      "rise_m": 0.8356456696305025,
+      "cells": 47,
+      "constant_riser": 5,
+      "repeated_riser": 5,
+      "measured_riser_m": null,
+      "coherence": 0.3653063983120698
+    },
+    {
+      "feature": "w1309152856",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1309152863",
+      "baseline": 8,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1309152864",
+      "baseline": 24,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1309152870",
+      "baseline": 11,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1309152872",
+      "baseline": 16,
+      "reason": "estimated",
+      "rise_m": 1.8532837726559923,
+      "cells": 38,
+      "constant_riser": 11,
+      "repeated_riser": 12,
+      "measured_riser_m": 0.15800000000000003,
+      "coherence": 0.5602974889039993
+    },
+    {
+      "feature": "w1309152874",
+      "baseline": 9,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1309152878",
+      "baseline": 8,
+      "reason": "estimated",
+      "rise_m": 0.6850080950506395,
+      "cells": 27,
+      "constant_riser": 4,
+      "repeated_riser": 4,
+      "measured_riser_m": null,
+      "coherence": 0.27230366528219413
+    },
+    {
+      "feature": "w1309152879",
+      "baseline": 20,
+      "reason": "estimated",
+      "rise_m": 1.7007379910356055,
+      "cells": 42,
+      "constant_riser": 10,
+      "repeated_riser": 10,
+      "measured_riser_m": null,
+      "coherence": 0.4226825291821905
+    },
+    {
+      "feature": "w1316040014",
+      "baseline": 9,
+      "reason": "estimated",
+      "rise_m": 0.376805236734921,
+      "cells": 19,
+      "constant_riser": 2,
+      "repeated_riser": 2,
+      "measured_riser_m": null,
+      "coherence": 0.308212478135457
+    },
+    {
+      "feature": "w1316040016",
+      "baseline": 10,
+      "reason": "estimated",
+      "rise_m": 0.5036630836222855,
+      "cells": 32,
+      "constant_riser": 3,
+      "repeated_riser": 3,
+      "measured_riser_m": 0.14500000000000002,
+      "coherence": 0.830752277290087
+    },
+    {
+      "feature": "w1316040017",
+      "baseline": 26,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1317495204",
+      "baseline": 26,
+      "reason": "estimated",
+      "rise_m": 1.5154497688484545,
+      "cells": 39,
+      "constant_riser": 9,
+      "repeated_riser": 7,
+      "measured_riser_m": 0.21000000000000008,
+      "coherence": 0.6255552826239928
+    },
+    {
+      "feature": "w1317495206",
+      "baseline": 10,
+      "reason": "estimated",
+      "rise_m": 1.261584527020897,
+      "cells": 26,
+      "constant_riser": 8,
+      "repeated_riser": 10,
+      "measured_riser_m": 0.126,
+      "coherence": 0.6956890711597606
+    },
+    {
+      "feature": "w1318022253",
+      "baseline": 53,
+      "reason": "estimated",
+      "rise_m": 2.38221617461977,
+      "cells": 55,
+      "constant_riser": 14,
+      "repeated_riser": 14,
+      "measured_riser_m": null,
+      "coherence": 0.32859828649022405
+    },
+    {
+      "feature": "w1323978024",
+      "baseline": 2,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1323978025",
+      "baseline": 12,
+      "reason": "estimated",
+      "rise_m": 0.22901523131441823,
+      "cells": 30,
+      "constant_riser": 1,
+      "repeated_riser": 1,
+      "measured_riser_m": null,
+      "coherence": 0.24465741885698014
+    },
+    {
+      "feature": "w1323985717",
+      "baseline": 11,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1333100138",
+      "baseline": 12,
+      "reason": "estimated",
+      "rise_m": 2.4789222276821983,
+      "cells": 19,
+      "constant_riser": 15,
+      "repeated_riser": 15,
+      "measured_riser_m": null,
+      "coherence": 0.40522966097008334
+    },
+    {
+      "feature": "w1333103008",
+      "baseline": 8,
+      "reason": "estimated",
+      "rise_m": 0.3961947546913048,
+      "cells": 13,
+      "constant_riser": 2,
+      "repeated_riser": 2,
+      "measured_riser_m": null,
+      "coherence": 0.3838927468295768
+    },
+    {
+      "feature": "w1341427590",
+      "baseline": 3,
+      "reason": "estimated",
+      "rise_m": 0.6139145657508424,
+      "cells": 8,
+      "constant_riser": 4,
+      "repeated_riser": 3,
+      "measured_riser_m": 0.17600000000000005,
+      "coherence": 0.5988314550725744
+    },
+    {
+      "feature": "w1341427602",
+      "baseline": 2,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1341433078",
+      "baseline": 23,
+      "reason": "estimated",
+      "rise_m": 0.4593900388066844,
+      "cells": 76,
+      "constant_riser": 3,
+      "repeated_riser": 3,
+      "measured_riser_m": null,
+      "coherence": 0.3251913637900619
+    },
+    {
+      "feature": "w1341433085",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1341433086",
+      "baseline": 18,
+      "reason": "estimated",
+      "rise_m": 0.23216184115595775,
+      "cells": 35,
+      "constant_riser": 1,
+      "repeated_riser": 1,
+      "measured_riser_m": null,
+      "coherence": 0.22370701081592578
+    },
+    {
+      "feature": "w1345304264",
+      "baseline": 3,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1345306088",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1358876291",
+      "baseline": 4,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1360767595",
+      "baseline": 17,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1363971181",
+      "baseline": 4,
+      "reason": "estimated",
+      "rise_m": 0.6520218420145194,
+      "cells": 12,
+      "constant_riser": 4,
+      "repeated_riser": 4,
+      "measured_riser_m": 0.17100000000000004,
+      "coherence": 0.8193066189031818
+    },
+    {
+      "feature": "w1363971188",
+      "baseline": 3,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1363971190",
+      "baseline": 2,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1364194338",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1364194341",
+      "baseline": 16,
+      "reason": "estimated",
+      "rise_m": 1.9032592463701745,
+      "cells": 36,
+      "constant_riser": 12,
+      "repeated_riser": 14,
+      "measured_riser_m": 0.14,
+      "coherence": 0.6894565104628438
+    },
+    {
+      "feature": "w1364392284",
+      "baseline": 20,
+      "reason": "estimated",
+      "rise_m": 1.6492673714252077,
+      "cells": 57,
+      "constant_riser": 10,
+      "repeated_riser": 10,
+      "measured_riser_m": null,
+      "coherence": 0.4543409064112276
+    },
+    {
+      "feature": "w1365650767",
+      "baseline": 6,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w1365852210",
+      "baseline": 5,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1368012857",
+      "baseline": 12,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1368514902",
+      "baseline": 4,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1371002797",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1377109126",
+      "baseline": 4,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1377109129",
+      "baseline": 4,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1377109133",
+      "baseline": 3,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1377942715",
+      "baseline": 2,
+      "reason": "sparse samples"
+    },
+    {
+      "feature": "w1411037931",
+      "baseline": 6,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w1449915986",
+      "baseline": 18,
+      "reason": "estimated",
+      "rise_m": 3.651154642869262,
+      "cells": 11,
+      "constant_riser": 22,
+      "repeated_riser": 21,
+      "measured_riser_m": 0.17100000000000004,
+      "coherence": 0.6603170149623946
+    },
+    {
+      "feature": "w184900410",
+      "baseline": 13,
+      "reason": "estimated",
+      "rise_m": 2.0891714821431315,
+      "cells": 30,
+      "constant_riser": 13,
+      "repeated_riser": 13,
+      "measured_riser_m": 0.16100000000000003,
+      "coherence": 0.6695950758662611
+    },
+    {
+      "feature": "w22017005",
+      "baseline": 14,
+      "reason": "estimated",
+      "rise_m": 1.6157755532194837,
+      "cells": 40,
+      "constant_riser": 10,
+      "repeated_riser": 10,
+      "measured_riser_m": null,
+      "coherence": 0.3786610702747318
+    },
+    {
+      "feature": "w224038047",
+      "baseline": 31,
+      "reason": "estimated",
+      "rise_m": 2.789858514482157,
+      "cells": 79,
+      "constant_riser": 17,
+      "repeated_riser": 17,
+      "measured_riser_m": null,
+      "coherence": 0.4194127474907239
+    },
+    {
+      "feature": "w224673580",
+      "baseline": 38,
+      "reason": "estimated",
+      "rise_m": 4.589736776413744,
+      "cells": 88,
+      "constant_riser": 28,
+      "repeated_riser": 31,
+      "measured_riser_m": 0.14700000000000002,
+      "coherence": 0.7578782624742536
+    },
+    {
+      "feature": "w231529326",
+      "baseline": 22,
+      "reason": "estimated",
+      "rise_m": 1.405500149315553,
+      "cells": 57,
+      "constant_riser": 9,
+      "repeated_riser": 9,
+      "measured_riser_m": null,
+      "coherence": 0.40303852886517694
+    },
+    {
+      "feature": "w234529338",
+      "baseline": 15,
+      "reason": "estimated",
+      "rise_m": 1.2090760262840725,
+      "cells": 44,
+      "constant_riser": 7,
+      "repeated_riser": 8,
+      "measured_riser_m": 0.15500000000000003,
+      "coherence": 0.6793066148643162
+    },
+    {
+      "feature": "w24026041",
+      "baseline": 27,
+      "reason": "estimated",
+      "rise_m": 2.9679115917478534,
+      "cells": 71,
+      "constant_riser": 18,
+      "repeated_riser": 18,
+      "measured_riser_m": null,
+      "coherence": 0.5212232964745209
+    },
+    {
+      "feature": "w258412103",
+      "baseline": 13,
+      "reason": "estimated",
+      "rise_m": 1.9939178778960385,
+      "cells": 33,
+      "constant_riser": 12,
+      "repeated_riser": 12,
+      "measured_riser_m": null,
+      "coherence": 0.4481190615776988
+    },
+    {
+      "feature": "w299781167",
+      "baseline": 24,
+      "reason": "estimated",
+      "rise_m": 1.8409042536763,
+      "cells": 52,
+      "constant_riser": 11,
+      "repeated_riser": 11,
+      "measured_riser_m": null,
+      "coherence": 0.47699955315524967
+    },
+    {
+      "feature": "w311059231",
+      "baseline": 63,
+      "reason": "estimated",
+      "rise_m": 8.560446838464117,
+      "cells": 88,
+      "constant_riser": 52,
+      "repeated_riser": 52,
+      "measured_riser_m": null,
+      "coherence": 0.22271247680517428
+    },
+    {
+      "feature": "w311861380",
+      "baseline": 14,
+      "reason": "estimated",
+      "rise_m": 1.9415270942315155,
+      "cells": 31,
+      "constant_riser": 12,
+      "repeated_riser": 12,
+      "measured_riser_m": null,
+      "coherence": 0.5407051676472943
+    },
+    {
+      "feature": "w311861382",
+      "baseline": 6,
+      "reason": "estimated",
+      "rise_m": 1.1672797583767114,
+      "cells": 19,
+      "constant_riser": 7,
+      "repeated_riser": 7,
+      "measured_riser_m": null,
+      "coherence": 0.45834568588068597
+    },
+    {
+      "feature": "w314580830",
+      "baseline": 9,
+      "reason": "no resolved rise"
+    },
+    {
+      "feature": "w314580832",
+      "baseline": 11,
+      "reason": "estimated",
+      "rise_m": 0.7761970070419588,
+      "cells": 32,
+      "constant_riser": 5,
+      "repeated_riser": 5,
+      "measured_riser_m": null,
+      "coherence": 0.412057384899738
+    },
+    {
+      "feature": "w314733753",
+      "baseline": 35,
+      "reason": "estimated",
+      "rise_m": 2.416525821709195,
+      "cells": 92,
+      "constant_riser": 15,
+      "repeated_riser": 15,
+      "measured_riser_m": null,
+      "coherence": 0.431169499870029
+    },
+    {
+      "feature": "w35089974",
+      "baseline": 14,
+      "reason": "estimated",
+      "rise_m": 0.6298778179440329,
+      "cells": 49,
+      "constant_riser": 4,
+      "repeated_riser": 4,
+      "measured_riser_m": null,
+      "coherence": 0.2643223530397262
+    },
+    {
+      "feature": "w360161662",
+      "baseline": 9,
+      "reason": "estimated",
+      "rise_m": 0.8264762812570541,
+      "cells": 28,
+      "constant_riser": 5,
+      "repeated_riser": 7,
+      "measured_riser_m": 0.12200000000000001,
+      "coherence": 0.7119687585385983
+    },
+    {
+      "feature": "w360161664",
+      "baseline": 11,
+      "reason": "estimated",
+      "rise_m": 1.1506410006480712,
+      "cells": 29,
+      "constant_riser": 7,
+      "repeated_riser": 9,
+      "measured_riser_m": 0.12400000000000001,
+      "coherence": 0.742481757533026
+    },
+    {
+      "feature": "w360161672",
+      "baseline": 12,
+      "reason": "estimated",
+      "rise_m": 1.3090971229317465,
+      "cells": 36,
+      "constant_riser": 8,
+      "repeated_riser": 10,
+      "measured_riser_m": 0.125,
+      "coherence": 0.8248007092086403
+    },
+    {
+      "feature": "w407995244",
+      "baseline": 17,
+      "reason": "estimated",
+      "rise_m": 0.9193665814793512,
+      "cells": 50,
+      "constant_riser": 6,
+      "repeated_riser": 5,
+      "measured_riser_m": 0.20300000000000007,
+      "coherence": 0.7163833322611235
+    },
+    {
+      "feature": "w407995245",
+      "baseline": 27,
+      "reason": "estimated",
+      "rise_m": 2.087668947373383,
+      "cells": 78,
+      "constant_riser": 13,
+      "repeated_riser": 13,
+      "measured_riser_m": 0.15800000000000003,
+      "coherence": 0.6401987330652346
+    },
+    {
+      "feature": "w407995253",
+      "baseline": 10,
+      "reason": "estimated",
+      "rise_m": 0.5895107845910929,
+      "cells": 28,
+      "constant_riser": 4,
+      "repeated_riser": 3,
+      "measured_riser_m": 0.17300000000000004,
+      "coherence": 0.8015201421782676
+    },
+    {
+      "feature": "w407995263",
+      "baseline": 26,
+      "reason": "estimated",
+      "rise_m": 1.9798882450456297,
+      "cells": 82,
+      "constant_riser": 12,
+      "repeated_riser": 13,
+      "measured_riser_m": 0.15700000000000003,
+      "coherence": 0.598505336537488
+    },
+    {
+      "feature": "w467678463",
+      "baseline": 15,
+      "reason": "estimated",
+      "rise_m": 0.7636418882817678,
+      "cells": 40,
+      "constant_riser": 5,
+      "repeated_riser": 5,
+      "measured_riser_m": null,
+      "coherence": 0.2438593992242556
+    },
+    {
+      "feature": "w60775747",
+      "baseline": 38,
+      "reason": "estimated",
+      "rise_m": 4.385350072545362,
+      "cells": 65,
+      "constant_riser": 27,
+      "repeated_riser": 27,
+      "measured_riser_m": null,
+      "coherence": 0.251787955571272
+    },
+    {
+      "feature": "w6339176",
+      "baseline": 28,
+      "reason": "estimated",
+      "rise_m": 2.4624411263628034,
+      "cells": 68,
+      "constant_riser": 15,
+      "repeated_riser": 15,
+      "measured_riser_m": null,
+      "coherence": 0.17242082027499972
+    },
+    {
+      "feature": "w908588729",
+      "baseline": 8,
+      "reason": "estimated",
+      "rise_m": 0.5789857547800131,
+      "cells": 23,
+      "constant_riser": 4,
+      "repeated_riser": 4,
+      "measured_riser_m": 0.132,
+      "coherence": 0.9034754368451854
+    },
+    {
+      "feature": "w908588748",
+      "baseline": 25,
+      "reason": "estimated",
+      "rise_m": 1.1818375116805846,
+      "cells": 65,
+      "constant_riser": 7,
+      "repeated_riser": 7,
+      "measured_riser_m": 0.17900000000000005,
+      "coherence": 0.85804001157001
+    },
+    {
+      "feature": "w908588759",
+      "baseline": 32,
+      "reason": "insufficient longitudinal coverage"
+    },
+    {
+      "feature": "w911879071",
+      "baseline": 5,
+      "reason": "estimated",
+      "rise_m": 0.5481628874843794,
+      "cells": 18,
+      "constant_riser": 3,
+      "repeated_riser": 3,
+      "measured_riser_m": 0.15900000000000003,
+      "coherence": 0.6045682038165947
+    }
+  ]
+}

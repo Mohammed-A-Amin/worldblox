@@ -1,0 +1,24 @@
+{
+  "rooftop_positions": 8793,
+  "coverage_changes": 2,
+  "changed_samples": [
+    {
+      "xz_m": [
+        108.86555838012666,
+        50.99354406738284
+      ],
+      "before_m": null,
+      "after_m": 48.869998931884766
+    },
+    {
+      "xz_m": [
+        88.22555838012678,
+        83.15354406738287
+      ],
+      "before_m": null,
+      "after_m": 48.869998931884766
+    }
+  ],
+  "max_height_change_m": 0.0,
+  "max_uv_change": 6.836519609101921e-08
+}

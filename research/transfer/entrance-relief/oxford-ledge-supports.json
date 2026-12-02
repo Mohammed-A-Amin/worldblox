@@ -1,0 +1,14 @@
+[
+  {
+    "flight": "CA_AlamedaCo_3_2021",
+    "underneath_returns": 23,
+    "trace_centers": 14,
+    "multi_strip_centers": 14
+  },
+  {
+    "flight": "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018",
+    "underneath_returns": 0,
+    "trace_centers": 0,
+    "multi_strip_centers": 0
+  }
+]

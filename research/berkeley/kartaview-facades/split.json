@@ -1,0 +1,346 @@
+{
+  "metadata_sha256": "a4b409f1781fb9ae1801501517b53dddbc436c92adbd8442f498430862c7d036",
+  "selection": "Five contiguous frames per preselected anchor. Construction uses 2018 sequences only. The 2019 capture session is reserved for localization and never used for fitting structure.",
+  "sites": {
+    "w24026114": {
+      "groups": [
+        {
+          "anchor": "332130133",
+          "frames": [
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.2000",
+              "heading": "150",
+              "id": "332130129",
+              "lat": "37.875307",
+              "lng": "-122.256729",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "108",
+              "shotDate": "2018-11-16 19:06:28.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.2000",
+              "heading": "148",
+              "id": "332130131",
+              "lat": "37.875238",
+              "lng": "-122.256681",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "109",
+              "shotDate": "2018-11-16 19:06:29.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.2000",
+              "heading": "150",
+              "id": "332130133",
+              "lat": "37.875167",
+              "lng": "-122.256625",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "110",
+              "shotDate": "2018-11-16 19:06:30.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "18.2000",
+              "heading": "139",
+              "id": "332130135",
+              "lat": "37.875095",
+              "lng": "-122.256558",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "111",
+              "shotDate": "2018-11-16 19:06:31.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "18.2000",
+              "heading": "137",
+              "id": "332130137",
+              "lat": "37.875025",
+              "lng": "-122.256481",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "112",
+              "shotDate": "2018-11-16 19:06:32.000"
+            }
+          ],
+          "role": "construction_2018"
+        },
+        {
+          "anchor": "521244705",
+          "frames": [
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.1000",
+              "heading": "0",
+              "id": "521244681",
+              "lat": "37.875396",
+              "lng": "-122.256824",
+              "projection": "PLANE",
+              "sequenceId": "2032801",
+              "sequenceIndex": "355",
+              "shotDate": "2019-09-28 18:25:51.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.1000",
+              "heading": "0",
+              "id": "521244693",
+              "lat": "37.875337",
+              "lng": "-122.256772",
+              "projection": "PLANE",
+              "sequenceId": "2032801",
+              "sequenceIndex": "356",
+              "shotDate": "2019-09-28 18:25:52.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.1000",
+              "heading": "0",
+              "id": "521244705",
+              "lat": "37.875268",
+              "lng": "-122.256726",
+              "projection": "PLANE",
+              "sequenceId": "2032801",
+              "sequenceIndex": "357",
+              "shotDate": "2019-09-28 18:25:53.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.1000",
+              "heading": "0",
+              "id": "521244713",
+              "lat": "37.875196",
+              "lng": "-122.256675",
+              "projection": "PLANE",
+              "sequenceId": "2032801",
+              "sequenceIndex": "358",
+              "shotDate": "2019-09-28 18:25:54.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.1000",
+              "heading": "0",
+              "id": "521244721",
+              "lat": "37.875123",
+              "lng": "-122.256614",
+              "projection": "PLANE",
+              "sequenceId": "2032801",
+              "sequenceIndex": "359",
+              "shotDate": "2019-09-28 18:25:55.000"
+            }
+          ],
+          "role": "reserved_2019"
+        }
+      ],
+      "name": "Donner Laboratory"
+    },
+    "w312181848": {
+      "groups": [
+        {
+          "anchor": "332129535",
+          "frames": [
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.7000",
+              "heading": "356",
+              "id": "332129531",
+              "lat": "37.868988",
+              "lng": "-122.252178",
+              "projection": "PLANE",
+              "sequenceId": "1309457",
+              "sequenceIndex": "220",
+              "shotDate": "2018-11-16 19:30:05.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.5000",
+              "heading": "352",
+              "id": "332129533",
+              "lat": "37.869005",
+              "lng": "-122.252178",
+              "projection": "PLANE",
+              "sequenceId": "1309457",
+              "sequenceIndex": "221",
+              "shotDate": "2018-11-16 19:30:06.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.5000",
+              "heading": "325",
+              "id": "332129535",
+              "lat": "37.869019",
+              "lng": "-122.252181",
+              "projection": "PLANE",
+              "sequenceId": "1309457",
+              "sequenceIndex": "222",
+              "shotDate": "2018-11-16 19:30:07.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.5000",
+              "heading": "346",
+              "id": "332129537",
+              "lat": "37.869031",
+              "lng": "-122.252183",
+              "projection": "PLANE",
+              "sequenceId": "1309457",
+              "sequenceIndex": "223",
+              "shotDate": "2018-11-16 19:30:08.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "9.5000",
+              "heading": "357",
+              "id": "332129539",
+              "lat": "37.869049",
+              "lng": "-122.252185",
+              "projection": "PLANE",
+              "sequenceId": "1309457",
+              "sequenceIndex": "224",
+              "shotDate": "2018-11-16 19:30:09.000"
+            }
+          ],
+          "role": "construction_2018"
+        },
+        {
+          "anchor": "332134473",
+          "frames": [
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.3000",
+              "heading": "175",
+              "id": "332134467",
+              "lat": "37.869678",
+              "lng": "-122.252318",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "195",
+              "shotDate": "2018-11-16 19:07:53.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.3000",
+              "heading": "177",
+              "id": "332134471",
+              "lat": "37.869631",
+              "lng": "-122.252314",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "196",
+              "shotDate": "2018-11-16 19:07:54.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.3000",
+              "heading": "181",
+              "id": "332134473",
+              "lat": "37.869569",
+              "lng": "-122.252313",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "197",
+              "shotDate": "2018-11-16 19:07:55.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "13.0000",
+              "heading": "180",
+              "id": "332134477",
+              "lat": "37.86949",
+              "lng": "-122.252312",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "198",
+              "shotDate": "2018-11-16 19:07:56.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "12.3000",
+              "heading": "176",
+              "id": "332134483",
+              "lat": "37.869421",
+              "lng": "-122.252308",
+              "projection": "PLANE",
+              "sequenceId": "1309465",
+              "sequenceIndex": "199",
+              "shotDate": "2018-11-16 19:07:57.000"
+            }
+          ],
+          "role": "construction_2018"
+        },
+        {
+          "anchor": "556857582",
+          "frames": [
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "11.6000",
+              "heading": "0",
+              "id": "556857574",
+              "lat": "37.869195",
+              "lng": "-122.251846",
+              "projection": "PLANE",
+              "sequenceId": "2057506",
+              "sequenceIndex": "81",
+              "shotDate": "2019-10-12 22:12:30.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "11.0000",
+              "heading": "0",
+              "id": "556857578",
+              "lat": "37.869183",
+              "lng": "-122.251929",
+              "projection": "PLANE",
+              "sequenceId": "2057506",
+              "sequenceIndex": "82",
+              "shotDate": "2019-10-12 22:12:31.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "11.0000",
+              "heading": "0",
+              "id": "556857582",
+              "lat": "37.869177",
+              "lng": "-122.251993",
+              "projection": "PLANE",
+              "sequenceId": "2057506",
+              "sequenceIndex": "83",
+              "shotDate": "2019-10-12 22:12:32.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "11.0000",
+              "heading": "0",
+              "id": "556857586",
+              "lat": "37.869176",
+              "lng": "-122.252032",
+              "projection": "PLANE",
+              "sequenceId": "2057506",
+              "sequenceIndex": "84",
+              "shotDate": "2019-10-12 22:12:33.000"
+            },
+            {
+              "fieldOfView": "0",
+              "gpsAccuracy": "11.0000",
+              "heading": "0",
+              "id": "556857590",
+              "lat": "37.869179",
+              "lng": "-122.252052",
+              "projection": "PLANE",
+              "sequenceId": "2057506",
+              "sequenceIndex": "85",
+              "shotDate": "2019-10-12 22:12:34.000"
+            }
+          ],
+          "role": "reserved_2019"
+        }
+      ],
+      "name": "Delta Kappa Epsilon"
+    }
+  }
+}

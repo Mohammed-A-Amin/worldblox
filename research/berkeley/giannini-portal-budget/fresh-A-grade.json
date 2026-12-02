@@ -1,0 +1,221 @@
+{
+  "arm": "A",
+  "glb_sha256": "edb269d1e9bd0b7173c53821e38b6694933067cf86f3cf13e09388e14773f9b2",
+  "labels_sha256": "095ff9fc1ec23f7d9382b691351f4d77cd338d91d59d1f0b85bb05215d276fcc",
+  "camera": 42,
+  "mouth": {
+    "eligible": 9,
+    "missing": 0,
+    "within_5px_including_missing": 8,
+    "within_4px_including_missing": 8,
+    "median_px_on_emitted": 1.7446504213734348,
+    "mean_px_on_emitted": 2.480108479854548,
+    "p90_px_on_emitted": 3.7507468753463318
+  },
+  "rear": {
+    "eligible": 6,
+    "missing": 0,
+    "within_5px_including_missing": 4,
+    "within_4px_including_missing": 4,
+    "median_px_on_emitted": 2.762570800521305,
+    "mean_px_on_emitted": 3.5777467940018712,
+    "p90_px_on_emitted": 6.353516523963693
+  },
+  "landmarks": {
+    "left_window_mouth": {
+      "corners": {
+        "TL": {
+          "measured_xy": [
+            1134,
+            268
+          ],
+          "projected_xy": [
+            1132.1340569393178,
+            267.7830674388927
+          ],
+          "error_px": 1.8785109107419535
+        },
+        "TR": {
+          "measured_xy": [
+            1198,
+            265
+          ],
+          "projected_xy": [
+            1197.8140645966137,
+            263.2652858683443
+          ],
+          "error_px": 1.7446504213734348
+        },
+        "BL": {
+          "measured_xy": [
+            1137,
+            372
+          ],
+          "projected_xy": [
+            1136.2729363276385,
+            373.26834537259896
+          ],
+          "error_px": 1.4619581279438185
+        }
+      },
+      "quad_iou_if_fully_measured": null
+    },
+    "left_window_rear": {
+      "corners": {
+        "TL": {
+          "measured_xy": [
+            1138,
+            274
+          ],
+          "projected_xy": [
+            1135.6175508857827,
+            274.6228887764644
+          ],
+          "error_px": 2.4625300423913328
+        },
+        "BL": {
+          "measured_xy": [
+            1141,
+            371
+          ],
+          "projected_xy": [
+            1139.3118095576458,
+            371.0696203521134
+          ],
+          "error_px": 1.6896253913469872
+        }
+      },
+      "quad_iou_if_fully_measured": null
+    },
+    "door_mouth": {
+      "corners": {
+        "TL": {
+          "measured_xy": [
+            1234,
+            261
+          ],
+          "projected_xy": [
+            1233.8100919958906,
+            262.7177109116524
+          ],
+          "error_px": 1.7281770239285221
+        },
+        "TR": {
+          "measured_xy": [
+            1331,
+            260
+          ],
+          "projected_xy": [
+            1332.0005911529192,
+            260.50773999586886
+          ],
+          "error_px": 1.1220439201319918
+        }
+      },
+      "quad_iou_if_fully_measured": null
+    },
+    "door_rear": {
+      "corners": {
+        "TL": {
+          "measured_xy": [
+            1244,
+            284
+          ],
+          "projected_xy": [
+            1241.0230863666775,
+            283.2805732984362
+          ],
+          "error_px": 3.062611558651277
+        },
+        "TR": {
+          "measured_xy": [
+            1316,
+            284
+          ],
+          "projected_xy": [
+            1323.5058754882134,
+            282.29704685887276
+          ],
+          "error_px": 7.696636683996325
+        }
+      },
+      "quad_iou_if_fully_measured": null
+    },
+    "right_window_mouth": {
+      "corners": {
+        "TL": {
+          "measured_xy": [
+            1370,
+            262
+          ],
+          "projected_xy": [
+            1368.034118496361,
+            261.67836290042226
+          ],
+          "error_px": 1.9920192042684652
+        },
+        "TR": {
+          "measured_xy": [
+            1434,
+            265
+          ],
+          "projected_xy": [
+            1436.1039230278027,
+            263.39634167336914
+          ],
+          "error_px": 2.645413414854275
+        },
+        "BR": {
+          "measured_xy": [
+            1440,
+            385
+          ],
+          "projected_xy": [
+            1448.1189282505518,
+            385.9305414083728
+          ],
+          "error_px": 8.172080717314554
+        },
+        "BL": {
+          "measured_xy": [
+            1380,
+            382
+          ],
+          "projected_xy": [
+            1378.8046525826792,
+            380.97271866890907
+          ],
+          "error_px": 1.5761225781339179
+        }
+      },
+      "quad_iou_if_fully_measured": 0.8922480893407451
+    },
+    "right_window_rear": {
+      "corners": {
+        "TR": {
+          "measured_xy": [
+            1430,
+            271
+          ],
+          "projected_xy": [
+            1428.5174655019366,
+            271.43373955342406
+          ],
+          "error_px": 1.5446807236942408
+        },
+        "BR": {
+          "measured_xy": [
+            1434,
+            383
+          ],
+          "projected_xy": [
+            1438.9981467336663,
+            382.64985581193696
+          ],
+          "error_px": 5.010396363931061
+        }
+      },
+      "quad_iou_if_fully_measured": null
+    }
+  }
+}

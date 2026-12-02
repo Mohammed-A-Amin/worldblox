@@ -1,0 +1,22 @@
+{
+  "added_triangles": 3082,
+  "assumptions": "Vertical level registration, opening height, frame section, color and recess depth.",
+  "base_sha256": "a7d0f2840d4db67a2418b8a47e54e2b81ce29e2dc2b8deb787c79b8e43d075cc",
+  "depth_range_shell_pane_m": [
+    [
+      0.1599969920200134,
+      0.12399703913711457
+    ],
+    [
+      0.16000307235734396,
+      0.12400261200092882
+    ]
+  ],
+  "height_assumed_m": 1.5,
+  "level_sills_assumed_navd88_m": [
+    85.8,
+    89.0
+  ],
+  "openings": 40,
+  "plan_digest": "120df563d1f5650a95cb17aa5351cc5299cfc8950835ce306a389cab0a7273c8"
+}

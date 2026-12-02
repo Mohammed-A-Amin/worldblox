@@ -1,0 +1,232 @@
+{
+  "frame": 42,
+  "source_file": "build/giannini-portal-budget-grader/frame_00042.jpeg",
+  "source_sha256": "a7f0b1d4d11f1c4005fad2e7eb6b3becd8e2a677dc4edffc53ad20c69051cb25",
+  "selection_sha256": "7c4e80ee4b9a576e36fd6b734424a0a2b3721e579f17b49ee54ef2b67fc739d8",
+  "dimensions_px": [
+    1504,
+    1000
+  ],
+  "coordinates": "Original half-resolution supplied JPEG, x right y down; image-relative TL/TR/BR/BL. Provider full-resolution camera values must be scaled by 1/2 in each dimension.",
+  "independence": "Only this held frame, simple magnifications, and published calibration/feature visibility used. No W12/W13 marks, fitted dimensions, predicted projections or generated geometry seen for W13. The same annotator previously labeled W12 evaluation frame 225.",
+  "landmarks": {
+    "left_window": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            1134,
+            268
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Stone face intersects the upper reveal at the left jamb."
+        },
+        "TR": {
+          "xy": [
+            1198,
+            265
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Top of the stone reveal against the right pier."
+        },
+        "BR": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Foreground wall cap covers the lower right window corner."
+        },
+        "BL": {
+          "xy": [
+            1137,
+            372
+          ],
+          "confidence": "medium",
+          "usable": true,
+          "visibility": "Left jamb meets visible sill under the railing hardware."
+        }
+      },
+      "rear": {
+        "TL": {
+          "xy": [
+            1138,
+            274
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Left upper sash to stone clearly changes material."
+        },
+        "TR": {
+          "xy": [
+            1198,
+            271
+          ],
+          "confidence": "ambiguous",
+          "usable": false,
+          "visibility": "Upper frame disappears into foreground pier; right rear edge may be hidden."
+        },
+        "BR": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Foreground wall cap."
+        },
+        "BL": {
+          "xy": [
+            1141,
+            371
+          ],
+          "confidence": "medium",
+          "usable": true,
+          "visibility": "Visible left dark frame meets ledge under the rail attachment."
+        }
+      }
+    },
+    "door": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            1234,
+            261
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Outer upper-left edge of decorated soffit."
+        },
+        "TR": {
+          "xy": [
+            1331,
+            260
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Outer upper-right edge of soffit."
+        },
+        "BR": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Right return meets the foreground wall at nearly the apparent threshold. A rear or front threshold endpoint cannot be isolated."
+        },
+        "BL": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Door threshold and left jamb are obscured by the high fence pier."
+        }
+      },
+      "rear": {
+        "TL": {
+          "xy": [
+            1244,
+            284
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Upper left of dark transom beyond soffit."
+        },
+        "TR": {
+          "xy": [
+            1316,
+            284
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Upper right of dark transom against recessed right wall."
+        },
+        "BR": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Lower dark frame ends against the foreground fence wall; its true floor intersection cannot be located."
+        },
+        "BL": {
+          "xy": null,
+          "confidence": "occluded",
+          "usable": false,
+          "visibility": "Tall fence pier obscures lower left of doorway."
+        }
+      }
+    },
+    "right_window": {
+      "mouth": {
+        "TL": {
+          "xy": [
+            1370,
+            262
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Soffit of right window against left pier."
+        },
+        "TR": {
+          "xy": [
+            1434,
+            265
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Soffit meets the right face."
+        },
+        "BR": {
+          "xy": [
+            1440,
+            385
+          ],
+          "confidence": "medium",
+          "usable": true,
+          "visibility": "Lower sill meets outer right jamb."
+        },
+        "BL": {
+          "xy": [
+            1380,
+            382
+          ],
+          "confidence": "medium",
+          "usable": true,
+          "visibility": "Lower sill meets left pier just beyond foreground rail."
+        }
+      },
+      "rear": {
+        "TL": {
+          "xy": [
+            1371,
+            270
+          ],
+          "confidence": "ambiguous",
+          "usable": false,
+          "visibility": "Sash disappears behind left pier; upper left rear endpoint unresolved."
+        },
+        "TR": {
+          "xy": [
+            1430,
+            271
+          ],
+          "confidence": "high",
+          "usable": true,
+          "visibility": "Upper right of dark frame against stone reveals."
+        },
+        "BR": {
+          "xy": [
+            1434,
+            383
+          ],
+          "confidence": "medium",
+          "usable": true,
+          "visibility": "Visible bottom right dark frame ends inside the stone sill."
+        },
+        "BL": {
+          "xy": [
+            1380,
+            381
+          ],
+          "confidence": "ambiguous",
+          "usable": false,
+          "visibility": "Dark frame and foreground pier meet in projection; rear physical corner unresolved."
+        }
+      }
+    }
+  },
+  "strict_grade": "Only entries with usable=true. Missing occluded corners have null XY. Low-confidence visible silhouettes are retained descriptively but excluded. Each arm evaluated on identical coordinates; pose/registration shared. Record misses for absent mesh components.",
+  "limits": "Railing/wall obscures both lower doorway corners and window lower right at image left. This view cannot independently evaluate a complete door height, box IoU for the two partially hidden openings or recess depths in metric units."
+}

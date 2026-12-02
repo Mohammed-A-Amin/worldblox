@@ -1,0 +1,75 @@
+{
+  "order": [
+    "original",
+    "flat_4.05m",
+    "ridged"
+  ],
+  "buildings": [
+    {
+      "id": "w109187426",
+      "name": "Oxford Research Unit",
+      "clipped": true,
+      "2018": {
+        "sites": 921,
+        "reference_median_m": 4.826667785644531,
+        "median_absolute_error_m": [
+          3.1733314514160185,
+          0.8166683197021456,
+          0.8357013653427572
+        ],
+        "centered_median_absolute_error_m": [
+          0.529998779296875,
+          0.529998779296875,
+          0.6470892778699522
+        ]
+      },
+      "2021": {
+        "sites": 927,
+        "reference_median_m": 5.93499755859375,
+        "median_absolute_error_m": [
+          2.0650016784667997,
+          1.8849971771240206,
+          1.7712106270594319
+        ],
+        "centered_median_absolute_error_m": [
+          0.46999359130859375,
+          0.46999359130859375,
+          0.5853410633917946
+        ]
+      }
+    },
+    {
+      "id": "w309025791",
+      "name": null,
+      "clipped": false,
+      "2018": {
+        "sites": 75,
+        "reference_median_m": 3.1180038452148438,
+        "median_absolute_error_m": [
+          4.881996002197269,
+          0.9319961929321323,
+          1.3433758932233388
+        ],
+        "centered_median_absolute_error_m": [
+          0.23999786376953125,
+          0.23999786376953125,
+          0.4247765623230606
+        ]
+      },
+      "2021": {
+        "sites": 84,
+        "reference_median_m": 3.3309974670410156,
+        "median_absolute_error_m": [
+          4.669002380371097,
+          0.7190025711059604,
+          1.0874079414677027
+        ],
+        "centered_median_absolute_error_m": [
+          0.2749977111816406,
+          0.2749977111816406,
+          0.36081001325342754
+        ]
+      }
+    }
+  ]
+}

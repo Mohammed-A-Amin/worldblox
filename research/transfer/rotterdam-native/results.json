@@ -1,0 +1,939 @@
+{
+  "acquisition_groups": {
+    "ahn5": 17
+  },
+  "all": {
+    "common_sites": 3476,
+    "eligible_sites": 3493,
+    "features": 17,
+    "gate_chose_native": 0,
+    "methods": {
+      "construction_gate": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.4012952181143439,
+        "roof_triangles": 304,
+        "worsened_over_5cm": 0
+      },
+      "flat": {
+        "above_2m": 3,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 2.0115742698311814,
+        "roof_triangles": 304,
+        "worsened_over_5cm": 16
+      },
+      "native_with_fallback": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.40917834110157775,
+        "roof_triangles": 295,
+        "worsened_over_5cm": 0
+      },
+      "supplied": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.4012952181143439,
+        "roof_triangles": 304,
+        "worsened_over_5cm": 0
+      }
+    },
+    "scored": 16
+  },
+  "construction_choices_sha256": "8f18422b25ca58ac84b052fc2f6fade07607c5e2f02d1f4e6a45c926339dcfcb",
+  "excluded_supplied_acquisitions": [],
+  "full_native_run_sha256": "96b3b6edced8de70ba49712ebfaea4a29687d0ffbf89a5c29a8a2dc07950f909",
+  "native_exportable_only": {
+    "common_sites": 3476,
+    "eligible_sites": 3493,
+    "features": 16,
+    "gate_chose_native": 0,
+    "methods": {
+      "construction_gate": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.4012952181143439,
+        "roof_triangles": 302,
+        "worsened_over_5cm": 0
+      },
+      "flat": {
+        "above_2m": 3,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 2.0115742698311814,
+        "roof_triangles": 302,
+        "worsened_over_5cm": 16
+      },
+      "native_with_fallback": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.40917834110157775,
+        "roof_triangles": 293,
+        "worsened_over_5cm": 0
+      },
+      "supplied": {
+        "above_2m": 1,
+        "hits": 3476,
+        "improved_over_5cm": 0,
+        "mean_parent_p90_m": 0.4012952181143439,
+        "roof_triangles": 302,
+        "worsened_over_5cm": 0
+      }
+    },
+    "scored": 16
+  },
+  "records": [
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.06957656438486204,
+          "p90": 0.11443365450454479
+        },
+        "flat": {
+          "median": 0.5178003311157227,
+          "p90": 1.0025997161865234
+        },
+        "native_with_fallback": {
+          "median": 0.07191883848761549,
+          "p90": 0.1179020895121603
+        },
+        "supplied": {
+          "median": 0.06957656438486204,
+          "p90": 0.11443365450454479
+        }
+      },
+      "hits": {
+        "construction_gate": 51,
+        "flat": 51,
+        "native_with_fallback": 51,
+        "supplied": 51
+      },
+      "id": "NL.IMBAG.Pand.0599100000064286",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "ef69c3dd4c442a958277a2449a950afc1f9a2a801828b330474607bb31072031",
+      "native_status": "exported",
+      "paired": 51,
+      "primary_p90_m": {
+        "flat": 0.8550004959106445,
+        "native_with_fallback": 0.2353223622441547,
+        "supplied": 0.2301622290353329
+      },
+      "primary_pairs": 51,
+      "primary_supplied_hits": 51,
+      "reference_observations": 51,
+      "roof_triangles": {
+        "construction_gate": 4,
+        "flat": 4,
+        "native_with_fallback": 4,
+        "supplied": 4
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.12277219055544641,
+          "p90": 0.24570789368540355
+        },
+        "flat": {
+          "median": 0.39729976654052734,
+          "p90": 0.7476604461669922
+        },
+        "native_with_fallback": {
+          "median": 0.12673356069908692,
+          "p90": 0.2561886664526167
+        },
+        "supplied": {
+          "median": 0.12277219055544641,
+          "p90": 0.24570789368540355
+        }
+      },
+      "hits": {
+        "construction_gate": 99,
+        "flat": 99,
+        "native_with_fallback": 99,
+        "supplied": 99
+      },
+      "id": "NL.IMBAG.Pand.0599100000064295",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "86721a007c87b71bd676653113661041225949a0ee023fd0f9739a4f7d821484",
+      "native_status": "exported",
+      "paired": 99,
+      "primary_p90_m": {
+        "flat": 0.6463998794555664,
+        "native_with_fallback": 0.393416843702601,
+        "supplied": 0.394092791919476
+      },
+      "primary_pairs": 99,
+      "primary_supplied_hits": 99,
+      "reference_observations": 99,
+      "roof_triangles": {
+        "construction_gate": 12,
+        "flat": 12,
+        "native_with_fallback": 4,
+        "supplied": 12
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.08767907399811081,
+          "p90": 2.8698239928550393
+        },
+        "flat": {
+          "median": 3.5623998641967773,
+          "p90": 7.697349858283997
+        },
+        "native_with_fallback": {
+          "median": 0.077719419366578,
+          "p90": 2.864404050370172
+        },
+        "supplied": {
+          "median": 0.08767907399811081,
+          "p90": 2.8698239928550393
+        }
+      },
+      "hits": {
+        "construction_gate": 84,
+        "flat": 84,
+        "native_with_fallback": 84,
+        "supplied": 84
+      },
+      "id": "NL.IMBAG.Pand.0599100000106031",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "4f1f5a39173c600281ffbcd72fa393153201d3b1cb59e97ba952b5c9a039dfcf",
+      "native_status": "exported",
+      "paired": 84,
+      "primary_p90_m": {
+        "flat": 5.003699779510498,
+        "native_with_fallback": 1.8150375354236459,
+        "supplied": 1.8174287214939446
+      },
+      "primary_pairs": 84,
+      "primary_supplied_hits": 84,
+      "reference_observations": 84,
+      "roof_triangles": {
+        "construction_gate": 20,
+        "flat": 20,
+        "native_with_fallback": 22,
+        "supplied": 20
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04508917416700342,
+          "p90": 0.08156747420533426
+        },
+        "flat": {
+          "median": 0.3231010437011719,
+          "p90": 0.6503791809082031
+        },
+        "native_with_fallback": {
+          "median": 0.052907788309280335,
+          "p90": 0.08777001738935936
+        },
+        "supplied": {
+          "median": 0.04508917416700342,
+          "p90": 0.08156747420533426
+        }
+      },
+      "hits": {
+        "construction_gate": 57,
+        "flat": 57,
+        "native_with_fallback": 57,
+        "supplied": 57
+      },
+      "id": "NL.IMBAG.Pand.0599100000106032",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "792067abb1fc63ace3586946733e2275794c3bb5b41a4535e56cd377a3659d6f",
+      "native_status": "exported",
+      "paired": 57,
+      "primary_p90_m": {
+        "flat": 0.6447999954223632,
+        "native_with_fallback": 0.17682984390541953,
+        "supplied": 0.18679233819334656
+      },
+      "primary_pairs": 57,
+      "primary_supplied_hits": 57,
+      "reference_observations": 74,
+      "roof_triangles": {
+        "construction_gate": 5,
+        "flat": 5,
+        "native_with_fallback": 8,
+        "supplied": 5
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04114126917531369,
+          "p90": 0.11291444319678767
+        },
+        "flat": {
+          "median": 0.37799978256225586,
+          "p90": 0.8023500442504883
+        },
+        "native_with_fallback": {
+          "median": 0.043129332466375736,
+          "p90": 0.1144970054194987
+        },
+        "supplied": {
+          "median": 0.04114126917531369,
+          "p90": 0.11291444319678767
+        }
+      },
+      "hits": {
+        "construction_gate": 186,
+        "flat": 186,
+        "native_with_fallback": 186,
+        "supplied": 186
+      },
+      "id": "NL.IMBAG.Pand.0599100000662434",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "b0ff5a0fad2c0e5d9968f9799a3a68a5dab17a4d0e5370fee971173567a6d074",
+      "native_status": "exported",
+      "paired": 186,
+      "primary_p90_m": {
+        "flat": 0.8090000152587891,
+        "native_with_fallback": 0.21014498583853847,
+        "supplied": 0.21173925191746612
+      },
+      "primary_pairs": 186,
+      "primary_supplied_hits": 186,
+      "reference_observations": 186,
+      "roof_triangles": {
+        "construction_gate": 26,
+        "flat": 26,
+        "native_with_fallback": 32,
+        "supplied": 26
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.05331917764586258,
+          "p90": 0.13515363877602637
+        },
+        "flat": {
+          "median": 0.7518000602722168,
+          "p90": 1.2311697959899908
+        },
+        "native_with_fallback": {
+          "median": 0.05353448838874186,
+          "p90": 0.13174570998737165
+        },
+        "supplied": {
+          "median": 0.05331917764586258,
+          "p90": 0.13515363877602637
+        }
+      },
+      "hits": {
+        "construction_gate": 254,
+        "flat": 254,
+        "native_with_fallback": 254,
+        "supplied": 254
+      },
+      "id": "NL.IMBAG.Pand.0599100000662436",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "3eaa8c3bb6ab58b13005e7632bc85cd4d77662320ac60776ee1203e64efc406c",
+      "native_status": "exported",
+      "paired": 254,
+      "primary_p90_m": {
+        "flat": 1.0176000595092773,
+        "native_with_fallback": 0.23800496464133475,
+        "supplied": 0.23950470054622813
+      },
+      "primary_pairs": 253,
+      "primary_supplied_hits": 253,
+      "reference_observations": 254,
+      "roof_triangles": {
+        "construction_gate": 22,
+        "flat": 22,
+        "native_with_fallback": 22,
+        "supplied": 22
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04076879489954344,
+          "p90": 0.10571520863750267
+        },
+        "flat": {
+          "median": 0.3464503288269043,
+          "p90": 0.6599698066711427
+        },
+        "native_with_fallback": {
+          "median": 0.04340437350408077,
+          "p90": 0.10374595757409609
+        },
+        "supplied": {
+          "median": 0.04076879489954344,
+          "p90": 0.10571520863750267
+        }
+      },
+      "hits": {
+        "construction_gate": 218,
+        "flat": 218,
+        "native_with_fallback": 218,
+        "supplied": 218
+      },
+      "id": "NL.IMBAG.Pand.0599100000687270",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "03867de46e56cbf388c8c8b0044b90d0e57b36025303b247c4e72912089f50c3",
+      "native_status": "exported",
+      "paired": 218,
+      "primary_p90_m": {
+        "flat": 0.6352005004882812,
+        "native_with_fallback": 0.20081334136673415,
+        "supplied": 0.20644675542451232
+      },
+      "primary_pairs": 217,
+      "primary_supplied_hits": 217,
+      "reference_observations": 218,
+      "roof_triangles": {
+        "construction_gate": 20,
+        "flat": 20,
+        "native_with_fallback": 22,
+        "supplied": 20
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.0764357889748819,
+          "p90": 0.9925373444299334
+        },
+        "flat": {
+          "median": 0.6997003555297852,
+          "p90": 8.748999309539796
+        },
+        "native_with_fallback": {
+          "median": 0.0768691314385137,
+          "p90": 1.0353045100395386
+        },
+        "supplied": {
+          "median": 0.0764357889748819,
+          "p90": 0.9925373444299334
+        }
+      },
+      "hits": {
+        "construction_gate": 189,
+        "flat": 189,
+        "native_with_fallback": 189,
+        "supplied": 189
+      },
+      "id": "NL.IMBAG.Pand.0599100000687287",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "11792b8d013060bfd8959cbff290d0559d5557890eb83e65c6df7e508c92695b",
+      "native_status": "exported",
+      "paired": 189,
+      "primary_p90_m": {
+        "flat": 8.12659945487976,
+        "native_with_fallback": 0.5765509708954443,
+        "supplied": 0.5506355394005458
+      },
+      "primary_pairs": 190,
+      "primary_supplied_hits": 190,
+      "reference_observations": 189,
+      "roof_triangles": {
+        "construction_gate": 23,
+        "flat": 23,
+        "native_with_fallback": 36,
+        "supplied": 23
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.08619700091865035,
+          "p90": 0.4811853845687365
+        },
+        "flat": {
+          "median": 0.5978498458862305,
+          "p90": 1.5374298095703125
+        },
+        "native_with_fallback": {
+          "median": 0.08370046806872633,
+          "p90": 0.48182328540945196
+        },
+        "supplied": {
+          "median": 0.08619700091865035,
+          "p90": 0.4811853845687365
+        }
+      },
+      "hits": {
+        "construction_gate": 158,
+        "flat": 158,
+        "native_with_fallback": 158,
+        "supplied": 158
+      },
+      "id": "NL.IMBAG.Pand.0599100000723642",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "742d30a761ba7075006e93334613b9ab2ff9ee43d45705f735e097ec6d35ccb1",
+      "native_status": "exported",
+      "paired": 158,
+      "primary_p90_m": {
+        "flat": 1.4119997024536133,
+        "native_with_fallback": 0.6783714805197931,
+        "supplied": 0.6625763414429962
+      },
+      "primary_pairs": 161,
+      "primary_supplied_hits": 161,
+      "reference_observations": 158,
+      "roof_triangles": {
+        "construction_gate": 40,
+        "flat": 40,
+        "native_with_fallback": 26,
+        "supplied": 40
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.05316369267850973,
+          "p90": 0.23669905510740738
+        },
+        "flat": {
+          "median": 1.1428003311157227,
+          "p90": 1.450840377807617
+        },
+        "native_with_fallback": {
+          "median": 0.04959054147660247,
+          "p90": 0.2666823381219743
+        },
+        "supplied": {
+          "median": 0.05316369267850973,
+          "p90": 0.23669905510740738
+        }
+      },
+      "hits": {
+        "construction_gate": 145,
+        "flat": 145,
+        "native_with_fallback": 145,
+        "supplied": 145
+      },
+      "id": "NL.IMBAG.Pand.0599100000763297",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "93aefedf35b411821852ad4362d95316031bcd56f7b31c94e99b339a3a45c112",
+      "native_status": "exported",
+      "paired": 145,
+      "primary_p90_m": {
+        "flat": 1.708200454711914,
+        "native_with_fallback": 0.2547372421458188,
+        "supplied": 0.25108952120056216
+      },
+      "primary_pairs": 145,
+      "primary_supplied_hits": 145,
+      "reference_observations": 145,
+      "roof_triangles": {
+        "construction_gate": 33,
+        "flat": 33,
+        "native_with_fallback": 28,
+        "supplied": 33
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.05173726986032001,
+          "p90": 0.15624858624237703
+        },
+        "flat": {
+          "median": 0.7195014953613281,
+          "p90": 1.3694000244140625
+        },
+        "native_with_fallback": {
+          "median": 0.05275312292478418,
+          "p90": 0.15898421927884598
+        },
+        "supplied": {
+          "median": 0.05173726986032001,
+          "p90": 0.15624858624237703
+        }
+      },
+      "hits": {
+        "construction_gate": 1371,
+        "flat": 1371,
+        "native_with_fallback": 1371,
+        "supplied": 1371
+      },
+      "id": "NL.IMBAG.Pand.0599100000763299",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "024bbcfe99608dba5c3f07b0aafd2128a740e42395282b602024d6afe9080bb3",
+      "native_status": "exported",
+      "paired": 1371,
+      "primary_p90_m": {
+        "flat": 1.2659997940063477,
+        "native_with_fallback": 0.27740084871700255,
+        "supplied": 0.27903869302841766
+      },
+      "primary_pairs": 1376,
+      "primary_supplied_hits": 1376,
+      "reference_observations": 1371,
+      "roof_triangles": {
+        "construction_gate": 14,
+        "flat": 14,
+        "native_with_fallback": 14,
+        "supplied": 14
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.031874011637884614,
+          "p90": 0.0877553790037906
+        },
+        "flat": {
+          "median": 0.43159961700439453,
+          "p90": 0.859400749206543
+        },
+        "native_with_fallback": {
+          "median": 0.03586920064650467,
+          "p90": 0.08063058882122665
+        },
+        "supplied": {
+          "median": 0.031874011637884614,
+          "p90": 0.0877553790037906
+        }
+      },
+      "hits": {
+        "construction_gate": 56,
+        "flat": 56,
+        "native_with_fallback": 56,
+        "supplied": 56
+      },
+      "id": "NL.IMBAG.Pand.0599100000763309",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "8b85fae876aaac74a4866d344941d7b7e9fad2d976cb885a1960f13f31a43004",
+      "native_status": "exported",
+      "paired": 56,
+      "primary_p90_m": {
+        "flat": 0.7949991226196289,
+        "native_with_fallback": 0.16256873637856994,
+        "supplied": 0.16727315644448293
+      },
+      "primary_pairs": 56,
+      "primary_supplied_hits": 56,
+      "reference_observations": 56,
+      "roof_triangles": {
+        "construction_gate": 4,
+        "flat": 4,
+        "native_with_fallback": 4,
+        "supplied": 4
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.04435132693175525,
+          "p90": 0.1176845327428734
+        },
+        "flat": {
+          "median": 0.35159969329833984,
+          "p90": 0.7594799041748047
+        },
+        "native_with_fallback": {
+          "median": 0.04451897106188163,
+          "p90": 0.12416976658702102
+        },
+        "supplied": {
+          "median": 0.04435132693175525,
+          "p90": 0.1176845327428734
+        }
+      },
+      "hits": {
+        "construction_gate": 63,
+        "flat": 63,
+        "native_with_fallback": 63,
+        "supplied": 63
+      },
+      "id": "NL.IMBAG.Pand.0599100000763310",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "ffd48d12a19906c178a42fbd03505908a01293e91099b0cc013871ef0b954842",
+      "native_status": "exported",
+      "paired": 63,
+      "primary_p90_m": {
+        "flat": 0.825200080871582,
+        "native_with_fallback": 0.28873786502884663,
+        "supplied": 0.2879334925611983
+      },
+      "primary_pairs": 63,
+      "primary_supplied_hits": 63,
+      "reference_observations": 63,
+      "roof_triangles": {
+        "construction_gate": 13,
+        "flat": 13,
+        "native_with_fallback": 11,
+        "supplied": 13
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {},
+      "hits": {
+        "construction_gate": 0,
+        "flat": 0,
+        "native_with_fallback": 0,
+        "supplied": 0
+      },
+      "id": "NL.IMBAG.Pand.0599100010002813",
+      "native_mode": "skip",
+      "native_rejection": "Source contained no supported LoD2.2 building solids",
+      "native_sha256": null,
+      "native_status": "rejected",
+      "paired": 0,
+      "primary_p90_m": {},
+      "primary_pairs": 0,
+      "primary_supplied_hits": 0,
+      "reference_observations": 0,
+      "roof_triangles": {
+        "construction_gate": 2,
+        "flat": 2,
+        "native_with_fallback": 2,
+        "supplied": 2
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.1021574960124898,
+          "p90": 0.3125106343369919
+        },
+        "flat": {
+          "median": 0.4958992004394531,
+          "p90": 1.748240661621094
+        },
+        "native_with_fallback": {
+          "median": 0.10840643124897298,
+          "p90": 0.3189846686394057
+        },
+        "supplied": {
+          "median": 0.1021574960124898,
+          "p90": 0.3125106343369919
+        }
+      },
+      "hits": {
+        "construction_gate": 305,
+        "flat": 305,
+        "native_with_fallback": 305,
+        "supplied": 305
+      },
+      "id": "NL.IMBAG.Pand.0599100010006768",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "7be830668301c70156f142510c269a41ccd9f278a4fc7e80ee5440e0ff3a2195",
+      "native_status": "exported",
+      "paired": 305,
+      "primary_p90_m": {
+        "flat": 1.6622005462646494,
+        "native_with_fallback": 0.39515095303874304,
+        "supplied": 0.40963896584642184
+      },
+      "primary_pairs": 305,
+      "primary_supplied_hits": 305,
+      "reference_observations": 305,
+      "roof_triangles": {
+        "construction_gate": 16,
+        "flat": 16,
+        "native_with_fallback": 16,
+        "supplied": 16
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.07008903794566024,
+          "p90": 0.29835516199452156
+        },
+        "flat": {
+          "median": 0.7411994934082031,
+          "p90": 2.304239082336435
+        },
+        "native_with_fallback": {
+          "median": 0.06496257230412184,
+          "p90": 0.32709392469971876
+        },
+        "supplied": {
+          "median": 0.07008903794566024,
+          "p90": 0.29835516199452156
+        }
+      },
+      "hits": {
+        "construction_gate": 177,
+        "flat": 177,
+        "native_with_fallback": 177,
+        "supplied": 177
+      },
+      "id": "NL.IMBAG.Pand.0599100100004479",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "8a56a4505dcc91982082541242913a8c3b0a08681ce65fe1752f97bb08a8dbb5",
+      "native_status": "exported",
+      "paired": 177,
+      "primary_p90_m": {
+        "flat": 3.2871992111206056,
+        "native_with_fallback": 0.2796030666801052,
+        "supplied": 0.2799484756913972
+      },
+      "primary_pairs": 179,
+      "primary_supplied_hits": 179,
+      "reference_observations": 177,
+      "roof_triangles": {
+        "construction_gate": 44,
+        "flat": 44,
+        "native_with_fallback": 38,
+        "supplied": 44
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    },
+    {
+      "errors_m": {
+        "construction_gate": {
+          "median": 0.020024742953649977,
+          "p90": 0.07243110554223194
+        },
+        "flat": {
+          "median": 0.26109981536865234,
+          "p90": 0.6156795501708985
+        },
+        "native_with_fallback": {
+          "median": 0.025689175601069536,
+          "p90": 0.07692665932278615
+        },
+        "supplied": {
+          "median": 0.020024742953649977,
+          "p90": 0.07243110554223194
+        }
+      },
+      "hits": {
+        "construction_gate": 63,
+        "flat": 63,
+        "native_with_fallback": 63,
+        "supplied": 63
+      },
+      "id": "NL.IMBAG.Pand.0599100100005200",
+      "native_mode": "standard",
+      "native_rejection": null,
+      "native_sha256": "122759270eba2c69b3e7a4449645adfe81ebf780bd3411af3c0fc75b5c5ee274",
+      "native_status": "exported",
+      "paired": 63,
+      "primary_p90_m": {
+        "flat": 0.4613998413085938,
+        "native_with_fallback": 0.23309317037563312,
+        "supplied": 0.24170809844384317
+      },
+      "primary_pairs": 63,
+      "primary_supplied_hits": 63,
+      "reference_observations": 63,
+      "roof_triangles": {
+        "construction_gate": 6,
+        "flat": 6,
+        "native_with_fallback": 6,
+        "supplied": 6
+      },
+      "source": "ahn5",
+      "supplier_acquisition_year": 2022,
+      "use_native": false
+    }
+  ],
+  "run": {
+    "binary": "roofer 1.0.0 (bb2a85a)",
+    "binary_sha256": "21779cb679107b2c38b8b6bd67a582b5cd11b173bc6cbb81e19a3fda3c845514",
+    "original_glb_sha256": "6af0808a9e38949694c690910fdb5ffeadf1dfd04ffe41bcbdc9e9a6063fd946",
+    "protocol_sha256": "d43ece69f54eb8baf8520f49c2bcc2d35e929ea6e628f6086d51713ba7917609",
+    "raw": {
+      "bounds": [
+        90417.56746245139,
+        435885.8643296237,
+        90472.33902689996,
+        435960.61661276827
+      ],
+      "classes": {
+        "1": 30339,
+        "2": 20595,
+        "26": 115,
+        "6": 31073
+      },
+      "crop_sha256": "a99194fbacf1ef473b115e84b5b132709753b9b1d43a18ac628ad02e19b242f3",
+      "input_sha256": "3e13108085e9f38c76fbfee6341e4d9edbeaad323f9869a749153f7a6daa0106",
+      "input_url": "https://geotiles.citg.tudelft.nl/AHN5_T/37HN1_06.LAZ",
+      "raw_gps_time_range": [
+        355404866.8851563,
+        355404877.2552246
+      ],
+      "total": 82122
+    },
+    "source_models_sha256": "db8daf9a3c67528aa97dc16d2332534c2ccf0251f76643e0ddbff9f96cc6d70d",
+    "time_construction_seconds": 3.311029334028717,
+    "time_solver_seconds": 0.5615861670230515
+  },
+  "source_rasters": {
+    "construction": "e73d84adbb7dc73adfad1cb6ccbecaea2d59d7f60e97435d43156d16d327c74c",
+    "evaluation": "a6fd3932806c6beb5850caf304d44843b2498506765b92a6c18ad7cfeee2d75c"
+  }
+}

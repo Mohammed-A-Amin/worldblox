@@ -1,0 +1,32 @@
+{
+  "coordinates":"1050 by 698 pixel source-resized photos, x right y down, converted by full calibrated camera width and height independently. Four corners TL,TR,BR,BL in each named ring. Omitted points are occluded or cropped.",
+  "230":{
+     "wall":[[289,115],[682,94],[685,372],[248,336]],
+     "left_window":[[299,168],[356,158],[336,279],[277,281]],
+     "door":[[394,154],[507,148],[486,344],[365,338]],
+     "right_window":[[553,149],[643,153],[640,292],[541,286]],
+     "left_rear_tl":[310,176],"left_rear_bl":[294,277],
+     "door_rear_tl":[427,182],"door_rear_bl":[408,336],
+     "right_rear_tr":[638,166],"right_rear_br":[634,288],
+     "crest_l":[[368,94],[380,77],[406,71],[408,85]],
+     "notch":[[425,88],[456,114],[503,81]],
+     "crest_r":[[517,80],[522,61],[552,60]]
+  },
+  "193":{
+     "wall":[[145,156],[509,277],[513,495],[23,445]],
+     "left_window":[[153,229],[231,249],[191,390],[99,369]],
+     "door":[[273,264],[382,294],[339,476],[231,469]],
+     "right_window":[[422,309],[479,324],[478,434],[411,428]],
+     "left_rear_tl":[155,242],"left_rear_bl":[113,368],
+     "door_rear_tl":[275,296],"door_rear_bl":[244,466],
+     "right_rear_tr":[469,332],"right_rear_br":[466,429]
+  },
+  "241":{
+     "left_window":[[406,153],[452,127],[445,266],[400,273]],
+     "door":[[484,103],[605,52],[617,325],[476,325]],
+     "right_window":[[669,29],null,[851,222],[687,231]],
+     "left_rear_tl":[425,160],"left_rear_bl":[420,267],
+     "door_rear_tl":[549,132],"door_rear_bl":[549,323],
+     "right_rear_br":[842,218]
+  }
+}

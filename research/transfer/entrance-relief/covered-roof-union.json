@@ -1,0 +1,182 @@
+[
+  {
+    "id": "r11307388",
+    "name": "Social Sciences Building",
+    "returns": 96,
+    "before": {
+      "hits": 95,
+      "absolute_error_sum": 40.634735921375764,
+      "missing": 0
+    },
+    "after": {
+      "hits": 95,
+      "absolute_error_sum": 40.6903538830982,
+      "missing": 0
+    }
+  },
+  {
+    "id": "r94099",
+    "name": "Valley Life Sciences Building",
+    "returns": 43,
+    "before": {
+      "hits": 31,
+      "absolute_error_sum": 121.38601319370675,
+      "missing": 0
+    },
+    "after": {
+      "hits": 31,
+      "absolute_error_sum": 121.38601319370675,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w1090888144",
+    "name": "Minor Hall Addition",
+    "returns": 70,
+    "before": {
+      "hits": 57,
+      "absolute_error_sum": 38.19873646705254,
+      "missing": 0
+    },
+    "after": {
+      "hits": 59,
+      "absolute_error_sum": 33.23512531470031,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w185769363",
+    "name": "Davis House",
+    "returns": 195,
+    "before": {
+      "hits": 131,
+      "absolute_error_sum": 248.26111700598463,
+      "missing": 0
+    },
+    "after": {
+      "hits": 131,
+      "absolute_error_sum": 248.26111700598463,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w24024504",
+    "name": "Pimentel Hall",
+    "returns": 145,
+    "before": {
+      "hits": 145,
+      "absolute_error_sum": 7.410303276741914,
+      "missing": 0
+    },
+    "after": {
+      "hits": 145,
+      "absolute_error_sum": 7.27488850454597,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w24025026",
+    "name": "Durant Hall",
+    "returns": 83,
+    "before": {
+      "hits": 80,
+      "absolute_error_sum": 18.61952921398435,
+      "missing": 0
+    },
+    "after": {
+      "hits": 80,
+      "absolute_error_sum": 18.61952921398435,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w24907719",
+    "name": "Foothill Hillside 4",
+    "returns": 269,
+    "before": {
+      "hits": 222,
+      "absolute_error_sum": 247.39439771679645,
+      "missing": 0
+    },
+    "after": {
+      "hits": 222,
+      "absolute_error_sum": 247.39439771679645,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w270518509",
+    "name": "\u0394\u0394\u0394",
+    "returns": 107,
+    "before": {
+      "hits": 50,
+      "absolute_error_sum": 345.704543013392,
+      "missing": 0
+    },
+    "after": {
+      "hits": 53,
+      "absolute_error_sum": 310.0710016275682,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w31871980",
+    "name": "Earl Warren Hall",
+    "returns": 23,
+    "before": {
+      "hits": 23,
+      "absolute_error_sum": 1.786347608867743,
+      "missing": 0
+    },
+    "after": {
+      "hits": 23,
+      "absolute_error_sum": 1.6977169157388943,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w37061262",
+    "name": "Durant Food Court",
+    "returns": 107,
+    "before": {
+      "hits": 104,
+      "absolute_error_sum": 19.292786187579097,
+      "missing": 0
+    },
+    "after": {
+      "hits": 107,
+      "absolute_error_sum": 8.926472277812891,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w40413745",
+    "name": "Freeborn Hall",
+    "returns": 74,
+    "before": {
+      "hits": 21,
+      "absolute_error_sum": 634.5427609065682,
+      "missing": 0
+    },
+    "after": {
+      "hits": 21,
+      "absolute_error_sum": 634.5427609065682,
+      "missing": 0
+    }
+  },
+  {
+    "id": "w42638919",
+    "name": "Berkleyan Apartments",
+    "returns": 170,
+    "before": {
+      "hits": 98,
+      "absolute_error_sum": 730.481134332525,
+      "missing": 0
+    },
+    "after": {
+      "hits": 98,
+      "absolute_error_sum": 725.2337666273147,
+      "missing": 0
+    }
+  }
+]

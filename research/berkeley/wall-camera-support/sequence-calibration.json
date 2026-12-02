@@ -1,0 +1,8 @@
+{
+ "absolute_registration": "unavailable unless checked against separate physical controls",
+ "assumptions": "Single fixed lens per physical driving sequence, SIMPLE_RADIAL lens and central principal point, COLMAP view-graph intrinsic estimation using construction image matches. GPS, primary/held-out LiDAR and Commons data not read.",
+ "calibration_return": true,
+ "components": [],
+ "construction_images": 10,
+ "reserved_images_read": 0
+}

@@ -1,0 +1,117 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "checks": {
+    "NL.IMBAG.Pand.0599100000064286": {
+      "sha256": "ef69c3dd4c442a958277a2449a950afc1f9a2a801828b330474607bb31072031",
+      "solid_triangles": 20,
+      "min_area_m2": 0.001162003219607577,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000064295": {
+      "sha256": "86721a007c87b71bd676653113661041225949a0ee023fd0f9739a4f7d821484",
+      "solid_triangles": 20,
+      "min_area_m2": 9.255623493394705,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000106031": {
+      "sha256": "4f1f5a39173c600281ffbcd72fa393153201d3b1cb59e97ba952b5c9a039dfcf",
+      "solid_triangles": 80,
+      "min_area_m2": 0.0015310562972672415,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000106032": {
+      "sha256": "792067abb1fc63ace3586946733e2275794c3bb5b41a4535e56cd377a3659d6f",
+      "solid_triangles": 32,
+      "min_area_m2": 0.09923150622820742,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000662434": {
+      "sha256": "b0ff5a0fad2c0e5d9968f9799a3a68a5dab17a4d0e5370fee971173567a6d074",
+      "solid_triangles": 80,
+      "min_area_m2": 0.000037847327355619796,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000662436": {
+      "sha256": "3eaa8c3bb6ab58b13005e7632bc85cd4d77662320ac60776ee1203e64efc406c",
+      "solid_triangles": 52,
+      "min_area_m2": 0.04460318229156057,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000687270": {
+      "sha256": "03867de46e56cbf388c8c8b0044b90d0e57b36025303b247c4e72912089f50c3",
+      "solid_triangles": 60,
+      "min_area_m2": 0.00018096811299983528,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000687287": {
+      "sha256": "11792b8d013060bfd8959cbff290d0559d5557890eb83e65c6df7e508c92695b",
+      "solid_triangles": 116,
+      "min_area_m2": 0.00026900165653387376,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000723642": {
+      "sha256": "742d30a761ba7075006e93334613b9ab2ff9ee43d45705f735e097ec6d35ccb1",
+      "solid_triangles": 82,
+      "min_area_m2": 0.000303967985644249,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000763297": {
+      "sha256": "93aefedf35b411821852ad4362d95316031bcd56f7b31c94e99b339a3a45c112",
+      "solid_triangles": 78,
+      "min_area_m2": 0.0005564970325453306,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000763299": {
+      "sha256": "024bbcfe99608dba5c3f07b0aafd2128a740e42395282b602024d6afe9080bb3",
+      "solid_triangles": 52,
+      "min_area_m2": 0.0022706148369344703,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000763309": {
+      "sha256": "8b85fae876aaac74a4866d344941d7b7e9fad2d976cb885a1960f13f31a43004",
+      "solid_triangles": 20,
+      "min_area_m2": 8.657549395713687,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100000763310": {
+      "sha256": "ffd48d12a19906c178a42fbd03505908a01293e91099b0cc013871ef0b954842",
+      "solid_triangles": 34,
+      "min_area_m2": 0.19352144807850477,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100010006768": {
+      "sha256": "7be830668301c70156f142510c269a41ccd9f278a4fc7e80ee5440e0ff3a2195",
+      "solid_triangles": 48,
+      "min_area_m2": 0.0008295427756310758,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100100004479": {
+      "sha256": "8a56a4505dcc91982082541242913a8c3b0a08681ce65fe1752f97bb08a8dbb5",
+      "solid_triangles": 114,
+      "min_area_m2": 0.0006107099579712953,
+      "errors": 0,
+      "warnings": 0
+    },
+    "NL.IMBAG.Pand.0599100100005200": {
+      "sha256": "122759270eba2c69b3e7a4449645adfe81ebf780bd3411af3c0fc75b5c5ee274",
+      "solid_triangles": 28,
+      "min_area_m2": 0.02223570296836382,
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

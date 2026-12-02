@@ -1,0 +1,2702 @@
+[
+  {
+    "gallery": "w1345304265",
+    "endpoint": 0,
+    "samples": [
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 115.974,
+        "paving_or_ground_m": 73.027,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 73.02
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.94
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 116.474,
+        "paving_or_ground_m": 73.004,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.93
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 116.974,
+        "paving_or_ground_m": 72.979,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.905
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 117.474,
+        "paving_or_ground_m": 72.955,
+        "CA_AlamedaCo_3_2021": {
+          "count": 120,
+          "median_m": 72.97
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 117.974,
+        "paving_or_ground_m": 72.931,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.945
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 118.474,
+        "paving_or_ground_m": 72.908,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.93
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.84
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 118.974,
+        "paving_or_ground_m": 72.884,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.9
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.84
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 119.474,
+        "paving_or_ground_m": 72.86,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.88
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.785
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 119.973,
+        "paving_or_ground_m": 72.836,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.86
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 2,
+          "median_m": 72.76
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 120.473,
+        "paving_or_ground_m": 72.815,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.83
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.74
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 120.973,
+        "paving_or_ground_m": 72.795,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.81
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.73
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 121.473,
+        "paving_or_ground_m": 72.776,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.79
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.71
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 121.973,
+        "paving_or_ground_m": 72.755,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.77
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.69
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 122.473,
+        "paving_or_ground_m": 72.733,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.75
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.665
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 122.973,
+        "paving_or_ground_m": 72.712,
+        "CA_AlamedaCo_3_2021": {
+          "count": 109,
+          "median_m": 72.73
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.65
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 123.473,
+        "paving_or_ground_m": 72.691,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.71
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.63
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 123.973,
+        "paving_or_ground_m": 72.67,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.69
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.62
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 124.472,
+        "paving_or_ground_m": 72.652,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.67
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.605
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 124.972,
+        "paving_or_ground_m": 72.634,
+        "CA_AlamedaCo_3_2021": {
+          "count": 108,
+          "median_m": 72.65
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.56
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 125.472,
+        "paving_or_ground_m": 72.616,
+        "CA_AlamedaCo_3_2021": {
+          "count": 108,
+          "median_m": 72.62
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.54
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 125.972,
+        "paving_or_ground_m": 72.598,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.6
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.51
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 126.472,
+        "paving_or_ground_m": 72.578,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.58
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.495
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 126.972,
+        "paving_or_ground_m": 72.557,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 127.472,
+        "paving_or_ground_m": 72.537,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.445
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 127.972,
+        "paving_or_ground_m": 72.519,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.53
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.43
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 128.472,
+        "paving_or_ground_m": 72.5,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.51
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.415
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 128.971,
+        "paving_or_ground_m": 72.482,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.49
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.39
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 129.471,
+        "paving_or_ground_m": 72.464,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.47
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.375
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 129.971,
+        "paving_or_ground_m": 72.446,
+        "CA_AlamedaCo_3_2021": {
+          "count": 108,
+          "median_m": 72.45
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 9,
+          "median_m": 72.37
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 11.768,
+        "paving_or_ground_m": 73.026,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 12.259,
+        "paving_or_ground_m": 73.023,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 12.749,
+        "paving_or_ground_m": 73.017,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.96
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 13.239,
+        "paving_or_ground_m": 73.012,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.97
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 13.73,
+        "paving_or_ground_m": 73.006,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.96
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 14.22,
+        "paving_or_ground_m": 73.0,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.925
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 14.71,
+        "paving_or_ground_m": 72.994,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.915
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 15.201,
+        "paving_or_ground_m": 72.991,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 15.691,
+        "paving_or_ground_m": 72.992,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 16.181,
+        "paving_or_ground_m": 72.994,
+        "CA_AlamedaCo_3_2021": {
+          "count": 125,
+          "median_m": 72.98
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 16.672,
+        "paving_or_ground_m": 72.993,
+        "CA_AlamedaCo_3_2021": {
+          "count": 124,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 17.162,
+        "paving_or_ground_m": 72.99,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 17.652,
+        "paving_or_ground_m": 72.986,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 18.143,
+        "paving_or_ground_m": 72.985,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 18.633,
+        "paving_or_ground_m": 72.991,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 19.123,
+        "paving_or_ground_m": 72.997,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 19.614,
+        "paving_or_ground_m": 73.003,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 20.104,
+        "paving_or_ground_m": 73.005,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 20.594,
+        "paving_or_ground_m": 72.999,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 21.085,
+        "paving_or_ground_m": 72.993,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 21.575,
+        "paving_or_ground_m": 72.992,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.92
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 22.065,
+        "paving_or_ground_m": 72.992,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 22.556,
+        "paving_or_ground_m": 72.992,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.905
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 23.046,
+        "paving_or_ground_m": 72.991,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 23.536,
+        "paving_or_ground_m": 72.986,
+        "CA_AlamedaCo_3_2021": {
+          "count": 125,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w128461826",
+        "kind": "road",
+        "station_m": 24.027,
+        "paving_or_ground_m": 72.962,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.97
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 0.0,
+        "paving_or_ground_m": 72.992,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 0.495,
+        "paving_or_ground_m": 72.978,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.99
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 0.99,
+        "paving_or_ground_m": 72.964,
+        "CA_AlamedaCo_3_2021": {
+          "count": 107,
+          "median_m": 72.97
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 1.485,
+        "paving_or_ground_m": 72.957,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.96
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.86
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 1.98,
+        "paving_or_ground_m": 72.949,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.94
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.85
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 2.475,
+        "paving_or_ground_m": 72.937,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.92
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.85
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 2.97,
+        "paving_or_ground_m": 72.924,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.91
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.84
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 3.465,
+        "paving_or_ground_m": 72.911,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.9
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.815
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 3.96,
+        "paving_or_ground_m": 72.898,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.89
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.81
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 4.455,
+        "paving_or_ground_m": 72.886,
+        "CA_AlamedaCo_3_2021": {
+          "count": 109,
+          "median_m": 72.87
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.79
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 4.95,
+        "paving_or_ground_m": 72.873,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.86
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.79
+        }
+      },
+      {
+        "way": "w1345304261",
+        "kind": "road",
+        "station_m": 5.445,
+        "paving_or_ground_m": 72.861,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.85
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.77
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 63.672,
+        "paving_or_ground_m": 72.504,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.5
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.42
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 64.17,
+        "paving_or_ground_m": 72.522,
+        "CA_AlamedaCo_3_2021": {
+          "count": 118,
+          "median_m": 72.52
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.43
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 64.667,
+        "paving_or_ground_m": 72.54,
+        "CA_AlamedaCo_3_2021": {
+          "count": 118,
+          "median_m": 72.53
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.455
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 65.165,
+        "paving_or_ground_m": 72.558,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.46
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 65.662,
+        "paving_or_ground_m": 72.575,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 66.16,
+        "paving_or_ground_m": 72.593,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.495
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 66.657,
+        "paving_or_ground_m": 72.61,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.6
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.52
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 67.154,
+        "paving_or_ground_m": 72.627,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.62
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.545
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 67.652,
+        "paving_or_ground_m": 72.645,
+        "CA_AlamedaCo_3_2021": {
+          "count": 120,
+          "median_m": 72.64
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.56
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 68.149,
+        "paving_or_ground_m": 72.663,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.65
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.57
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 68.647,
+        "paving_or_ground_m": 72.682,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 72.68
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.59
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 69.144,
+        "paving_or_ground_m": 72.701,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.69
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.61
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 69.642,
+        "paving_or_ground_m": 72.72,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.71
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.615
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 70.139,
+        "paving_or_ground_m": 72.739,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.73
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.64
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 70.637,
+        "paving_or_ground_m": 72.758,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.75
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.66
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 71.134,
+        "paving_or_ground_m": 72.777,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.77
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.675
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 71.631,
+        "paving_or_ground_m": 72.795,
+        "CA_AlamedaCo_3_2021": {
+          "count": 118,
+          "median_m": 72.79
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.7
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 72.129,
+        "paving_or_ground_m": 72.809,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 72.81
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.72
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 72.626,
+        "paving_or_ground_m": 72.824,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.82
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.73
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 73.124,
+        "paving_or_ground_m": 72.838,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.83
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.76
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 73.621,
+        "paving_or_ground_m": 72.855,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 72.85
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.765
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 74.119,
+        "paving_or_ground_m": 72.874,
+        "CA_AlamedaCo_3_2021": {
+          "count": 115,
+          "median_m": 72.87
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.79
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 74.616,
+        "paving_or_ground_m": 72.893,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.88
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.81
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 75.113,
+        "paving_or_ground_m": 72.911,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 72.9
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.82
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 75.611,
+        "paving_or_ground_m": 72.928,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.93
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.845
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 76.108,
+        "paving_or_ground_m": 72.944,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.94
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 76.606,
+        "paving_or_ground_m": 72.96,
+        "CA_AlamedaCo_3_2021": {
+          "count": 116,
+          "median_m": 72.96
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.88
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 77.103,
+        "paving_or_ground_m": 72.976,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.98
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 77.601,
+        "paving_or_ground_m": 72.993,
+        "CA_AlamedaCo_3_2021": {
+          "count": 109,
+          "median_m": 73.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.92
+        }
+      }
+    ]
+  },
+  {
+    "gallery": "w1345304265",
+    "endpoint": -1,
+    "samples": [
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 184.459,
+        "paving_or_ground_m": 70.492,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 70.49
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 70.42
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 184.959,
+        "paving_or_ground_m": 70.474,
+        "CA_AlamedaCo_3_2021": {
+          "count": 122,
+          "median_m": 70.47
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 70.41
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 185.459,
+        "paving_or_ground_m": 70.456,
+        "CA_AlamedaCo_3_2021": {
+          "count": 125,
+          "median_m": 70.45
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 70.395
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 185.959,
+        "paving_or_ground_m": 70.438,
+        "CA_AlamedaCo_3_2021": {
+          "count": 124,
+          "median_m": 70.44
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 70.38
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 186.459,
+        "paving_or_ground_m": 70.42,
+        "CA_AlamedaCo_3_2021": {
+          "count": 128,
+          "median_m": 70.42
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 70.37
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 186.959,
+        "paving_or_ground_m": 70.402,
+        "CA_AlamedaCo_3_2021": {
+          "count": 130,
+          "median_m": 70.4
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 70.35
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 187.459,
+        "paving_or_ground_m": 70.381,
+        "CA_AlamedaCo_3_2021": {
+          "count": 132,
+          "median_m": 70.39
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.34
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 187.958,
+        "paving_or_ground_m": 70.36,
+        "CA_AlamedaCo_3_2021": {
+          "count": 131,
+          "median_m": 70.37
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.33
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 188.458,
+        "paving_or_ground_m": 70.339,
+        "CA_AlamedaCo_3_2021": {
+          "count": 126,
+          "median_m": 70.35
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 70.28
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 188.958,
+        "paving_or_ground_m": 70.318,
+        "CA_AlamedaCo_3_2021": {
+          "count": 119,
+          "median_m": 70.33
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.28
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 189.458,
+        "paving_or_ground_m": 70.299,
+        "CA_AlamedaCo_3_2021": {
+          "count": 120,
+          "median_m": 70.31
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.225
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 189.958,
+        "paving_or_ground_m": 70.282,
+        "CA_AlamedaCo_3_2021": {
+          "count": 137,
+          "median_m": 70.29
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 70.215
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 190.458,
+        "paving_or_ground_m": 70.265,
+        "CA_AlamedaCo_3_2021": {
+          "count": 126,
+          "median_m": 70.27
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 70.185
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 190.958,
+        "paving_or_ground_m": 70.247,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 70.25
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.175
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 191.458,
+        "paving_or_ground_m": 70.229,
+        "CA_AlamedaCo_3_2021": {
+          "count": 109,
+          "median_m": 70.23
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 70.17
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 191.958,
+        "paving_or_ground_m": 70.209,
+        "CA_AlamedaCo_3_2021": {
+          "count": 120,
+          "median_m": 70.21
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 70.17
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 192.457,
+        "paving_or_ground_m": 70.189,
+        "CA_AlamedaCo_3_2021": {
+          "count": 142,
+          "median_m": 70.2
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 9,
+          "median_m": 70.13
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 192.957,
+        "paving_or_ground_m": 70.169,
+        "CA_AlamedaCo_3_2021": {
+          "count": 166,
+          "median_m": 70.18
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 10,
+          "median_m": 70.1
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 193.457,
+        "paving_or_ground_m": 70.153,
+        "CA_AlamedaCo_3_2021": {
+          "count": 158,
+          "median_m": 70.16
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 9,
+          "median_m": 70.09
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 193.957,
+        "paving_or_ground_m": 70.136,
+        "CA_AlamedaCo_3_2021": {
+          "count": 130,
+          "median_m": 70.13
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 9,
+          "median_m": 70.06
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 194.457,
+        "paving_or_ground_m": 70.12,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 70.11
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 70.04
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 194.957,
+        "paving_or_ground_m": 70.103,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 70.09
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 70.04
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 195.457,
+        "paving_or_ground_m": 70.087,
+        "CA_AlamedaCo_3_2021": {
+          "count": 111,
+          "median_m": 70.07
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 70.02
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 195.957,
+        "paving_or_ground_m": 70.069,
+        "CA_AlamedaCo_3_2021": {
+          "count": 114,
+          "median_m": 70.05
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 70.0
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 196.457,
+        "paving_or_ground_m": 70.051,
+        "CA_AlamedaCo_3_2021": {
+          "count": 117,
+          "median_m": 70.03
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 69.96
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 196.956,
+        "paving_or_ground_m": 70.033,
+        "CA_AlamedaCo_3_2021": {
+          "count": 138,
+          "median_m": 70.02
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 69.935
+        }
+      },
+      {
+        "way": "w1032757244",
+        "kind": "road",
+        "station_m": 197.456,
+        "paving_or_ground_m": 70.015,
+        "CA_AlamedaCo_3_2021": {
+          "count": 135,
+          "median_m": 70.0
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 69.93
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 0.0,
+        "paving_or_ground_m": 70.352,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 0,
+          "median_m": null
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 0.481,
+        "paving_or_ground_m": 70.362,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 0,
+          "median_m": null
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 0.961,
+        "paving_or_ground_m": 70.344,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 0,
+          "median_m": null
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 1.442,
+        "paving_or_ground_m": 70.327,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 0,
+          "median_m": null
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 1.922,
+        "paving_or_ground_m": 70.31,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 0,
+          "median_m": null
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 2.403,
+        "paving_or_ground_m": 70.293,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 1,
+          "median_m": 72.81
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 2.883,
+        "paving_or_ground_m": 70.276,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.81
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 3.364,
+        "paving_or_ground_m": 70.259,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.83
+        }
+      },
+      {
+        "way": "w1345304263",
+        "kind": "road",
+        "station_m": 3.845,
+        "paving_or_ground_m": 70.242,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.825
+        }
+      },
+      {
+        "way": "w1345304264",
+        "kind": "steps",
+        "station_m": 0.0,
+        "paving_or_ground_m": 70.206,
+        "CA_AlamedaCo_3_2021": {
+          "count": 71,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.49
+        }
+      },
+      {
+        "way": "w1345304264",
+        "kind": "steps",
+        "station_m": 0.411,
+        "paving_or_ground_m": 70.213,
+        "CA_AlamedaCo_3_2021": {
+          "count": 57,
+          "median_m": 72.59
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.525
+        }
+      },
+      {
+        "way": "w1345304264",
+        "kind": "steps",
+        "station_m": 0.822,
+        "paving_or_ground_m": 70.22,
+        "CA_AlamedaCo_3_2021": {
+          "count": 59,
+          "median_m": 72.73
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.63
+        }
+      },
+      {
+        "way": "w1345304264",
+        "kind": "steps",
+        "station_m": 1.234,
+        "paving_or_ground_m": 70.227,
+        "CA_AlamedaCo_3_2021": {
+          "count": 43,
+          "median_m": 72.84
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.78
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 23.226,
+        "paving_or_ground_m": 70.375,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.91
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 23.72,
+        "paving_or_ground_m": 70.367,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 24.214,
+        "paving_or_ground_m": 70.358,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 24.708,
+        "paving_or_ground_m": 70.35,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 25.202,
+        "paving_or_ground_m": 70.342,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.905
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 25.696,
+        "paving_or_ground_m": 70.334,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 26.19,
+        "paving_or_ground_m": 70.326,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.9
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 26.685,
+        "paving_or_ground_m": 70.318,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 27.179,
+        "paving_or_ground_m": 70.31,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 27.673,
+        "paving_or_ground_m": 70.302,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 28.167,
+        "paving_or_ground_m": 70.294,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 28.661,
+        "paving_or_ground_m": 70.285,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.89
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 29.155,
+        "paving_or_ground_m": 70.277,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.87
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 29.65,
+        "paving_or_ground_m": 70.269,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.85
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 30.144,
+        "paving_or_ground_m": 70.261,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.855
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 30.638,
+        "paving_or_ground_m": 70.253,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.84
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 31.132,
+        "paving_or_ground_m": 70.244,
+        "CA_AlamedaCo_3_2021": {
+          "count": 0,
+          "median_m": null
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.83
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 31.626,
+        "paving_or_ground_m": 70.236,
+        "CA_AlamedaCo_3_2021": {
+          "count": 20,
+          "median_m": 72.88
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.81
+        }
+      },
+      {
+        "way": "w910274493",
+        "kind": "road",
+        "station_m": 32.12,
+        "paving_or_ground_m": 70.227,
+        "CA_AlamedaCo_3_2021": {
+          "count": 43,
+          "median_m": 72.84
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.78
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 0.0,
+        "paving_or_ground_m": 70.206,
+        "CA_AlamedaCo_3_2021": {
+          "count": 71,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.49
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 0.497,
+        "paving_or_ground_m": 70.223,
+        "CA_AlamedaCo_3_2021": {
+          "count": 75,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.51
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 0.995,
+        "paving_or_ground_m": 70.24,
+        "CA_AlamedaCo_3_2021": {
+          "count": 76,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.49
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 1.492,
+        "paving_or_ground_m": 70.257,
+        "CA_AlamedaCo_3_2021": {
+          "count": 70,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 1.99,
+        "paving_or_ground_m": 70.274,
+        "CA_AlamedaCo_3_2021": {
+          "count": 70,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 2.487,
+        "paving_or_ground_m": 70.291,
+        "CA_AlamedaCo_3_2021": {
+          "count": 82,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 2.985,
+        "paving_or_ground_m": 70.309,
+        "CA_AlamedaCo_3_2021": {
+          "count": 76,
+          "median_m": 72.53
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 3.482,
+        "paving_or_ground_m": 70.328,
+        "CA_AlamedaCo_3_2021": {
+          "count": 80,
+          "median_m": 72.53
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.46
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 3.98,
+        "paving_or_ground_m": 70.346,
+        "CA_AlamedaCo_3_2021": {
+          "count": 76,
+          "median_m": 72.52
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.44
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 4.477,
+        "paving_or_ground_m": 70.365,
+        "CA_AlamedaCo_3_2021": {
+          "count": 76,
+          "median_m": 72.51
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.44
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 4.974,
+        "paving_or_ground_m": 70.383,
+        "CA_AlamedaCo_3_2021": {
+          "count": 82,
+          "median_m": 72.52
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.44
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 5.472,
+        "paving_or_ground_m": 70.402,
+        "CA_AlamedaCo_3_2021": {
+          "count": 84,
+          "median_m": 72.53
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.44
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 5.969,
+        "paving_or_ground_m": 70.421,
+        "CA_AlamedaCo_3_2021": {
+          "count": 83,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 1,
+          "median_m": 72.44
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 6.467,
+        "paving_or_ground_m": 70.44,
+        "CA_AlamedaCo_3_2021": {
+          "count": 80,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 2,
+          "median_m": 72.45
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 6.964,
+        "paving_or_ground_m": 70.46,
+        "CA_AlamedaCo_3_2021": {
+          "count": 80,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 2,
+          "median_m": 72.46
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 7.462,
+        "paving_or_ground_m": 70.48,
+        "CA_AlamedaCo_3_2021": {
+          "count": 84,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 2,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 7.959,
+        "paving_or_ground_m": 70.5,
+        "CA_AlamedaCo_3_2021": {
+          "count": 82,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.46
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 8.456,
+        "paving_or_ground_m": 70.52,
+        "CA_AlamedaCo_3_2021": {
+          "count": 80,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 8.954,
+        "paving_or_ground_m": 70.539,
+        "CA_AlamedaCo_3_2021": {
+          "count": 84,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 2,
+          "median_m": 72.485
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 9.451,
+        "paving_or_ground_m": 70.559,
+        "CA_AlamedaCo_3_2021": {
+          "count": 75,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.485
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 9.949,
+        "paving_or_ground_m": 70.578,
+        "CA_AlamedaCo_3_2021": {
+          "count": 82,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 10.446,
+        "paving_or_ground_m": 70.592,
+        "CA_AlamedaCo_3_2021": {
+          "count": 86,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 10.944,
+        "paving_or_ground_m": 70.606,
+        "CA_AlamedaCo_3_2021": {
+          "count": 81,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 11.441,
+        "paving_or_ground_m": 70.62,
+        "CA_AlamedaCo_3_2021": {
+          "count": 88,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 11.939,
+        "paving_or_ground_m": 70.634,
+        "CA_AlamedaCo_3_2021": {
+          "count": 84,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274494",
+        "kind": "road",
+        "station_m": 12.436,
+        "paving_or_ground_m": 70.647,
+        "CA_AlamedaCo_3_2021": {
+          "count": 88,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 0.0,
+        "paving_or_ground_m": 70.206,
+        "CA_AlamedaCo_3_2021": {
+          "count": 71,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 8,
+          "median_m": 72.49
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 0.491,
+        "paving_or_ground_m": 70.2,
+        "CA_AlamedaCo_3_2021": {
+          "count": 77,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 7,
+          "median_m": 72.5
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 0.983,
+        "paving_or_ground_m": 70.171,
+        "CA_AlamedaCo_3_2021": {
+          "count": 90,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.465
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 1.474,
+        "paving_or_ground_m": 70.152,
+        "CA_AlamedaCo_3_2021": {
+          "count": 107,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 1.966,
+        "paving_or_ground_m": 70.133,
+        "CA_AlamedaCo_3_2021": {
+          "count": 112,
+          "median_m": 72.54
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 5,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 2.457,
+        "paving_or_ground_m": 70.114,
+        "CA_AlamedaCo_3_2021": {
+          "count": 107,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.51
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 2.948,
+        "paving_or_ground_m": 70.095,
+        "CA_AlamedaCo_3_2021": {
+          "count": 113,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 3.44,
+        "paving_or_ground_m": 70.076,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.55
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 3.931,
+        "paving_or_ground_m": 70.057,
+        "CA_AlamedaCo_3_2021": {
+          "count": 105,
+          "median_m": 72.56
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 3,
+          "median_m": 72.47
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 4.423,
+        "paving_or_ground_m": 70.038,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.57
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 6,
+          "median_m": 72.48
+        }
+      },
+      {
+        "way": "w910274495",
+        "kind": "road",
+        "station_m": 4.914,
+        "paving_or_ground_m": 70.019,
+        "CA_AlamedaCo_3_2021": {
+          "count": 110,
+          "median_m": 72.58
+        },
+        "USGS_LPC_CA_NoCAL_Wildfires_B5b_2018": {
+          "count": 4,
+          "median_m": 72.51
+        }
+      }
+    ]
+  }
+]

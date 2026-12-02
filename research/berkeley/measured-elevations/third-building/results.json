@@ -1,0 +1,1908 @@
+{
+  "class_counts": {
+    "door": {
+      "one": 157,
+      "truth": 1,
+      "zero": 5
+    },
+    "window": {
+      "one": 10,
+      "truth": 8,
+      "zero": 10
+    }
+  },
+  "effort": {
+    "local_manual_opening_boxes_zero_one_oracle": [
+      0,
+      1,
+      9
+    ],
+    "model_forward_passes": 6,
+    "oracle_ambiguous_areas_logged_separately": 5,
+    "paid_agent_calls": 0,
+    "shared_scale_bar_endpoints": 2,
+    "shared_wall_region_rectangles": 2
+  },
+  "eligible_seeds": 10,
+  "one_sha256": "48d6f4e0067e77515aef4f7c5aadee99215695dc70731e877bde7dd298522aa5",
+  "oracle_sha256": "65ee751053eff2d56674a38e36b5c9669ba1d98f1bf846c6b89f228b26779c9d",
+  "per_strategy": {
+    "diagnostic_without_propagation": [
+      {
+        "count": 15,
+        "false_positive": 8,
+        "matched": 7,
+        "matched_width_mae_m": 0.17292095340401786,
+        "matched_width_max_absolute_m": 1.0128646875,
+        "matches": [
+          {
+            "iou": 0.9653099130392297,
+            "oracle_width_m": 2.98704,
+            "predicted_width_m": 3.0283598964843748,
+            "prediction": 0,
+            "signed_width_delta_m": 0.041319896484375,
+            "truth": "s_upper_west"
+          },
+          {
+            "iou": 0.9732206747421988,
+            "oracle_width_m": 4.38912,
+            "predicted_width_m": 4.408443099609375,
+            "prediction": 1,
+            "signed_width_delta_m": 0.019323099609374998,
+            "truth": "s_upper_east"
+          },
+          {
+            "iou": 0.9344709156839792,
+            "oracle_width_m": 1.6093439999999999,
+            "predicted_width_m": 1.66550131640625,
+            "prediction": 3,
+            "signed_width_delta_m": 0.05615731640625,
+            "truth": "s_upper_middle"
+          },
+          {
+            "iou": 0.9583619499200666,
+            "oracle_width_m": 2.999232,
+            "predicted_width_m": 3.041872001953125,
+            "prediction": 5,
+            "signed_width_delta_m": 0.042640001953125,
+            "truth": "s_lower_west"
+          },
+          {
+            "iou": 0.964961470445409,
+            "oracle_width_m": 1.560576,
+            "predicted_width_m": 1.598717671875,
+            "prediction": 11,
+            "signed_width_delta_m": 0.038141671875,
+            "truth": "e_upper_window_detail_2"
+          },
+          {
+            "iou": 0.6710637850407252,
+            "oracle_width_m": 3.950208,
+            "predicted_width_m": 2.9373433125,
+            "prediction": 12,
+            "signed_width_delta_m": -1.0128646875,
+            "truth": "s_added_water_heater_window_bank"
+          },
+          {
+            "iou": 0.9936708860759493,
+            "oracle_width_m": 0.646176,
+            "predicted_width_m": 0.646176,
+            "prediction": 14,
+            "signed_width_delta_m": 0.0,
+            "truth": "s_left_slab"
+          }
+        ],
+        "missed": 2,
+        "missed_ids": [
+          "e_lower_fernery_detail_3",
+          "s_plate_replacement"
+        ],
+        "precision": 0.4666666666666667,
+        "recall": 0.7777777777777778,
+        "threshold": 0.5,
+        "truth_count": 9
+      },
+      {
+        "count": 15,
+        "false_positive": 9,
+        "matched": 6,
+        "matched_width_mae_m": 0.032930331054687505,
+        "matched_width_max_absolute_m": 0.05615731640625,
+        "matches": [
+          {
+            "iou": 0.9653099130392297,
+            "oracle_width_m": 2.98704,
+            "predicted_width_m": 3.0283598964843748,
+            "prediction": 0,
+            "signed_width_delta_m": 0.041319896484375,
+            "truth": "s_upper_west"
+          },
+          {
+            "iou": 0.9732206747421988,
+            "oracle_width_m": 4.38912,
+            "predicted_width_m": 4.408443099609375,
+            "prediction": 1,
+            "signed_width_delta_m": 0.019323099609374998,
+            "truth": "s_upper_east"
+          },
+          {
+            "iou": 0.9344709156839792,
+            "oracle_width_m": 1.6093439999999999,
+            "predicted_width_m": 1.66550131640625,
+            "prediction": 3,
+            "signed_width_delta_m": 0.05615731640625,
+            "truth": "s_upper_middle"
+          },
+          {
+            "iou": 0.9583619499200666,
+            "oracle_width_m": 2.999232,
+            "predicted_width_m": 3.041872001953125,
+            "prediction": 5,
+            "signed_width_delta_m": 0.042640001953125,
+            "truth": "s_lower_west"
+          },
+          {
+            "iou": 0.964961470445409,
+            "oracle_width_m": 1.560576,
+            "predicted_width_m": 1.598717671875,
+            "prediction": 11,
+            "signed_width_delta_m": 0.038141671875,
+            "truth": "e_upper_window_detail_2"
+          },
+          {
+            "iou": 0.9936708860759493,
+            "oracle_width_m": 0.646176,
+            "predicted_width_m": 0.646176,
+            "prediction": 14,
+            "signed_width_delta_m": 0.0,
+            "truth": "s_left_slab"
+          }
+        ],
+        "missed": 3,
+        "missed_ids": [
+          "e_lower_fernery_detail_3",
+          "s_added_water_heater_window_bank",
+          "s_plate_replacement"
+        ],
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "threshold": 0.75,
+        "truth_count": 9
+      }
+    ],
+    "novel_only": {
+      "all": [
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 9,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_left_slab",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.5,
+          "truth_count": 9
+        },
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 9,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_left_slab",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.75,
+          "truth_count": 9
+        }
+      ],
+      "alternative_including_two_uncertain_doors": [
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 11,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_left_slab",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_screen_french_like",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.5,
+          "truth_count": 11
+        },
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 11,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_left_slab",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_screen_french_like",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.75,
+          "truth_count": 11
+        }
+      ],
+      "excluding_supplied_opening": [
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.5,
+          "truth_count": 8
+        },
+        {
+          "count": 152,
+          "false_positive": 152,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "threshold": 0.75,
+          "truth_count": 8
+        }
+      ]
+    },
+    "one": {
+      "all": [
+        {
+          "count": 167,
+          "false_positive": 160,
+          "matched": 7,
+          "matched_width_mae_m": 0.17292095340401786,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 14,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_plate_replacement"
+          ],
+          "precision": 0.041916167664670656,
+          "recall": 0.7777777777777778,
+          "threshold": 0.5,
+          "truth_count": 9
+        },
+        {
+          "count": 167,
+          "false_positive": 161,
+          "matched": 6,
+          "matched_width_mae_m": 0.032930331054687505,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 14,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 3,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement"
+          ],
+          "precision": 0.03592814371257485,
+          "recall": 0.6666666666666666,
+          "threshold": 0.75,
+          "truth_count": 9
+        }
+      ],
+      "alternative_including_two_uncertain_doors": [
+        {
+          "count": 167,
+          "false_positive": 160,
+          "matched": 7,
+          "matched_width_mae_m": 0.17292095340401786,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 14,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 4,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "s_plate_replacement",
+            "s_screen_french_like"
+          ],
+          "precision": 0.041916167664670656,
+          "recall": 0.6363636363636364,
+          "threshold": 0.5,
+          "truth_count": 11
+        },
+        {
+          "count": 167,
+          "false_positive": 161,
+          "matched": 6,
+          "matched_width_mae_m": 0.032930331054687505,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 14,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 5,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement",
+            "s_screen_french_like"
+          ],
+          "precision": 0.03592814371257485,
+          "recall": 0.5454545454545454,
+          "threshold": 0.75,
+          "truth_count": 11
+        }
+      ],
+      "excluding_supplied_opening": [
+        {
+          "count": 166,
+          "false_positive": 160,
+          "matched": 6,
+          "matched_width_mae_m": 0.2017411123046875,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_plate_replacement"
+          ],
+          "precision": 0.03614457831325301,
+          "recall": 0.75,
+          "threshold": 0.5,
+          "truth_count": 8
+        },
+        {
+          "count": 166,
+          "false_positive": 161,
+          "matched": 5,
+          "matched_width_mae_m": 0.039516397265625,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            }
+          ],
+          "missed": 3,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement"
+          ],
+          "precision": 0.030120481927710843,
+          "recall": 0.625,
+          "threshold": 0.75,
+          "truth_count": 8
+        }
+      ]
+    },
+    "oracle": {
+      "all": [
+        {
+          "count": 9,
+          "false_positive": 0,
+          "matched": 9,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 8,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 9
+        },
+        {
+          "count": 9,
+          "false_positive": 0,
+          "matched": 9,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 8,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.75,
+          "truth_count": 9
+        }
+      ],
+      "alternative_including_two_uncertain_doors": [
+        {
+          "count": 9,
+          "false_positive": 0,
+          "matched": 9,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 8,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_porch_center",
+            "s_screen_french_like"
+          ],
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "threshold": 0.5,
+          "truth_count": 11
+        },
+        {
+          "count": 9,
+          "false_positive": 0,
+          "matched": 9,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 8,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_porch_center",
+            "s_screen_french_like"
+          ],
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "threshold": 0.75,
+          "truth_count": 11
+        }
+      ],
+      "excluding_supplied_opening": [
+        {
+          "count": 8,
+          "false_positive": 0,
+          "matched": 8,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.5,
+          "truth_count": 8
+        },
+        {
+          "count": 8,
+          "false_positive": 0,
+          "matched": 8,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 2.98704,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.6093439999999999,
+              "prediction": 1,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.38912,
+              "prediction": 2,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 2.999232,
+              "prediction": 3,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 3.950208,
+              "prediction": 4,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 4.352544,
+              "predicted_width_m": 4.352544,
+              "prediction": 5,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_plate_replacement"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.560576,
+              "prediction": 6,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 1.0,
+              "oracle_width_m": 2.023872,
+              "predicted_width_m": 2.023872,
+              "prediction": 7,
+              "signed_width_delta_m": 0.0,
+              "truth": "e_lower_fernery_detail_3"
+            }
+          ],
+          "missed": 0,
+          "missed_ids": [],
+          "precision": 1.0,
+          "recall": 1.0,
+          "threshold": 0.75,
+          "truth_count": 8
+        }
+      ]
+    },
+    "reviewed_seed_only": {
+      "all": [
+        {
+          "count": 1,
+          "false_positive": 0,
+          "matched": 1,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "threshold": 0.5,
+          "truth_count": 9
+        },
+        {
+          "count": 1,
+          "false_positive": 0,
+          "matched": 1,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "threshold": 0.75,
+          "truth_count": 9
+        }
+      ],
+      "alternative_including_two_uncertain_doors": [
+        {
+          "count": 1,
+          "false_positive": 0,
+          "matched": 1,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 10,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_screen_french_like",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "threshold": 0.5,
+          "truth_count": 11
+        },
+        {
+          "count": 1,
+          "false_positive": 0,
+          "matched": 1,
+          "matched_width_mae_m": 0.0,
+          "matched_width_max_absolute_m": 0.0,
+          "matches": [
+            {
+              "iou": 0.9936708860759493,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.646176,
+              "prediction": 0,
+              "signed_width_delta_m": 0.0,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 10,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_screen_french_like",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "threshold": 0.75,
+          "truth_count": 11
+        }
+      ],
+      "excluding_supplied_opening": [
+        {
+          "count": 0,
+          "false_positive": 0,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": null,
+          "recall": 0.0,
+          "threshold": 0.5,
+          "truth_count": 8
+        },
+        {
+          "count": 0,
+          "false_positive": 0,
+          "matched": 0,
+          "matched_width_mae_m": null,
+          "matched_width_max_absolute_m": null,
+          "matches": [],
+          "missed": 8,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_upper_window_detail_2",
+            "s_added_water_heater_window_bank",
+            "s_lower_west",
+            "s_plate_replacement",
+            "s_upper_east",
+            "s_upper_middle",
+            "s_upper_west"
+          ],
+          "precision": null,
+          "recall": 0.0,
+          "threshold": 0.75,
+          "truth_count": 8
+        }
+      ]
+    },
+    "zero": {
+      "all": [
+        {
+          "count": 15,
+          "false_positive": 8,
+          "matched": 7,
+          "matched_width_mae_m": 0.1804521880580357,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 0.892992258348049,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.698894642578125,
+              "prediction": 14,
+              "signed_width_delta_m": 0.052718642578124995,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_plate_replacement"
+          ],
+          "precision": 0.4666666666666667,
+          "recall": 0.7777777777777778,
+          "threshold": 0.5,
+          "truth_count": 9
+        },
+        {
+          "count": 15,
+          "false_positive": 9,
+          "matched": 6,
+          "matched_width_mae_m": 0.041716771484375,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.892992258348049,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.698894642578125,
+              "prediction": 14,
+              "signed_width_delta_m": 0.052718642578124995,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 3,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement"
+          ],
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "threshold": 0.75,
+          "truth_count": 9
+        }
+      ],
+      "alternative_including_two_uncertain_doors": [
+        {
+          "count": 15,
+          "false_positive": 8,
+          "matched": 7,
+          "matched_width_mae_m": 0.1804521880580357,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            },
+            {
+              "iou": 0.892992258348049,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.698894642578125,
+              "prediction": 14,
+              "signed_width_delta_m": 0.052718642578124995,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 4,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "s_plate_replacement",
+            "s_screen_french_like"
+          ],
+          "precision": 0.4666666666666667,
+          "recall": 0.6363636363636364,
+          "threshold": 0.5,
+          "truth_count": 11
+        },
+        {
+          "count": 15,
+          "false_positive": 9,
+          "matched": 6,
+          "matched_width_mae_m": 0.041716771484375,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.892992258348049,
+              "oracle_width_m": 0.646176,
+              "predicted_width_m": 0.698894642578125,
+              "prediction": 14,
+              "signed_width_delta_m": 0.052718642578124995,
+              "truth": "s_left_slab"
+            }
+          ],
+          "missed": 5,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "e_porch_center",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement",
+            "s_screen_french_like"
+          ],
+          "precision": 0.4,
+          "recall": 0.5454545454545454,
+          "threshold": 0.75,
+          "truth_count": 11
+        }
+      ],
+      "excluding_supplied_opening": [
+        {
+          "count": 14,
+          "false_positive": 8,
+          "matched": 6,
+          "matched_width_mae_m": 0.2017411123046875,
+          "matched_width_max_absolute_m": 1.0128646875,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            },
+            {
+              "iou": 0.6710637850407252,
+              "oracle_width_m": 3.950208,
+              "predicted_width_m": 2.9373433125,
+              "prediction": 12,
+              "signed_width_delta_m": -1.0128646875,
+              "truth": "s_added_water_heater_window_bank"
+            }
+          ],
+          "missed": 2,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_plate_replacement"
+          ],
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "threshold": 0.5,
+          "truth_count": 8
+        },
+        {
+          "count": 14,
+          "false_positive": 9,
+          "matched": 5,
+          "matched_width_mae_m": 0.039516397265625,
+          "matched_width_max_absolute_m": 0.05615731640625,
+          "matches": [
+            {
+              "iou": 0.9653099130392297,
+              "oracle_width_m": 2.98704,
+              "predicted_width_m": 3.0283598964843748,
+              "prediction": 0,
+              "signed_width_delta_m": 0.041319896484375,
+              "truth": "s_upper_west"
+            },
+            {
+              "iou": 0.9732206747421988,
+              "oracle_width_m": 4.38912,
+              "predicted_width_m": 4.408443099609375,
+              "prediction": 1,
+              "signed_width_delta_m": 0.019323099609374998,
+              "truth": "s_upper_east"
+            },
+            {
+              "iou": 0.9344709156839792,
+              "oracle_width_m": 1.6093439999999999,
+              "predicted_width_m": 1.66550131640625,
+              "prediction": 3,
+              "signed_width_delta_m": 0.05615731640625,
+              "truth": "s_upper_middle"
+            },
+            {
+              "iou": 0.9583619499200666,
+              "oracle_width_m": 2.999232,
+              "predicted_width_m": 3.041872001953125,
+              "prediction": 5,
+              "signed_width_delta_m": 0.042640001953125,
+              "truth": "s_lower_west"
+            },
+            {
+              "iou": 0.964961470445409,
+              "oracle_width_m": 1.560576,
+              "predicted_width_m": 1.598717671875,
+              "prediction": 11,
+              "signed_width_delta_m": 0.038141671875,
+              "truth": "e_upper_window_detail_2"
+            }
+          ],
+          "missed": 3,
+          "missed_ids": [
+            "e_lower_fernery_detail_3",
+            "s_added_water_heater_window_bank",
+            "s_plate_replacement"
+          ],
+          "precision": 0.35714285714285715,
+          "recall": 0.625,
+          "threshold": 0.75,
+          "truth_count": 8
+        }
+      ]
+    }
+  },
+  "protocol_sha256": "bb3fd9bc7cc12204e430c4d1f8c7a15e6777eb67cd1b5daedb4ecaba2b0e6e8a",
+  "request_sha256": "95550fc490be6d7c839297feeda78403ae021861f1eb4b077038f92bb4c4efa1",
+  "reviewed_opening_asset": {
+    "class": "door",
+    "height_m": 1.9141439999999998,
+    "id": "s_left_slab",
+    "rectangle_m": [
+      [
+        5.839968,
+        0.36576
+      ],
+      [
+        6.486144,
+        0.36576
+      ],
+      [
+        6.486144,
+        2.279904
+      ],
+      [
+        5.839968,
+        2.279904
+      ]
+    ],
+    "scope": "reviewed HABS drawing outline, south elevation; local metric coordinates, +X right and +Y up from submitted wall-panel lower left, no wall depth or world registration",
+    "source_sheet": "16502b869e851b41f054a19e0b01284b2ea3656d1288e16774be10d9c5f7bce3",
+    "width_m": 0.646176
+  },
+  "selected_seed": {
+    "candidate_uncovered_before_review": 71,
+    "class": "door",
+    "confidence": 0.2421276718378067,
+    "index": 14,
+    "newly_proposed_after_review": 152,
+    "related_after_review": 153
+  }
+}

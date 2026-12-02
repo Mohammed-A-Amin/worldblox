@@ -1,0 +1,6 @@
+{
+ "policy":"After inspecting the two prior camera groups, first retain all original three-view sparse estimates. Reuse their tie points; only on rejected source boxes run the frozen facade-aligned photometric sweep. Preserve peer reservations and reject weak or ambiguous depth. No extra detector pass or instance-specific edit.",
+ "development":"Coverage and already graded views in both tested camera groups motivated the selector. Their outcomes are retrospective.",
+ "fresh_camera":"DSC_0301.JPG, chosen before loading its pixels or projecting the selective result. Its camera looks toward the second elevation with lower pitch than heldout DSC_0303. Same physical facade and benchmark calibration.",
+ "acceptance":"Grade target elevation in fresh photo with one-to-one box IoU >=0.5, separately report projected predictions outside labeled area, solid probe hits and scan distances. Keep every rejected and accepted source box."
+}

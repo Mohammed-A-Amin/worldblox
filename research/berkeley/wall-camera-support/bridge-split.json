@@ -1,0 +1,64 @@
+{
+ "chosen": [
+  {
+   "endpoints": [
+    223,
+    230
+   ],
+   "fraction": 0.25,
+   "id": "332129541",
+   "sequence": "1309457",
+   "sequence_index": 225
+  },
+  {
+   "endpoints": [
+    223,
+    230
+   ],
+   "fraction": 0.5,
+   "id": "332129543",
+   "sequence": "1309457",
+   "sequence_index": 226
+  },
+  {
+   "endpoints": [
+    223,
+    230
+   ],
+   "fraction": 0.75,
+   "id": "332129547",
+   "sequence": "1309457",
+   "sequence_index": 228
+  },
+  {
+   "endpoints": [
+    184,
+    188
+   ],
+   "fraction": 0.25,
+   "id": "332134431",
+   "sequence": "1309465",
+   "sequence_index": 185
+  },
+  {
+   "endpoints": [
+    184,
+    188
+   ],
+   "fraction": 0.5,
+   "id": "332134435",
+   "sequence": "1309465",
+   "sequence_index": 186
+  },
+  {
+   "endpoints": [
+    184,
+    188
+   ],
+   "fraction": 0.75,
+   "id": "332134439",
+   "sequence": "1309465",
+   "sequence_index": 187
+  }
+ ]
+}

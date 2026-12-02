@@ -1,0 +1,9 @@
+# P71 roof transfer test
+
+Exclude the three P70 buildings. Use intact mapped footprints of at least 25 m² wholly within the Berkeley box. Sort by footprint area and feature ID, divide into four equally sized groups, and take the five lowest SHA-256 hashes of feature IDs in each group. This samples small through large features without consulting roof residuals. The selection includes building parts and adjoining structures. It is a within-campus transfer check.
+
+Run prepare.py with --transfer. Use 2021 returns for construction and the older survey for evaluation. Retain P70's minimum of 20 accepted cells and 12% of footprint area. Compile the full P68 configuration with --return-planes --transfer-roofs. The comparison is P68, so its original roof remains at the three P70 development sites in both exports.
+
+Run grade.py on the control and candidate with --transfer to score exported roof triangles against older planar returns. Run terrain-resolution/grade.py on the same two exports with --per-feature and --output research/transfer/return-roofs/transfer-dsm.json to compare with older first returns. Then run summarize.py. Count all selected, fitted, graded and improved features. Report both point-weighted and building-level metrics. The two reference surfaces can disagree at canopy overlaps or altered structures. Neither flight labels all individual roof details. Inspect Anthony Hall from a mapped pedestrian path with identical cameras.
+
+After grading the frozen sample, diagnose any fallback to an estimated roof height. A second, post-hoc variant adds --preserve-measured. Re-run the compiler using the normal measurement source if the new procedure selects the generic height prior. Re-grade the same sample with --transfer --preserve and compare actual meshes between candidate exports using check_fallback.py. This second comparison is an in-sample repair.

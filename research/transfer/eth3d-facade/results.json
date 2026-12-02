@@ -1,0 +1,100 @@
+{
+  "a-selective": {
+    "construction_proposals_by_view": {
+      "DSC_0347.JPG": 29,
+      "DSC_0349.JPG": 29,
+      "DSC_0351.JPG": 25
+    },
+    "exported_quads": 24,
+    "heldout_matched_boxes_at_iou_0_5": 20,
+    "heldout_reference_boxes": 33,
+    "min_to_max_per_opening_median_laser_m": [
+      0.006583207496589121,
+      0.662352536429291
+    ],
+    "projections_outside_annotated_region": 4,
+    "skip_reason": null,
+    "solid_control_hits": 0,
+    "solid_control_total": 10,
+    "statuses": {
+      "kept_sparse": 24,
+      "no_visible_semantic_or_texture_consensus": 5
+    },
+    "unmatched_reference_boxes": 13,
+    "unmatched_visible_projected_quads": 0
+  },
+  "a-sparse": {
+    "construction_proposals_by_view": {
+      "DSC_0347.JPG": 29,
+      "DSC_0349.JPG": 29,
+      "DSC_0351.JPG": 25
+    },
+    "exported_quads": 24,
+    "heldout_matched_boxes_at_iou_0_5": 20,
+    "heldout_reference_boxes": 33,
+    "min_to_max_per_opening_median_laser_m": [
+      0.006583207496589121,
+      0.662352536429291
+    ],
+    "projections_outside_annotated_region": 4,
+    "skip_reason": null,
+    "solid_control_hits": 0,
+    "solid_control_total": 10,
+    "statuses": {
+      "accepted": 24,
+      "insufficient_plane_support": 1,
+      "insufficient_three_view_consensus": 4
+    },
+    "unmatched_reference_boxes": 13,
+    "unmatched_visible_projected_quads": 0
+  },
+  "b-selective": {
+    "construction_proposals_by_view": {
+      "DSC_0390.JPG": 13,
+      "DSC_0392.JPG": 9,
+      "DSC_0393.JPG": 10
+    },
+    "exported_quads": 6,
+    "heldout_matched_boxes_at_iou_0_5": 6,
+    "heldout_reference_boxes": 17,
+    "min_to_max_per_opening_median_laser_m": [
+      0.012416805001410002,
+      0.0811334079932952
+    ],
+    "projections_outside_annotated_region": 0,
+    "skip_reason": null,
+    "solid_control_hits": 0,
+    "solid_control_total": 10,
+    "statuses": {
+      "accepted": 1,
+      "kept_sparse": 5,
+      "no_visible_semantic_or_texture_consensus": 4
+    },
+    "unmatched_reference_boxes": 11,
+    "unmatched_visible_projected_quads": 0
+  },
+  "b-sparse": {
+    "construction_proposals_by_view": {
+      "DSC_0390.JPG": 13,
+      "DSC_0392.JPG": 9,
+      "DSC_0393.JPG": 10
+    },
+    "exported_quads": 5,
+    "heldout_matched_boxes_at_iou_0_5": 5,
+    "heldout_reference_boxes": 17,
+    "min_to_max_per_opening_median_laser_m": [
+      0.012416805001410002,
+      0.0811334079932952
+    ],
+    "projections_outside_annotated_region": 0,
+    "skip_reason": null,
+    "solid_control_hits": 0,
+    "solid_control_total": 10,
+    "statuses": {
+      "accepted": 5,
+      "insufficient_three_view_consensus": 5
+    },
+    "unmatched_reference_boxes": 12,
+    "unmatched_visible_projected_quads": 0
+  }
+}

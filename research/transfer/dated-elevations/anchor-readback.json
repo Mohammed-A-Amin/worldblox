@@ -1,0 +1,77 @@
+[
+  {
+    "package": "campus-checked-planar",
+    "courtyard_height_above_sidewalk_m": 6.038069072677317,
+    "peak_above_sidewalk_m": 18.09643975297493,
+    "facades": {
+      "east": {
+        "samples": 258,
+        "glazing_at_inferred_depth": 0,
+        "framing_forward_of_panel": 6,
+        "endpoint_roof_heights_m": [
+          19.437348006609227,
+          16.768681140594907
+        ]
+      },
+      "south": {
+        "samples": 169,
+        "glazing_at_inferred_depth": 0,
+        "framing_forward_of_panel": 5,
+        "endpoint_roof_heights_m": [
+          21.399822677896353,
+          19.491826562638416
+        ]
+      }
+    }
+  },
+  {
+    "package": "campus-dated-anchor",
+    "courtyard_height_above_sidewalk_m": 10.500000391402665,
+    "peak_above_sidewalk_m": 50.29199830094856,
+    "facades": {
+      "east": {
+        "samples": 258,
+        "glazing_at_inferred_depth": 258,
+        "framing_forward_of_panel": 0,
+        "endpoint_roof_heights_m": [
+          51.63290655458286,
+          48.96423968856854
+        ]
+      },
+      "south": {
+        "samples": 169,
+        "glazing_at_inferred_depth": 169,
+        "framing_forward_of_panel": 0,
+        "endpoint_roof_heights_m": [
+          53.595381225869986,
+          51.68738511061205
+        ]
+      }
+    }
+  },
+  {
+    "package": "campus-anchor-elevations",
+    "courtyard_height_above_sidewalk_m": 10.500000391402665,
+    "peak_above_sidewalk_m": 50.35700074235481,
+    "facades": {
+      "east": {
+        "samples": 258,
+        "glazing_at_inferred_depth": 258,
+        "framing_forward_of_panel": 258,
+        "endpoint_roof_heights_m": [
+          51.69790899598911,
+          49.02924212997479
+        ]
+      },
+      "south": {
+        "samples": 169,
+        "glazing_at_inferred_depth": 169,
+        "framing_forward_of_panel": 169,
+        "endpoint_roof_heights_m": [
+          53.660383667276236,
+          51.7523875520183
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "run": 1,
+    "mounts": 3,
+    "inside_both": 3,
+    "max_reach_m": 0.28820219201645914
+  },
+  {
+    "run": 2,
+    "mounts": 4,
+    "inside_both": 4,
+    "max_reach_m": 0.22116402345866032
+  },
+  {
+    "run": 4,
+    "mounts": 5,
+    "inside_both": 5,
+    "max_reach_m": 0.8295122199861924
+  },
+  {
+    "run": 6,
+    "mounts": 11,
+    "inside_both": 11,
+    "max_reach_m": 0.27885156073193973
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask": {
+    "w24024509": {
+      "valid": 540,
+      "mae_m": 0.5530240483521248,
+      "bias_m": 0.5529593799060208,
+      "p90_abs_m": 1.0733518383355745,
+      "max_mesh_sample_m": 114.70731424591096,
+      "max_ref_sample_m": 112.9784271171264
+    },
+    "w24025048": {
+      "valid": 1073,
+      "mae_m": 0.35120304080276565,
+      "bias_m": 0.3488282674648472,
+      "p90_abs_m": 0.5886005582473276,
+      "max_mesh_sample_m": 112.15824092353293,
+      "max_ref_sample_m": 111.91968633977348
+    },
+    "w25887540": {
+      "valid": 103,
+      "mae_m": 3.509050795328876,
+      "bias_m": 3.509050795328876,
+      "p90_abs_m": 8.206500158257684,
+      "max_mesh_sample_m": 117.93032719314206,
+      "max_ref_sample_m": 106.57826721756621,
+      "bearing_bins": 30,
+      "visible_sample_skyline_mae_deg": 6.916267431211432,
+      "visible_sample_skyline_peak_error_deg": 22.421281547063955
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask-returnplanes": {
+    "w24024509": {
+      "valid": 540,
+      "mae_m": 0.12308666278046032,
+      "bias_m": 0.10218166023726007,
+      "p90_abs_m": 0.2260289939528974,
+      "max_mesh_sample_m": 112.92133335142319,
+      "max_ref_sample_m": 112.9784271171264
+    },
+    "w24025048": {
+      "valid": 1073,
+      "mae_m": 0.10388186468218576,
+      "bias_m": 0.06028619039947343,
+      "p90_abs_m": 0.21322564649159978,
+      "max_mesh_sample_m": 111.80409377004769,
+      "max_ref_sample_m": 111.91968633977348
+    },
+    "w25887540": {
+      "valid": 103,
+      "mae_m": 0.19825250639502573,
+      "bias_m": 0.14588897315316743,
+      "p90_abs_m": 0.425105331108915,
+      "max_mesh_sample_m": 106.90218618123185,
+      "max_ref_sample_m": 106.57826721756621,
+      "bearing_bins": 30,
+      "visible_sample_skyline_mae_deg": 0.3583311302803745,
+      "visible_sample_skyline_peak_error_deg": 1.9590013475984869
+    }
+  }
+}

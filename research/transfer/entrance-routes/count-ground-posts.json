@@ -1,0 +1,65 @@
+{
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.12": {
+    "changed_posts": 356,
+    "outside_stairs": 318,
+    "inside_building": 34,
+    "survey": {
+      "all": {
+        "pairs": 261,
+        "mean_before_m": 4.530505657196045,
+        "mean_after_m": 4.518144130706787,
+        "improved_over_5cm": 123,
+        "worsened_over_5cm": 96
+      },
+      "outside_stairs": {
+        "pairs": 231,
+        "mean_before_m": 4.4125800132751465,
+        "mean_after_m": 4.400842666625977,
+        "improved_over_5cm": 108,
+        "worsened_over_5cm": 85
+      }
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.9": {
+    "changed_posts": 347,
+    "outside_stairs": 309,
+    "inside_building": 34,
+    "survey": {
+      "all": {
+        "pairs": 253,
+        "mean_before_m": 4.453747272491455,
+        "mean_after_m": 4.43070650100708,
+        "improved_over_5cm": 114,
+        "worsened_over_5cm": 88
+      },
+      "outside_stairs": {
+        "pairs": 223,
+        "mean_before_m": 4.321264743804932,
+        "mean_after_m": 4.300241947174072,
+        "improved_over_5cm": 96,
+        "worsened_over_5cm": 77
+      }
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-groundcount0.35-protected": {
+    "changed_posts": 214,
+    "outside_stairs": 188,
+    "inside_building": 0,
+    "survey": {
+      "all": {
+        "pairs": 178,
+        "mean_before_m": 4.383661270141602,
+        "mean_after_m": 4.354122638702393,
+        "improved_over_5cm": 83,
+        "worsened_over_5cm": 59
+      },
+      "outside_stairs": {
+        "pairs": 158,
+        "mean_before_m": 4.216089725494385,
+        "mean_after_m": 4.187859058380127,
+        "improved_over_5cm": 72,
+        "worsened_over_5cm": 52
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "feature_height": {
+    "count": 80,
+    "scores": {
+      "base": {
+        "mae_m": 0.5265874113799033,
+        "within10cm": 5
+      },
+      "added": {
+        "mae_m": 0.09903219275370334,
+        "within10cm": 48
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.4882053354634081,
+        "within10cm": 9
+      }
+    }
+  },
+  "three_metre_neighborhood": {
+    "count": 137,
+    "scores": {
+      "base": {
+        "mae_m": 0.39730070339184215,
+        "within10cm": 6
+      },
+      "added": {
+        "mae_m": 0.14688102240393977,
+        "within10cm": 49
+      },
+      "half_pitch_shift": {
+        "mae_m": 0.3748878123457136,
+        "within10cm": 10
+      }
+    }
+  }
+}

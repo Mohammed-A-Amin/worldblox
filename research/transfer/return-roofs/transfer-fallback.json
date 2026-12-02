@@ -1,0 +1,18 @@
+{
+  "changed_vs_unguarded": [
+    "r05_c04_w431330592_0_0_0_building"
+  ],
+  "pairs": 12222,
+  "features": 20,
+  "improved": 19,
+  "unchanged": 1,
+  "worsened": 0,
+  "pooled_mae_m": [
+    0.6682118805239436,
+    0.22084229272078323
+  ],
+  "median_feature_mae_m": [
+    0.47707593407939625,
+    0.13394216247809432
+  ]
+}

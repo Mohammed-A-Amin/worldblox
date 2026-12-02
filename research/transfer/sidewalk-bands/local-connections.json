@@ -1,0 +1,29 @@
+{
+  "road_edge": {
+    "sides": 64,
+    "components": 110,
+    "area_m2": 5621.689006207646,
+    "isolated_components": 35,
+    "isolated_area_m2": 2039.0139842950862
+  },
+  "fixed": {
+    "sides": 64,
+    "components": 110,
+    "area_m2": 4016.2952065944924,
+    "isolated_components": 29,
+    "isolated_area_m2": 1287.7248961458495
+  },
+  "local": {
+    "sides": 64,
+    "components": 112,
+    "area_m2": 3887.0495133696977,
+    "isolated_components": 29,
+    "isolated_area_m2": 1248.695023837865,
+    "sides_changed_over_10cm": 14,
+    "camera": {
+      "way": "w698999083",
+      "side": "right",
+      "gap_m": 6.723515949791069
+    }
+  }
+}

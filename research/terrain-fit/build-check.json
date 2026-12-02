@@ -1,0 +1,238 @@
+{
+  "baseline": {
+    "assembly_sha256": "552ba5152ca121b1c9feaf901978468949a06569c354f6f6aff70c92deaccd10",
+    "groundcover_at_or_above": 17961,
+    "independent_ground": {
+      "compared_samples": 50105,
+      "median_absolute_m": 0.06957913428524876,
+      "median_signed_m": 0.04578510473601227,
+      "p90_absolute_m": 0.29791114349724807
+    },
+    "quality": {
+      "features": 400,
+      "largest_mesh_triangles": 18936,
+      "mapped_doors": 34,
+      "mesh_count": 1030,
+      "roof_methods": {
+        "airborne surface reconstruction": 395,
+        "tag or height prior": 7
+      },
+      "triangles": 1538346,
+      "unregistered_facades": 401
+    },
+    "routes": {
+      "by_kind": {
+        "bridge": {
+          "below_terrain": 4,
+          "material_present_at_or_above_terrain": 118
+        },
+        "road": {
+          "material_present_at_or_above_terrain": 18281
+        },
+        "steps": {
+          "below_terrain": 108,
+          "material_present_at_or_above_terrain": 752
+        }
+      },
+      "by_status": {
+        "below_terrain": 112,
+        "material_present_at_or_above_terrain": 19151
+      },
+      "samples": 19263
+    },
+    "verification": {
+      "meshes_with_topology_defects": [],
+      "paved_surface_seam_area_m2": 503.29742706958456,
+      "paved_surface_unmatched_seam_area_m2": 0.1040561391696844,
+      "physical_extents_m": [
+        1566.136605834961,
+        236.06870651245117,
+        810.2565734863282
+      ],
+      "reloaded_meshes": 1030,
+      "shared_edges_with_paved_surfaces": 109,
+      "shared_terrain_edges_checked": 115,
+      "studio_import": "requires local Roblox Studio inspection",
+      "tiles": 66,
+      "triangles": 1538346,
+      "unique_building_features": 400
+    }
+  },
+  "candidate": {
+    "assembly_sha256": "170461c38ec9c9236936774e80ef3052542175f9b9b68bcbe5aeff7e4beaec92",
+    "groundcover_at_or_above": 17961,
+    "independent_ground": {
+      "compared_samples": 50105,
+      "median_absolute_m": 0.0661171121737425,
+      "median_signed_m": 0.04416651620506684,
+      "p90_absolute_m": 0.257559429940778
+    },
+    "quality": {
+      "features": 400,
+      "largest_mesh_triangles": 18936,
+      "mapped_doors": 34,
+      "mesh_count": 1030,
+      "roof_methods": {
+        "airborne surface reconstruction": 395,
+        "tag or height prior": 7
+      },
+      "triangles": 1538346,
+      "unregistered_facades": 401
+    },
+    "routes": {
+      "by_kind": {
+        "bridge": {
+          "below_terrain": 6,
+          "material_present_at_or_above_terrain": 116
+        },
+        "road": {
+          "material_present_at_or_above_terrain": 18281
+        },
+        "steps": {
+          "below_terrain": 84,
+          "material_present_at_or_above_terrain": 776
+        }
+      },
+      "by_status": {
+        "below_terrain": 90,
+        "material_present_at_or_above_terrain": 19173
+      },
+      "samples": 19263
+    },
+    "verification": {
+      "meshes_with_topology_defects": [],
+      "paved_surface_seam_area_m2": 503.29742706958456,
+      "paved_surface_unmatched_seam_area_m2": 0.1040561391696844,
+      "physical_extents_m": [
+        1566.136605834961,
+        236.06870651245117,
+        810.2565734863282
+      ],
+      "reloaded_meshes": 1030,
+      "shared_edges_with_paved_surfaces": 109,
+      "shared_terrain_edges_checked": 115,
+      "studio_import": "requires local Roblox Studio inspection",
+      "tiles": 66,
+      "triangles": 1538346,
+      "unique_building_features": 400
+    }
+  },
+  "gltf_errors": 0,
+  "gltf_warnings": 0,
+  "introduced_by_kind": {
+    "bridge": 2,
+    "steps": 10
+  },
+  "landmark_assembly": {
+    "campus_source_sha256": "170461c38ec9c9236936774e80ef3052542175f9b9b68bcbe5aeff7e4beaec92",
+    "feature_id": "w24024509",
+    "inserted_nodes": [
+      "accessible_door",
+      "balusters",
+      "balusters_02",
+      "blind_slat",
+      "bronze",
+      "cast_bead",
+      "cast_surround",
+      "door_glass",
+      "elevations_base_stone_0",
+      "elevations_base_stone_1",
+      "elevations_breast_coping_0",
+      "elevations_brick_breasts_0",
+      "elevations_capitals_0",
+      "elevations_cast_iron_0",
+      "elevations_cornice_brackets_0",
+      "elevations_courses_0",
+      "elevations_end_panels_0",
+      "elevations_glazing_0",
+      "elevations_pilaster_flutes_0",
+      "elevations_pilasters_0",
+      "elevations_sills_0",
+      "elevations_spandrel_0",
+      "elevations_west_door_joinery_0",
+      "elevations_west_door_leaf_0",
+      "elevations_west_door_liner_0",
+      "elevations_west_transom_0",
+      "elevations_window_hoods_0",
+      "elevations_window_reveals_0",
+      "elevations_window_sash_0",
+      "elevations_window_sash_1",
+      "finials",
+      "globe",
+      "mahogany",
+      "masonry_wall_00",
+      "masonry_wall_01",
+      "masonry_wall_02",
+      "masonry_wall_03",
+      "masonry_wall_04",
+      "masonry_wall_05",
+      "masonry_wall_06",
+      "masonry_wall_07",
+      "masonry_wall_08",
+      "masonry_wall_09",
+      "masonry_wall_10",
+      "masonry_wall_11",
+      "porch_cast",
+      "porch_panel",
+      "porch_stone",
+      "roof_brick",
+      "roof_copper",
+      "roof_glass",
+      "roof_iron",
+      "roof_slate",
+      "roof_stone",
+      "roof_wood",
+      "window_glass_cool",
+      "window_glass_shade",
+      "window_sash"
+    ],
+    "khronos_gltf_validator": {
+      "errors": 0,
+      "infos": 131,
+      "warnings": 0
+    },
+    "landmark_source_sha256": "24b243aff1d3c027f4ec7ccfc54822d403e4a3568120150bf2cfdc26020996ef",
+    "output_node_count": 1066,
+    "output_sha256": "dc5778b3ce19e74c51055b07410fded6d418065226e542106679a8d9b34c959e",
+    "preserved_nodes": 1008,
+    "removed_old_nodes": [
+      "r03_c05_w24024509_0_0_0_building",
+      "r03_c05_w24024509_0_10_0_portico_stairs_left",
+      "r03_c05_w24024509_0_11_0_portico_stairs_right",
+      "r03_c05_w24024509_0_12_0_portico_landing_step_0",
+      "r03_c05_w24024509_0_13_0_portico_landing_step_1",
+      "r03_c05_w24024509_0_14_0_portico_landing_step_2",
+      "r03_c05_w24024509_0_15_0_portico_landing_step_3",
+      "r03_c05_w24024509_0_16_0_portico_landing_step_4",
+      "r03_c05_w24024509_0_17_0_portico_landing_step_5",
+      "r03_c05_w24024509_0_18_0_portico_landing_step_6",
+      "r03_c05_w24024509_0_19_0_portico_landing_step_7",
+      "r03_c05_w24024509_0_1_0_observed_openings",
+      "r03_c05_w24024509_0_20_0_portico_landing_step_8",
+      "r03_c05_w24024509_0_21_0_mapped_doors",
+      "r03_c05_w24024509_0_2_0_observed_openings_textured",
+      "r03_c05_w24024509_0_3_0_observed_masonry",
+      "r03_c05_w24024509_0_4_0_portico_canopy",
+      "r03_c05_w24024509_0_5_0_portico_arch",
+      "r03_c05_w24024509_0_6_0_portico_pier_left",
+      "r03_c05_w24024509_0_7_0_portico_pier_right",
+      "r03_c05_w24024509_0_8_0_portico_upper_landing",
+      "r03_c05_w24024509_0_9_0_portico_front_landing"
+    ],
+    "source_node_count": 1030,
+    "translated_east_up_south_m": [
+      -30.12613349089088,
+      35.52558898925781,
+      43.57626447634556
+    ],
+    "verification": "Reopened GLB. Matched every retained and inserted mesh's primitive definitions, topology, vertex attributes, materials and encoded image bytes by recursive content fingerprints. Every retained world transform is numerically identical. Each inserted world transform equals its original plus the origin difference."
+  },
+  "persistent": 78,
+  "resolved_by_kind": {
+    "steps": 34
+  },
+  "tile_and_assembly_glbs_checked": 68,
+  "ways": 2577,
+  "ways_with_findings_after": 74,
+  "ways_with_findings_before": 87
+}

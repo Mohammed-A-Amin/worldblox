@@ -1,0 +1,19 @@
+{
+  "source": "https://whoownsthepast.com/wp-content/uploads/2015/11/davishouse_sk_photo1.jpg",
+  "size_px": [640,480],
+  "horizontal_segments": [[15.9,148.8,95.8,114.5],[95.3,114.7,203.3,72.3],[224.3,207.4,366.8,190.1],[353,201.1,224.2,214.3],[527,207,481.8,210.4],[318.2,233.9,361.9,231.7]],
+  "vertical_segments": [[313,229.5,306.7,289.5],[167.5,148,160,197.2],[131,158.2,125,193.2],[50.3,193.6,56.6,162.1],[579.2,248.1,579.6,219.4],[231.1,235.7,224.2,286.9]],
+  "west_corner_belt_px": [24.7,231.3],
+  "west_corner_eave_px": [37.5,155.5],
+  "assumed_belt_m": 134.445,
+  "assumed_eave_m": 138.16,
+  "controls_note": "Manually identified architectural line families and the apparent west corner. Endpoints of long line segments follow image line detections. The two height correspondences and map-corner identity are hypotheses.",
+  "openings": [
+    {"type":"sash","corners":[[56.6,162.1],[83.5,153],[76.5,189],[50.3,194]]},
+    {"type":"balcony_door","corners":[[133,135],[192,116],[179,194],[121,205]]},
+    {"type":"sash","corners":[[241,97],[331,69],[324,135],[233,153]]},
+    {"type":"sash","corners":[[234,243],[267,239],[259,297],[225,299]]},
+    {"type":"lower_opening","corners":[[316,234],[362,231],[354,315],[307,317]]},
+    {"type":"sash","corners":[[495,231],[577,227],[576,290],[489,290]]}
+  ]
+}

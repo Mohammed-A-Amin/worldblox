@@ -1,0 +1,172 @@
+{
+  "buildings": 18,
+  "median_abs_m": [
+    1.5408306121826172,
+    1.708714246749878
+  ],
+  "more_accurate": 9,
+  "rows": [
+    {
+      "id": "w826209243",
+      "aerial_median_relief_m": 5.869998931884766,
+      "baseline_and_candidate_m": [
+        8.0,
+        7.355776309967041
+      ],
+      "reference_sites": 10
+    },
+    {
+      "id": "w313188875",
+      "aerial_median_relief_m": 9.631664276123047,
+      "baseline_and_candidate_m": [
+        8.0,
+        9.138665199279785
+      ],
+      "reference_sites": 10
+    },
+    {
+      "id": "w473598532",
+      "aerial_median_relief_m": 7.3300018310546875,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.300527095794678
+      ],
+      "reference_sites": 5
+    },
+    {
+      "id": "w312181848",
+      "aerial_median_relief_m": 8.94582748413086,
+      "baseline_and_candidate_m": [
+        8.0,
+        8.183932304382324
+      ],
+      "reference_sites": 6
+    },
+    {
+      "id": "w24025037",
+      "aerial_median_relief_m": 15.501667022705078,
+      "baseline_and_candidate_m": [
+        8.0,
+        13.141755104064941
+      ],
+      "reference_sites": 6
+    },
+    {
+      "id": "r1734951",
+      "aerial_median_relief_m": 8.080001831054688,
+      "baseline_and_candidate_m": [
+        8.0,
+        7.995397567749023
+      ],
+      "reference_sites": 51
+    },
+    {
+      "id": "w185769351",
+      "aerial_median_relief_m": 8.2449951171875,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.501256465911865
+      ],
+      "reference_sites": 7
+    },
+    {
+      "id": "w278589018",
+      "aerial_median_relief_m": 8.645004272460938,
+      "baseline_and_candidate_m": [
+        8.0,
+        4.24470853805542
+      ],
+      "reference_sites": 5
+    },
+    {
+      "id": "w473598522",
+      "aerial_median_relief_m": 7.021247863769531,
+      "baseline_and_candidate_m": [
+        8.0,
+        5.478417873382568
+      ],
+      "reference_sites": 26
+    },
+    {
+      "id": "w473598508",
+      "aerial_median_relief_m": 10.595001220703125,
+      "baseline_and_candidate_m": [
+        8.0,
+        8.40347671508789
+      ],
+      "reference_sites": 6
+    },
+    {
+      "id": "w473598491",
+      "aerial_median_relief_m": 10.027503967285156,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.795349597930908
+      ],
+      "reference_sites": 8
+    },
+    {
+      "id": "w473598566",
+      "aerial_median_relief_m": 6.5500030517578125,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.160912036895752
+      ],
+      "reference_sites": 6
+    },
+    {
+      "id": "w270518509",
+      "aerial_median_relief_m": 10.420005798339844,
+      "baseline_and_candidate_m": [
+        8.0,
+        8.746315956115723
+      ],
+      "reference_sites": 11
+    },
+    {
+      "id": "w473598447",
+      "aerial_median_relief_m": 6.945003509521484,
+      "baseline_and_candidate_m": [
+        8.0,
+        5.876253128051758
+      ],
+      "reference_sites": 12
+    },
+    {
+      "id": "w473598485",
+      "aerial_median_relief_m": 8.464996337890625,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.601348876953125
+      ],
+      "reference_sites": 6
+    },
+    {
+      "id": "w473598462",
+      "aerial_median_relief_m": 11.940010070800781,
+      "baseline_and_candidate_m": [
+        8.0,
+        9.201974868774414
+      ],
+      "reference_sites": 8
+    },
+    {
+      "id": "w185769353",
+      "aerial_median_relief_m": 11.395004272460938,
+      "baseline_and_candidate_m": [
+        8.0,
+        8.648641586303711
+      ],
+      "reference_sites": 7
+    },
+    {
+      "id": "w473598409",
+      "aerial_median_relief_m": 11.520004272460938,
+      "baseline_and_candidate_m": [
+        8.0,
+        6.940977096557617
+      ],
+      "reference_sites": 9
+    }
+  ]
+}

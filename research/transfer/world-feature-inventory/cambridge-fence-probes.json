@@ -1,0 +1,41 @@
+{
+  "gate-1619379697": {
+    "sites": 11,
+    "top_hits": [
+      0,
+      0
+    ],
+    "columns_with_any_material_surface": [
+      0,
+      0
+    ]
+  },
+  "w131662339:rail0": {
+    "sites": 87,
+    "top_hits": [
+      0,
+      87
+    ]
+  },
+  "w149032867:rail0": {
+    "sites": 27,
+    "top_hits": [
+      0,
+      27
+    ]
+  },
+  "w149032867:rail1": {
+    "sites": 2,
+    "top_hits": [
+      0,
+      2
+    ]
+  },
+  "w780634438:rail0": {
+    "sites": 17,
+    "top_hits": [
+      0,
+      17
+    ]
+  }
+}

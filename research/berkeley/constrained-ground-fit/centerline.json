@@ -1,0 +1,57 @@
+{
+  "affected_ways": {
+    "bridge": {
+      "after": 2,
+      "before": 2,
+      "new": 0,
+      "resolved": 0
+    },
+    "steps": {
+      "after": 64,
+      "before": 85,
+      "new": 0,
+      "resolved": 21
+    }
+  },
+  "by_kind": {
+    "bridge": {
+      "after_buried": 4,
+      "after_over_50cm_deep": 1,
+      "before_buried": 4,
+      "before_over_50cm_deep": 1,
+      "new_burial": 0,
+      "new_clearance_over_30cm": 0,
+      "new_depth_over_50cm": 0,
+      "resolved_burial": 0,
+      "samples": 122
+    },
+    "road": {
+      "after_buried": 0,
+      "after_over_50cm_deep": 0,
+      "before_buried": 0,
+      "before_over_50cm_deep": 0,
+      "new_burial": 0,
+      "new_clearance_over_30cm": 0,
+      "new_depth_over_50cm": 0,
+      "resolved_burial": 0,
+      "samples": 18281
+    },
+    "steps": {
+      "after_buried": 78,
+      "after_over_50cm_deep": 13,
+      "before_buried": 108,
+      "before_over_50cm_deep": 14,
+      "new_burial": 0,
+      "new_clearance_over_30cm": 0,
+      "new_depth_over_50cm": 0,
+      "resolved_burial": 30,
+      "samples": 860
+    }
+  },
+  "candidate": "dde9651ed693a7df837ea9f8e165b9bdc3fceb8cea98fad1673130023f88b022",
+  "original": "cf1dad8a1c7aedb40e93271d143cab0688eafa4b6b1ac19720d96c81d7776e91",
+  "source_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+    "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+  }
+}

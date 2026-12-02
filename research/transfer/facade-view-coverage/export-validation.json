@@ -1,0 +1,173 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "results": [
+    {
+      "scene": "courtyard",
+      "file": "fill_flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "full_flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "guarded.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "hierarchy.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "hierarchy_clean.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "hierarchy_locked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "hierarchy_unlocked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "locked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "median.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "relief12.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "relief4.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "relief8.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "courtyard",
+      "file": "unlocked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "fill_flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "full_flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "guarded.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "hierarchy.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "hierarchy_clean.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "hierarchy_locked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "hierarchy_unlocked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "locked.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "median.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "relief12.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "relief4.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "relief8.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "scene": "facade",
+      "file": "unlocked.glb",
+      "errors": 0,
+      "warnings": 0
+    }
+  ]
+}

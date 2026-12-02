@@ -1,0 +1,873 @@
+{
+  "clearance_threshold_m": 0.08,
+  "protocol_sha256": "244647b0daafd502c2a8e3b51dcc4463c1a92ef8721b4653b1d771ff62193120",
+  "scenes": {
+    "courtyard": {
+      "alignment_sha256": "41bb95c984ea7f16acdf968745ecbae839e7cef5ec2691103d6e2648b3f8fed5",
+      "arrays_sha256": "6999e8c76f00846874130de443eb0bf709b0523ab29af21db1bd6c6bc3a2b56a",
+      "construction_manifest_sha256": "d5831f5f8c9c54b96a880fe981c2320fcfa96f79ac2221e0cf63eaef7ea89e78",
+      "evaluation_scan_points": 17489909,
+      "evaluation_sha256": "fc7a9e3171c5379b09853f641189d3ec19f80ebe348120fd66dd1d676e4e1937",
+      "groups": {
+        "all_patch_assignments": {
+          "counts": {
+            "all_accepted_direction_assignments": 310035,
+            "cells_only_one_or_two_positive": 342,
+            "cells_with_mixed_evidence_rejected": 555,
+            "cells_without_directions": 33244,
+            "grid_cells": 62189,
+            "observed_cells_no_positive": 24866,
+            "positive_cells": 3182,
+            "raw_positive_ray_assignments": 38531
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 2421,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 455,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 455,
+              "premature_over_8cm": 455,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 455
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 3182,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3182,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 3182,
+              "premature_over_8cm": 3182,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3182
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 2157,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 32,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 32,
+              "premature_over_8cm": 32,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 32
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 2133,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 7,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 7,
+              "premature_over_8cm": 7,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 7
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 2062,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 1180,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 7,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 7,
+              "premature_over_8cm": 7,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 7
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 2062,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 1804,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 3,
+              "premature_over_8cm": 3,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3
+              }
+            }
+          },
+          "patches": 9
+        },
+        "anchor307": {
+          "counts": {
+            "all_accepted_direction_assignments": 110202,
+            "cells_only_one_or_two_positive": 186,
+            "cells_with_mixed_evidence_rejected": 129,
+            "cells_without_directions": 12211,
+            "grid_cells": 22943,
+            "observed_cells_no_positive": 9552,
+            "positive_cells": 865,
+            "raw_positive_ray_assignments": 10456
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 674,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 131,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 131,
+              "premature_over_8cm": 131,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 131
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 865,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 865,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 865,
+              "premature_over_8cm": 865,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 865
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 587,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 13,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 13,
+              "premature_over_8cm": 13,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 13
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 578,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 4,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 4,
+              "premature_over_8cm": 4,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 4
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 566,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 303,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 4,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 4,
+              "premature_over_8cm": 4,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 4
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 566,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 467,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 2,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 2,
+              "premature_over_8cm": 2,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 2
+              }
+            }
+          },
+          "patches": 3
+        },
+        "anchor308": {
+          "counts": {
+            "all_accepted_direction_assignments": 199833,
+            "cells_only_one_or_two_positive": 156,
+            "cells_with_mixed_evidence_rejected": 426,
+            "cells_without_directions": 21033,
+            "grid_cells": 39246,
+            "observed_cells_no_positive": 15314,
+            "positive_cells": 2317,
+            "raw_positive_ray_assignments": 28075
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 1747,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 324,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 324,
+              "premature_over_8cm": 324,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 324
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 2317,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 2317,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 2317,
+              "premature_over_8cm": 2317,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 2317
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 1570,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 19,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 19,
+              "premature_over_8cm": 19,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 19
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 1555,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 3,
+              "premature_over_8cm": 3,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 1496,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 877,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 3,
+              "premature_over_8cm": 3,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 1496,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 1337,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 1,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 1,
+              "premature_over_8cm": 1,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 1
+              }
+            }
+          },
+          "patches": 6
+        }
+      },
+      "mesh_sha256": {
+        "fill_flat": "fdbe74df3b5bd245240cb53bdb7bd3e48d9da15fd70618843c6ba13a366e7e6b",
+        "full_flat": "7619850f292b2d03541b87b4d13f08b92089c648483b847516c63d96d207fa0a",
+        "guarded": "2cac990199ff78b37419dc735d991f5f66adbf37efdc51efde499ebc8888b681",
+        "hierarchy": "808fe1f67ec3b5c25dd61545cb42c0925b68d84f5b0d028aa573e57f35a280fb",
+        "locked": "bb7bfe227409a7c961af24bbafe696af5f9cb9f64a273478b68810c49c97b83b",
+        "relief12": "33937aae4ee28d69be31334298792c22425f130e97d04cab5918a797bb1d0e14",
+        "relief4": "36ddc1269d1ae94b3bdde1095ab500303c6c19010e41b1669cbaf15618dc2c02",
+        "relief8": "e9f82d7a49c119deedcd0c3ac79122fe5467c834a9566f4fe1213d9de46ba087"
+      },
+      "positive_patches": 8,
+      "separate_3d_rtree_checks": 288,
+      "station_world_xyz": [
+        3.59469,
+        0.562818,
+        1.80679
+      ]
+    },
+    "facade": {
+      "alignment_sha256": "7e0470f51658e0355ef6dbe15e0ff288f121070771d7be3228724b43c12d6692",
+      "arrays_sha256": "296a96290419a7a7d441e88b1afea0b61d40025b0fbe3b8f6923bec98df4941d",
+      "construction_manifest_sha256": "1eb04777d942eaef7189e6745935cdc7fc8f1a993941e75d55c8e1c56b7927e9",
+      "evaluation_scan_points": 11853490,
+      "evaluation_sha256": "ea7dc3efd49cb72ae7cb9eac2e0c8075356a216daf9d258af3104b07c754d5a5",
+      "groups": {
+        "a": {
+          "counts": {
+            "all_accepted_direction_assignments": 403030,
+            "cells_only_one_or_two_positive": 1049,
+            "cells_with_mixed_evidence_rejected": 195,
+            "cells_without_directions": 144918,
+            "directions_rejected_for_grazing": 117817,
+            "grid_cells": 192265,
+            "observed_cells_no_positive": 37789,
+            "patch_rejected_scanner_side": 1,
+            "positive_cells": 8314,
+            "raw_positive_ray_assignments": 64257
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 6473,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 2074,
+                "positive": 2600
+              },
+              "premature_over_10cm": 5011,
+              "premature_over_50cm": 3084,
+              "premature_over_5cm": 5011,
+              "premature_over_8cm": 5011,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 5011
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 8314,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 2600,
+                "positive": 2600
+              },
+              "premature_over_10cm": 8314,
+              "premature_over_50cm": 4167,
+              "premature_over_5cm": 8314,
+              "premature_over_8cm": 8314,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 8314
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 2722,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 35,
+              "premature_over_50cm": 6,
+              "premature_over_5cm": 35,
+              "premature_over_8cm": 35,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 35
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 2695,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 1933,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 1888,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 1933,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 2323,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            }
+          },
+          "patches": 28
+        },
+        "all_patch_assignments": {
+          "counts": {
+            "all_accepted_direction_assignments": 572603,
+            "cells_only_one_or_two_positive": 1549,
+            "cells_with_mixed_evidence_rejected": 315,
+            "cells_without_directions": 161445,
+            "directions_rejected_for_grazing": 117817,
+            "grid_cells": 226929,
+            "observed_cells_no_positive": 51463,
+            "patch_rejected_scanner_side": 1,
+            "positive_cells": 12157,
+            "raw_positive_ray_assignments": 99392
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 9946,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 2074,
+                "positive": 2600
+              },
+              "premature_over_10cm": 8057,
+              "premature_over_50cm": 3086,
+              "premature_over_5cm": 8057,
+              "premature_over_8cm": 8057,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 8057
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 12157,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 2600,
+                "positive": 2600
+              },
+              "premature_over_10cm": 12157,
+              "premature_over_50cm": 4169,
+              "premature_over_5cm": 12157,
+              "premature_over_8cm": 12157,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 12157
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 3583,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 70,
+              "premature_over_50cm": 6,
+              "premature_over_5cm": 70,
+              "premature_over_8cm": 70,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 70
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 3521,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 2366,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 2321,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 2366,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 3054,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 2600
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            }
+          },
+          "patches": 35
+        },
+        "b": {
+          "counts": {
+            "all_accepted_direction_assignments": 169573,
+            "cells_only_one_or_two_positive": 500,
+            "cells_with_mixed_evidence_rejected": 120,
+            "cells_without_directions": 16527,
+            "grid_cells": 34664,
+            "observed_cells_no_positive": 13674,
+            "positive_cells": 3843,
+            "raw_positive_ray_assignments": 35135
+          },
+          "methods": {
+            "fill_flat": {
+              "any_mesh_intersection": 3473,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3046,
+              "premature_over_50cm": 2,
+              "premature_over_5cm": 3046,
+              "premature_over_8cm": 3046,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3046
+              }
+            },
+            "full_flat": {
+              "any_mesh_intersection": 3843,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 3843,
+              "premature_over_50cm": 2,
+              "premature_over_5cm": 3843,
+              "premature_over_8cm": 3843,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 3843
+              }
+            },
+            "guarded": {
+              "any_mesh_intersection": 861,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 35,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 35,
+              "premature_over_8cm": 35,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 35
+              }
+            },
+            "hierarchy": {
+              "any_mesh_intersection": 826,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "locked": {
+              "any_mesh_intersection": 433,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief12": {
+              "any_mesh_intersection": 433,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief4": {
+              "any_mesh_intersection": 433,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            },
+            "relief8": {
+              "any_mesh_intersection": 731,
+              "deep_endpoint_depth_at_least_060m": {
+                "blocked": 0,
+                "positive": 0
+              },
+              "premature_over_10cm": 0,
+              "premature_over_50cm": 0,
+              "premature_over_5cm": 0,
+              "premature_over_8cm": 0,
+              "vs_relief4": {
+                "avoided": 0,
+                "introduced": 0
+              }
+            }
+          },
+          "patches": 7
+        }
+      },
+      "mesh_sha256": {
+        "fill_flat": "ddb2128b1cbd4f56c409bb814eb529e9363d25c5d6ecaf4483edc9583e7980bd",
+        "full_flat": "08a9d8a108f5b875f6dab643d41a8dcf793f2fb84fe5d1d81c39b5f4576ee489",
+        "guarded": "fee6f6ef6d962e7686b9d2619a25e18d276a66cd532816c6300dd2c0a849a98b",
+        "hierarchy": "0fbe813faaad82bd1beeeb13e37e7a65ee50b74d6ee48932a67ffb8c4f481d02",
+        "locked": "c892a140c101fc5a4bd3123f3c17c5635870236b24fb8b392c0ca49f52531f91",
+        "relief12": "945f0ab6b48d9c5650002ad9415299a8c0ef305989a25617a487a66f0b8d9174",
+        "relief4": "b8258032f053c9e4def9841b0aa5d28d59bee653bb239a62f22694b1ed5a10dd",
+        "relief8": "2f46645a60d0af393f65103d9085bea7d9ca4cebdaef410fb59956ce69940c9f"
+      },
+      "positive_patches": 15,
+      "separate_3d_rtree_checks": 590,
+      "station_world_xyz": [
+        0.0402504,
+        13.0087,
+        0.124426
+      ]
+    }
+  },
+  "trial": "F39a"
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "tile": "r00_c00",
+    "meshes": 28,
+    "faces": 19768,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "9ab6d73cd5d0f69e38d7f9ae0d1208e8d54280b1379ff1aae9a3e6a8073fa200"
+  },
+  {
+    "tile": "r00_c01",
+    "meshes": 31,
+    "faces": 19936,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "1640736ff9663bf52d8ff4c6b67a4d236587278b5d3bf1309c1fc63ef9ecea79"
+  },
+  {
+    "tile": "r00_c02",
+    "meshes": 30,
+    "faces": 24362,
+    "images": 4,
+    "max_coordinate_error_m": 4.1198730542646445e-06,
+    "source": "f6b6ad54db6aa5c81dad3d4ee5e00f6e8abee5489d4f77449c2a38a4e80e22e5"
+  },
+  {
+    "tile": "r00_c03",
+    "meshes": 16,
+    "faces": 22668,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "756e8fca3f1783d3276d8f3f9fce26d61314d0bd22d07de007cca4c003aa5afe"
+  },
+  {
+    "tile": "r00_c04",
+    "meshes": 31,
+    "faces": 26080,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "3050d73d3e23acc70b7e96ad813f5cdc7cafe9ce60b72daed347669bd810fe6b"
+  },
+  {
+    "tile": "r00_c05",
+    "meshes": 18,
+    "faces": 43388,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "2ca7fbc65b1d323c1d4bd83c0579f5f710a360ff0b21609cc27d71ad4f31adbc"
+  },
+  {
+    "tile": "r00_c06",
+    "meshes": 15,
+    "faces": 22766,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "2a0e53cda0a8899da06eddd0f034666af9287a7c9f96ece9623bed186fb9706c"
+  },
+  {
+    "tile": "r00_c07",
+    "meshes": 18,
+    "faces": 20004,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "ccd5f2e464dc656569187e71c5fc22948b81d4ee5a80abeae23909730cc6feff"
+  },
+  {
+    "tile": "r00_c08",
+    "meshes": 8,
+    "faces": 23910,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "fac74dc392cc4f31ea93c1d31f2e8b7f9ac57bd9698825553d61beb14289f4ef"
+  },
+  {
+    "tile": "r00_c09",
+    "meshes": 5,
+    "faces": 14190,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "b4bdeb314ecde47f222bd82b350fb3bed8d6c6782863d5df8943a122961f63e5"
+  },
+  {
+    "tile": "r00_c10",
+    "meshes": 7,
+    "faces": 11716,
+    "images": 3,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "57b1831f7253fb595c5e6e66f7bd1791f9f5fcadae40ddf7d8d3536bf55c0fa4"
+  },
+  {
+    "tile": "r01_c00",
+    "meshes": 22,
+    "faces": 61438,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "7605c81f758d0f96714c598faee9bd4701cd22b2024140808b2fa92240ea90e7"
+  },
+  {
+    "tile": "r01_c01",
+    "meshes": 14,
+    "faces": 18464,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "7b63846d5b935d80c7799a81a00227ddefa70e6f1ddbdfa94c98cb74dd4e1a9f"
+  },
+  {
+    "tile": "r01_c02",
+    "meshes": 19,
+    "faces": 18974,
+    "images": 7,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "e07a69736e04e6c1519227121c1dbedae2dda9ac0326e207737c705327e42b9f"
+  },
+  {
+    "tile": "r01_c03",
+    "meshes": 18,
+    "faces": 29394,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "ca7b863febd5400438d82efdadc7ba0da1dabc9a204df28cc7b5a175cff7b581"
+  },
+  {
+    "tile": "r01_c04",
+    "meshes": 20,
+    "faces": 29608,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "b7b3919e9b573700f6ca6882a01b28cf6536ab688e32ca4dd22d9eb1562bd4e3"
+  },
+  {
+    "tile": "r01_c05",
+    "meshes": 12,
+    "faces": 29040,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "20db80ffebaf50a71e7231f2dae1d948fa7cc9b0394246e418e67aaa2edec409"
+  },
+  {
+    "tile": "r01_c06",
+    "meshes": 22,
+    "faces": 39188,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "811a25143db761e7d5277696dab58e1b169b2f88adde32906a46796b60fa0c28"
+  },
+  {
+    "tile": "r01_c07",
+    "meshes": 18,
+    "faces": 38050,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "61faf28605648a83253b7fd905078729e9b2246542613e348a397a1ad71a8d77"
+  },
+  {
+    "tile": "r01_c08",
+    "meshes": 7,
+    "faces": 21390,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "19d2fa84227f8c94a956e5dd498146be099fa7702daf7bdcbfb8d9dab95995d3"
+  },
+  {
+    "tile": "r01_c09",
+    "meshes": 7,
+    "faces": 15746,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230467186806e-06,
+    "source": "ee66c6001641b3527c1b4edd571854d170e3ea3c9b8e3808b7477190e419b176"
+  },
+  {
+    "tile": "r01_c10",
+    "meshes": 6,
+    "faces": 13384,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "a992c724721d3ba54700c99388b685b2f8618558d21629b4c448f724e5ee7378"
+  },
+  {
+    "tile": "r02_c00",
+    "meshes": 10,
+    "faces": 17380,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "a1e82a30ea295b59f8228df8b1ee45e8b3e422059bf6bf5db1c495c5556c28dd"
+  },
+  {
+    "tile": "r02_c01",
+    "meshes": 16,
+    "faces": 28162,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "1d5873ea35169a49272e012a8b1d0c62b29d14276658b7351bb0dc8db182d7a2"
+  },
+  {
+    "tile": "r02_c02",
+    "meshes": 11,
+    "faces": 19704,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "f7ec1c8f251947ce47011a5f67d68dd0437d1545be8a2b476993f8c4890ab578"
+  },
+  {
+    "tile": "r02_c03",
+    "meshes": 12,
+    "faces": 21504,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "5304b1d6244a8b0b6b812a4af0b2824117abe0cf92247c5eed6cd170c927494d"
+  },
+  {
+    "tile": "r02_c04",
+    "meshes": 21,
+    "faces": 37278,
+    "images": 7,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "1e37177513c89003b8fa0ef3c9d4ef9b32a6ed99957f5a04236cf68be1d1ea0e"
+  },
+  {
+    "tile": "r02_c05",
+    "meshes": 21,
+    "faces": 37578,
+    "images": 7,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "29a29d22d11da490caa9c4b68d548f04493a20ed3b46c35daf579f57eac30e75"
+  },
+  {
+    "tile": "r02_c06",
+    "meshes": 27,
+    "faces": 31364,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "f066470ee3d8a8f07cd1ed42ac508f65aaf0d0effb83177d1378a61d5a1288eb"
+  },
+  {
+    "tile": "r02_c07",
+    "meshes": 26,
+    "faces": 33262,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "17139865598292a89980a724b281dcd3f062019c5a24b93026d81fb3811a8462"
+  },
+  {
+    "tile": "r02_c08",
+    "meshes": 16,
+    "faces": 31080,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "a59b2cc484f828a09375957b4d2ca3841f82be1f631170e010184962db2d44a6"
+  },
+  {
+    "tile": "r02_c09",
+    "meshes": 10,
+    "faces": 21646,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "141ecd161036b55706cf40e640ec7c59cda372c6a6fb2cfa57c0e41dda9d96da"
+  },
+  {
+    "tile": "r02_c10",
+    "meshes": 7,
+    "faces": 14882,
+    "images": 3,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "6c8c56249c9890d2bf1a36e44bd835e4d50718c9d9454c61a4cced840bffe480"
+  },
+  {
+    "tile": "r03_c00",
+    "meshes": 20,
+    "faces": 24468,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "a78ed1843e5eeb85c019baf7bab98ca77b704ad6b4e2a198b5bbb9b759948d3a"
+  },
+  {
+    "tile": "r03_c01",
+    "meshes": 12,
+    "faces": 19056,
+    "images": 3,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "78f4b2efda21542984022c8429f02d6c232527045d889560d5ec2d0184ca51a9"
+  },
+  {
+    "tile": "r03_c02",
+    "meshes": 21,
+    "faces": 35526,
+    "images": 4,
+    "max_coordinate_error_m": 3.6621094068323146e-06,
+    "source": "f76c12de1a1aead674daef6d2e7ad86bf9541f62779480032d664cfe13333089"
+  },
+  {
+    "tile": "r03_c03",
+    "meshes": 18,
+    "faces": 25428,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "5e3683b723866fb78c3683d0ee9118fb8162bdcf9f86a5c69cf8d580a60db583"
+  },
+  {
+    "tile": "r03_c04",
+    "meshes": 21,
+    "faces": 27788,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "453ad55523ae7ae85a29335cb63265bfb7e64a5f3d2e579a998c93135636718a"
+  },
+  {
+    "tile": "r03_c05",
+    "meshes": 44,
+    "faces": 29980,
+    "images": 8,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "dc6d014dcfb5b1a3884876d343963836f5a29885860427fef11d20c5fca1dd26"
+  },
+  {
+    "tile": "r03_c06",
+    "meshes": 19,
+    "faces": 24808,
+    "images": 7,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "48cb79e0acedf1f2063d355daeab4ecb42eb9b6e8b41fc43639335ea0da5686d"
+  },
+  {
+    "tile": "r03_c07",
+    "meshes": 29,
+    "faces": 34362,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "3870e4b86d9ea1283075c6e9da47b5024073f904adf260ef9ac941bfb95083e9"
+  },
+  {
+    "tile": "r03_c08",
+    "meshes": 20,
+    "faces": 25850,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "508f8c8e9f469fa8a3d37b2af86dd4332a93909d8f7a45ae4008f00ec8ca5034"
+  },
+  {
+    "tile": "r03_c09",
+    "meshes": 8,
+    "faces": 15272,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "beaf634d3b3fcd7a9c26cdf62b30aae7e087707e0922fa8274f49970590eb057"
+  },
+  {
+    "tile": "r03_c10",
+    "meshes": 9,
+    "faces": 17554,
+    "images": 4,
+    "max_coordinate_error_m": 4.272460941479039e-06,
+    "source": "faf18fdb0a25209b88a395b42695fc02e46effb6fcad7ed893181d352839ca9c"
+  },
+  {
+    "tile": "r04_c00",
+    "meshes": 23,
+    "faces": 21096,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "e9a7ddf62f7e6946f7f4197b58996825ce48781506a44cade13c4c9e3dbe036f"
+  },
+  {
+    "tile": "r04_c01",
+    "meshes": 11,
+    "faces": 17492,
+    "images": 4,
+    "max_coordinate_error_m": 4.196166997871842e-06,
+    "source": "8418ca2eb8489fc07a8ba8457528da4a0ba18feb2568391947f2f924d4cb0ecd"
+  },
+  {
+    "tile": "r04_c02",
+    "meshes": 12,
+    "faces": 19912,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "423d69b7574d5a174141a6ac589e7cfa21ee121e78d373b85ab434419bd7ff35"
+  },
+  {
+    "tile": "r04_c03",
+    "meshes": 15,
+    "faces": 25106,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "3d16ca5292b3fe09e88739ed6cc412f233b1bb7d940fefc0de2a679ac8162a32"
+  },
+  {
+    "tile": "r04_c04",
+    "meshes": 15,
+    "faces": 35322,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "160136eb96556ae17e7ff127a3d14ef5c3f4f47be1dc0a9eeb3b9a85b527880c"
+  },
+  {
+    "tile": "r04_c05",
+    "meshes": 21,
+    "faces": 27762,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "07712a9cd284c3e9a94b85221c63e4f2d84aff9b76d75e42bc760d483e88399c"
+  },
+  {
+    "tile": "r04_c06",
+    "meshes": 10,
+    "faces": 16824,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "dc7245886dd0a90966dcecfb964ed17cf27a6f4e3a7ba932bb9dbe5c1fb76812"
+  },
+  {
+    "tile": "r04_c07",
+    "meshes": 28,
+    "faces": 31916,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "0882ff3acb0358a3912826541ae225421503e980900e72ce96cda2e789b4756e"
+  },
+  {
+    "tile": "r04_c08",
+    "meshes": 27,
+    "faces": 32982,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "eedbfb0825f131d250c466039c867db89f96e22aa572bf6904a1c93a74dd8d40"
+  },
+  {
+    "tile": "r04_c09",
+    "meshes": 17,
+    "faces": 24632,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "27729ed41da6c385dcef131bc8be7623f3bb70ed07d4ccbf595aa732981362be"
+  },
+  {
+    "tile": "r04_c10",
+    "meshes": 34,
+    "faces": 21086,
+    "images": 7,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "749b14619bf2535c18b52b66db6415cf9fbc0b5434a5dd7a07b2bb8334f48ba3"
+  },
+  {
+    "tile": "r05_c00",
+    "meshes": 10,
+    "faces": 11412,
+    "images": 4,
+    "max_coordinate_error_m": 3.662109378410605e-06,
+    "source": "08d81d16e07c58020c98f83d54d1098ca62fc1ee85197565a0b556c6021d624f"
+  },
+  {
+    "tile": "r05_c01",
+    "meshes": 8,
+    "faces": 5516,
+    "images": 3,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "18734a226f79584adeaa1ef28f1ef857b48863c18ef1ce4460bbb5581701730a"
+  },
+  {
+    "tile": "r05_c02",
+    "meshes": 20,
+    "faces": 21260,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "0cbf05a7b86abdebbb6fe3da5a26a85265d02668cb8583280a3456643e347cc3"
+  },
+  {
+    "tile": "r05_c03",
+    "meshes": 21,
+    "faces": 15752,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "6a7024ddae5dda84dfe24bdabb35ff6416b87a365e170b04d8da44a4d7d56c45"
+  },
+  {
+    "tile": "r05_c04",
+    "meshes": 24,
+    "faces": 14578,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304707395197e-06,
+    "source": "cf767c440651de323299f671977cb97a2ace156609c2d253ecdba34f1dc6919f"
+  },
+  {
+    "tile": "r05_c05",
+    "meshes": 23,
+    "faces": 13036,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "d0225661c233034d070593d35e56b3ac5494955e376efeb8b7149b4233e0358a"
+  },
+  {
+    "tile": "r05_c06",
+    "meshes": 16,
+    "faces": 15308,
+    "images": 4,
+    "max_coordinate_error_m": 2.136230477844947e-06,
+    "source": "e76ca0b3d0dde6589186651adc1e8d15b051e7f10c378833756e862870e54ad0"
+  },
+  {
+    "tile": "r05_c07",
+    "meshes": 23,
+    "faces": 12318,
+    "images": 7,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "f393e588b38ce02b0dcfbbe930de7e22a90e5b2546eac08d7396ed05abda0ae8"
+  },
+  {
+    "tile": "r05_c08",
+    "meshes": 26,
+    "faces": 8782,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "dc0071f3c2c7d56ef5a190aa747d0b29b9558677909f4eedc439bb4cc0e4d220"
+  },
+  {
+    "tile": "r05_c09",
+    "meshes": 20,
+    "faces": 11716,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "07ded3c972461fb4737fe0e41e47b03486bbecacb7e4f5dde99feb614aa39ab8"
+  },
+  {
+    "tile": "r05_c10",
+    "meshes": 24,
+    "faces": 8056,
+    "images": 4,
+    "max_coordinate_error_m": 2.1362304636340923e-06,
+    "source": "fa8b5841192b55b62ecd6779f064883fefec62ab71c1dc4f11de8b786272be29"
+  }
+]

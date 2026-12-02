@@ -1,0 +1,54 @@
+{
+  "r1734979.0": {
+    "sectors": {
+      "points": 24374,
+      "before_mae_m": 0.1328950549606659,
+      "after_mae_m": 0.12510165588125,
+      "altered_ground": 4149,
+      "changed_top": 1554,
+      "maximum_top_change_m": 0.26676185306692446
+    },
+    "other_venue": {
+      "points": 93306,
+      "before_mae_m": 3.9927494939680277,
+      "after_mae_m": 3.9927494939680277,
+      "altered_ground": 0,
+      "changed_top": 0,
+      "maximum_top_change_m": 0.0
+    },
+    "exterior_5m": {
+      "points": 27086,
+      "before_mae_m": 4.9587958973110995,
+      "after_mae_m": 4.9587958973110995,
+      "altered_ground": 0,
+      "changed_top": 0,
+      "maximum_top_change_m": 0.0
+    }
+  },
+  "w24025050.0": {
+    "sectors": {
+      "points": 7581,
+      "before_mae_m": 0.13924088723716674,
+      "after_mae_m": 0.1400565650283948,
+      "altered_ground": 3705,
+      "changed_top": 361,
+      "maximum_top_change_m": 0.09413624361644679
+    },
+    "other_venue": {
+      "points": 9653,
+      "before_mae_m": 2.878325272779627,
+      "after_mae_m": 2.878325272779627,
+      "altered_ground": 0,
+      "changed_top": 0,
+      "maximum_top_change_m": 0.0
+    },
+    "exterior_5m": {
+      "points": 6409,
+      "before_mae_m": 1.038174231515758,
+      "after_mae_m": 1.038174231515758,
+      "altered_ground": 0,
+      "changed_top": 0,
+      "maximum_top_change_m": 0.0
+    }
+  }
+}

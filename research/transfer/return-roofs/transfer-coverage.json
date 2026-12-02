@@ -1,0 +1,322 @@
+{
+  "w826209329": {
+    "primary": {
+      "name": null,
+      "returns": 6351,
+      "plane_cells": 62,
+      "multi_return_fraction": 0.08250669185954967,
+      "area_m2": 99.06110557401475
+    },
+    "reference": {
+      "name": null,
+      "returns": 284,
+      "plane_cells": 52,
+      "multi_return_fraction": 0.14084507042253522,
+      "area_m2": 99.06110557401475
+    }
+  },
+  "w1228693172": {
+    "primary": {
+      "name": null,
+      "returns": 5009,
+      "plane_cells": 28,
+      "multi_return_fraction": 0.3196246755839489,
+      "area_m2": 77.52373031616662
+    },
+    "reference": {
+      "name": null,
+      "returns": 234,
+      "plane_cells": 15,
+      "multi_return_fraction": 0.36324786324786323,
+      "area_m2": 77.52373031616662
+    }
+  },
+  "w319352572": {
+    "primary": {
+      "name": "Ticket Office",
+      "returns": 4018,
+      "plane_cells": 22,
+      "multi_return_fraction": 0.07939273270283723,
+      "area_m2": 31.18133174788954
+    },
+    "reference": {
+      "name": "Ticket Office",
+      "returns": 126,
+      "plane_cells": 17,
+      "multi_return_fraction": 0.23809523809523808,
+      "area_m2": 31.18133174788954
+    }
+  },
+  "w431330592": {
+    "primary": {
+      "name": null,
+      "returns": 2909,
+      "plane_cells": 29,
+      "multi_return_fraction": 0.3128222756961155,
+      "area_m2": 50.026559507785876
+    },
+    "reference": {
+      "name": null,
+      "returns": 65,
+      "plane_cells": 4,
+      "multi_return_fraction": 0.6307692307692307,
+      "area_m2": 50.026559507785876
+    }
+  },
+  "w826209256": {
+    "primary": {
+      "name": null,
+      "returns": 2785,
+      "plane_cells": 28,
+      "multi_return_fraction": 0.23949730700179533,
+      "area_m2": 43.03578479993165
+    },
+    "reference": {
+      "name": null,
+      "returns": 124,
+      "plane_cells": 24,
+      "multi_return_fraction": 0.3064516129032258,
+      "area_m2": 43.03578479993165
+    }
+  },
+  "w473598536": {
+    "primary": {
+      "name": null,
+      "returns": 65676,
+      "plane_cells": 277,
+      "multi_return_fraction": 0.08692673122601864,
+      "area_m2": 402.2922568383324
+    },
+    "reference": {
+      "name": null,
+      "returns": 2240,
+      "plane_cells": 243,
+      "multi_return_fraction": 0.16607142857142856,
+      "area_m2": 402.2922568383324
+    }
+  },
+  "w24025030": {
+    "primary": {
+      "name": "Anthony Hall",
+      "returns": 31713,
+      "plane_cells": 191,
+      "multi_return_fraction": 0.2279191498754454,
+      "area_m2": 259.3677609091111
+    },
+    "reference": {
+      "name": "Anthony Hall",
+      "returns": 804,
+      "plane_cells": 181,
+      "multi_return_fraction": 0.3681592039800995,
+      "area_m2": 259.3677609091111
+    }
+  },
+  "w431330568": {
+    "primary": {
+      "name": null,
+      "returns": 29693,
+      "plane_cells": 333,
+      "multi_return_fraction": 0.045027447546559796,
+      "area_m2": 422.54166510005575
+    },
+    "reference": {
+      "name": null,
+      "returns": 1294,
+      "plane_cells": 329,
+      "multi_return_fraction": 0.09119010819165378,
+      "area_m2": 422.54166510005575
+    }
+  },
+  "w410353241": {
+    "primary": {
+      "name": null,
+      "returns": 39264,
+      "plane_cells": 231,
+      "multi_return_fraction": 0.039756519967400164,
+      "area_m2": 306.3526536510464
+    },
+    "reference": {
+      "name": null,
+      "returns": 893,
+      "plane_cells": 221,
+      "multi_return_fraction": 0.10638297872340426,
+      "area_m2": 306.3526536510464
+    }
+  },
+  "w431330068": {
+    "primary": {
+      "name": null,
+      "returns": 40355,
+      "plane_cells": 201,
+      "multi_return_fraction": 0.06457688018832858,
+      "area_m2": 289.55366113911634
+    },
+    "reference": {
+      "name": null,
+      "returns": 915,
+      "plane_cells": 189,
+      "multi_return_fraction": 0.14098360655737704,
+      "area_m2": 289.55366113911634
+    }
+  },
+  "w473598566": {
+    "primary": {
+      "name": "\u03a6\u039a\u03a3",
+      "returns": 49978,
+      "plane_cells": 379,
+      "multi_return_fraction": 0.06004642042498699,
+      "area_m2": 591.9023228259719
+    },
+    "reference": {
+      "name": "\u03a6\u039a\u03a3",
+      "returns": 2907,
+      "plane_cells": 356,
+      "multi_return_fraction": 0.12280701754385964,
+      "area_m2": 591.9023228259719
+    }
+  },
+  "w1090888144": {
+    "primary": {
+      "name": "Minor Hall Addition",
+      "returns": 71859,
+      "plane_cells": 547,
+      "multi_return_fraction": 0.27855940104927707,
+      "area_m2": 793.1249422087853
+    },
+    "reference": {
+      "name": "Minor Hall Addition",
+      "returns": 4084,
+      "plane_cells": 602,
+      "multi_return_fraction": 0.2539177277179236,
+      "area_m2": 793.1249422087853
+    }
+  },
+  "r4202073": {
+    "primary": {
+      "name": "\u03a3\u0391\u0395",
+      "returns": 54730,
+      "plane_cells": 548,
+      "multi_return_fraction": 0.10800292344235338,
+      "area_m2": 694.8816275083179
+    },
+    "reference": {
+      "name": "\u03a3\u0391\u0395",
+      "returns": 3763,
+      "plane_cells": 492,
+      "multi_return_fraction": 0.1264948179643901,
+      "area_m2": 694.8816275083179
+    }
+  },
+  "w558624075": {
+    "primary": {
+      "name": "Wheeler Hall",
+      "returns": 107223,
+      "plane_cells": 694,
+      "multi_return_fraction": 0.022625742611193492,
+      "area_m2": 831.4433407692288
+    },
+    "reference": {
+      "name": "Wheeler Hall",
+      "returns": 2486,
+      "plane_cells": 701,
+      "multi_return_fraction": 0.084070796460177,
+      "area_m2": 831.4433407692288
+    }
+  },
+  "w669491478": {
+    "primary": {
+      "name": "Bauer Wurster Hall",
+      "returns": 47894,
+      "plane_cells": 488,
+      "multi_return_fraction": 0.11512924374660709,
+      "area_m2": 614.2689150341863
+    },
+    "reference": {
+      "name": "Bauer Wurster Hall",
+      "returns": 3227,
+      "plane_cells": 457,
+      "multi_return_fraction": 0.22497675859931826,
+      "area_m2": 614.2689150341863
+    }
+  },
+  "r6411209": {
+    "primary": {
+      "name": "Evans Hall",
+      "returns": 387129,
+      "plane_cells": 1019,
+      "multi_return_fraction": 0.1022320725132966,
+      "area_m2": 2026.078735940771
+    },
+    "reference": {
+      "name": "Evans Hall",
+      "returns": 7762,
+      "plane_cells": 991,
+      "multi_return_fraction": 0.24980675083741305,
+      "area_m2": 2026.078735940771
+    }
+  },
+  "w431328514": {
+    "primary": {
+      "name": "Li Ka Shing Center",
+      "returns": 260494,
+      "plane_cells": 928,
+      "multi_return_fraction": 0.3131242946094728,
+      "area_m2": 3055.6196291459837
+    },
+    "reference": {
+      "name": "Li Ka Shing Center",
+      "returns": 13643,
+      "plane_cells": 978,
+      "multi_return_fraction": 0.576852598402111,
+      "area_m2": 3055.6196291459837
+    }
+  },
+  "r11307388": {
+    "primary": {
+      "name": "Social Sciences Building",
+      "returns": 368827,
+      "plane_cells": 1145,
+      "multi_return_fraction": 0.08341851328671708,
+      "area_m2": 2273.603860371964
+    },
+    "reference": {
+      "name": "Social Sciences Building",
+      "returns": 7681,
+      "plane_cells": 1117,
+      "multi_return_fraction": 0.17758104413487827,
+      "area_m2": 2273.603860371964
+    }
+  },
+  "r1734951": {
+    "primary": {
+      "name": "Hearst Memorial Gymnasium",
+      "returns": 807876,
+      "plane_cells": 3166,
+      "multi_return_fraction": 0.14194257534572138,
+      "area_m2": 5581.852434237545
+    },
+    "reference": {
+      "name": "Hearst Memorial Gymnasium",
+      "returns": 16963,
+      "plane_cells": 3010,
+      "multi_return_fraction": 0.21723751694865295,
+      "area_m2": 5581.852434237545
+    }
+  },
+  "w1554386339": {
+    "primary": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 454309,
+      "plane_cells": 2398,
+      "multi_return_fraction": 0.07120924304823369,
+      "area_m2": 3472.5632739638368
+    },
+    "reference": {
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "returns": 9410,
+      "plane_cells": 2245,
+      "multi_return_fraction": 0.140807651434644,
+      "area_m2": 3472.5632739638368
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "calibration_sha256": {
+  "cameras.txt": "0cf9d1f1615b89eed8e48a92ef0ee44352f0fbadbb1be0c00b12f15d01c1f83c",
+  "images.txt": "1afcc917c0538cf7168ca9c045574a786402553712be0ad2ae5affdc52b87f02"
+ },
+ "construction_views": [
+  "DSC_0302.JPG",
+  "DSC_0304.JPG",
+  "DSC_0305.JPG"
+ ],
+ "openings": [],
+ "policy": "blank",
+ "trials": []
+}

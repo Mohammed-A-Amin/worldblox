@@ -1,0 +1,29 @@
+{
+  "tile": "r00_c01",
+  "source_tile_sha256": "0ec72f93dee3487d02663838d6b86e2b0d3f9951dc8de2f87b97ea15c2255512",
+  "eligible_inner_tile_nodes": 11,
+  "retained": 1,
+  "rejected": {
+    "nonplanar paved support": 5,
+    "incomplete paved support": 5
+  },
+  "rows": [
+    {
+      "node": 14069790146,
+      "center": [
+        3.371085663439636,
+        126.80379378671701
+      ],
+      "direction": [
+        -0.14783837666938093,
+        -0.9890115339993575
+      ],
+      "fit_error_m": 0.0007105061938972312,
+      "h": 13.71172977416143,
+      "dome_height_range_above_paving_m": [
+        0.006549023829347078,
+        0.0076177595341189175
+      ]
+    }
+  ]
+}

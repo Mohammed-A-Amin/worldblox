@@ -1,0 +1,103 @@
+{
+  "bounds_wsen": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "licensing_context": {
+    "city_open_data_policy": "https://berkeleyca.gov/your-government/public-records/open-data-portal",
+    "scope": "City says datasets on its Open Data Portal can be reused and redistributed without restriction. The catalog returned a different 2006 roofprints dataset and no item for the city tree search. The queried 2017 outlines are credited to Pictometry; a matching Open Data Portal license for these two exact ArcGIS layers has not been established."
+  },
+  "roofs": {
+    "campus_merged_intersection_over_union": 0.7855,
+    "caveat": "Spatial match candidates only. No common persistent building ID. Buildings and OSM building parts can be represented differently; occlusion, eaves/wall offsets, age and boundary clipping can explain disagreement. No third-source independence guarantee: individual OSM edit ancestry was not checked.",
+    "city_area_also_in_osm_pct": 86.29,
+    "city_features_with_any_osm_area_overlap": 277,
+    "city_total_roof_m2": 371565.4,
+    "example_spatial_matches": {
+      "r21101411": {
+        "centroid_distance_metres": 22.87,
+        "city_object_id": 26612,
+        "intersection_pct_of_osm": 99.67,
+        "iou": 0.505,
+        "one_to_one_mutual_best": true,
+        "osm_name": "Doe Memorial Library"
+      },
+      "r7981332": {
+        "centroid_distance_metres": 1.51,
+        "city_object_id": 14105,
+        "intersection_pct_of_osm": 98.3,
+        "iou": 0.706,
+        "one_to_one_mutual_best": true,
+        "osm_name": "Wheeler Hall"
+      },
+      "w24024509": {
+        "centroid_distance_metres": 1.43,
+        "city_object_id": 19205,
+        "intersection_pct_of_osm": 95.8,
+        "iou": 0.813,
+        "one_to_one_mutual_best": true,
+        "osm_name": "South Hall"
+      },
+      "w558624075": {
+        "centroid_distance_metres": 2.21,
+        "city_object_id": 14105,
+        "intersection_pct_of_osm": 100.0,
+        "iou": 0.238,
+        "one_to_one_mutual_best": false,
+        "osm_name": "Wheeler Hall"
+      }
+    },
+    "fetched_objects": 333,
+    "independently_verified_same_ids_as_live_query": true,
+    "layer": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/34",
+    "mutual_best_iou_at_least_0_5": 214,
+    "mutual_best_iou_at_least_0_8": 97,
+    "osm_area_also_in_city_pct": 89.75,
+    "osm_building_or_part_features": 400,
+    "osm_features_with_any_city_area_overlap": 382,
+    "osm_total_m2": 357227.5,
+    "padded_query_extra_degree_per_side": 0.003,
+    "padded_query_returned_count": 1593,
+    "padded_query_same_strict_in_grid_ids": true,
+    "positive_area_polygons": 314,
+    "source": "City of Berkeley/Pictometry; 2017 roof-edge aerial polygons, QC 2018. Capture minimum 14 square meters and 5 pixels wide. No explicit open-data redistribution license on this layer metadata.",
+    "source_file_sha256": "5578614a357e3d664ed63c9bee76d95584994b5c034208ba5f651c9ee71138fe",
+    "source_query": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/34/query?geometry=-122.2670%2C37.8681%2C-122.2492%2C37.8754&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&returnIdsOnly=true&f=json",
+    "tiles_with_city_roof_area": 64
+  },
+  "trees": {
+    "city_tree_rows_within_3m_of_osm_tree": 3,
+    "city_tree_rows_within_8m_of_osm_tree": 3,
+    "distinct_object_ids": 478,
+    "distinct_scientific_species_labels": 45,
+    "inside_bbox": 478,
+    "inventory_icon_type_counts": {
+      "P": 188,
+      "R": 1,
+      "S": 3,
+      "T": 286
+    },
+    "layer": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/9",
+    "layer_inventory_completed": "2013-04-30",
+    "mapped_osm_tree_centers_in_grid": 187,
+    "note": "Center proximity is not an identity check. Planting sites, stumps, removals, inventory date and coverage limit use for current campus vegetation. No inference that areas without entries have no trees.",
+    "padded_query_extra_degree_per_side": 0.003,
+    "padded_query_returned_count": 3148,
+    "padded_query_same_strict_in_grid_ids": true,
+    "records_with_removal_date": 1,
+    "returned": 511,
+    "source_file_sha256": "740f4ba2e5be1d0cfd7125db584e8dcca29cf7026ad6c39f39c7621c03b2276f",
+    "source_query": "https://gis.cityofberkeley.info/arcgis3/rest/services/PublicWorks/PubWorks/MapServer/9/query?geometry=-122.2670%2C37.8681%2C-122.2492%2C37.8754&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&returnIdsOnly=true&f=json",
+    "tiles_with_tree_rows": 24,
+    "tree_rows_further_than_100m_from_rectangle_edge": 40,
+    "tree_rows_gps_date_range": [
+      "2012-08-24",
+      "2012-11-28"
+    ],
+    "tree_rows_with_numeric_positive_spread_ft": 286,
+    "tree_rows_with_species": 286,
+    "tree_rows_without_removal_date": 286
+  }
+}

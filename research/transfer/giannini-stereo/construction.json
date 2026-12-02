@@ -1,0 +1,180 @@
+{
+  "accepted_grid_sites": 21209,
+  "camera_pairs": [
+    {
+      "a": "DSC_0397.JPG",
+      "after_source_depth_veto": 14012,
+      "angle": 8.027662017844472,
+      "b": "DSC_0400.JPG",
+      "common": 645,
+      "pass_ncc_unique": 14441
+    },
+    {
+      "a": "DSC_0402.JPG",
+      "after_source_depth_veto": 17474,
+      "angle": 6.14667729156677,
+      "b": "DSC_0406.JPG",
+      "common": 537,
+      "pass_ncc_unique": 17843
+    },
+    {
+      "a": "DSC_0352.JPG",
+      "after_source_depth_veto": 19529,
+      "angle": 13.541120766531114,
+      "b": "DSC_0355.JPG",
+      "common": 509,
+      "pass_ncc_unique": 19978
+    },
+    {
+      "a": "DSC_0355.JPG",
+      "after_source_depth_veto": 16783,
+      "angle": 8.670166159720038,
+      "b": "DSC_0357.JPG",
+      "common": 500,
+      "pass_ncc_unique": 17203
+    },
+    {
+      "a": "DSC_0397.JPG",
+      "after_source_depth_veto": 15322,
+      "angle": 10.848551129790582,
+      "b": "DSC_0402.JPG",
+      "common": 465,
+      "pass_ncc_unique": 15754
+    },
+    {
+      "a": "DSC_0349.JPG",
+      "after_source_depth_veto": 19684,
+      "angle": 10.277064615846195,
+      "b": "DSC_0352.JPG",
+      "common": 415,
+      "pass_ncc_unique": 20063
+    },
+    {
+      "a": "DSC_0352.JPG",
+      "after_source_depth_veto": 18112,
+      "angle": 28.55936043060224,
+      "b": "DSC_0400.JPG",
+      "common": 355,
+      "pass_ncc_unique": 18553
+    },
+    {
+      "a": "DSC_0357.JPG",
+      "after_source_depth_veto": 12258,
+      "angle": 8.03529472324432,
+      "b": "DSC_0414.JPG",
+      "common": 297,
+      "pass_ncc_unique": 12358
+    },
+    {
+      "a": "DSC_0349.JPG",
+      "after_source_depth_veto": 20565,
+      "angle": 23.81079684932776,
+      "b": "DSC_0355.JPG",
+      "common": 295,
+      "pass_ncc_unique": 21045
+    },
+    {
+      "a": "DSC_0349.JPG",
+      "after_source_depth_veto": 18603,
+      "angle": 22.211949501952763,
+      "b": "DSC_0406.JPG",
+      "common": 291,
+      "pass_ncc_unique": 19019
+    },
+    {
+      "a": "DSC_0400.JPG",
+      "after_source_depth_veto": 13130,
+      "angle": 42.551148684441394,
+      "b": "DSC_0414.JPG",
+      "common": 217,
+      "pass_ncc_unique": 13405
+    },
+    {
+      "a": "DSC_0341.JPG",
+      "after_source_depth_veto": 10655,
+      "angle": 5.038717938716871,
+      "b": "DSC_0343.JPG",
+      "common": 212,
+      "pass_ncc_unique": 11050
+    }
+  ],
+  "camera_pool": 29,
+  "construction_seconds": 9.192591416998766,
+  "eligible_source_tracks": 2951,
+  "exports": {
+    "flat": "6a6e29d28018c9e4c349404cd449e3148cad916cb3e44f553ddb70ba7c78a673",
+    "guarded": "bd7c696bc1b126c171a5f597df0b4f86b34786ac4dc449108e1df7915a796746",
+    "sparse": "cfcb99a6c5aae058d5f0f96c99b943ec4a0e4c0f50e9e6a7e502f1055b198868",
+    "stereo": "4f75482943925dabf8a58c3870bf8a423d9c8d310e6d20daea1f5def07fd4c2e",
+    "support-flat": "0eb0d89ac52872e4d33243f8773992adf45d10b375bc1936eb654d943a8fd174"
+  },
+  "frame_sha256": "1ef258b5a46f8c89f561e398ff20b90ab4ff20e449b533fe12d4776aa9d59a3f",
+  "grid_sites": 38400,
+  "guard": {
+    "cameras": 74,
+    "iterations": [
+      {
+        "faces": 128,
+        "rays": 163
+      },
+      {
+        "faces": 35,
+        "rays": 47
+      },
+      {
+        "faces": 16,
+        "rays": 20
+      },
+      {
+        "faces": 1,
+        "rays": 1
+      }
+    ],
+    "original_premature_rays": 65,
+    "originally_clear_rays": 232033,
+    "rays": 232098,
+    "remaining_source_conflicts": 0
+  },
+  "guard_seconds": 0.7814289999660105,
+  "guarded_added_triangles": 9215,
+  "image_sha256": {
+    "DSC_0324.JPG": "2286fd29fa966359de55e13bc7a64de43e508466fa5799f153ce2752a97d0202",
+    "DSC_0327.JPG": "141394797146b88d660cbac058d31807f2b80ac883fa32845aa62e8e0e428671",
+    "DSC_0330.JPG": "198a7e5236910818a3dfe35949beabf19318d581812a28d6ba583ab96d270dd9",
+    "DSC_0333.JPG": "7afdfd1771d5c99970e68d9c21e51e71f6a123ef5fc068bdc256f95c60855432",
+    "DSC_0335.JPG": "43a7f3c7267c9267af23ce7fa360a53426d8a17c48f4752a0cf047399077b0c4",
+    "DSC_0338.JPG": "535b512ea3b93b74590b4f5b7ec8369bc02a62c355413f0704b48dc5a3b1ea83",
+    "DSC_0341.JPG": "a8df023a00ada5968ddeda2e4ab0a9a285215735c8e8a2a754ecb42e17e971d9",
+    "DSC_0343.JPG": "fbf20704726ebe7d09a7148cfd05dbee1145cb91f4e4a76f920ea27ca973e8c4",
+    "DSC_0346.JPG": "59dfa761396eeecdd7f86d435aefdfb009b39b214045a6c43f67d1c946b80b5b",
+    "DSC_0349.JPG": "fe05a9559735fae09b29ad648ee0a97339a029292b8fdf16dc4d7ba7b22e4729",
+    "DSC_0352.JPG": "2d62959460b39672e5a1a693133b6fa34106779724ecfa2e28662aeb483c74ff",
+    "DSC_0355.JPG": "0dd74a1e82444e920c99cedfa73a59af05ff6099e2170bf1106e01024fd6471c",
+    "DSC_0357.JPG": "3c8cbd877992f3fc7d1c33520fb9829bfb5e9d33fc1faddcecade4629ca32793",
+    "DSC_0360.JPG": "9466c5a76c0139617050138577d95ff893b639e9fd22bec434ecfdf3aa49f3d7",
+    "DSC_0362.JPG": "1160e9ba7bc4ebe6e8c993af81cbabc8e6a3ff1f0f14f968c8b07628f1ae24b6",
+    "DSC_0365.JPG": "5e956b0a11ff084b49881410b308d42ab387d4f52b97d35ead937fdea08b8c85",
+    "DSC_0387.JPG": "52c071aa9a3af35658f09bae89fa79a4060a1b2d27bdb14f356810ed91f25a75",
+    "DSC_0389.JPG": "32f93f5f475ae73d8f704dadef3fc74543bef69662eee8a4537b5973fc66ba1a",
+    "DSC_0392.JPG": "f52ef0b1ebcc72dd5aaf351bfac6213c9f9ec472caf0cd0a7fd2abc0b5423fa5",
+    "DSC_0395.JPG": "9db8716624c20cad8001a25ae61595164b646f30b1a18b04c9953fc496dcf3d7",
+    "DSC_0397.JPG": "ef7fb54dcf61223a2a26e3db111e6bb3c9e6c92990537c4812f181b5f0c40d5f",
+    "DSC_0400.JPG": "b7fd94a0013f1294635dfbeb3914e60e34ecf63dec945b1dd47cf335aa4cc1f4",
+    "DSC_0402.JPG": "cdbae4eea6ae63690bf0cde34c3aa87e3248a7ead993aba973bc478a2931c850",
+    "DSC_0406.JPG": "8a16e95770d7e01ce9aadb10e980e59bced117f420a9e31e7ecf708e7d42c51b",
+    "DSC_0409.JPG": "9c4e8c9dec979409cab7e7335090851493fd39dad19905b8af0b7557fa55c6c1",
+    "DSC_0411.JPG": "f6200f6453a9396461f83e0e7fe8f32ad1c0f20e3ffb6958c6c6cdc40af8bf13",
+    "DSC_0414.JPG": "89df66d61a502edaae0a6a3df2396e1fd70e19877add9a33754d2d194d6a2dc5",
+    "DSC_0419.JPG": "5648ede502d088c4ee837356e2fd3035e5c8100f68152401967916d27e787580",
+    "DSC_0422.JPG": "63a54689bc8b472809523a91b4f849d38fc6f81a207fcede36a86dc670b7e7d8"
+  },
+  "protocol_sha256": "bc3e648deb2c3c11634aad5e9c96c353b66b28ef369614fc28779c565fbcc5f8",
+  "source_scripts": {
+    "research/berkeley/giannini-depth/construct.py": "25ee304d62628c8bf3e30d4a77daabd1a709ae2e01aa6f91d107aa9261589d94",
+    "research/berkeley/giannini-depth/guard.py": "0107a897716d6e7c20fef9adab53d87c810e8406bfd0031de585aec91d0d27e9",
+    "research/berkeley/giannini-views/reconstruct.py": "8d0eb0eaa971e41fc98f97c9d0576cdaa3f975d41570f23b88e3a71c9b3bfd5f"
+  },
+  "sparse_identical_on_reopening": true,
+  "sparse_triangles": 2946,
+  "stereo_added_triangles": 9395
+}

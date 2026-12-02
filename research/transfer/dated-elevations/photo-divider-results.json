@@ -1,0 +1,138 @@
+{
+  "dark": {
+    "windows": [
+      {
+        "reference": 88,
+        "center": 88.0,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 212,
+        "center": 212.5,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 336,
+        "center": 336.0,
+        "lower": 336.5,
+        "upper": 336.5
+      },
+      {
+        "reference": 467,
+        "center": 467.0,
+        "lower": null,
+        "upper": 467.5
+      },
+      {
+        "reference": 544,
+        "center": 543.5,
+        "lower": 543.5,
+        "upper": 543.5
+      },
+      {
+        "reference": 675,
+        "center": 675.0,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 802,
+        "center": 801.5,
+        "lower": null,
+        "upper": null
+      }
+    ],
+    "masonry": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        604.5,
+        null
+      ],
+      [
+        737.8731343283582,
+        null
+      ]
+    ]
+  },
+  "light": {
+    "windows": [
+      {
+        "reference": 88,
+        "center": 88.0,
+        "lower": null,
+        "upper": 88.5
+      },
+      {
+        "reference": 212,
+        "center": 212.5,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 336,
+        "center": 336.0,
+        "lower": null,
+        "upper": 334.5
+      },
+      {
+        "reference": 467,
+        "center": 467.0,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 544,
+        "center": 543.5,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "reference": 675,
+        "center": 675.0,
+        "lower": null,
+        "upper": 675.0402298850574
+      },
+      {
+        "reference": 802,
+        "center": 801.5,
+        "lower": null,
+        "upper": 802.5
+      }
+    ],
+    "masonry": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        606.5,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ]
+  }
+}

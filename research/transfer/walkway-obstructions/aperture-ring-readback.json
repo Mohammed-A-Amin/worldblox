@@ -1,0 +1,50 @@
+{
+  "w1365665765": {
+    "large_changes": [],
+    "samples": 1452,
+    "supported": 1452,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      0,
+      0,
+      0
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.629663931772356,
+    "height_changes_over_20cm": 0,
+    "max_adjacent_change_m": 0.14345299714271675
+  },
+  "w1365665764": {
+    "large_changes": [],
+    "samples": 15,
+    "supported": 15,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      0,
+      0,
+      0
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.7668265511051686,
+    "height_changes_over_20cm": 0,
+    "max_adjacent_change_m": 0.003177721355768881
+  },
+  "w910274512": {
+    "large_changes": [],
+    "samples": 33,
+    "supported": 33,
+    "unresolved_floor_hits": 0,
+    "measured_body_hits": [
+      0,
+      0,
+      0
+    ],
+    "prediction_conflicts": [],
+    "headroom_under_2m": 0,
+    "min_headroom_m": 2.638612648950314,
+    "height_changes_over_20cm": 0,
+    "max_adjacent_change_m": 0.01138887692859214
+  }
+}

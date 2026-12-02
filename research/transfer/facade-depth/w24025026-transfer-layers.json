@@ -1,0 +1,36 @@
+{
+  "0": {
+    "projections": [
+      {
+        "depth_m": 3.185,
+        "area_m2": 23.75,
+        "measured_cells": 45,
+        "bounds": [
+          10.75,
+          84.75,
+          24.25,
+          89.25
+        ],
+        "strips": [
+          603,
+          611
+        ],
+        "rectangle": {
+          "supported_fraction": 0.5349794238683128,
+          "conflicting_fraction": 0.0,
+          "accepted": false
+        },
+        "modeled_area_m2": 23.75
+      }
+    ]
+  },
+  "1": {
+    "projections": []
+  },
+  "2": {
+    "projections": []
+  },
+  "3": {
+    "projections": []
+  }
+}

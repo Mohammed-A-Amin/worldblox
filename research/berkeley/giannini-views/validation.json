@@ -1,0 +1,55 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "entries": [
+    {
+      "file": "giannini-entrance-studio.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "map-flat-anchored.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "map-flat-stereo-controls.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "map-flat.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "native-relief-anchored.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "native-relief-stereo-controls.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "native-relief.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "support-flat-anchored.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "support-flat-stereo-controls.glb",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "support-flat.glb",
+      "errors": 0,
+      "warnings": 0
+    }
+  ]
+}

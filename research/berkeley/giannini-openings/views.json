@@ -1,0 +1,65 @@
+{
+ "138": {
+  "path": "images/frame_00138.jpeg",
+  "role": "construction",
+  "sha256": "9b6756ced988dece52828ae31de6ff21566ed2f1547548154dbffa5c68502410",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "184": {
+  "path": "images/frame_00184.jpeg",
+  "role": "construction",
+  "sha256": "57809eae83ebac13fc4e08db0d1211ef86cdb2983c040125efb63539b3b0514e",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "204": {
+  "path": "images/frame_00204.jpeg",
+  "role": "audit",
+  "sha256": "4812fcbaaf1ff9767b845ded1df2f2bc9840fe6f44d2c3b434dcce35d6a53845",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "230": {
+  "path": "images/frame_00230.jpeg",
+  "role": "construction",
+  "sha256": "bbd88fcb5f85baca0e88393ad7705af3a7ea63b571de31d5a156a7b442078ad9",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "251": {
+  "path": "images/frame_00251.jpeg",
+  "role": "audit",
+  "sha256": "83f7569570360e860fef3b0e1a20ed8318eb75af87651bb37399111d53a5b6e0",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "276": {
+  "path": "images/frame_00276.jpeg",
+  "role": "construction",
+  "sha256": "df3a443730075b4a52397138c173a95e79c458bcb93ef565936d17e67827a107",
+  "size": [
+   3008,
+   2000
+  ]
+ },
+ "322": {
+  "path": "images/frame_00322.jpeg",
+  "role": "construction",
+  "sha256": "738f91b1164d6cb3c1963c7ca7e7ccc69d10ff0cb3b77fc22321e51d35b299c0",
+  "size": [
+   3008,
+   2000
+  ]
+ }
+}

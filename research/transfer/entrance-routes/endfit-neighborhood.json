@@ -1,0 +1,29 @@
+{
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask-returnplanes-campus-preserve-shortflight-risk": {
+    "pairs": 386,
+    "mae_m": 0.15672583848217406,
+    "p90_m": 0.34358153138157377,
+    "upper": {
+      "pairs": 19,
+      "mae_m": 0.14161915599072097
+    },
+    "lower": {
+      "pairs": 27,
+      "mae_m": 0.09192374553331224
+    }
+  },
+  "berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-entries-distributed-dsm-dem1-post3.584-skylights-hostmask-returnplanes-campus-preserve-endfit-shortflight-risk": {
+    "pairs": 386,
+    "mae_m": 0.15672583822819683,
+    "p90_m": 0.34358153138157377,
+    "upper": {
+      "pairs": 19,
+      "mae_m": 0.14161915867461067
+    },
+    "lower": {
+      "pairs": 27,
+      "mae_m": 0.09192373973486088
+    }
+  },
+  "ground_posts": {}
+}

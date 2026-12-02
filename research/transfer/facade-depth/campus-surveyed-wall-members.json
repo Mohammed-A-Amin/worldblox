@@ -1,0 +1,1155 @@
+{
+  "rows": [
+    {
+      "feature": "w826209396",
+      "name": null,
+      "bottom_m": 82.33479919433594,
+      "edge": "w826209396-e0016",
+      "end": 7.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2844594717025757,
+      "start": 3.0,
+      "stations": 3,
+      "top_m": 82.5199966430664,
+      "older": 2,
+      "common": 2,
+      "absolute_error_sums": [
+        1.8075180906290709,
+        0.9375269976196093
+      ],
+      "within_25cm": [
+        0,
+        1
+      ]
+    },
+    {
+      "feature": "r18935",
+      "name": "Cory Hall",
+      "bottom_m": 114.79000091552734,
+      "edge": "r18935-e0008",
+      "end": 7.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1149322390556335,
+      "start": 1.5,
+      "stations": 4,
+      "top_m": 115.12799835205078,
+      "older": 8,
+      "common": 8,
+      "absolute_error_sums": [
+        6.3348878766626555,
+        3.827644681657508
+      ],
+      "within_25cm": [
+        0,
+        1
+      ]
+    },
+    {
+      "feature": "w24025049",
+      "name": "Blum Hall",
+      "bottom_m": 110.02999877929688,
+      "edge": "w24025049-e0003",
+      "end": 7.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1891717910766602,
+      "start": 1.5,
+      "stations": 4,
+      "top_m": 110.12000274658203,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24024683",
+      "name": "Barker Hall",
+      "bottom_m": 76.73999786376953,
+      "edge": "w24024683-e0001",
+      "end": 19.5,
+      "orientation": "horizontal",
+      "outward_m": 0.21982154250144958,
+      "start": 12.0,
+      "stations": 5,
+      "top_m": 76.9000015258789,
+      "older": 2,
+      "common": 2,
+      "absolute_error_sums": [
+        0.5002818113833414,
+        0.1281383875855313
+      ],
+      "within_25cm": [
+        1,
+        2
+      ]
+    },
+    {
+      "feature": "w24024683",
+      "name": "Barker Hall",
+      "bottom_m": 80.87480010986329,
+      "edge": "w24024683-e0001",
+      "end": 19.5,
+      "orientation": "horizontal",
+      "outward_m": 0.2481709122657776,
+      "start": 12.0,
+      "stations": 5,
+      "top_m": 81.0199966430664,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24024683",
+      "name": "Barker Hall",
+      "bottom_m": 85.01000213623047,
+      "edge": "w24024683-e0001",
+      "end": 19.5,
+      "orientation": "horizontal",
+      "outward_m": 0.252388060092926,
+      "start": 12.0,
+      "stations": 5,
+      "top_m": 85.12999725341797,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025435",
+      "name": "McLaughlin Hall",
+      "bottom_m": 102.85513305664062,
+      "edge": "w24025435-e0003",
+      "end": 12.231462326049805,
+      "orientation": "vertical",
+      "outward_m": 0.8883390128612518,
+      "start": 11.956029739379883,
+      "stations": 4,
+      "top_m": 108.85513305664062,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025435",
+      "name": "McLaughlin Hall",
+      "bottom_m": 104.35513305664062,
+      "edge": "w24025435-e0003",
+      "end": 17.88217987060547,
+      "orientation": "vertical",
+      "outward_m": 0.8853517770767212,
+      "start": 17.638028717041017,
+      "stations": 3,
+      "top_m": 108.85513305664062,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025435",
+      "name": "McLaughlin Hall",
+      "bottom_m": 101.40080169677735,
+      "edge": "w24025435-e0005",
+      "end": 16.5,
+      "orientation": "horizontal",
+      "outward_m": 0.6099247932434082,
+      "start": 12.0,
+      "stations": 3,
+      "top_m": 101.75920196533202,
+      "older": 1,
+      "common": 1,
+      "absolute_error_sums": [
+        0.12380085721131762,
+        0.48612435171839996
+      ],
+      "within_25cm": [
+        1,
+        0
+      ]
+    },
+    {
+      "feature": "r21101411",
+      "name": "Doe Memorial Library",
+      "bottom_m": 95.11000061035156,
+      "edge": "r21101411-e0008",
+      "end": 13.5,
+      "orientation": "horizontal",
+      "outward_m": 0.5430676341056824,
+      "start": 1.5,
+      "stations": 8,
+      "top_m": 95.33000183105469,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r21101411",
+      "name": "Doe Memorial Library",
+      "bottom_m": 95.0999984741211,
+      "edge": "r21101411-e0009",
+      "end": 12.0,
+      "orientation": "horizontal",
+      "outward_m": 0.48845046758651733,
+      "start": 1.5,
+      "stations": 7,
+      "top_m": 95.33999633789062,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r21101411",
+      "name": "Doe Memorial Library",
+      "bottom_m": 95.26000213623047,
+      "edge": "r21101411-e0011",
+      "end": 36.0,
+      "orientation": "horizontal",
+      "outward_m": 0.20559805631637573,
+      "start": 16.5,
+      "stations": 13,
+      "top_m": 95.33160095214843,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r21101411",
+      "name": "Doe Memorial Library",
+      "bottom_m": 95.26000213623047,
+      "edge": "r21101411-e0011",
+      "end": 45.0,
+      "orientation": "horizontal",
+      "outward_m": 0.18194524198770523,
+      "start": 39.0,
+      "stations": 4,
+      "top_m": 95.36120086669922,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r21101411",
+      "name": "Doe Memorial Library",
+      "bottom_m": 95.26959686279297,
+      "edge": "r21101411-e0011",
+      "end": 60.0,
+      "orientation": "horizontal",
+      "outward_m": 0.20749349892139435,
+      "start": 46.5,
+      "stations": 9,
+      "top_m": 95.33999633789062,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24024501",
+      "name": "Birge Hall",
+      "bottom_m": 102.56999969482422,
+      "edge": "w24024501-e0003",
+      "end": 18.0,
+      "orientation": "horizontal",
+      "outward_m": 1.0037726163864136,
+      "start": 4.5,
+      "stations": 9,
+      "top_m": 102.62999725341797,
+      "older": 75,
+      "common": 75,
+      "absolute_error_sums": [
+        58.8465411411286,
+        63.06474162667495
+      ],
+      "within_25cm": [
+        16,
+        8
+      ]
+    },
+    {
+      "feature": "w24025448",
+      "name": "Faculty Club",
+      "bottom_m": 98.77999877929688,
+      "edge": "w24025448-e0015",
+      "end": 31.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2871116399765015,
+      "start": 27.0,
+      "stations": 3,
+      "top_m": 98.8499984741211,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w1013176600",
+      "name": "Stadium Parking Garage",
+      "bottom_m": 117.79000091552734,
+      "edge": "w1013176600-e0006",
+      "end": 70.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1441713571548462,
+      "start": 60.0,
+      "stations": 7,
+      "top_m": 118.0,
+      "older": 7,
+      "common": 7,
+      "absolute_error_sums": [
+        11.1046560111529,
+        5.287504416250204
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w1013176600",
+      "name": "Stadium Parking Garage",
+      "bottom_m": 117.88999938964844,
+      "edge": "w1013176600-e0006",
+      "end": 79.5,
+      "orientation": "horizontal",
+      "outward_m": 0.956371545791626,
+      "start": 72.0,
+      "stations": 5,
+      "top_m": 118.17119842529297,
+      "older": 6,
+      "common": 6,
+      "absolute_error_sums": [
+        4.571651679414274,
+        2.61465757018217
+      ],
+      "within_25cm": [
+        0,
+        1
+      ]
+    },
+    {
+      "feature": "w28997626",
+      "name": null,
+      "bottom_m": 63.849998474121094,
+      "edge": "w28997626-e0001",
+      "end": 25.5,
+      "orientation": "horizontal",
+      "outward_m": 0.5805682837963104,
+      "start": 1.5,
+      "stations": 16,
+      "top_m": 64.05999755859375,
+      "older": 37,
+      "common": 37,
+      "absolute_error_sums": [
+        9.471938987004952,
+        9.752476268521663
+      ],
+      "within_25cm": [
+        19,
+        17
+      ]
+    },
+    {
+      "feature": "w28997627",
+      "name": null,
+      "bottom_m": 61.86000061035156,
+      "edge": "w28997627-e0001",
+      "end": 10.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2690856456756592,
+      "start": 6.0,
+      "stations": 3,
+      "top_m": 62.0099983215332,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w28997627",
+      "name": null,
+      "bottom_m": 63.9900016784668,
+      "edge": "w28997627-e0003",
+      "end": 16.5,
+      "orientation": "horizontal",
+      "outward_m": 0.4384148120880127,
+      "start": 9.0,
+      "stations": 5,
+      "top_m": 64.18360107421876,
+      "older": 4,
+      "common": 4,
+      "absolute_error_sums": [
+        1.0026361357416134,
+        1.5562987252482152
+      ],
+      "within_25cm": [
+        2,
+        0
+      ]
+    },
+    {
+      "feature": "w28997627",
+      "name": null,
+      "bottom_m": 64.08000183105469,
+      "edge": "w28997627-e0003",
+      "end": 39.0,
+      "orientation": "horizontal",
+      "outward_m": 0.3867326080799103,
+      "start": 16.5,
+      "stations": 15,
+      "top_m": 64.18000030517578,
+      "older": 4,
+      "common": 4,
+      "absolute_error_sums": [
+        0.6275216469158839,
+        0.8918507583308158
+      ],
+      "within_25cm": [
+        3,
+        2
+      ]
+    },
+    {
+      "feature": "w28997627",
+      "name": null,
+      "bottom_m": 64.13999938964844,
+      "edge": "w28997627-e0003",
+      "end": 48.0,
+      "orientation": "horizontal",
+      "outward_m": 0.4890492558479309,
+      "start": 40.5,
+      "stations": 5,
+      "top_m": 64.208798828125,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r94099",
+      "name": "Valley Life Sciences Building",
+      "bottom_m": 74.83000183105469,
+      "edge": "r94099-e0017",
+      "end": 12.0,
+      "orientation": "horizontal",
+      "outward_m": 0.8529928028583527,
+      "start": 6.0,
+      "stations": 4,
+      "top_m": 74.91000366210938,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r94099",
+      "name": "Valley Life Sciences Building",
+      "bottom_m": 74.69999694824219,
+      "edge": "r94099-e0017",
+      "end": 16.5,
+      "orientation": "horizontal",
+      "outward_m": 1.0617175102233887,
+      "start": 12.0,
+      "stations": 3,
+      "top_m": 74.80999755859375,
+      "older": 5,
+      "common": 5,
+      "absolute_error_sums": [
+        4.491385261591151,
+        4.807842592062614
+      ],
+      "within_25cm": [
+        1,
+        0
+      ]
+    },
+    {
+      "feature": "r94099",
+      "name": "Valley Life Sciences Building",
+      "bottom_m": 73.48080291748047,
+      "edge": "r94099-e0019",
+      "end": 33.0,
+      "orientation": "horizontal",
+      "outward_m": 1.2414536476135254,
+      "start": 28.5,
+      "stations": 3,
+      "top_m": 73.7892007446289,
+      "older": 5,
+      "common": 5,
+      "absolute_error_sums": [
+        7.624430340574257,
+        1.4273244266771419
+      ],
+      "within_25cm": [
+        0,
+        2
+      ]
+    },
+    {
+      "feature": "w24024679",
+      "name": "Weill Hall",
+      "bottom_m": 71.9000015258789,
+      "edge": "w24024679-e0001",
+      "end": 19.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2754266858100891,
+      "start": 4.5,
+      "stations": 10,
+      "top_m": 72.06999969482422,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "r18934",
+      "name": "Dwinelle Hall",
+      "bottom_m": 80.8499984741211,
+      "edge": "r18934-e0012",
+      "end": 55.5,
+      "orientation": "horizontal",
+      "outward_m": 0.9123762249946594,
+      "start": 51.0,
+      "stations": 3,
+      "top_m": 81.30999755859375,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025422",
+      "name": "Philosophy Hall",
+      "bottom_m": 90.59279968261718,
+      "edge": "w24025422-e0011",
+      "end": 18.0,
+      "orientation": "horizontal",
+      "outward_m": 0.45588546991348267,
+      "start": 10.5,
+      "stations": 5,
+      "top_m": 91.0199966430664,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025422",
+      "name": "Philosophy Hall",
+      "bottom_m": 91.23999786376953,
+      "edge": "w24025422-e0013",
+      "end": 18.0,
+      "orientation": "horizontal",
+      "outward_m": 1.0866572856903076,
+      "start": 7.5,
+      "stations": 7,
+      "top_m": 91.45959899902344,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24024672",
+      "name": "Minor Hall",
+      "bottom_m": 110.11000061035156,
+      "edge": "w24024672-e0001",
+      "end": 9.0,
+      "orientation": "horizontal",
+      "outward_m": 0.4179561138153076,
+      "start": 4.5,
+      "stations": 3,
+      "top_m": 110.25,
+      "older": 7,
+      "common": 7,
+      "absolute_error_sums": [
+        2.918007726463182,
+        2.0949783331639282
+      ],
+      "within_25cm": [
+        0,
+        2
+      ]
+    },
+    {
+      "feature": "w24024672",
+      "name": "Minor Hall",
+      "bottom_m": 110.09319702148437,
+      "edge": "w24024672-e0001",
+      "end": 57.0,
+      "orientation": "horizontal",
+      "outward_m": 0.2582613229751587,
+      "start": 52.5,
+      "stations": 3,
+      "top_m": 110.25,
+      "older": 6,
+      "common": 6,
+      "absolute_error_sums": [
+        1.3110444988298304,
+        1.5658190773926783
+      ],
+      "within_25cm": [
+        3,
+        2
+      ]
+    },
+    {
+      "feature": "w32224838",
+      "name": "Student Services Building",
+      "bottom_m": 118.0,
+      "edge": "w32224838-e0010",
+      "end": 9.0,
+      "orientation": "horizontal",
+      "outward_m": 1.2790179252624512,
+      "start": 1.5,
+      "stations": 5,
+      "top_m": 118.07880157470703,
+      "older": 7,
+      "common": 7,
+      "absolute_error_sums": [
+        4.667121843708388,
+        3.6620561648676606
+      ],
+      "within_25cm": [
+        2,
+        3
+      ]
+    },
+    {
+      "feature": "w24025028",
+      "name": "Sproul Hall",
+      "bottom_m": 86.58999633789062,
+      "edge": "w24025028-e0006",
+      "end": 10.5,
+      "orientation": "horizontal",
+      "outward_m": 0.7035195529460907,
+      "start": 4.5,
+      "stations": 4,
+      "top_m": 86.78439971923828,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "bottom_m": 97.07640106201171,
+      "edge": "w24025043-e0013",
+      "end": 10.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1448626518249512,
+      "start": 6.0,
+      "stations": 3,
+      "top_m": 97.47000122070312,
+      "older": 11,
+      "common": 11,
+      "absolute_error_sums": [
+        14.47242296387732,
+        4.642447180146808
+      ],
+      "within_25cm": [
+        0,
+        2
+      ]
+    },
+    {
+      "feature": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "bottom_m": 97.16000366210938,
+      "edge": "w24025043-e0013",
+      "end": 22.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2197469472885132,
+      "start": 12.0,
+      "stations": 7,
+      "top_m": 97.43000030517578,
+      "older": 52,
+      "common": 52,
+      "absolute_error_sums": [
+        49.909436621616706,
+        24.52082041636426
+      ],
+      "within_25cm": [
+        7,
+        15
+      ]
+    },
+    {
+      "feature": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "bottom_m": 97.16999816894531,
+      "edge": "w24025043-e0013",
+      "end": 28.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1947835683822632,
+      "start": 24.0,
+      "stations": 3,
+      "top_m": 97.45319763183593,
+      "older": 21,
+      "common": 21,
+      "absolute_error_sums": [
+        21.570875626987295,
+        9.537292175351766
+      ],
+      "within_25cm": [
+        2,
+        6
+      ]
+    },
+    {
+      "feature": "w24025043",
+      "name": "Anthropology and Art Practice Building",
+      "bottom_m": 97.0999984741211,
+      "edge": "w24025043-e0013",
+      "end": 36.0,
+      "orientation": "horizontal",
+      "outward_m": 1.2286796569824219,
+      "start": 31.5,
+      "stations": 3,
+      "top_m": 97.4000015258789,
+      "older": 20,
+      "common": 20,
+      "absolute_error_sums": [
+        19.531562153719857,
+        9.847561843454251
+      ],
+      "within_25cm": [
+        3,
+        5
+      ]
+    },
+    {
+      "feature": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "bottom_m": 101.37999725341797,
+      "edge": "r4202073-e0012",
+      "end": 16.5,
+      "orientation": "horizontal",
+      "outward_m": 1.2721672058105469,
+      "start": 4.5,
+      "stations": 8,
+      "top_m": 101.54000091552734,
+      "older": 14,
+      "common": 14,
+      "absolute_error_sums": [
+        10.529645187905707,
+        7.98530877701851
+      ],
+      "within_25cm": [
+        3,
+        5
+      ]
+    },
+    {
+      "feature": "w185769348",
+      "name": "Sherman Hall",
+      "bottom_m": 131.22999572753906,
+      "edge": "w185769348-e0002",
+      "end": 24.0,
+      "orientation": "horizontal",
+      "outward_m": 1.225286841392517,
+      "start": 15.0,
+      "stations": 6,
+      "top_m": 131.3000030517578,
+      "older": 2,
+      "common": 2,
+      "absolute_error_sums": [
+        2.0631332089886394,
+        1.5286477511279393
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w185769348",
+      "name": "Sherman Hall",
+      "bottom_m": 132.85240478515624,
+      "edge": "w185769348-e0002",
+      "end": 24.0,
+      "orientation": "horizontal",
+      "outward_m": 0.5079752206802368,
+      "start": 16.5,
+      "stations": 5,
+      "top_m": 132.97999572753906,
+      "older": 1,
+      "common": 1,
+      "absolute_error_sums": [
+        0.32655469738926834,
+        0.1814208281746077
+      ],
+      "within_25cm": [
+        0,
+        1
+      ]
+    },
+    {
+      "feature": "w185769353",
+      "name": "Andres Castro Arms",
+      "bottom_m": 125.81999969482422,
+      "edge": "w185769353-e0002",
+      "end": 21.0,
+      "orientation": "horizontal",
+      "outward_m": 0.5388941168785095,
+      "start": 16.5,
+      "stations": 3,
+      "top_m": 126.13399810791016,
+      "older": 1,
+      "common": 1,
+      "absolute_error_sums": [
+        0.46635258118991674,
+        0.0725431785438575
+      ],
+      "within_25cm": [
+        0,
+        1
+      ]
+    },
+    {
+      "feature": "w185769353",
+      "name": "Andres Castro Arms",
+      "bottom_m": 128.5800018310547,
+      "edge": "w185769353-e0017",
+      "end": 9.0,
+      "orientation": "horizontal",
+      "outward_m": 1.105719804763794,
+      "start": 4.5,
+      "stations": 3,
+      "top_m": 128.8867987060547,
+      "older": 18,
+      "common": 18,
+      "absolute_error_sums": [
+        11.210311484982949,
+        5.451842690551482
+      ],
+      "within_25cm": [
+        2,
+        6
+      ]
+    },
+    {
+      "feature": "w431330065",
+      "name": null,
+      "bottom_m": 89.22674560546875,
+      "edge": "w431330065-e0004",
+      "end": 15.82200813293457,
+      "orientation": "vertical",
+      "outward_m": 0.7522312998771667,
+      "start": 15.357090187072753,
+      "stations": 3,
+      "top_m": 93.72674560546875,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w431330068",
+      "name": null,
+      "bottom_m": 89.04360168457032,
+      "edge": "w431330068-e0002",
+      "end": 7.5,
+      "orientation": "horizontal",
+      "outward_m": 0.6652865409851074,
+      "start": 3.0,
+      "stations": 3,
+      "top_m": 89.1128012084961,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w431330068",
+      "name": null,
+      "bottom_m": 92.12839813232422,
+      "edge": "w431330068-e0002",
+      "end": 7.5,
+      "orientation": "horizontal",
+      "outward_m": 0.6839455366134644,
+      "start": 3.0,
+      "stations": 3,
+      "top_m": 92.21159942626953,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w313189108",
+      "name": null,
+      "bottom_m": 88.37000274658203,
+      "edge": "w313189108-e0001",
+      "end": 21.0,
+      "orientation": "horizontal",
+      "outward_m": 1.2044507265090942,
+      "start": 16.5,
+      "stations": 3,
+      "top_m": 88.48999786376953,
+      "older": 1,
+      "common": 1,
+      "absolute_error_sums": [
+        0.06951288088070262,
+        0.06951288088070262
+      ],
+      "within_25cm": [
+        1,
+        1
+      ]
+    },
+    {
+      "feature": "w313189108",
+      "name": null,
+      "bottom_m": 88.8343994140625,
+      "edge": "w313189108-e0002",
+      "end": 25.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1502625942230225,
+      "start": 13.5,
+      "stations": 8,
+      "top_m": 89.0,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w313189108",
+      "name": null,
+      "bottom_m": 89.3499984741211,
+      "edge": "w313189108-e0004",
+      "end": 6.0,
+      "orientation": "horizontal",
+      "outward_m": 0.7606176137924194,
+      "start": 1.5,
+      "stations": 3,
+      "top_m": 89.8175991821289,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w313189108",
+      "name": null,
+      "bottom_m": 89.3499984741211,
+      "edge": "w313189108-e0004",
+      "end": 34.5,
+      "orientation": "horizontal",
+      "outward_m": 0.7370012402534485,
+      "start": 27.0,
+      "stations": 5,
+      "top_m": 89.83879699707032,
+      "older": 0,
+      "common": 0,
+      "absolute_error_sums": [
+        0.0,
+        0.0
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "w473598491",
+      "name": null,
+      "bottom_m": 111.81999969482422,
+      "edge": "w473598491-e0015",
+      "end": 13.5,
+      "orientation": "horizontal",
+      "outward_m": 0.9710726141929626,
+      "start": 6.0,
+      "stations": 5,
+      "top_m": 111.94000244140625,
+      "older": 9,
+      "common": 9,
+      "absolute_error_sums": [
+        8.510088340449474,
+        5.977187619612782
+      ],
+      "within_25cm": [
+        0,
+        3
+      ]
+    },
+    {
+      "feature": "w473598566",
+      "name": "\u03a6\u039a\u03a3",
+      "bottom_m": 119.15080169677735,
+      "edge": "w473598566-e0004",
+      "end": 10.5,
+      "orientation": "horizontal",
+      "outward_m": 1.1140286922454834,
+      "start": 1.5,
+      "stations": 6,
+      "top_m": 119.29000091552734,
+      "older": 2,
+      "common": 2,
+      "absolute_error_sums": [
+        1.0016186567328402,
+        0.8640090217624294
+      ],
+      "within_25cm": [
+        0,
+        0
+      ]
+    }
+  ],
+  "camera_features": [
+    "r21101411",
+    "w24024679",
+    "w28997626",
+    "w28997627",
+    "w431330065"
+  ]
+}

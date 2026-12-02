@@ -1,0 +1,201 @@
+{
+  "changed": [
+    {
+      "node": 3038364435,
+      "kind": "mapped_access_points",
+      "name": "Giannini Hall",
+      "before": {
+        "sill_m": 79.40074157714844,
+        "contacts": 5,
+        "max_abs_gap_m": 0.06587982177734375
+      },
+      "after": {
+        "sill_m": 79.46662139892578,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 2334715048,
+      "kind": "mapped_doors",
+      "name": "Haviland Hall",
+      "before": {
+        "sill_m": 85.55569458007812,
+        "contacts": 5,
+        "max_abs_gap_m": 0.141632080078125
+      },
+      "after": {
+        "sill_m": 85.4140625,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 4301518133,
+      "kind": "mapped_access_points",
+      "name": "Physics North",
+      "before": {
+        "sill_m": 99.30736541748047,
+        "contacts": 5,
+        "max_abs_gap_m": 0.13649749755859375
+      },
+      "after": {
+        "sill_m": 99.17086791992188,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 8436435884,
+      "kind": "mapped_doors",
+      "name": "Physics South",
+      "before": {
+        "sill_m": 100.72261047363281,
+        "contacts": 5,
+        "max_abs_gap_m": 0.20374298095703125
+      },
+      "after": {
+        "sill_m": 100.51886749267578,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 8436435886,
+      "kind": "mapped_doors",
+      "name": "Physics South",
+      "before": {
+        "sill_m": 103.36067199707031,
+        "contacts": 5,
+        "max_abs_gap_m": 0.06766510009765625
+      },
+      "after": {
+        "sill_m": 103.29300689697266,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 5081960524,
+      "kind": "mapped_access_points",
+      "name": "Women's Faculty Club",
+      "before": {
+        "sill_m": 100.64755249023438,
+        "contacts": 5,
+        "max_abs_gap_m": 0.01749420166015625
+      },
+      "after": {
+        "sill_m": 100.63005828857422,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 1419647326,
+      "kind": "mapped_doors",
+      "name": "Valley Life Sciences Building",
+      "before": {
+        "sill_m": 72.13932037353516,
+        "contacts": 5,
+        "max_abs_gap_m": 0.012298583984375
+      },
+      "after": {
+        "sill_m": 72.12702178955078,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 12313157283,
+      "kind": "mapped_doors",
+      "name": "Valley Life Sciences Building",
+      "before": {
+        "sill_m": 71.08868408203125,
+        "contacts": 5,
+        "max_abs_gap_m": 0.03356170654296875
+      },
+      "after": {
+        "sill_m": 71.05512237548828,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 12629801918,
+      "kind": "mapped_doors",
+      "name": "Valley Life Sciences Building",
+      "before": {
+        "sill_m": 73.00390625,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0433807373046875
+      },
+      "after": {
+        "sill_m": 72.96052551269531,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 9531601723,
+      "kind": "mapped_access_points",
+      "name": "Valley Life Sciences Building",
+      "before": {
+        "sill_m": 73.14034271240234,
+        "contacts": 5,
+        "max_abs_gap_m": 0.11658477783203125
+      },
+      "after": {
+        "sill_m": 73.02375793457031,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 12632083052,
+      "kind": "mapped_access_points",
+      "name": "Philosophy Hall",
+      "before": {
+        "sill_m": 92.25956726074219,
+        "contacts": 5,
+        "max_abs_gap_m": 0.12060546875
+      },
+      "after": {
+        "sill_m": 92.13896179199219,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 3205732449,
+      "kind": "mapped_access_points",
+      "name": "Sproul Hall",
+      "before": {
+        "sill_m": 83.71649932861328,
+        "contacts": 5,
+        "max_abs_gap_m": 0.09970855712890625
+      },
+      "after": {
+        "sill_m": 83.81620788574219,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    },
+    {
+      "node": 12597161462,
+      "kind": "mapped_doors",
+      "name": "\u03a3\u0391\u0395",
+      "before": {
+        "sill_m": 100.4095230102539,
+        "contacts": 5,
+        "max_abs_gap_m": 0.04217529296875
+      },
+      "after": {
+        "sill_m": 100.36734771728516,
+        "contacts": 5,
+        "max_abs_gap_m": 0.0
+      }
+    }
+  ],
+  "camera": 8436435884,
+  "omitted_nodes": []
+}

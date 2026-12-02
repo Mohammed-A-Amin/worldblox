@@ -1,0 +1,198 @@
+{
+  "selected": 20,
+  "fitted": 20,
+  "graded": 20,
+  "pairs": 12222,
+  "improved": 19,
+  "worsened": 1,
+  "sample_weighted_mae_m": [
+    0.6682118805239436,
+    0.22234438277401716
+  ],
+  "feature_median_mae_m": [
+    0.47707593407939625,
+    0.13394216247809432
+  ],
+  "rows": [
+    {
+      "id": "w826209329",
+      "name": null,
+      "fitted": true,
+      "pairs": 52,
+      "before": 0.20103596507482827,
+      "after": 0.07576006682476688,
+      "first_return_gain_m": -0.032635853694395256
+    },
+    {
+      "id": "w1228693172",
+      "name": null,
+      "fitted": true,
+      "pairs": 15,
+      "before": 0.8395033578664339,
+      "after": 0.6186681165326604,
+      "first_return_gain_m": 0.008486661355360026
+    },
+    {
+      "id": "w319352572",
+      "name": "Ticket Office",
+      "fitted": true,
+      "pairs": 17,
+      "before": 0.2646674976480483,
+      "after": 0.08228443144126212,
+      "first_return_gain_m": null
+    },
+    {
+      "id": "w431330592",
+      "name": null,
+      "fitted": true,
+      "pairs": 4,
+      "before": 1.9780589356541327,
+      "after": 6.567695093310334,
+      "first_return_gain_m": null
+    },
+    {
+      "id": "w826209256",
+      "name": null,
+      "fitted": true,
+      "pairs": 24,
+      "before": 0.5761438068775906,
+      "after": 0.057227811904343305,
+      "first_return_gain_m": null
+    },
+    {
+      "id": "w473598536",
+      "name": null,
+      "fitted": true,
+      "pairs": 243,
+      "before": 0.41422680843570403,
+      "after": 0.1866119291451332,
+      "first_return_gain_m": 0.11056240018072408
+    },
+    {
+      "id": "w24025030",
+      "name": "Anthony Hall",
+      "fitted": true,
+      "pairs": 180,
+      "before": 1.0287158459036134,
+      "after": 0.0780089989699002,
+      "first_return_gain_m": -0.1004857903116787
+    },
+    {
+      "id": "w431330568",
+      "name": null,
+      "fitted": true,
+      "pairs": 329,
+      "before": 0.18332880401520166,
+      "after": 0.15204799270588554,
+      "first_return_gain_m": 0.28816722753910506
+    },
+    {
+      "id": "w410353241",
+      "name": null,
+      "fitted": true,
+      "pairs": 221,
+      "before": 0.29922487368314143,
+      "after": 0.08120377275230332,
+      "first_return_gain_m": 0.11322475300314411
+    },
+    {
+      "id": "w431330068",
+      "name": null,
+      "fitted": true,
+      "pairs": 189,
+      "before": 0.2036939735345387,
+      "after": 0.07231330470278156,
+      "first_return_gain_m": 0.14585440571656422
+    },
+    {
+      "id": "w473598566",
+      "name": "\u03a6\u039a\u03a3",
+      "fitted": true,
+      "pairs": 356,
+      "before": 0.4138153940404557,
+      "after": 0.13067240278829442,
+      "first_return_gain_m": 0.10643501700316188
+    },
+    {
+      "id": "w1090888144",
+      "name": "Minor Hall Addition",
+      "fitted": true,
+      "pairs": 602,
+      "before": 1.8527319243130267,
+      "after": 0.22074056355868274,
+      "first_return_gain_m": 0.2934394834281572
+    },
+    {
+      "id": "r4202073",
+      "name": "\u03a3\u0391\u0395",
+      "fitted": true,
+      "pairs": 492,
+      "before": 0.5315430369504357,
+      "after": 0.10945107117693344,
+      "first_return_gain_m": 0.11115024321042388
+    },
+    {
+      "id": "w558624075",
+      "name": "Wheeler Hall",
+      "fitted": true,
+      "pairs": 701,
+      "before": 0.3457993171322412,
+      "after": 0.10325164941898218,
+      "first_return_gain_m": 0.10096854539942479
+    },
+    {
+      "id": "w669491478",
+      "name": "Bauer Wurster Hall",
+      "fitted": true,
+      "pairs": 457,
+      "before": 0.48729329018267176,
+      "after": 0.06503779845944684,
+      "first_return_gain_m": 0.1606628860896236
+    },
+    {
+      "id": "r6411209",
+      "name": "Evans Hall",
+      "fitted": true,
+      "pairs": 991,
+      "before": 0.511060632099783,
+      "after": 0.1833455726017433,
+      "first_return_gain_m": 0.11378874422516394
+    },
+    {
+      "id": "w431328514",
+      "name": "Li Ka Shing Center",
+      "fitted": true,
+      "pairs": 978,
+      "before": 1.485840848821491,
+      "after": 0.2678080628456026,
+      "first_return_gain_m": -0.6065339501108364
+    },
+    {
+      "id": "r11307388",
+      "name": "Social Sciences Building",
+      "fitted": true,
+      "pairs": 1117,
+      "before": 0.31810057235160133,
+      "after": 0.2444650930845368,
+      "first_return_gain_m": -0.4766798086148871
+    },
+    {
+      "id": "r1734951",
+      "name": "Hearst Memorial Gymnasium",
+      "fitted": true,
+      "pairs": 3009,
+      "before": 0.7691998790559831,
+      "after": 0.3902054627175741,
+      "first_return_gain_m": 0.11668511772630885
+    },
+    {
+      "id": "w1554386339",
+      "name": "Berkeley Art Museum - Pacific Film Archive",
+      "fitted": true,
+      "pairs": 2245,
+      "before": 0.46685857797612074,
+      "after": 0.13721192216789418,
+      "first_return_gain_m": 0.17840414476870764
+    }
+  ]
+}

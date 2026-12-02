@@ -1,0 +1,356 @@
+{
+  "bounds": [
+    -122.2619,
+    37.8223,
+    -122.2579,
+    37.8261
+  ],
+  "context_glb_sha256": "e49639020c410112df314a5750d62908fac0823cdfd925790a2adc2ed61039b5",
+  "inventory": null,
+  "methods": {
+    "observed": {
+      "clearance": {
+        "changed_crowns": 7,
+        "minimum_emitted_crown_to_other_blockers_m": 0.5679932743508616,
+        "minimum_emitted_trunk_to_paths_m": 0.3746733962963764,
+        "minimum_over_rendered_surface_m": 3.327406705281426,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 55,
+        "sites_with_paved_or_ground_surface": 55,
+        "under_2_5m": 0
+      },
+      "crowns": 44,
+      "decisions": {
+        "added": 4,
+        "expanded": 3,
+        "sparse_path": 4,
+        "trunk_setback": 6,
+        "walking_clearance": 4
+      },
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.751576514076638,
+            "n": 1105,
+            "p90_abs_m": 4.2280436903866
+          },
+          "new": {
+            "earlier_low": 7,
+            "earlier_tall": 250,
+            "earlier_tall_and_green": 10,
+            "earlier_unmeasured": 5,
+            "sites": 262
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 1,
+            "earlier_tall": 51,
+            "earlier_tall_and_green": 5,
+            "earlier_unmeasured": 3,
+            "sites": 55
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 7,
+            "earlier_tall": 250,
+            "earlier_tall_and_green": 10,
+            "earlier_unmeasured": 5,
+            "sites": 262
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [
+        {
+          "new": 5.0,
+          "old": 3.6785,
+          "xz": [
+            215.5,
+            176.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 3.5585,
+          "xz": [
+            203.5,
+            281.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.964,
+          "xz": [
+            180.5,
+            305.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            225.5,
+            177.5
+          ]
+        },
+        {
+          "new": 4.123,
+          "old": null,
+          "xz": [
+            49.5,
+            119.5
+          ]
+        },
+        {
+          "new": 3.162,
+          "old": null,
+          "xz": [
+            106.5,
+            215.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            160.5,
+            331.5
+          ]
+        }
+      ],
+      "sha256": "f8ba86ab0f685015ca39e5067ff54a18698e1827d3ace8ecbb1af42ae35704c7",
+      "triangles": 4928
+    },
+    "setback": {
+      "clearance": {
+        "changed_crowns": 0,
+        "minimum_emitted_crown_to_other_blockers_m": null,
+        "minimum_emitted_trunk_to_paths_m": null,
+        "minimum_over_rendered_surface_m": null,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 0,
+        "sites_with_paved_or_ground_surface": 0,
+        "under_2_5m": 0
+      },
+      "crowns": 40,
+      "decisions": {},
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.7546084114516642,
+            "n": 1105,
+            "p90_abs_m": 4.2280436903866
+          },
+          "new": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 0,
+            "earlier_tall": 0,
+            "earlier_tall_and_green": 0,
+            "earlier_unmeasured": 0,
+            "sites": 0
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [],
+      "sha256": "7f95a9edf1e6312d95e36ee1832fe3dc492c5c9b9bba86ccb634f20e53cf2f12",
+      "triangles": 4480
+    },
+    "trunk_only": {
+      "clearance": {
+        "changed_crowns": 15,
+        "minimum_emitted_crown_to_other_blockers_m": 0.05382692330096534,
+        "minimum_emitted_trunk_to_paths_m": 0.11447882964593775,
+        "minimum_over_rendered_surface_m": 1.3370731864614527,
+        "neighboring_crowns_overlapping_in_plan": 0,
+        "path_sites": 86,
+        "sites_with_paved_or_ground_surface": 86,
+        "under_2_5m": 10
+      },
+      "crowns": 49,
+      "decisions": {
+        "added": 9,
+        "expanded": 6,
+        "trunk_setback": 6
+      },
+      "nonvolume_meshes": [],
+      "paired": {
+        "region": {
+          "common_tall_top": {
+            "absolute_mean_m": 1.7554882185863125,
+            "n": 1105,
+            "p90_abs_m": 4.2280436903866
+          },
+          "new": {
+            "earlier_low": 13,
+            "earlier_tall": 348,
+            "earlier_tall_and_green": 28,
+            "earlier_unmeasured": 6,
+            "sites": 367
+          },
+          "new_above_mapped_paths": {
+            "earlier_low": 3,
+            "earlier_tall": 80,
+            "earlier_tall_and_green": 12,
+            "earlier_unmeasured": 3,
+            "sites": 86
+          },
+          "new_beyond_compiled_foliage": {
+            "earlier_low": 13,
+            "earlier_tall": 348,
+            "earlier_tall_and_green": 28,
+            "earlier_unmeasured": 6,
+            "sites": 367
+          },
+          "previous_hits_lost": 0
+        }
+      },
+      "radius_changes": [
+        {
+          "new": 5.0,
+          "old": 3.6785,
+          "xz": [
+            215.5,
+            176.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 3.5585,
+          "xz": [
+            203.5,
+            281.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": 2.964,
+          "xz": [
+            180.5,
+            305.5
+          ]
+        },
+        {
+          "new": 4.0,
+          "old": 2.0165,
+          "xz": [
+            124.5,
+            155.5
+          ]
+        },
+        {
+          "new": 2.828,
+          "old": 1.7445,
+          "xz": [
+            133.5,
+            246.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": 1.7545,
+          "xz": [
+            240.5,
+            72.5
+          ]
+        },
+        {
+          "new": 5.0,
+          "old": null,
+          "xz": [
+            225.5,
+            177.5
+          ]
+        },
+        {
+          "new": 4.123,
+          "old": null,
+          "xz": [
+            49.5,
+            119.5
+          ]
+        },
+        {
+          "new": 3.162,
+          "old": null,
+          "xz": [
+            106.5,
+            215.5
+          ]
+        },
+        {
+          "new": 2.5885,
+          "old": null,
+          "xz": [
+            25.5,
+            51.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            236.5,
+            27.5
+          ]
+        },
+        {
+          "new": 2.236,
+          "old": null,
+          "xz": [
+            160.5,
+            331.5
+          ]
+        },
+        {
+          "new": 2.0,
+          "old": null,
+          "xz": [
+            247.5,
+            85.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": null,
+          "xz": [
+            236.5,
+            54.5
+          ]
+        },
+        {
+          "new": 1.414,
+          "old": null,
+          "xz": [
+            183.5,
+            356.5
+          ]
+        }
+      ],
+      "sha256": "c86de1a1270348ae4b846c8df90608715405c373cfd4fb398915365f4b4dc860",
+      "triangles": 5488
+    }
+  },
+  "region": "mosswood",
+  "source_sha256": {
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2629,37.8214,-122.2569,37.8270": "9944e3bb6c2647ef7eb1a6a37471abeb700e14a56c862794d3469866f1515187"
+  },
+  "survey": {
+    "evaluation_only_lidar": "f2db3a56ed6567218d837a9e0c307477722fa333fff0883ca0c30eb4e1bc3bf9",
+    "naip": "4e800df970efc9a5fe4fbf4e2b2b8ee571dbd23bd6290eb907bf53fc1db2eaf2",
+    "primary_lidar": "64f6325984e773654d9d75cac5e58b8019593d0dbd1ea4bb67dcf5a9c7874168"
+  }
+}

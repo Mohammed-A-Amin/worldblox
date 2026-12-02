@@ -1,0 +1,23 @@
+{
+  "blind_labels_sha256": {
+    "218_secondary": "8dd821fa15651aa807f8db232d69e92518880bdde0adf95d81529e345c6f10fa",
+    "225": "5e59ecb50ecc931571a08c26da5b737ee90be9fb74c3f0f2ff65d32fb4302a49",
+    "42": "095ff9fc1ec23f7d9382b691351f4d77cd338d91d59d1f0b85bb05215d276fcc"
+  },
+  "camera_42_independent_grader": "All six denominators, missing and <=5px counts exact; mean pixel error within 1e-8 for each.",
+  "construction_reproduced_except_wall_clock_runtime": [
+    "A",
+    "B"
+  ],
+  "grade_original_and_isolated_replay_sha256": "8e03b5cc20ed458bc142dde0557cee5226e3408fa5bbb0427f7680ed0a97058e",
+  "original_files_verified_before_and_after": {
+    "build/giannini-portal-budget/A/giannini-portal-studio.glb": "bd6085765b93aacbce805ebdc43922d21a408eff7676e68f927624d915e6d40c",
+    "build/giannini-portal-budget/A/giannini-portal-w06.glb": "edb269d1e9bd0b7173c53821e38b6694933067cf86f3cf13e09388e14773f9b2",
+    "build/giannini-portal-budget/B/giannini-portal-studio.glb": "25158bce5ae1e4af68bca7017060c6dc1b1983c4817eb3f3653de0c038c9ef58",
+    "build/giannini-portal-budget/B/giannini-portal-w06.glb": "ed817fc17c1b36a8feba89b5e32a54d7d7cf450fa22ad71897034ffe1a55790e",
+    "research/berkeley/giannini-portal-budget/A-construction.json": "3c50c3881c98039900a03f6f4c327d2c844540b666b29b574ac37cf0ce1cac2e",
+    "research/berkeley/giannini-portal-budget/B-construction.json": "31ddbaa0c7ed397c18f86c0b3ba5c746de84d559fdf89f02a1d60202e0358b84",
+    "research/berkeley/giannini-portal-budget/results.json": "8e03b5cc20ed458bc142dde0557cee5226e3408fa5bbb0427f7680ed0a97058e"
+  },
+  "place": "Giannini central entrance only"
+}

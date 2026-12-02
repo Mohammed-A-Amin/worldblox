@@ -1,0 +1,140 @@
+{
+  "berkeley-bike-stands": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 55689,
+    "added": 0,
+    "added_street": 0,
+    "added_landscape": 0,
+    "added_neither": 0,
+    "lost": 0,
+    "median_added_relief_m": null,
+    "halves": {
+      "west": {
+        "added": 0,
+        "street": 0,
+        "landscape": 0
+      },
+      "east": {
+        "added": 0,
+        "street": 0,
+        "landscape": 0
+      }
+    }
+  },
+  "berkeley-junction-r2": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 67573,
+    "added": 16268,
+    "added_street": 11884,
+    "added_landscape": 2300,
+    "added_neither": 2259,
+    "lost": 0,
+    "median_added_relief_m": 0.015999993325010564,
+    "halves": {
+      "west": {
+        "added": 7996,
+        "street": 6164,
+        "landscape": 956
+      },
+      "east": {
+        "added": 8272,
+        "street": 5720,
+        "landscape": 1344
+      }
+    }
+  },
+  "berkeley-junction-r5": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 128921,
+    "added": 114208,
+    "added_street": 73232,
+    "added_landscape": 27874,
+    "added_neither": 15030,
+    "lost": 0,
+    "median_added_relief_m": 0.015999959688627996,
+    "halves": {
+      "west": {
+        "added": 54193,
+        "street": 37241,
+        "landscape": 11831
+      },
+      "east": {
+        "added": 60015,
+        "street": 35991,
+        "landscape": 16043
+      }
+    }
+  },
+  "berkeley-junction-r2-built": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 63463,
+    "added": 11178,
+    "added_street": 7774,
+    "added_landscape": 1408,
+    "added_neither": 2065,
+    "lost": 0,
+    "median_added_relief_m": 0.01599998895353849,
+    "halves": {
+      "west": {
+        "added": 5073,
+        "street": 3663,
+        "landscape": 536
+      },
+      "east": {
+        "added": 6105,
+        "street": 4111,
+        "landscape": 872
+      }
+    }
+  },
+  "berkeley-junction-r5-joined": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 128921,
+    "added": 114208,
+    "added_street": 73232,
+    "added_landscape": 27874,
+    "added_neither": 15030,
+    "lost": 0,
+    "median_added_relief_m": 0.02799989728099206,
+    "halves": {
+      "west": {
+        "added": 54193,
+        "street": 37241,
+        "landscape": 11831
+      },
+      "east": {
+        "added": 60015,
+        "street": 35991,
+        "landscape": 16043
+      }
+    }
+  },
+  "berkeley-junction-r5-joined-overlap5": {
+    "sites": 235386,
+    "reference_street": 157983,
+    "paved_street": 128921,
+    "added": 114208,
+    "added_street": 73232,
+    "added_landscape": 27874,
+    "added_neither": 15030,
+    "lost": 0,
+    "median_added_relief_m": 0.02799988865172054,
+    "halves": {
+      "west": {
+        "added": 54193,
+        "street": 37241,
+        "landscape": 11831
+      },
+      "east": {
+        "added": 60015,
+        "street": 35991,
+        "landscape": 16043
+      }
+    }
+  }
+}

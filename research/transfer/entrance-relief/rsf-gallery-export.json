@@ -1,0 +1,7 @@
+{
+  "node": "r05_c02_w24025442_0_0_0_building",
+  "prior_faces": 8240,
+  "gallery_faces": 8914,
+  "max_retained_roof_uv_fit_error": 7.321855721720283e-08,
+  "profile_source": "build/berkeley-gallery-floor"
+}
