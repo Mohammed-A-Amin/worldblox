@@ -474,3 +474,30 @@ def test_inferred_footway_ends_at_shared_service_pavement():
         path.tags.update(tags)
         assert _footway_service_surface(path, scene, path.geometry).equals(path.geometry)
         del path.tags[next(iter(tags))]
+
+
+def test_inferred_footway_can_end_at_an_interior_service_road_vertex():
+    from worldblox.mapdata import Feature, Scenery, _footway_service_surface
+
+    path_line = LineString([(0, 0), (0, 6)])
+    road_line = LineString([(-5, 0), (0, 0), (5, 0)])
+    path = Feature(
+        "path", "road", "concrete", path_line.buffer(1, cap_style="flat"),
+        {"highway": "footway"}, path_line,
+    )
+    road = Feature(
+        "road", "road", "asphalt", road_line.buffer(2, cap_style="flat"),
+        {"highway": "service"}, road_line,
+    )
+    scenery = Scenery([path, road], shapely.STRtree([path.geometry, road.geometry]), box(-5, -5, 5, 8))
+    expected = path.geometry.difference(road.geometry)
+    assert expected.area < path.geometry.area
+    assert _footway_service_surface(path, scenery, path.geometry).equals(expected)
+
+    for protected_tags in ({"surface": "paved"}, {"footway": "crossing"}, {"layer": "1"}):
+        path.tags = {"highway": "footway", **protected_tags}
+        assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+
+    path.tags = {"highway": "footway"}
+    road.centerline = LineString([(-5, 0), (5, 0)])
+    assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)

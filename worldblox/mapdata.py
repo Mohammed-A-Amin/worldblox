@@ -1405,7 +1405,8 @@ def _footway_service_surface(path, scenery, shape):
             road = scenery.features[idx]
             if road.tags.get("highway") != "service" or road.material == path.material or not eligible(road):
                 continue
-            if coord not in (road.centerline.coords[0], road.centerline.coords[-1]):
+            # The footway can join the middle of a service road at a mapped vertex.
+            if coord not in road.centerline.coords:
                 continue
             pavement = _service_junction_surface(road, scenery, road.geometry)
             cuts.extend(p for p in _polygons(path.geometry.intersection(pavement)) if p.distance(endpoint) <= 1e-6)
