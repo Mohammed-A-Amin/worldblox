@@ -1,0 +1,320 @@
+{
+  "changed_tiles": [
+    "r00_c00",
+    "r00_c02",
+    "r00_c04",
+    "r00_c07",
+    "r01_c01",
+    "r01_c03",
+    "r01_c07",
+    "r02_c05",
+    "r02_c07",
+    "r02_c09",
+    "r03_c02",
+    "r03_c04",
+    "r03_c05",
+    "r04_c00",
+    "r04_c02",
+    "r04_c03",
+    "r04_c05"
+  ],
+  "rows": [
+    {
+      "way": "w1545319363",
+      "tile": "r00_c00",
+      "samples": 460,
+      "coverage_changed": 0,
+      "multiple_before": 232,
+      "multiple_after": 0,
+      "max_height_change_m": 4.478467161561639e-07
+    },
+    {
+      "way": "w1377087127",
+      "tile": "r00_c02",
+      "samples": 822,
+      "coverage_changed": 0,
+      "multiple_before": 603,
+      "multiple_after": 101,
+      "max_height_change_m": 7.161881967476802e-07
+    },
+    {
+      "way": "w25932436",
+      "tile": "r00_c02",
+      "samples": 462,
+      "coverage_changed": 0,
+      "multiple_before": 231,
+      "multiple_after": 0,
+      "max_height_change_m": 2.422359912657157e-06
+    },
+    {
+      "way": "w1377323061",
+      "tile": "r00_c04",
+      "samples": 475,
+      "coverage_changed": 0,
+      "multiple_before": 242,
+      "multiple_after": 0,
+      "max_height_change_m": 1.3070561237782385e-06
+    },
+    {
+      "way": "w431109490",
+      "tile": "r00_c07",
+      "samples": 453,
+      "coverage_changed": 0,
+      "multiple_before": 306,
+      "multiple_after": 0,
+      "max_height_change_m": 4.175173799580989e-06
+    },
+    {
+      "way": "w431122948",
+      "tile": "r00_c07",
+      "samples": 2739,
+      "coverage_changed": 0,
+      "multiple_before": 1722,
+      "multiple_after": 0,
+      "max_height_change_m": 4.7460848549008006e-06
+    },
+    {
+      "way": "w473937735",
+      "tile": "r00_c07",
+      "samples": 1110,
+      "coverage_changed": 0,
+      "multiple_before": 75,
+      "multiple_after": 0,
+      "max_height_change_m": 4.131271069240938e-06
+    },
+    {
+      "way": "w128479437",
+      "tile": "r01_c01",
+      "samples": 164,
+      "coverage_changed": 0,
+      "multiple_before": 41,
+      "multiple_after": 0,
+      "max_height_change_m": 1.1551116472219292e-06
+    },
+    {
+      "way": "w1377291594",
+      "tile": "r01_c03",
+      "samples": 96,
+      "coverage_changed": 0,
+      "multiple_before": 42,
+      "multiple_after": 41,
+      "max_height_change_m": 0.0
+    },
+    {
+      "way": "w1013182105",
+      "tile": "r01_c07",
+      "samples": 310,
+      "coverage_changed": 0,
+      "multiple_before": 201,
+      "multiple_after": 84,
+      "max_height_change_m": 4.266121507612297e-06
+    },
+    {
+      "way": "w38939476",
+      "tile": "r01_c07",
+      "samples": 102,
+      "coverage_changed": 0,
+      "multiple_before": 49,
+      "multiple_after": 40,
+      "max_height_change_m": 1.398153059994911e-06
+    },
+    {
+      "way": "w109190449",
+      "tile": "r02_c05",
+      "samples": 162,
+      "coverage_changed": 0,
+      "multiple_before": 85,
+      "multiple_after": 47,
+      "max_height_change_m": 0.0
+    },
+    {
+      "way": "w31146009",
+      "tile": "r02_c05",
+      "samples": 431,
+      "coverage_changed": 0,
+      "multiple_before": 275,
+      "multiple_after": 17,
+      "max_height_change_m": 1.1203538150539316e-06
+    },
+    {
+      "way": "w31146009",
+      "tile": "r02_c05",
+      "samples": 484,
+      "coverage_changed": 0,
+      "multiple_before": 363,
+      "multiple_after": 122,
+      "max_height_change_m": 1.0634168035039693e-06
+    },
+    {
+      "way": "w1090888156",
+      "tile": "r02_c07",
+      "samples": 255,
+      "coverage_changed": 0,
+      "multiple_before": 83,
+      "multiple_after": 0,
+      "max_height_change_m": 1.9647438591618993e-06
+    },
+    {
+      "way": "w1365650765",
+      "tile": "r02_c07",
+      "samples": 120,
+      "coverage_changed": 0,
+      "multiple_before": 15,
+      "multiple_after": 0,
+      "max_height_change_m": 2.187737663916778e-06
+    },
+    {
+      "way": "w1013176559",
+      "tile": "r02_c09",
+      "samples": 101,
+      "coverage_changed": 0,
+      "multiple_before": 44,
+      "multiple_after": 40,
+      "max_height_change_m": 5.223895641393028e-06
+    },
+    {
+      "way": "w311059233",
+      "tile": "r02_c09",
+      "samples": 107,
+      "coverage_changed": 0,
+      "multiple_before": 9,
+      "multiple_after": 0,
+      "max_height_change_m": 2.3180190140692503e-06
+    },
+    {
+      "way": "w1368012827",
+      "tile": "r03_c02",
+      "samples": 98,
+      "coverage_changed": 0,
+      "multiple_before": 1,
+      "multiple_after": 0,
+      "max_height_change_m": 3.284839067418943e-07
+    },
+    {
+      "way": "w512366670",
+      "tile": "r03_c04",
+      "samples": 459,
+      "coverage_changed": 0,
+      "multiple_before": 339,
+      "multiple_after": 109,
+      "max_height_change_m": 1.0217109434051963e-06
+    },
+    {
+      "way": "w1318006524",
+      "tile": "r03_c05",
+      "samples": 95,
+      "coverage_changed": 0,
+      "multiple_before": 44,
+      "multiple_after": 44,
+      "max_height_change_m": 2.7954610146707637e-06
+    },
+    {
+      "way": "w1364174480",
+      "tile": "r03_c05",
+      "samples": 441,
+      "coverage_changed": 0,
+      "multiple_before": 283,
+      "multiple_after": 70,
+      "max_height_change_m": 1.7834209842249038e-06
+    },
+    {
+      "way": "w26379540",
+      "tile": "r03_c05",
+      "samples": 468,
+      "coverage_changed": 0,
+      "multiple_before": 303,
+      "multiple_after": 0,
+      "max_height_change_m": 1.1862067594847758e-06
+    },
+    {
+      "way": "w26379540",
+      "tile": "r03_c05",
+      "samples": 460,
+      "coverage_changed": 0,
+      "multiple_before": 296,
+      "multiple_after": 0,
+      "max_height_change_m": 8.713614647604118e-07
+    },
+    {
+      "way": "w910274550",
+      "tile": "r03_c05",
+      "samples": 364,
+      "coverage_changed": 0,
+      "multiple_before": 191,
+      "multiple_after": 0,
+      "max_height_change_m": 2.920897927083388e-06
+    },
+    {
+      "way": "w910274553",
+      "tile": "r03_c05",
+      "samples": 598,
+      "coverage_changed": 0,
+      "multiple_before": 363,
+      "multiple_after": 1,
+      "max_height_change_m": 2.8501138729097875e-06
+    },
+    {
+      "way": "w1010268845",
+      "tile": "r04_c00",
+      "samples": 100,
+      "coverage_changed": 0,
+      "multiple_before": 43,
+      "multiple_after": 39,
+      "max_height_change_m": 0.0
+    },
+    {
+      "way": "w1153344629",
+      "tile": "r04_c02",
+      "samples": 897,
+      "coverage_changed": 0,
+      "multiple_before": 554,
+      "multiple_after": 0,
+      "max_height_change_m": 2.7060569607328944e-07
+    },
+    {
+      "way": "w1153344630",
+      "tile": "r04_c02",
+      "samples": 98,
+      "coverage_changed": 0,
+      "multiple_before": 42,
+      "multiple_after": 40,
+      "max_height_change_m": 2.0206768169828138e-07
+    },
+    {
+      "way": "w31145988",
+      "tile": "r04_c02",
+      "samples": 124,
+      "coverage_changed": 0,
+      "multiple_before": 17,
+      "multiple_after": 0,
+      "max_height_change_m": 1.2092066299373982e-06
+    },
+    {
+      "way": "w25965697",
+      "tile": "r04_c03",
+      "samples": 100,
+      "coverage_changed": 0,
+      "multiple_before": 10,
+      "multiple_after": 6,
+      "max_height_change_m": 8.649262355220344e-07
+    },
+    {
+      "way": "w567239583",
+      "tile": "r04_c05",
+      "samples": 132,
+      "coverage_changed": 0,
+      "multiple_before": 24,
+      "multiple_after": 0,
+      "max_height_change_m": 1.6335757209162693e-06
+    },
+    {
+      "way": "w567239583",
+      "tile": "r04_c05",
+      "samples": 131,
+      "coverage_changed": 0,
+      "multiple_before": 24,
+      "multiple_after": 0,
+      "max_height_change_m": 1.794533162069456e-06
+    }
+  ]
+}

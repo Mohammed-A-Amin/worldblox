@@ -13,7 +13,7 @@ Start here if you’re taking over the Berkeley generator. We paused the researc
 
 At a Berkeley junction, a footway and service road emitted different materials on the same plane. This produced dark triangular patches in the walking render. The generator now trims inferred footway pavement where it shares an endpoint with a differently surfaced service road. Mapped footway surfaces, marked crossings and grade separations remain protected. At the original four-way test site, multi-material overlap fell from 3,612 probes to zero. All 25,921 covered/uncovered classifications stayed the same. Screening found 30 affected footways. [Measured case and way IDs](research/transfer/path-junctions/service-overlap-grade.json)
 
-The last two full builds used `--regional-evidence` over the default Berkeley bounds. Both had 66 tiles, 400 building features and 115 checked terrain edges. The before mesh had 1,608,116 triangles and the after mesh had 1,608,260. Both passed the topology check. **The other affected sites still need grading, and the latest assembly still needs a Studio inspection.** South Hall’s specialist model, the accumulated experimental campus and these paired regional replays are separate builds. [Before receipt](research/checkpoint/service-before-verification.json) · [After receipt](research/checkpoint/service-after-verification.json) · [Original assembly and tile hashes](research/checkpoint/service-replay-digests.json)
+The last two full builds used `--regional-evidence` over the default Berkeley bounds. Both had 66 tiles, 400 building features and 115 checked terrain edges. The before mesh had 1,608,116 triangles and the after mesh had 1,608,260. Both passed the topology check. A fresh-checkout replay has since covered all 30 ways. The remaining overlaps and the latest assembly still need visual review. South Hall’s specialist model, the accumulated experimental campus and these paired regional replays are separate builds. [Before receipt](research/checkpoint/service-before-verification.json) · [After receipt](research/checkpoint/service-after-verification.json) · [Original assembly and tile hashes](research/checkpoint/service-replay-digests.json)
 
 ## Start from a fresh clone
 
@@ -35,11 +35,26 @@ python -m pip install -e '.[test,photogrammetry,ifc]' 'opencv-python-headless==5
 PYTHONPATH=.:research/transfer/return-roofs:research/transfer/entrance-relief python -m pytest -q
 ```
 
-The private repo requires GitHub access. Generated GLBs and the raw GIS cache are local artifacts. The named build directories in older notes refer to the original workstation. Fresh builds fetch source data. For byte-level comparison with the original run, use its pinned cache or check the rebuilt hashes against the receipts above. A difference needs investigation, including upstream data changes.
+## Download the original P508 files
 
-## First experiment when the team resumes
+Use a fresh checkout with GitHub access. After installing the dependencies above, download the [private P508 release](https://github.com/Mohammed-A-Amin/worldblox/releases/tag/p508-berkeley-replay). Both complete build directories and the two pinned OpenStreetMap responses under `.cache/osm/` are in the ZIP. Your teammate can open [the illustrated Google Doc](https://docs.google.com/document/d/1OBOeqzF2FkZrXcQ1osewROYW2DnWBRxCUoY1Ok4WFyI/edit) or use [the report in this repo](WORLDBLOX.md).
 
-Use fresh output directories. On the original workstation both replay directories already exist, so start with the grader command there. On a fresh clone, rebuild the pair first. The control disables just the new footway trimming function for the lifetime of one Python process.
+```sh
+gh release download p508-berkeley-replay --repo Mohammed-A-Amin/worldblox --pattern worldblox-p508-replay.zip
+echo 'b0dbc0687048fc9c67bf4271d032d3f7640c40f3718c105705c6e946699e603d  worldblox-p508-replay.zip' | shasum -a 256 -c -
+unzip -n worldblox-p508-replay.zip
+python -m worldblox.verify build/service-replay-before
+python -m worldblox.verify build/service-replay-after
+python research/transfer/path-junctions/grade_service_replay.py build/service-replay-before build/service-replay-after build/service-replay-grade.json
+```
+
+The GitHub website also serves the ZIP to signed-in collaborators. This replay needs neither survey downloads nor an API key after package setup. Regenerating the geometry from raw sources is a separate workflow and needs additional survey data.
+
+We ran these checks on an extracted release in a fresh checkout of `fd18f0e` using the existing Python 3.12 environment. Both meshes verified. Across 30 ways and 13,418 sample records, 7,152 originally hit multiple paving materials and 801 did after the change. Zero samples changed between covered and uncovered. The largest measured surface-height change was under 0.000006 m. Samples on different ways can overlap. The next task is to inspect the remaining overlaps in the paired walking views and Studio. [Per-way replay results](research/checkpoint/service-replay-grade.json)
+
+## Optional rebuild from source
+
+Use fresh output directories. On the original workstation both replay directories already exist, so start with the grader command there. To regenerate instead of using the release, start with a separate checkout or fresh output paths. The control disables just the new footway trimming function for the lifetime of one Python process.
 
 ```sh
 python - <<'PY'
