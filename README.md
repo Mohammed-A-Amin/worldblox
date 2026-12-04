@@ -38,6 +38,8 @@ Add `--fit-ground-preserve-routes` to fit measured bare-earth elevations while p
 
 Add `--low-relief-paving` to place ordinary pavement 2.8 cm above the terrain facets. On the survey-backed Berkeley grid, this reduced error against an earlier flight on both walkways and other roads. Measured curb and ramp profiles still need separate geometry. [Paving trial](research/transfer/north-wall/low-paving-ground-reference.json)
 
+Add `--ground-detail` to synthesize fine ground texture from mapped grass and supported near-infrared imagery in a survey-backed build. [Ground comparison at Memorial Glade](research/progress-images/figures/p516-memorial-glade.jpg)
+
 The first build downloads public source snapshots into `.cache/`. Subsequent builds reuse them. An existing output directory is protected. Use a new path to compare builds. The build with the same cached inputs and frozen rule can be reproduced without any agent requests. Omit `--policy` to use the handwritten roof estimator. Exact future reproduction also requires the recorded source versions. The [snapshot identifiers](research/berkeley/split.json) include hashes of the OSM responses and the 2021 LiDAR snapshot manifest.
 
 To generate another region, pass `--bounds WEST SOUTH EAST NORTH` and a fresh output path. For example:
@@ -50,7 +52,7 @@ The regional frame uses X east, Y up and Z south, in meters. Tiles are 143.36 m 
 
 ## Open in Roblox Studio
 
-The current 66-tile Berkeley export is `build/berkeley-p509/campus.glb`. It passed mesh and terrain-seam verification. Its standard Studio import and pavement flicker checks are pending. [Campus results and next Studio check](HANDOFF.md#next-studio-check)
+The current Berkeley review file is `build/berkeley-p516-campus-review/campus-with-south-hall.glb`. It includes detailed South Hall, the updated Campanile and Wheeler Hall's south facade. All 66 tiles passed export verification. P509 is the last combined campus checked through Studio's standard importer. The review GLBs are local build artifacts. [Handoff, comparisons and replay](HANDOFF.md#latest-campus-and-baseline)
 
 To inspect the separate walking-distance facade experiment, use `build/giannini-views/giannini-entrance-studio.glb`. Studio verified its 35,014 triangles and real-scale dimensions in a local edit-mode window. The building study has gaps in the measured masonry. [Entrance measurements and native preview](research/berkeley/giannini-views/README.md)
 
@@ -58,7 +60,7 @@ For the Giannini entrance comparison, open the local **Giannini Hall - Portal an
 
 The [South Hall reconstruction experiment](research/berkeley/south-hall/README.md) generates one detailed building from LiDAR, exterior photographs and architectural references. Its local model is `build/south-hall-final/south-hall.glb`. The native Studio inspection has 58 anchored MeshParts and includes all four elevations, recessed windows, the mansard roof and the accessible entrance beneath the porch.
 
-1. Open a blank Baseplate. Choose **File → Import** and select `build/berkeley-p509/campus.glb` for the current Berkeley campus, or select the `campus.glb` from your own build output.
+1. Open a blank Baseplate. Choose **File → Import** and select the combined Berkeley review file or `campus.glb` from your own build output.
 2. Set **Scale Unit** to **Meter**. Enable **Anchored** and **Add to Workspace**. Disable **Merge Meshes** and **Upload to Roblox** for a local inspection. Use the model’s imported scene position to keep its original orientation.
 3. Select the model and press **F** to frame it. The expected horizontal size is **5,593.3 × 2,893.8 studs**. Paste [the size check](scripts/studio_check.luau) in Studio’s Command Bar with the model selected. The separate `scale-28m.glb` has a known 100-stud long axis at the same scale.
 4. For smaller imports, choose files in `tiles/` with **Set Pivot to Scene Origin** enabled. Keep each Model named after its file stem, select the imported Models and run the generated `place_tiles.luau` in the Command Bar. It restores the absolute tile positions relative to the campus center. [Studio importer](https://create.roblox.com/docs/studio/importer) · [Roblox units](https://create.roblox.com/docs/physics/units)

@@ -8,6 +8,23 @@ from trimesh.visual.texture import TextureVisuals
 
 from worldblox.grid import Tile
 from worldblox.groundcover import apply_groundcover
+from worldblox.terrain import detail_ground_texture
+
+
+def test_ground_detail_preserves_nonvegetated_tiles_and_repeats_deterministically():
+    bounds = (100, 200, 112, 212)
+    image = Image.new("RGB", (20, 20), (62, 88, 46))
+    survey = SimpleNamespace(
+        provenance={"naip": {}},
+        color=lambda x, z: np.broadcast_to((62, 88, 46), (*x.shape, 3)),
+        nir=lambda x, z: np.full_like(x, 70),
+    )
+    assert detail_ground_texture(image, bounds, survey) is image
+    survey.nir = lambda x, z: np.full_like(x, 160)
+    detailed = detail_ground_texture(image, bounds, survey)
+    assert detailed.size == (60, 60)
+    assert np.asarray(detailed).std(axis=(0, 1)).min() > 1
+    np.testing.assert_array_equal(detailed, detail_ground_texture(image, bounds, survey))
 
 
 def test_field_uses_north_up_aerial_image_and_preserves_mesh_geometry():

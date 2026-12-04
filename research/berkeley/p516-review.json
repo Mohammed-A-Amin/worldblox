@@ -1,0 +1,733 @@
+{
+  "trial": "P516",
+  "regional_source_hashes": {
+    "osm_responses_sha256": {
+      "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+      "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+    },
+    "primary_lidar_sha256": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760",
+    "reference_lidar_sha256": "c1efb190488ec642d94d1dd7cc5dd70b4684287dda385caf6627f5e4f8b90481",
+    "aerial_sha256": "fcb830e8cda45b8d6d760349252e815e47417919a54175cd438cb68c44db633f"
+  },
+  "build_sha256": {
+    "p511_combined": "9b7c1f781f45a7bed5f09f1bc900b55be302eefe175762d94d26540e9dcbfd86",
+    "p512_tile_assembly": "0e14df7003e6c792c4b75baec36d325578d47198178043c1bc84be7da4266f19",
+    "p516_tile_assembly": "22db9818889517d91493dc479a300cdebbaac165ebd78a0c86acfcfbd5961b21",
+    "p516_combined": "f02d694ca97822e283055df03e05998119a3e67b181f6d965248a2132b7c0ca0"
+  },
+  "verification": {
+    "meshes_with_topology_defects": [],
+    "paved_surface_seam_area_m2": 503.2804139452623,
+    "paved_surface_unmatched_seam_area_m2": 0.10303639052522831,
+    "physical_extents_m": [
+      1566.136605834961,
+      236.06870651245117,
+      810.2565734863282
+    ],
+    "reloaded_meshes": 1062,
+    "shared_edges_with_paved_surfaces": 109,
+    "shared_terrain_edges_checked": 115,
+    "studio_import": "requires local Roblox Studio inspection",
+    "tiles": 66,
+    "triangles": 1623676,
+    "unique_building_features": 400
+  },
+  "glTF_validation": {
+    "errors": 0,
+    "warnings": 14,
+    "same_warnings_as_baseline": true
+  },
+  "path_connections": {
+    "connected_footway_joins": 543,
+    "changed_joins": [
+      {
+        "after": {
+          "joint": [
+            539.2349133194082,
+            152.51692566799827
+          ],
+          "jumps_m": [
+            [
+              0.0034,
+              0.0171
+            ],
+            [
+              0.0034,
+              0.0171
+            ],
+            [
+              0.0034,
+              0.014
+            ]
+          ],
+          "ways": [
+            "w1346312026",
+            "w234529351"
+          ]
+        },
+        "before": {
+          "joint": [
+            539.2349133194082,
+            152.51692566799827
+          ],
+          "jumps_m": [
+            [
+              0.0034,
+              -0.1829
+            ],
+            [
+              0.0034,
+              0.0171
+            ],
+            [
+              0.0034,
+              0.014
+            ]
+          ],
+          "ways": [
+            "w1346312026",
+            "w234529351"
+          ]
+        }
+      },
+      {
+        "after": {
+          "joint": [
+            1067.4628777530174,
+            88.61765042826593
+          ],
+          "jumps_m": [
+            [
+              0.0043,
+              0.0124
+            ],
+            [
+              0.0029,
+              0.0144
+            ],
+            [
+              0.0029,
+              0.0144
+            ]
+          ],
+          "ways": [
+            "w431122948",
+            "w473937735"
+          ]
+        },
+        "before": {
+          "joint": [
+            1067.4628777530174,
+            88.61765042826593
+          ],
+          "jumps_m": [
+            [
+              -0.1975,
+              0.0124
+            ],
+            [
+              0.0029,
+              0.0144
+            ],
+            [
+              0.0029,
+              0.0144
+            ]
+          ],
+          "ways": [
+            "w431122948",
+            "w473937735"
+          ]
+        }
+      }
+    ]
+  },
+  "p511_repairs": [
+    {
+      "closing_radius_m": 0.1,
+      "grade_plane_relative_to_joint": [
+        0.044155656828783675,
+        -0.058807167739737314,
+        127.35061794574443
+      ],
+      "joint_m": [
+        1067.4628777530174,
+        88.61765042826593
+      ],
+      "mapped_way": "w431122948",
+      "max_fit_error_m": 0.004744133905646208,
+      "mesh": "r00_c07_asphalt_9999",
+      "metres_squared": 0.050933148030309475,
+      "name": "Stern Hall",
+      "patch_footprint_wkt": "POLYGON ((1067.3465535460073 87.9871114043282, 1067.3468953221673 87.99688335427214, 1067.3462811131621 88.00664196913024, 1067.34471679131 88.01629394891646, 1067.3422173127508 88.02574701315945, 1067.338806574453 88.0349107831759, 1067.3345171857409 88.04369764616146, 1067.3293901565235 88.05202359283761, 1067.3234745052077 88.05980902064603, 1067.3168267900442 88.06697949481126, 1067.309510568386 88.07346645999539, 1067.3015957890311 88.0792078957406, 1067.2931581234573 88.0841489094333, 1067.2842782423422 88.08824226112037, 1067.275041044291 88.09144881516006, 1067.2655348441367 88.0937379143893, 1067.2558505285842 88.09508767323011, 1067.2460806872596 88.09548518693296, 1067.236318727483 88.09492665495611, 1067.2266579812201 88.09341741730185, 1067.217190812757 88.09097190346186, 1067.2080077356243 88.08761349446004, 1067.1991965472173 88.08337429931159, 1067.1908414893846 88.07829484803575, 1067.18302244301 88.07242370415716, 1067.1758141642888 88.06581700040057, 1067.1692855699998 88.0585379020181, 1067.1634990786079 88.05065600288013, 1067.1585100134937 88.04224666010343, 1067.3796649169922 88.46033477783203, 1067.4628775253407 88.61764637307705, 1067.425548095703 88.4144515991211, 1067.3452590523293 87.97741954677828, 1067.3465535460073 87.9871114043282))",
+      "tile": "r00_c07"
+    },
+    {
+      "closing_radius_m": 0.1,
+      "grade_plane_relative_to_joint": [
+        0.17877932525252566,
+        -0.2150300340979199,
+        91.16986965637896
+      ],
+      "joint_m": [
+        539.2349133194082,
+        152.51692566799827
+      ],
+      "mapped_way": "w1346312026",
+      "max_fit_error_m": 4.82754316522005e-07,
+      "mesh": "r01_c03_asphalt_9999",
+      "metres_squared": 0.05794586638163985,
+      "name": "Haviland Hall",
+      "patch_footprint_wkt": "POLYGON ((538.4037635751841 152.67781750473102, 538.4047104359739 152.67833511993862, 538.4129393528356 152.68396513621235, 538.4205667205662 152.69038661715234, 538.4275167138584 152.69753572543218, 538.4337202413307 152.70534139022513, 538.439115632379 152.71372601373457, 538.4436492502576 152.72260624261054, 538.447276025294 152.73189379658322, 538.4499599029352 152.74149634607625, 538.4516742021752 152.7513184300748, 538.4524018807957 152.76126240512428, 538.4521357047867 152.77122941602482, 538.4508783202609 152.78112037857224, 538.4486422271494 152.79083696457533, 538.4454496549358 152.80028257935786, 538.4413323416686 152.8093633220268, 538.4407949583818 152.81029016414308, 538.4387800942993 152.81418759451412, 539.2349072265625 152.51692615509035, 538.4000233223916 152.6755316330573, 538.4037635751841 152.67781750473102))",
+      "tile": "r01_c03"
+    }
+  ],
+  "p512_shared_rule": {
+    "candidate_sha256": "0e14df7003e6c792c4b75baec36d325578d47198178043c1bc84be7da4266f19",
+    "close_after": 156,
+    "close_before": 1145,
+    "coverage_changes": 0,
+    "max_height_change_m": 3.4088873661630714e-06,
+    "method": "P511 export compared to recompiled tiles with the same frozen survey, OSM and terrain grids. An 8 cm lattice in the trimmed polygons and 25 cm margins. Counted two pavement materials within 0.01 mm of top height.",
+    "new_overlap": 0,
+    "preserved_nodes": 1042,
+    "probes": 3492,
+    "rows": [
+      {
+        "close_after": 0,
+        "close_before": 113,
+        "coverage_changes": 0,
+        "max_height_change_m": 1.8586964358746627e-06,
+        "new_overlap": 0,
+        "probes": 287,
+        "tile": "r00_c06",
+        "way": "w128463207"
+      },
+      {
+        "close_after": 0,
+        "close_before": 1,
+        "coverage_changes": 0,
+        "max_height_change_m": 1.8614277195183604e-06,
+        "new_overlap": 0,
+        "probes": 97,
+        "tile": "r01_c04",
+        "way": "w184900405"
+      },
+      {
+        "close_after": 0,
+        "close_before": 149,
+        "coverage_changes": 0,
+        "max_height_change_m": 1.2307961725355199e-06,
+        "new_overlap": 0,
+        "probes": 230,
+        "tile": "r01_c04",
+        "way": "w184900412"
+      },
+      {
+        "close_after": 0,
+        "close_before": 433,
+        "coverage_changes": 0,
+        "max_height_change_m": 2.0417198101085887e-06,
+        "new_overlap": 0,
+        "probes": 781,
+        "tile": "r01_c04",
+        "way": "w184900416"
+      },
+      {
+        "close_after": 0,
+        "close_before": 186,
+        "coverage_changes": 0,
+        "max_height_change_m": 1.6724985556493266e-06,
+        "new_overlap": 0,
+        "probes": 451,
+        "tile": "r03_c07",
+        "way": "w188698992"
+      },
+      {
+        "close_after": 107,
+        "close_before": 109,
+        "coverage_changes": 0,
+        "max_height_change_m": 3.308943519186869e-08,
+        "new_overlap": 0,
+        "probes": 1283,
+        "tile": "r03_c04",
+        "way": "w25905238"
+      },
+      {
+        "close_after": 41,
+        "close_before": 47,
+        "coverage_changes": 0,
+        "max_height_change_m": 1.31008111736719e-06,
+        "new_overlap": 0,
+        "probes": 105,
+        "tile": "r04_c07",
+        "way": "w467678469"
+      },
+      {
+        "close_after": 8,
+        "close_before": 107,
+        "coverage_changes": 0,
+        "max_height_change_m": 3.4088873661630714e-06,
+        "new_overlap": 0,
+        "probes": 258,
+        "tile": "r02_c06",
+        "way": "w512366674"
+      }
+    ]
+  },
+  "wurster_overlap": {
+    "before": 22,
+    "after": 0
+  },
+  "donner_overlap": {
+    "boundary_basis": "Mapped route centerlines and 2022 aerial imagery. The split under canopy is inferred.",
+    "close_after": 0,
+    "close_before": 9717,
+    "combined_mesh_count": 1098,
+    "combined_sha256": "f02d694ca97822e283055df03e05998119a3e67b181f6d965248a2132b7c0ca0",
+    "coverage_changes": 0,
+    "new_close": 0,
+    "overlap_footprint_m2": 24.338785870503205,
+    "paired_top_heights_max_change_m": 2.7476629753664383e-06,
+    "sample_spacing_m": 0.05,
+    "samples": 15432,
+    "tile": "r00_c06",
+    "unchanged_non_pavement_meshes": 966,
+    "ways": [
+      "w908588755",
+      "w25079311"
+    ]
+  },
+  "landmark_checks": {
+    "unchanged_south_hall_meshes": 58,
+    "wheeler_door_surface_outset_m": 0.059498867875557374,
+    "wheeler_door_sill_m": 89.8846206665039
+  },
+  "ground_textures": {
+    "tiles": 66,
+    "matching_tile_and_combined_textures": 66,
+    "native_rgb_change_largest_tile_mean": 3.9479409207355145
+  },
+  "camera_readback": {
+    "renderer": "Matched software views of actual exported tile triangles with embedded base colour and UVs",
+    "memorial_glade_region_px": [
+      100,
+      330,
+      620,
+      520
+    ],
+    "small_scale_luminance_variation_before_after": [
+      0.4211757165093221,
+      3.534196921414555
+    ],
+    "studio": "An earlier iteration rendered in a temporary Studio preview. Full standard import of final campus is pending.",
+    "views": [
+      {
+        "label": "Before Campanile",
+        "tile": "r02_c05",
+        "ground_eye_and_target_abs_m": [
+          [
+            867.0255258168598,
+            138.0,
+            456.7109646503441
+          ],
+          [
+            806.8,
+            143.5,
+            370.7
+          ]
+        ],
+        "tile_glb_sha256": "132fc13d766d5c1b742e4284e925a3de69c7156d293fb7c2ed93bbf91bb3cd36"
+      },
+      {
+        "label": "After Campanile",
+        "tile": "r02_c05",
+        "ground_eye_and_target_abs_m": [
+          [
+            867.0255258168598,
+            138.0,
+            456.7109646503441
+          ],
+          [
+            806.8,
+            143.5,
+            370.7
+          ]
+        ],
+        "tile_glb_sha256": "d3a3d044cf80b59194cbd1944ccea2985ea75143d39bc9d11d7c9b2e5a5b3d92"
+      },
+      {
+        "label": "Before Wheeler",
+        "tile": "r03_c04",
+        "ground_eye_and_target_abs_m": [
+          [
+            690.174219521046,
+            106.0,
+            523.4279444456561
+          ],
+          [
+            679.7,
+            98,
+            486.9
+          ]
+        ],
+        "tile_glb_sha256": "453119b3ceca7b46cf600575a43fc16fe5f1d50454e4027f7c903454d34ee7a4"
+      },
+      {
+        "label": "After Wheeler",
+        "tile": "r03_c04",
+        "ground_eye_and_target_abs_m": [
+          [
+            690.174219521046,
+            106.0,
+            523.4279444456561
+          ],
+          [
+            679.7,
+            98,
+            486.9
+          ]
+        ],
+        "tile_glb_sha256": "82465b969343f3806df0c9065e9d208822eb00930b1a6f4e5f8f9898a248adab"
+      },
+      {
+        "label": "Before Memorial Glade",
+        "tile": "r01_c04",
+        "ground_eye_and_target_abs_m": [
+          [
+            666,
+            90.63876496723721,
+            255
+          ],
+          [
+            670,
+            89.60781244550432,
+            236
+          ]
+        ],
+        "tile_glb_sha256": "3948a754e87c418c3e90aab7ed121b8c9e2bf81e382123c36a686ede04c45261"
+      },
+      {
+        "label": "After Memorial Glade",
+        "tile": "r01_c04",
+        "ground_eye_and_target_abs_m": [
+          [
+            666,
+            90.63876496723721,
+            255
+          ],
+          [
+            670,
+            89.60781244550432,
+            236
+          ]
+        ],
+        "tile_glb_sha256": "0dbc14407c178338c2f0281e470b0e9832c73186956f6513f504bb7f7650492c"
+      },
+      {
+        "label": "Before Donner",
+        "tile": "r00_c06",
+        "ground_eye_and_target_abs_m": [
+          [
+            908.3,
+            112.26446363585336,
+            103
+          ],
+          [
+            910,
+            109.64878319331578,
+            120
+          ]
+        ],
+        "tile_glb_sha256": "aa6eaf2203c6821dcf2e39091e82229a893eb0860f0f885c1a962345064ca132"
+      },
+      {
+        "label": "After Donner",
+        "tile": "r00_c06",
+        "ground_eye_and_target_abs_m": [
+          [
+            908.3,
+            112.26446363585336,
+            103
+          ],
+          [
+            910,
+            109.64878319331578,
+            120
+          ]
+        ],
+        "tile_glb_sha256": "547e1fd1056e6bf846aa4cb574f23468c93cab8af0e3f225647fc77fc9a9239e"
+      }
+    ]
+  },
+  "earlier_pre_import_audit": {
+    "scope": "P511 combined environment and P512 standard building shells. Passage flags use ground-height body probes.",
+    "sather_gate": {
+      "osm_id": 288992419,
+      "projected_east_south_m": [
+        659.0971553020559,
+        572.6960056541843
+      ],
+      "grid_points": 6561,
+      "points_with_ground": 6561,
+      "within_local_16m_square_nodes_over_1m_above_terrain": [
+        {
+          "node": "r03_c04_pavers_8",
+          "max_height_above_ground_m": 2.0566254866115514,
+          "samples": 892
+        },
+        {
+          "node": "r03_c04_foliage_4",
+          "max_height_above_ground_m": 21.550351440719567,
+          "samples": 15
+        }
+      ],
+      "tagged_gate_mesh_names": []
+    },
+    "sather_road_bridge": {
+      "osm_id": "w188434142",
+      "sections": [
+        {
+          "station_from_midspan_m": -5,
+          "center_connected_pavers_width_m": 3.9749999999999996,
+          "center_above_terrain_m": 0.9490493092036019
+        },
+        {
+          "station_from_midspan_m": 0,
+          "center_connected_pavers_width_m": 3.9750000000000014,
+          "center_above_terrain_m": 1.9192872396662324
+        },
+        {
+          "station_from_midspan_m": 5,
+          "center_connected_pavers_width_m": 3.9750000000000014,
+          "center_above_terrain_m": 1.7628901580013974
+        }
+      ],
+      "survey_fit_width_m": 17.349649177285926
+    },
+    "environment_counts": {
+      "routes": {
+        "samples": 19263,
+        "by_status": {
+          "material_present_at_or_above_terrain": 19101,
+          "route_material_missing": 50,
+          "below_terrain": 112
+        },
+        "by_kind": {
+          "road": {
+            "material_present_at_or_above_terrain": 18231,
+            "route_material_missing": 50
+          },
+          "steps": {
+            "material_present_at_or_above_terrain": 752,
+            "below_terrain": 108
+          },
+          "bridge": {
+            "material_present_at_or_above_terrain": 118,
+            "below_terrain": 4
+          }
+        }
+      },
+      "water": {
+        "mapped_positions": 395,
+        "mapped_pieces": 31,
+        "exported_water_hits": 395,
+        "at_or_above_ground": 245
+      },
+      "vegetation": {
+        "proxy_assessable_samples": 77927,
+        "tall_green_reference_samples": 1036,
+        "exported_crown_hits": 3048,
+        "matched_crown_samples": 92,
+        "reference_without_exported_crown": 944,
+        "exported_crown_outside_reference_proxy": 2826,
+        "mapped_tree_centers": 187,
+        "mapped_centers_with_foliage": 187,
+        "tall_green_proxy_coverage": 0.0888030888030888,
+        "matched_crown_height": {
+          "compared_samples": 92,
+          "median_absolute_m": 2.2590725345624705,
+          "p90_absolute_m": 11.295335988542412,
+          "median_signed_m": 2.0258268235284262
+        }
+      }
+    },
+    "passage_candidates": [
+      {
+        "way": "w1365665765",
+        "building": "r6411209",
+        "name": "Evans Hall",
+        "building_type": "university",
+        "tags": {
+          "covered": "yes",
+          "highway": "footway"
+        },
+        "length_m": 169.44466515280217,
+        "probes": 425,
+        "known": 425,
+        "body_hits": 425,
+        "longest_blocked_probes": 425,
+        "low_only": 0,
+        "location": [
+          782.0153276059698,
+          178.00030634176352,
+          99.86607923126037
+        ],
+        "longest_m": 169.34466515280215
+      },
+      {
+        "way": "w1365856727",
+        "building": "w24025035",
+        "name": "Hildebrand Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "footway"
+        },
+        "length_m": 129.19569743470203,
+        "probes": 324,
+        "known": 324,
+        "body_hits": 324,
+        "longest_blocked_probes": 324,
+        "low_only": 0,
+        "location": [
+          1010.317111466667,
+          316.43129002555844,
+          102.00512231648415
+        ],
+        "longest_m": 129.095697434702
+      },
+      {
+        "way": "w1034049275",
+        "building": "w24025035",
+        "name": "Hildebrand Hall",
+        "building_type": "university",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "concrete",
+          "tunnel": "building_passage"
+        },
+        "length_m": 47.11355261016207,
+        "probes": 119,
+        "known": 119,
+        "body_hits": 119,
+        "longest_blocked_probes": 119,
+        "low_only": 0,
+        "location": [
+          992.2054081407998,
+          311.58029825085396,
+          100.84271600477148
+        ],
+        "longest_m": 47.01355261016207
+      },
+      {
+        "way": "w910274512",
+        "building": "r6411209",
+        "name": "Evans Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "length_m": 3.989391459049199,
+        "probes": 11,
+        "known": 11,
+        "body_hits": 11,
+        "longest_blocked_probes": 11,
+        "low_only": 0,
+        "location": [
+          825.6736293582311,
+          204.59162941329078,
+          103.36536398259385
+        ],
+        "longest_m": 3.8893914590491994
+      },
+      {
+        "way": "w1381840387",
+        "building": "r6411209",
+        "name": "Evans Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "steps",
+          "layer": "-1"
+        },
+        "length_m": 3.367549430278269,
+        "probes": 10,
+        "known": 10,
+        "body_hits": 10,
+        "longest_blocked_probes": 10,
+        "low_only": 0,
+        "location": [
+          809.6316512402382,
+          167.85936495265844,
+          102.19433212280273
+        ],
+        "longest_m": 3.2675494302782693
+      },
+      {
+        "way": "w1381840388",
+        "building": "r6411209",
+        "name": "Evans Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "steps",
+          "layer": "-1"
+        },
+        "length_m": 3.284393935389162,
+        "probes": 10,
+        "known": 10,
+        "body_hits": 10,
+        "longest_blocked_probes": 10,
+        "low_only": 0,
+        "location": [
+          785.8551198645638,
+          174.94865529097035,
+          102.21224594116211
+        ],
+        "longest_m": 3.184393935389162
+      },
+      {
+        "way": "w1365665764",
+        "building": "r6411209",
+        "name": "Evans Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "footway"
+        },
+        "length_m": 1.8452515259778328,
+        "probes": 6,
+        "known": 6,
+        "body_hits": 6,
+        "longest_blocked_probes": 6,
+        "low_only": 0,
+        "location": [
+          819.2728253038624,
+          180.3290196564001,
+          103.36813488243838
+        ],
+        "longest_m": 1.7452515259778327
+      },
+      {
+        "way": "w1365856728",
+        "building": "w24025035",
+        "name": "Hildebrand Hall",
+        "building_type": "university",
+        "tags": {
+          "highway": "footway"
+        },
+        "length_m": 1.1105928353824905,
+        "probes": 4,
+        "known": 4,
+        "body_hits": 4,
+        "longest_blocked_probes": 4,
+        "low_only": 0,
+        "location": [
+          1009.3525101318179,
+          312.04738298161476,
+          102.00865031918717
+        ],
+        "longest_m": 1.0105928353824905
+      }
+    ]
+  }
+}

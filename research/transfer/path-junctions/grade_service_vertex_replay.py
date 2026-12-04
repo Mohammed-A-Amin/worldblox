@@ -21,13 +21,14 @@ from worldblox.grid import Grid
 
 
 P508_REVISION = "fd18f0eb0d09d3920eebb34f7e135874d08d8d42"
+P509_REVISION = "1bac042d5fc56023ad900d793859ee47fe1b7b93"
 MATERIAL = re.compile(r"_(asphalt|concrete|pavers|stone|brick|gravel|wood)_\d+$")
 DEPTH_TOLERANCE_M = 0.00001
 
 
-def p508_rule():
+def rule_at_revision(revision):
     path = "worldblox/mapdata.py"
-    source = subprocess.check_output(["git", "show", f"{P508_REVISION}:{path}"], text=True)
+    source = subprocess.check_output(["git", "show", f"{revision}:{path}"], text=True)
     name = mapdata._footway_service_surface.__name__
     rule = next(node for node in ast.parse(source).body if isinstance(node, ast.FunctionDef) and node.name == name)
     namespace = vars(mapdata).copy()
@@ -36,7 +37,8 @@ def p508_rule():
 
 
 def probe_locations(grid, scenery):
-    previous = p508_rule()
+    previous = rule_at_revision(P508_REVISION)
+    candidate = rule_at_revision(P509_REVISION)
     groups = defaultdict(list)
     tiles = list(grid.tiles())
     for feature in scenery.features:
@@ -44,7 +46,7 @@ def probe_locations(grid, scenery):
             continue
         original = feature.geometry.intersection(grid.polygon)
         before = previous(feature, scenery, original)
-        after = mapdata._footway_service_surface(feature, scenery, original)
+        after = candidate(feature, scenery, original)
         for area in shapely.get_parts(before.difference(after)):
             if area.area <= 1e-6:
                 continue

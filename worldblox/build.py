@@ -18,7 +18,7 @@ from .entrances import check_overhead_grades, entrance_grades, recess_access_poi
 from .export import add_local, individual_meshes, scenery_groups, store_glb, write_json
 from .facades import apply_facade
 from .grid import BERKELEY, METERS_PER_STUD, Grid
-from .groundcover import apply_groundcover
+from .groundcover import apply_groundcover, ground_detail_domain
 from . import brick
 from .mapdata import attached_path_canopies, build_scenery, door_approaches, load_map
 from .passages import passage_shell
@@ -78,6 +78,7 @@ def compile_region(
     canopy_over_paths=False,
     fit_ground=False,
     fit_ground_preserve_routes=False,
+    ground_detail=False,
     fit_roofs=False,
     fit_walking_decks=False,
     wall_observations=None,
@@ -177,7 +178,10 @@ def compile_region(
         samples = door_grids.pop(tile.key, None)
         if samples is None:
             samples = regional_ground(tile)
-        terrain, heights = terrain_mesh(tile, survey, post_grid=samples)
+        grass = ground_detail_domain(scenery, tile) if ground_detail and "naip" in survey.provenance else None
+        terrain, heights = terrain_mesh(
+            tile, survey, post_grid=samples, ground_detail=ground_detail, grass_domain=grass
+        )
         add(terrain, "ground")
         np.save(heights_dir / (tile.key + ".npy"), heights, allow_pickle=False)
         pending = []
@@ -388,6 +392,8 @@ def compile_region(
         info["terrain_fit"] = "shared Huber fit to measured ground cells, fixed tile borders (v1)"
     if fit_ground_preserve_routes:
         info["terrain_fit_route_constraint"] = "Preserve existing terrain facets at fixed-height route footprints and overlapping fixed surfaces of the same material (v1)"
+    if ground_detail:
+        info["ground_detail"] = "Synthesized vegetation detail from aerial colour, near-infrared support and mapped land cover (v2)"
     if fit_roofs:
         info["roof_fit"] = {
             "method": "Huber fit on corroborated direct roof observations (v1)",
@@ -474,6 +480,8 @@ def main():
         "--fit-ground-preserve-routes", action="store_true",
         help="Fit measured ground while keeping the original terrain under fixed-height routes and crossings",
     )
+    parser.add_argument("--ground-detail", action="store_true",
+                        help="Add close-range grass texture where compatible aerial bands show vegetation")
     parser.add_argument(
         "--fit-roofs", action="store_true",
         help="Fit measured roof heights at fixed topology where a vegetation screen is available",
@@ -519,6 +527,7 @@ def main():
             canopy_over_paths=args.canopy_over_paths,
             fit_ground=args.fit_ground,
             fit_ground_preserve_routes=args.fit_ground_preserve_routes,
+            ground_detail=args.ground_detail,
             fit_roofs=args.fit_roofs,
             fit_walking_decks=args.fit_walking_decks,
             wall_observations=args.wall_observations,
