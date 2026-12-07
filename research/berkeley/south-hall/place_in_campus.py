@@ -114,10 +114,10 @@ def copy_scene(source, destination, out_buffer, include, translation):
     for node in tree["nodes"]:
         if not include(node):
             continue
-        assert set(node) <= {"mesh", "matrix", "name"}
+        assert set(node) <= {"mesh", "matrix", "name", "translation"}
         item = {**node, "mesh": copy_resource("meshes", node["mesh"])}
         if translation is not None:
-            assert "matrix" not in item
+            assert "matrix" not in item and "translation" not in item
             item["translation"] = translation.tolist()
         destination["nodes"].append(item)
 

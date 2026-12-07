@@ -474,3 +474,55 @@ def test_inferred_footway_ends_at_shared_service_pavement():
         path.tags.update(tags)
         assert _footway_service_surface(path, scene, path.geometry).equals(path.geometry)
         del path.tags[next(iter(tags))]
+
+
+def test_inferred_footway_can_end_at_an_interior_service_road_vertex():
+    from worldblox.mapdata import Feature, Scenery, _footway_service_surface
+
+    path_line = LineString([(0, 0), (0, 6)])
+    road_line = LineString([(-5, 0), (0, 0), (5, 0)])
+    path = Feature(
+        "path", "road", "concrete", path_line.buffer(1, cap_style="flat"),
+        {"highway": "footway"}, path_line,
+    )
+    road = Feature(
+        "road", "road", "asphalt", road_line.buffer(2, cap_style="flat"),
+        {"highway": "service"}, road_line,
+    )
+    scenery = Scenery([path, road], shapely.STRtree([path.geometry, road.geometry]), box(-5, -5, 5, 8))
+    expected = path.geometry.difference(road.geometry)
+    assert expected.area < path.geometry.area
+    assert _footway_service_surface(path, scenery, path.geometry).equals(expected)
+
+    for protected_tags in ({"surface": "concrete"}, {"surface": "unpaved"}, {"footway": "crossing"}, {"layer": "1"}):
+        path.tags = {"highway": "footway", **protected_tags}
+        assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+
+    path.tags = {"highway": "footway", "surface": "paved"}
+    assert _footway_service_surface(path, scenery, path.geometry).equals(expected)
+    road.material = "gravel"
+    assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+    road.material = "asphalt"
+    road.tags["surface"] = "sand"
+    assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+
+    path.tags = {"highway": "footway"}
+    road.centerline = LineString([(-5, 0), (5, 0)])
+    assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+
+
+def test_generic_paved_footway_can_join_explicit_asphalt_footway():
+    from worldblox.mapdata import Feature, Scenery, _footway_service_surface
+
+    path_line = LineString([(0, 0), (0, 6)])
+    other_line = LineString([(0, 0), (5, 2)])
+    path = Feature("path", "road", "concrete", path_line.buffer(1, cap_style="flat"),
+                   {"highway": "footway", "surface": "paved"}, path_line)
+    other = Feature("other", "road", "asphalt", other_line.buffer(1, cap_style="flat"),
+                    {"highway": "footway", "surface": "asphalt"}, other_line)
+    scenery = Scenery([path, other], shapely.STRtree([path.geometry, other.geometry]), box(-5, -5, 7, 8))
+    expected = path.geometry.difference(other.geometry)
+    assert expected.area < path.geometry.area
+    assert _footway_service_surface(path, scenery, path.geometry).equals(expected)
+    other.tags["footway"] = "crossing"
+    assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)

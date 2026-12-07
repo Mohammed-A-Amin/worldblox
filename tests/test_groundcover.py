@@ -8,6 +8,42 @@ from trimesh.visual.texture import TextureVisuals
 
 from worldblox.grid import Tile
 from worldblox.groundcover import apply_groundcover
+from worldblox.terrain import detail_ground_texture, terrain_mesh
+
+
+def test_ground_detail_preserves_nonvegetated_tiles_and_repeats_deterministically():
+    bounds = (100, 200, 112, 212)
+    image = Image.new("RGB", (20, 20), (62, 88, 46))
+    survey = SimpleNamespace(
+        provenance={"naip": {}},
+        color=lambda x, z: np.broadcast_to((62, 88, 46), (*x.shape, 3)),
+        nir=lambda x, z: np.full_like(x, 70),
+    )
+    assert detail_ground_texture(image, bounds, survey) is image
+    survey.nir = lambda x, z: np.full_like(x, 160)
+    detailed = detail_ground_texture(image, bounds, survey)
+    assert detailed.size == (60, 60)
+    assert np.asarray(detailed).std(axis=(0, 1)).min() > 1
+    np.testing.assert_array_equal(detailed, detail_ground_texture(image, bounds, survey))
+
+
+def test_native_ground_detail_retains_mapped_texture_without_aerial_evidence():
+    tile = Tile(0, 0, (0, 0, 12, 12))
+    color = (120, 132, 96)
+    survey = SimpleNamespace(
+        provenance={},
+        ground=lambda x, z: np.zeros_like(x),
+        terrain_color=lambda x, z: np.broadcast_to(color, (len(x), 3)),
+    )
+
+    mesh, _ = terrain_mesh(tile, survey, ground_detail=True)
+
+    material = mesh.visual.material
+    assert material.name == f"mapped_ground_{tile.key}"
+    assert material.baseColorTexture.size == (20, 20)
+    np.testing.assert_array_equal(
+        np.asarray(material.baseColorTexture), np.broadcast_to(color, (20, 20, 3))
+    )
 
 
 def test_field_uses_north_up_aerial_image_and_preserves_mesh_geometry():

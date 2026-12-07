@@ -1386,7 +1386,7 @@ def _service_junction_surface(service, scenery, shape):
 
 
 def _footway_service_surface(path, scenery, shape):
-    """End an inferred footway surface at the pavement of a connected service road."""
+    """Resolve inferred footway material at shared paved junctions."""
     def eligible(feature):
         tags = feature.tags
         return (feature.kind == "road" and feature.centerline is not None
@@ -1396,18 +1396,34 @@ def _footway_service_surface(path, scenery, shape):
                 and feature.deck_plane is None
                 and feature.id not in scenery.deck_surfaces and feature.id not in scenery.bridge_approaches)
 
-    if not eligible(path) or "surface" in path.tags or path.tags.get("footway") == "crossing":
+    surface = path.tags.get("surface")
+    if not eligible(path) or surface not in (None, "paved") or path.tags.get("footway") == "crossing":
         return shape
     cuts = []
     for coord in (path.centerline.coords[0], path.centerline.coords[-1]):
         endpoint = Point(coord)
         for idx in scenery.index.query(endpoint, predicate="dwithin", distance=1e-6):
             road = scenery.features[idx]
-            if road.tags.get("highway") != "service" or road.material == path.material or not eligible(road):
+            if road.material == path.material or not eligible(road):
                 continue
-            if coord not in (road.centerline.coords[0], road.centerline.coords[-1]):
+            highway = road.tags.get("highway")
+            if highway == "service":
+                # A generic paved tag allows an adjacent paved material at the overlap.
+                if surface == "paved":
+                    road_surface = road.tags.get("surface")
+                    material = road.material if road_surface in (None, "paved") else SURFACE.get(road_surface)
+                    if material not in {"asphalt", "concrete", "pavers"}:
+                        continue
+                if coord not in road.centerline.coords:
+                    continue
+                pavement = _service_junction_surface(road, scenery, road.geometry)
+            elif (surface == "paved" and highway == "footway"
+                  and road.tags.get("surface") == "asphalt"
+                  and road.tags.get("footway") != "crossing"
+                  and coord in (road.centerline.coords[0], road.centerline.coords[-1])):
+                pavement = road.geometry
+            else:
                 continue
-            pavement = _service_junction_surface(road, scenery, road.geometry)
             cuts.extend(p for p in _polygons(path.geometry.intersection(pavement)) if p.distance(endpoint) <= 1e-6)
     return shape.difference(unary_union(cuts)) if cuts else shape
 

@@ -1,6 +1,6 @@
 # Worldblox: what we built and what we can prove
 
-*Berkeley pilot · December 2, 2026 · Research paused after trial P508 and the paired campus rebuild.*
+*Berkeley pilot · December 4, 2026 · Includes the P516 campus review.*
 
 We want to pick a rectangle anywhere in the world and walk through that place in Roblox. Berkeley is our first test. From above, getting the campus to look familiar was the easy part. You can recognize it from the shape of a few roads and buildings. Walk up to South Hall and you notice different things: whether the porch sticks out far enough, whether the windows sit inside the brick, and whether the stairs actually meet the path.
 
@@ -107,7 +107,7 @@ For individual changes we also compare against the exact previous mesh: flat vs.
 
 *The northeast junction before and after filling the 0.11 m² paving gap. The failing lane went from a 19.75 cm drop to a 0.48 cm rise.*
 
-**One ugly “shadow” was two roads fighting for the same pixels.** The concrete footway and asphalt service road occupied the same plane. Raising the asphalt by 1 mm made the triangle pattern disappear in a controlled render. We then changed the generator to trim the overlapping footway when the mapped endpoints agree. At the test junction, duplicate coverage fell from 3,612 sampled positions to zero. All 25,921 positions kept their covered or uncovered status. The rule flagged 30 of 1,694 Berkeley footways. Both full regional rebuilds finished before the pause. The updated assembly reopened with 66 tiles, 400 building features, 1,608,260 triangles and zero meshes flagged for topology defects. We stopped before grading all 30 ways or inspecting this rebuild in Studio. [Fixed-camera diagnostic](build/campus-paving-priority/overlap-comparison.jpg) · [Generator measurement](research/transfer/path-junctions/service-overlap-grade.json) · [Full rebuild verification](build/service-replay-after/verification.json)
+**One ugly “shadow” was two roads fighting for the same pixels.** The concrete footway and asphalt service road occupied the same plane. Raising the asphalt by 1 mm made the triangle pattern disappear in a controlled render. We then changed the generator to trim overlapping pavement at mapped junctions. The P508 replay improved 29 of 30 flagged footways with identical sampled coverage. P509 extended the rule to footways that join partway along a service road. P510 cleared the broad visible flicker at the sampled `w31146009` junction. P516 also cleared the sampled overlaps at Bauer Wurster and Donner Lab with unchanged coverage. [Junction measurements](research/transfer/path-junctions/service-overlap-grade.json) · [P516 results](research/berkeley/p516-review.json)
 
 ![The dark triangles disappear when we raise the asphalt 1 mm for diagnosis. The shared generator fixes ownership of the overlapping surface.](research/progress-images/figures/overlap.jpg)
 
@@ -127,7 +127,15 @@ For individual changes we also compare against the exact previous mesh: flat vs.
 
 Our main bet is that fixing a shared rule saves us from repairing the same mistake on every street. The roof experiment is an example we actually ran: agents propose small programs, numerical graders reopen the resulting geometry, and selection uses a separate part of campus. For regional review we also tested grouping pieces belonging to one physical building and prioritizing features with weak or conflicting measurements. A roof queue selected 45 of 179 eastern features and included 11 of 13 known large discrepancies. That measures queue selection. We haven’t measured production agent calls saved. [Roof experiment](research/berkeley/results.json) · [Routing results](research/berkeley/refinement-routing/results.json) · [Physical building groups](research/review-groups/README.md)
 
-We paused before running a campus-wide agent correction pass. The global generator, survey-backed Berkeley exports, detailed South Hall model and dated facade experiments are separate artifacts. They use different inputs and settings. The fresh end-to-end rebuild is useful for testing shared code. The richer experimental campus preserves work accumulated across individual trials. If we resume, the open question is whether a rule that fixed one walking view consistently improves previously uninspected sites. The unfinished 30-footway comparison gives us a concrete place to pick up. [Regional strategy](research/region-to-roblox.md) · [Experiment plan](PLAN.md)
+The campus-wide agent correction pass remains open. The P508 replay measured whether one shared rule improves previously uninspected junctions. The global generator and the survey-backed Berkeley builds use different inputs and settings. [Regional strategy](research/region-to-roblox.md) · [Experiment plan](PLAN.md)
+
+## P516 campus review
+
+The combined campus preserves detailed South Hall and adds the Campanile, Wheeler Hall's south facade, and finer grass texture. Matched software views show the exported GLBs at the same camera positions. The 66-tile package passed the export checks. P509 is the latest campus checked through Studio's standard importer. The next demo route runs from Sproul Plaza through Sather Gate after the gate and surveyed bridge are restored. [Handoff](HANDOFF.md) · [P516 measurements](research/berkeley/p516-review.json)
+
+![The Campanile before and after the P516 reconstruction.](research/progress-images/figures/p516-campanile.jpg)
+
+[Wheeler Hall](research/progress-images/figures/p516-wheeler.jpg) · [Memorial Glade](research/progress-images/figures/p516-memorial-glade.jpg) · [Donner Lab](research/progress-images/figures/p516-donner.jpg)
 
 ## Visual record
 

@@ -4,6 +4,7 @@ import numpy as np
 import shapely
 import trimesh
 from PIL import Image
+from scipy.ndimage import map_coordinates
 from trimesh.visual.material import PBRMaterial
 from trimesh.visual.texture import TextureVisuals
 
@@ -67,7 +68,65 @@ class TerrainFaces:
         )
 
 
-def terrain_mesh(tile, survey, *, fit_ground=False, post_grid=None):
+def _texel_centers(bounds, width, height):
+    west, north, east, south = bounds
+    x = west + (np.arange(width) + 0.5) * (east - west) / width
+    z = north + (np.arange(height) + 0.5) * (south - north) / height
+    return x, z
+
+
+def _value_noise(x, z, size):
+    # Use a globally aligned lattice so adjacent textures agree at their borders.
+    u, v = np.meshgrid(x / size, z / size)
+    i, j = np.floor(u).astype(np.int64), np.floor(v).astype(np.int64)
+    u, v = u - i, v - j
+    u, v = u * u * (3 - 2 * u), v * v * (3 - 2 * v)
+
+    def cell(a, b):
+        seed = ((a * 374761393) ^ (b * 668265263)) & 0xFFFFFFFF
+        seed = ((seed ^ (seed >> 13)) * 1274126177) & 0xFFFFFFFF
+        return ((seed ^ (seed >> 16)) % 65536) / 32767.5 - 1
+
+    low = (1 - u) * cell(i, j) + u * cell(i + 1, j)
+    high = (1 - u) * cell(i, j + 1) + u * cell(i + 1, j + 1)
+    return (1 - v) * low + v * high
+
+
+def detail_ground_texture(image, bounds, survey, grass_domain=None):
+    """Add close-range grass variation where the aerial bands support vegetation."""
+    if "naip" not in survey.provenance:
+        return image
+    width, height = image.width * 3, image.height * 3
+    x, z = _texel_centers(bounds, width, height)
+    step = 0.6
+    i = np.arange(np.floor(x[0] / step - 0.5), np.floor(x[-1] / step - 0.5) + 2)
+    j = np.arange(np.floor(z[0] / step - 0.5), np.floor(z[-1] / step - 0.5) + 2)
+    sx, sz = np.meshgrid((i + 0.5) * step, (j + 0.5) * step)
+    nir = survey.nir(sx, sz)
+    if nir is None:
+        return image
+    red = survey.color(sx, sz)[..., 0].astype(float)
+    nir = np.asarray(nir, dtype=float)
+    ndvi = (nir - red) / np.maximum(nir + red, 1)
+    vegetation = np.clip((ndvi - 0.26) / 0.16, 0, 1)
+    if grass_domain is not None and not grass_domain.is_empty:
+        # Older imagery can show mown or dry lawns below the spectral threshold.
+        # Require some vegetation signal before adding detail to mapped grass.
+        mapped = shapely.intersects_xy(grass_domain, sx, sz)
+        vegetation = np.maximum(vegetation, mapped * np.clip((ndvi - 0.08) / 0.12, 0, 1))
+    vegetation *= np.clip((red - 18) / 24, 0, 1)
+    if not vegetation.any():
+        return image
+    cols, rows = np.meshgrid(x / step - 0.5 - i[0], z / step - 0.5 - j[0])
+    strength = map_coordinates(vegetation, [rows, cols], order=1, mode="nearest")
+    broad = _value_noise(x, z, 0.79)
+    fine = _value_noise(x + 7.4, z - 4.1, 0.37)
+    variation = strength * (9 * broad + 22 * fine)
+    base = np.asarray(image.resize((width, height), Image.Resampling.BICUBIC), dtype=float)
+    return Image.fromarray(np.rint(base + variation[..., None]).clip(0, 255).astype(np.uint8))
+
+
+def terrain_mesh(tile, survey, *, fit_ground=False, post_grid=None, ground_detail=False, grass_domain=None):
     west, north, east, south = tile.bounds
     x, z, y = (
         post_grid
@@ -97,19 +156,18 @@ def terrain_mesh(tile, survey, *, fit_ground=False, post_grid=None):
     height_grid = y.astype("float32")
     # RGB pixels sample at pixel centers; geometry and texture share the tile limits.
     pw, ph = max(1, round((east - west) / 0.6)), max(1, round((south - north) / 0.6))
-    px, pz = np.meshgrid(
-        west + (np.arange(pw) + 0.5) * (east - west) / pw,
-        north + (np.arange(ph) + 0.5) * (south - north) / ph,
-    )
+    px, pz = np.meshgrid(*_texel_centers(tile.bounds, pw, ph))
     landscape = getattr(survey, "terrain_color", None)
     rgb = (landscape if callable(landscape) else survey.color)(px.ravel(), pz.ravel())
     if rgb is None:
         mesh.visual.vertex_colors = [116, 132, 95, 255]
     else:
-        pixels = np.asarray(rgb, dtype=np.uint8).reshape(ph, pw, 3)
+        texture = Image.fromarray(np.asarray(rgb, dtype=np.uint8).reshape(ph, pw, 3))
+        if ground_detail:
+            texture = detail_ground_texture(texture, tile.bounds, survey, grass_domain)
         material = PBRMaterial(
             name=("mapped_ground_" if callable(landscape) else "aerial_") + tile.key,
-            baseColorTexture=Image.fromarray(pixels),
+            baseColorTexture=texture,
             metallicFactor=0,
             roughnessFactor=1,
         )

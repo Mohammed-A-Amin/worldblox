@@ -591,4 +591,17 @@ P495–500. From registered real street frames the detector and geometric fitter
 
 P505 verified one junction repair in the 66-tile campus export. The shared-rule transfer check remains open: screen reentrant wedges using mapped outdoor route topology and emitted pavement alone, then independently grade newly covered street and landscape. [Junction readback](research/transfer/path-junctions/paving-corner-grade.json)
 
-P508 removed coincident asphalt/concrete on the four-way northeast fixture through the shared generator. Next check the other affected footways and compare regenerated campus output to the frozen package. [Junction material grade](research/transfer/path-junctions/service-overlap-grade.json)
+P508 removed coincident asphalt and concrete on the four-way northeast fixture. The archived full-campus replay then showed improvement on 29 of 30 affected footways with identical sampled coverage. A scripted Studio preview showed flicker clear at two of three inspected junctions. The exact archived files still await a standard import check. [Junction material grade](research/transfer/path-junctions/service-overlap-grade.json) · [Replay and Studio results](research/TRIALS.md#additional-static-exterior-coverage)
+
+P509 extended the shared rule to footways that meet a service road at an interior node. All 72 affected footways improved at 62,172 probes with identical coverage. The standard Studio import of the combined P509 campus confirmed scale and South Hall placement. [P509 Studio handoff](HANDOFF.md#next-studio-check)
+
+P510–516 repaired two measured path gaps, reduced remaining overlaps, and added the Campanile, Wheeler Hall's south facade, and fine ground texture. P516 passed export checks across 66 tiles. Restore Sather Gate and the surveyed Sather Road Bridge before the next demo import, then check the walk from Sproul Plaza through the gate. Review the flagged Evans and Hildebrand passages separately. [Latest handoff](HANDOFF.md#latest-campus-and-baseline) · [P516 measurements](research/berkeley/p516-review.json)
+
+### P516 and native Studio integration
+
+Merge the P516 source and evidence into `main`. The native campus should use the shared path rules and mapped ground material. The survey-backed review retains the opt-in aerial texture detail and the landmark replay.
+
+1. [x] Merge the terrain samplers and preserve the ground material used by each build.
+2. [x] Verify the mapped texture and junction rules with `python -m pytest -q tests`. The suite passed 184 tests and skipped two.
+3. [x] Compile and open the native Berkeley place. The build receipt verifies 66 tiles, 115 shared terrain edges, and zero unsupported facade placements. The viewport assembly is a separate Studio check.
+4. [x] Review the staged merge and run `git diff --cached --check` before publishing to `main`.
