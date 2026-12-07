@@ -38,20 +38,58 @@ def write_json(path, value):
     )
 
 
+def uses_flat_normals(name):
+    return "_special-stadium-" in name or name.endswith(("_building", "_mapped_doors", "_surveyed_wall_bands")) or bool(
+        re.fullmatch(r"r\d+_c\d+_(concrete|brick|asphalt|pavers|wall|retained_soil|stone_column|paint_white|paint_yellow)_\d+", name)
+    )
+
+
 def store_glb(scene, path):
     def planar_normals(tree):
         # Missing NORMAL requests face normals in glTF. Preserve smooth terrain and crowns.
         for mesh in tree["meshes"]:
-            name = mesh.get("name", "")
-            if name.endswith(("_building", "_mapped_doors", "_surveyed_wall_bands")) or re.fullmatch(
-                r"r\d+_c\d+_(concrete|brick|asphalt|pavers|wall|retained_soil|stone_column|paint_white|paint_yellow)_\d+", name
-            ):
+            if uses_flat_normals(mesh.get("name", "")):
                 for primitive in mesh["primitives"]:
                     primitive["attributes"].pop("NORMAL", None)
 
     raw = scene.export(file_type="glb", include_normals=True, tree_postprocessor=planar_normals)
     path.write_bytes(raw)
     return hashlib.sha256(raw).hexdigest()
+
+
+def mesh_snapshot(scene):
+    """Prepare generated meshes at the same precision as the shipped Studio geometry."""
+    staged = trimesh.Scene(base_frame=scene.graph.base_frame)
+    for key, mesh in scene.geometry.items():
+        kwargs = {}
+        if not uses_flat_normals(key):
+            kwargs["vertex_normals"] = trimesh.util.unitize(mesh.vertex_normals).astype("<f4")
+        if mesh.visual.kind in ("vertex", "face"):
+            kwargs["vertex_colors"] = mesh.visual.vertex_colors.copy()
+        elif mesh.visual.kind == "texture":
+            visual = mesh.visual
+            uv = visual.uv
+            if uv is not None:
+                # Preserve the texture-origin conversion and precision of existing places.
+                encoded = uv[:, :2].astype("<f4")
+                encoded[:, 1] = (1.0 - uv[:, 1]).astype("<f4")
+                encoded[:, 1] = 1.0 - encoded[:, 1]
+                uv = encoded
+            material = visual.material
+            if hasattr(material, "to_pbr"):
+                material = material.to_pbr()
+            kwargs["visual"] = trimesh.visual.texture.TextureVisuals(uv=uv, material=material)
+            if "color" in visual.vertex_attributes:
+                kwargs["visual"].vertex_attributes["color"] = visual.vertex_attributes["color"].copy()
+        staged.geometry[key] = trimesh.Trimesh(
+            vertices=mesh.vertices.astype("<f4"), faces=mesh.faces.copy(),
+            process=False, **kwargs,
+        )
+    # Keep the established downstream traversal order for ties between shell pieces.
+    for node in reversed(list(scene.graph.nodes_geometry)):
+        transform, key = scene.graph[node]
+        staged.graph.update(frame_to=node, matrix=transform.copy(), geometry=key)
+    return staged
 
 
 def individual_meshes(mesh):

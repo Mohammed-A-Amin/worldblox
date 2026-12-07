@@ -1,0 +1,39 @@
+{
+  "baseline_place": "build/berkeley-streetscape-v2/Roblox Studio/Campus/Berkeley Campus - Streetscape.rbxlx",
+  "bounds_error_studs": 0.0,
+  "changed_quality_fields": [],
+  "collision_chunks": 3692,
+  "collision_proxy_chunks": 346,
+  "corresponding_chunks": 5470,
+  "different_nodes": [],
+  "differing_geometry_blobs": 0,
+  "facade_modules": [
+    41019,
+    41019
+  ],
+  "gates": {
+    "all_meshes_exact": true,
+    "all_textures_exact": true,
+    "bounds_within_0_05_studs": true,
+    "native_output_glb_free": true,
+    "opening_transforms_and_camera_exact": true,
+    "runtime_and_spawn_exact": true,
+    "same_quality_measurements": true,
+    "same_source_inputs": true
+  },
+  "image_counts": [
+    145,
+    145
+  ],
+  "max_attribute_deltas": {},
+  "meshes": [
+    5470,
+    5470
+  ],
+  "mismatched_metadata_examples": [],
+  "native_place": "build/berkeley-native-streetscape-final/Roblox Studio/Campus/Berkeley Campus - Streetscape.rbxlx",
+  "triangle_counts": [
+    1741697,
+    1741697
+  ]
+}

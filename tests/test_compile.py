@@ -7,7 +7,9 @@ from worldblox.build import compile_region, place_features
 from worldblox.buildings import DEFAULT_POLICY
 from worldblox.grid import Grid
 from worldblox.mapdata import Scenery
-from worldblox.verify import verify
+from worldblox.export import mesh_snapshot
+from worldblox.studio_preview import pack_compiled_region
+from worldblox.verify import verify, verify_live_scene
 
 
 def test_agreed_grid_and_dateline_round_trip():
@@ -28,7 +30,7 @@ def test_building_spanning_tiles_has_one_owner():
     assert owners[0][1][0].equals(box(0, 60, 200, 230))
 
 
-def test_complete_small_build_roundtrip(tmp_path):
+def test_complete_small_build_roundtrip(tmp_path, monkeypatch):
     g = Grid((-122.264, 37.8700, -122.2637, 37.8703), tile_size=20)
 
     class Survey:
@@ -67,6 +69,23 @@ def test_complete_small_build_roundtrip(tmp_path):
     info = verify(out)
     assert info["shared_terrain_edges_checked"] == 4
     assert info["unique_building_features"] == 1
+
+    def prohibited_export(*_):
+        raise AssertionError("The native path must not call the GLB writer")
+
+    monkeypatch.setattr("worldblox.build.store_glb", prohibited_export)
+    native = tmp_path / "native"
+    staged = []
+    manifest = compile_region(g, Survey(), features, Scenery([], STRtree([]), g.polygon),
+                              {}, native, DEFAULT_POLICY, write_glb=False, scene_sink=staged.append)
+    scene = mesh_snapshot(staged.pop())
+    native_info = verify_live_scene(native, manifest, scene)
+    assert native_info["shared_terrain_edges_checked"] == info["shared_terrain_edges_checked"]
+    assert native_info["triangles"] == info["triangles"]
+    place = native / "Native.rbxlx"
+    meta = pack_compiled_region(scene, place, "synthetic")
+    assert meta["triangles"] == info["triangles"]
+    assert place.is_file() and not list(native.rglob("*.glb"))
 
 
 def test_brick_plaza_material_continues_across_tile_seam(tmp_path):

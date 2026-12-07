@@ -9,6 +9,7 @@ import numpy as np
 import shapely
 
 from worldblox.survey import GEODETIC_RADIUS, PRIMARY, _fingerprint
+from worldblox.roof_fit import roof_observation_mask
 
 
 def roof_returns(cache, grid, survey, footprint):
@@ -46,13 +47,10 @@ def roof_returns(cache, grid, survey, footprint):
         x, z, y = x[inside], z[inside], np.asarray(cloud.z)[possible][inside]
         if not len(x):
             continue
-        red = survey.color(x, z)[:, 0].astype(float)
-        nir = survey.nir(x, z).astype(float)
-        keep = (
-            (y > survey.ground(x, z) + 2.5)
-            & (nir + red > 0)
-            & (nir - red < 0.28 * (nir + red))
-        )
+        screen = roof_observation_mask(survey, np.column_stack((x,z)))
+        if screen is None:
+            raise ValueError("Decimation requires a surface-observation screen")
+        keep = (y > survey.ground(x, z) + 2.5) & screen
         x, z, y = x[keep], z[keep], y[keep]
         if not len(x):
             continue

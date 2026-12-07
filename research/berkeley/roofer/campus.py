@@ -19,12 +19,14 @@ from research.berkeley.roofer.run import (
     UTM,
     VERSION,
     export_glb,
+    roof_mesh,
     run_native,
     write_inputs,
 )
 from worldblox.export import write_json
 from worldblox.grid import Grid
 from worldblox.mapdata import load_map
+from worldblox.roof_fit import roof_observation_mask, store_guide_arrays
 from worldblox.survey import prepare_survey
 from worldblox.terrain_fit import raster_centers
 
@@ -59,16 +61,16 @@ def reduced_inputs(folder, grid, footprints, survey, cache, decimate):
     ground = survey.observed_ground(*xy.T)
     measured_ground = np.isfinite(ground)
     top = survey.surface(*xy.T)
-    red = survey.color(*xy.T)[:, 0].astype(float)
-    nir = survey.nir(*xy.T).astype(float)
+    support = roof_observation_mask(survey, xy)
+    if support is None:
+        raise ValueError("Roofer requires a surface-observation screen")
     footprint = shapely.union_all(list(footprints.values()))
     shapely.prepare(footprint)
     roof = (
         shapely.contains_xy(footprint, *xy.T)
         & np.isfinite(top)
         & (top > survey.ground(*xy.T) + 2.5)
-        & (nir + red > 0)
-        & (nir - red < 0.28 * (nir + red))
+        & support
     )
     extra = {}
     roof_xy, heights = xy[roof], top[roof]
@@ -95,7 +97,7 @@ def reduced_inputs(folder, grid, footprints, survey, cache, decimate):
     }
 
 
-def convert(ident, feature, transform, grid, origin, output):
+def convert(ident, feature, transform, grid, origin, output, *, model_format="glb"):
     attrs = feature["CityObjects"][ident].get("attributes", {})
     data = {
         "mode": attrs.get("rf_extrusion_mode"),
@@ -109,9 +111,14 @@ def convert(ident, feature, transform, grid, origin, output):
     ):
         return {**data, "status": "no_lod22_solid"}
     try:
-        result = export_glb(
-            output, feature, transform, grid, origin, stem=ident, node=ident
-        )
+        if model_format == "npz":
+            mesh, _ = roof_mesh(feature, transform, grid, origin)
+            result = {"triangles": len(mesh.faces),
+                      "sha256": store_guide_arrays(output / (ident + ".npz"), mesh)}
+        else:
+            result = export_glb(
+                output, feature, transform, grid, origin, stem=ident, node=ident
+            )
     except ValueError as error:
         return {**data, "status": "unusable_solid", "reason": str(error)}
     return {

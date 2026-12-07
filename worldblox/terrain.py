@@ -101,13 +101,14 @@ def terrain_mesh(tile, survey, *, fit_ground=False, post_grid=None):
         west + (np.arange(pw) + 0.5) * (east - west) / pw,
         north + (np.arange(ph) + 0.5) * (south - north) / ph,
     )
-    rgb = survey.color(px.ravel(), pz.ravel())
+    landscape = getattr(survey, "terrain_color", None)
+    rgb = (landscape if callable(landscape) else survey.color)(px.ravel(), pz.ravel())
     if rgb is None:
         mesh.visual.vertex_colors = [116, 132, 95, 255]
     else:
         pixels = np.asarray(rgb, dtype=np.uint8).reshape(ph, pw, 3)
         material = PBRMaterial(
-            name="aerial_" + tile.key,
+            name=("mapped_ground_" if callable(landscape) else "aerial_") + tile.key,
             baseColorTexture=Image.fromarray(pixels),
             metallicFactor=0,
             roughnessFactor=1,

@@ -22,6 +22,37 @@ python -m pytest -q
 
 The command above uses the worldwide source stack in every bounding box, including Berkeley. For historical comparisons only, add `--regional-evidence` to enable local survey data and registered landmark facades.
 
+Generate the current Berkeley exterior and local Roblox Studio places with OpenStreetMap, lidar, mapped paving and procedural materials. This build uses shared facade rules for every building and reads no photographic inputs.
+
+```sh
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/berkeley-map-lidar
+```
+
+### Build with a city facade profile
+
+The same procedural pipeline can build a city selection from a facade profile and the worldwide source stack. The profile supplies geographic bounds, district views, facade family mixes, bay spacing, and finishes. The compiler applies those rules to mapped building parts and streets, then fits the roofs, recesses, and paving with the shared geometry code. Individual buildings use map data and inferred details. This workflow uses no building-specific photographs.
+
+```sh
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/fremont-downtown \
+  --city-profile worldblox/data/cities/fremont-downtown.json
+```
+
+Use a fresh output directory for a new build. Pass `--bounds WEST SOUTH EAST NORTH` to compile another selection with the same profile. Studio builds package generated meshes, texture maps, and collision data directly into a walkable `.rbxlx` in `Roblox Studio/`. The compiler records its tile checks and generation receipt alongside the place. Use its launcher to load the native MeshParts in Studio or open the place and press Play. For the separate GLB research workflow, pass `--export-glb`. Existing `--skip-studio` and `--reuse-geometry` commands also use the GLB workflow.
+
+Add `--streetscape` to generate sidewalks where mapped road tags identify their sides, blend coarse background land cover, and vary facade spacing by family and wall role. This mode also adds storefront relief, concrete joints, and inferred gables for eligible homes without roof measurements. Mapped roof shapes and existing paved geometry take precedence. The Berkeley run accepts the same mode with `--art-directed --facade-detail --campus-refinement`. The [streetscape benchmark](research/berkeley/accuracy-pilot/benchmark_streetscape.py) reopens both exports and checks the candidate against a frozen baseline.
+
+To retain Berkeley's Roofer evidence in a direct Studio build, pass the NPZ guide directory to `--roof-guides`. Generate it from the pinned Roofer CityJSON records, or supply the Roofer binary to the campus builder with `--roofer`.
+
+```sh
+PYTHONPATH=. python research/berkeley/accuracy-pilot/map_lidar_roofs.py \
+  build/berkeley-art-directed/dense-roof-guides build/berkeley-roof-arrays
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/berkeley-native \
+  --art-directed --facade-detail --campus-refinement --campus-studio --streetscape \
+  --roof-guides build/berkeley-roof-arrays
+```
+
+The [native parity benchmark](research/berkeley/accuracy-pilot/benchmark_native.py) compares indexed mesh payloads, texture pixels, collision settings, module transforms, cameras, and accuracy receipts from the two Studio packages. [Berkeley and Fremont parity and live Studio readbacks](research/transfer/studio-benchmark/native-parity/README.md)
+
 Add `--fit-roofs` to adjust roof heights where the survey has direct surface measurements and a usable vegetation screen. Supply `--roof-guides DIRECTORY` to use source-matched native roof planes wherever eight neighboring measurements support them. Both options retain the original floor and footprint, and the manifest records evidence and abstentions for each ordinary shell. [Campus results and exact commands](research/berkeley/roofer/campus-results.md)
 
 With source-matched `--roof-guides DIRECTORY`, the optional `--select-planar-roofs` compares complete native solids against the existing shell using the surface raster. For the Berkeley pilot, `python research/transfer/bridge-decks/roof_cells.py BASE_COMPILED_REGION NATIVE_GUIDES FRESH_OBSERVATIONS_DIR` prepares metre-cell median elevations from the native solver's classified construction returns. Supply `--roof-guides NATIVE_GUIDES --roof-observations FRESH_OBSERVATIONS_DIR` to select using those cells. The compiler checks the source snapshot and cell archive digest, evaluates eaves and interiors separately, and preserves the original foundation when selecting a simpler, closed shell. Mapped entrance recesses, raised walking decks, and hosts with attached geometry are excluded from replacement. [Paired measurements on every selected building](research/transfer/bridge-decks/checked-planar-grade.json)
@@ -45,6 +76,8 @@ To generate another region, pass `--bounds WEST SOUTH EAST NORTH` and a fresh ou
 ```sh
 python -m worldblox.build --bounds 36.8200 -1.2870 36.8215 -1.2855 --policy worldblox/data/policies/roof-v1.json --output build/nairobi
 ```
+
+Pass `--roblox-native` to the same command to package the base regional geometry directly into a local Studio place. The city profile workflow layers the architectural kits and streetscape refinements over that base compiler.
 
 The regional frame uses X east, Y up and Z south, in meters. Tiles are 143.36 m on each full side. A building crossing an internal tile boundary belongs to a single tile. External boundary cuts clip buildings and scenery. Roads, stairs, bridges and trees use mapped features, with additional canopy peaks in mapped woods where LiDAR exists. The campus has four-band aerial photography, a measured ground surface and an independently flown reference scan. Elsewhere, the current fallback uses public surface elevations, land cover, mapped buildings and height priors. Measured campus fidelity depends on that regional evidence. [OSM attribution and ODbL](https://www.openstreetmap.org/copyright) · [USGS primary survey](https://www.fisheries.noaa.gov/inport/item/71712) · [Earlier survey](https://www.fisheries.noaa.gov/inport/item/58957) · [California NAIP](https://publish.data.ca.gov/dataset/naip-2022-4-band-60cm-california) · [Copernicus](https://registry.opendata.aws/copernicus-dem/) · [WorldCover](https://esa-worldcover.org/en/data-access) · [ETOPO](https://www.ncei.noaa.gov/products/etopo-global-relief-model)
 
@@ -70,6 +103,30 @@ node scripts/validate_gltf.cjs build/berkeley /tmp/worldblox-tools/node_modules/
 ```
 
 An optional terrain fitter adjusts the existing vertices to direct bare-earth measurements. Add `--fit-ground` on a survey-backed Berkeley build. The [two-country comparison](research/terrain-fit/README.md) records measured gains and the remaining stair and bridge conflicts. The optional `ifc` extra installs IfcOpenShell for the [regional exterior-source experiment](research/transfer/ifc-exterior/README.md).
+
+## Preview a textured Worldblox GLB in Studio
+
+`studio_preview` rebuilds static GLB geometry as textured MeshParts for local inspection. On macOS the generated launcher opens the result in Edit mode using Roblox Studio MCP. You can also open the place directly and press **Play**. Keep the launcher, its Python helper, the conversion report and the place together.
+
+```sh
+python -m worldblox.studio_preview build/berkeley/campus.glb --output build/studio-berkeley
+python -m worldblox.studio_preview build/berkeley/manifest.json \
+  --tile r00_c00 --tile r00_c01 --output build/studio-berkeley-tiles
+```
+
+The converter uses 0.28 meters per stud for standalone GLBs unless you supply `--meters-per-stud`. The manifest supplies scale and tile positions for regional builds. Use adjacent tiles to inspect larger areas a few tiles at a time. Embedded base-color and normal maps retain their dimensions, and packed roughness and metallic channels become separate Roblox maps. Rendered lighting and normal-map tangent frames depend on the engine. The local preview supports static triangles, opaque materials, and embedded textures up to 1024 pixels per dimension. The geometry and textures are recreated from the stored inputs each session.
+
+## Convert an existing GLB into editable Roblox parts
+
+Run the converter from the activated project environment. Open the resulting place in Studio, or choose an output filename ending in `.rbxmx` to insert the model into an existing place.
+
+```sh
+python -m worldblox.glb_to_roblox build/berkeley/campus.glb build/berkeley/campus.rbxlx
+```
+
+The converter bakes static scene transforms, groups parts by source mesh node and uses 0.28 meters per stud. Single-color cuboid meshes become solid blocks, matching rectangular triangle pairs become thin panels, and the remaining surfaces become wedges. Use `--meters-per-stud` to change scale or `--thickness` to change the panel thickness in studs (default 0.05). Subminimum geometry is counted in the command output.
+
+Each triangle gets one color from its material, vertex colors, and the base texture sampled at its UV centroid with repeat wrapping. Texture detail within a triangle, PBR maps, animation and rigs are omitted. Ground geometry converts into parts as well. For dense meshes, convert a tile first to check the instance count and appearance.
 
 ## Run the agents
 

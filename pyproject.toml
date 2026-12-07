@@ -25,4 +25,4 @@ vision = ["opencv-python-headless==5.1.0.95", "torch==2.15.0", "torchvision==0.2
 packages = ["worldblox"]
 
 [tool.setuptools.package-data]
-worldblox = ["data/facades/*.json", "data/facades/*.jpg", "data/facades/README.md", "data/policies/*.json"]
+worldblox = ["data/facades/*.json", "data/facades/*.jpg", "data/facades/README.md", "data/policies/*.json", "data/studio/*.luau", "data/studio/*.py"]

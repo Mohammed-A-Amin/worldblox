@@ -308,6 +308,9 @@ def prepare_building(poly, tags, survey, *, complete_footprint=True):
         & np.isfinite(sampled_ground)
         & (sampled_top > sampled_ground + 1.4)
     )
+    support = getattr(survey, "roof_support", None)
+    if callable(support) and (supported := support(*sample_xy.T)) is not None:
+        observed &= supported
     usable_color = observed & (ndvi < 0.28)
     roof_color = _rgb(tags.get("roof:colour"))
     color_source = "OSM roof colour tag" if roof_color is not None else "material prior"
@@ -447,7 +450,13 @@ def build_building(
     building = prepare_building(
         poly, tags, survey, complete_footprint=complete_footprint
     )
-    top, source, count = roof_heights(building, policy)
+    survey_end = getattr(survey, "provenance", {}).get("surface_survey_end_year")
+    date = re.match(r"^(\d{4})(?:$|-)", tags.get("start_date", ""))
+    predates = survey_end is not None and date is not None and int(date[1]) > survey_end
+    if predates:
+        top, source, count = building.fallback_top.copy(), "dated building height prior", 0
+    else:
+        top, source, count = roof_heights(building, policy)
     mesh = shell(building, top)
     return [("building", mesh)], {
         "roof_method": source,
@@ -457,6 +466,7 @@ def build_building(
             else {}
         ),
         "roof_samples": int(count),
+        **({"surface_predates_building": True} if predates else {}),
         "policy": policy.name,
         "roof_color": building.roof_color_source,
         "wall_color": "OSM tag or material prior",

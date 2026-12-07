@@ -163,16 +163,7 @@ def run_native(binary, folder, variant, environment):
     return metadata["transform"], feature
 
 
-def export_glb(
-    folder,
-    feature,
-    transform,
-    grid,
-    origin,
-    *,
-    stem="south-hall-roofer",
-    node="south_hall_lod22",
-):
+def roof_mesh(feature, transform, grid, origin):
     """Triangulate native 3D polygons with holes in their own dominant plane."""
     xyz = np.asarray(feature["vertices"]) * transform["scale"] + transform["translate"]
     solids = [
@@ -219,6 +210,20 @@ def export_glb(
     if not mesh.is_volume:
         raise ValueError("The resulting model lacks a closed, correctly wound solid")
     mesh.visual.face_colors = colors
+    return mesh, surface_counts
+
+
+def export_glb(
+    folder,
+    feature,
+    transform,
+    grid,
+    origin,
+    *,
+    stem="south-hall-roofer",
+    node="south_hall_lod22",
+):
+    mesh, surface_counts = roof_mesh(feature, transform, grid, origin)
     path = folder / (stem + ".glb")
     scene = trimesh.Scene()
     scene.add_geometry(mesh, geom_name=node, node_name=node)

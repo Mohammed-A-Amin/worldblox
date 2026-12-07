@@ -1,0 +1,55 @@
+{
+  "title": "Fremont Downtown",
+  "version": "1",
+  "bounds": [-121.991, 37.543, -121.9788, 37.5545],
+  "views": {
+    "Capitol Avenue and Civic Plaza": [-121.9852, 37.5492, -121.9828, 37.5512],
+    "Fremont Hub": [-121.9904, 37.5438, -121.9853, 37.5489],
+    "Residential blocks": [-121.983, 37.544, -121.979, 37.549]
+  },
+  "families": {
+    "retail": ["street_retail"],
+    "low_housing": ["wood_residential", "wood_residential", "residential_bays"],
+    "housing": ["residential_bays", "residential_bays", "modern_grid", "brick_residential"],
+    "employment": ["modern_grid", "modern_grid", "concrete_fins"],
+    "service": ["service"],
+    "small_untyped": ["restrained", "wood_residential", "restrained"],
+    "untyped": ["restrained", "modern_grid", "restrained"]
+  },
+  "districts": [
+    {
+      "name": "Capitol Avenue",
+      "bounds": [-121.9865, 37.548, -121.9803, 37.5525],
+      "families": {
+        "housing": ["modern_grid", "residential_bays", "modern_grid"],
+        "employment": ["modern_grid"],
+        "untyped": ["modern_grid", "restrained"]
+      }
+    },
+    {
+      "name": "Fremont Hub",
+      "bounds": [-121.9905, 37.543, -121.9859, 37.5486],
+      "families": {
+        "employment": ["concrete_fins", "modern_grid"],
+        "untyped": ["restrained", "restrained", "modern_grid"]
+      }
+    }
+  ],
+  "wall_finishes": {
+    "wood_residential": ["stucco", "cream_siding", "sage_siding", "stucco"],
+    "residential_bays": ["stucco", "cream_siding", "sand_brick", "stucco"],
+    "street_retail": ["stucco", "sand_brick", "concrete", "russet_brick"],
+    "modern_grid": ["concrete", "stucco", "metal", "concrete"],
+    "concrete_fins": ["concrete", "stucco"],
+    "restrained": ["stucco", "concrete", "sand_brick"]
+  },
+  "bay_pitch_scale": {
+    "wood_residential": 1.12,
+    "street_retail": 1.2,
+    "modern_grid": 1.08
+  },
+  "sources": [
+    "https://www.fremont.gov/government/departments/community-development/planning-building-permit-services/plans-maps-guidelines/community-plans-design-guidelines",
+    "https://www.fremont.gov/government/departments/parks-planning-design/design-projects/streetscape-design-projects/capitol-avenue-extension-planting"
+  ]
+}

@@ -5,6 +5,7 @@ import json
 import tempfile
 from collections import Counter, defaultdict
 from dataclasses import asdict, replace
+from hashlib import file_digest
 from pathlib import Path
 
 import numpy as np
@@ -15,7 +16,7 @@ from .appearance import RoofAtlas
 from .buildings import DEFAULT_POLICY, build_building, open_pillar_shelter
 from .canopy import infer_survey_canopy
 from .entrances import check_overhead_grades, entrance_grades, recess_access_points, render_entrances
-from .export import add_local, individual_meshes, scenery_groups, store_glb, write_json
+from .export import add_local, individual_meshes, mesh_snapshot, scenery_groups, store_glb, write_json
 from .facades import apply_facade
 from .grid import BERKELEY, METERS_PER_STUD, Grid
 from .groundcover import apply_groundcover
@@ -26,7 +27,12 @@ from .policy import read_program
 from .raster_pair import RasterPairSurvey
 from .wall_bands import WallBands
 from .walking_decks import deck_paths, fit_deck
-from .roof_fit import RoofGuides, fit_observed_roof, select_planar_shell, load_roof_cells
+from .roof_fit import (
+    RoofGuides, fit_eave_levels, fit_observed_roof, load_roof_cells, regularize_roof_eaves,
+    regularize_roof_plane, resolve_local_roof_heights, select_planar_shell,
+    stabilize_rough_roof,
+)
+from .roof_composition import compose_roof
 from .studio import write_helpers
 from .survey import prepare_survey
 from .terrain import ground_grid, terrain_mesh
@@ -73,18 +79,26 @@ def compile_region(
     output,
     policy,
     *,
-    registered_facades=True,
+    registered_facades=False,
     survey_canopy=False,
     canopy_over_paths=False,
     fit_ground=False,
     fit_ground_preserve_routes=False,
     fit_roofs=False,
+    regularize_roofs=False,
+    preview_roofs=False,
+    roof_families=None,
+    streetscape_roofs=False,
     fit_walking_decks=False,
+    scene_sink=None,
+    write_glb=True,
     wall_observations=None,
     roof_guides=None,
     select_planar_roofs=False,
     roof_observations=None,
 ):
+    if not write_glb and scene_sink is None:
+        raise ValueError("An in-memory build requires a scene sink")
     select_planar_roofs = select_planar_roofs or roof_observations is not None
     if select_planar_roofs and roof_guides is None:
         raise ValueError("Selecting planar roofs requires source-matched roof guides")
@@ -95,7 +109,8 @@ def compile_region(
         )
     output.mkdir(parents=True, exist_ok=True)
     tiles_dir = output / "tiles"
-    tiles_dir.mkdir(exist_ok=True)
+    if write_glb:
+        tiles_dir.mkdir(exist_ok=True)
     heights_dir = output / "terrain"
     heights_dir.mkdir(exist_ok=True)
     canopy_report = None
@@ -133,11 +148,12 @@ def compile_region(
     datum = float(np.floor(np.nanmin(survey.ground(xa, za))))
     center = np.array([grid.width / 2, datum, grid.height / 2])
     guides = (
-        RoofGuides(roof_guides, map_source, survey, center)
+        RoofGuides(roof_guides, map_source, survey, center, allow_glb=write_glb)
         if roof_guides is not None else None
     )
+    lidar_only_guides = guides is not None and "naip" not in survey.provenance
     roof_cells, cells_digest = load_roof_cells(roof_observations, grid, guides, survey, map_source) if roof_observations is not None else (None,None)
-    fit_roofs = fit_roofs or guides is not None
+    fit_roofs = fit_roofs or regularize_roofs or guides is not None
     prepared_decks = {}
     deck_surfaces = defaultdict(list)
     for fid, polygons, tags, clipped in (item for group in groups.values() for item in group):
@@ -185,6 +201,7 @@ def compile_region(
         for fid, polygons, tags, clipped in groups[tile.row, tile.col]:
             piece_stats = []
             for k, poly in enumerate(polygons):
+                guide = None
                 if fid in prepared_decks:
                     pieces, meta = prepared_decks[fid]
                 else:
@@ -194,6 +211,7 @@ def compile_region(
                     if registered_facades and not clipped:
                         pieces, meta = apply_facade(fid, grid, survey, pieces, meta)
                 if (fit_roofs and meta.get("walking_deck", {}).get("status") != "fitted"
+                        and not meta.get("surface_predates_building")
                         and len(pieces) == 1 and pieces[0][0] == "building"):
                     guide = guides.get(fid) if guides else None
                     mesh, fit = fit_observed_roof(pieces[0][1], poly, survey, guide)
@@ -204,6 +222,25 @@ def compile_region(
                         top = mesh.vertices[: len(mesh.vertices) // 2, 1]
                         meta["min_roof_elevation_m"] = float(top.min())
                         meta["max_roof_elevation_m"] = float(top.max())
+                        if regularize_roofs and not clipped and fid not in canopies:
+                            mesh, plane = regularize_roof_plane(mesh, poly, survey, tags)
+                            meta["regularized_roof"] = plane
+                            eaves = {"status": "covered_by_roof_plane"}
+                            if plane["status"] != "selected":
+                                mesh, eaves = regularize_roof_eaves(mesh, poly, survey, tags)
+                            meta["regularized_eaves"] = eaves
+                            levels = {"status": "covered_by_roof_plane"}
+                            if plane["status"] != "selected":
+                                mesh, levels = fit_eave_levels(mesh, poly, survey, tags)
+                            meta["fitted_parapet_levels"] = levels
+                            if "selected" in (plane["status"],eaves["status"],levels["status"]):
+                                pieces = [("building", mesh)]
+                                top = mesh.vertices[np.unique(mesh.faces[mesh.face_normals[:, 1] > 1e-8]), 1]
+                                method = ("guarded low-slope survey plane" if plane["status"] == "selected"
+                                          else "airborne surface with locally supported eaves")
+                                meta.update(roof_method=method,
+                                            min_roof_elevation_m=float(top.min()),
+                                            max_roof_elevation_m=float(top.max()))
                 if (tags.get("amenity") == "shelter" and not clipped and not registered_facades
                         and len(pieces) == 1 and len(footprints.query(poly.buffer(1), predicate="intersects")) == 1):
                     shelter = open_pillar_shelter(poly, tags, survey, pieces[0][1])
@@ -241,6 +278,53 @@ def compile_region(
                         "estimated_thickness_m": 0.25,
                         "estimated_roof_lift_m": lift,
                     }
+                if (regularize_roofs and not clipped and fid not in canopies and fid not in decks
+                        and tags.get("amenity") != "shelter" and len(pieces) == 1
+                        and meta.get("roof_fit", {}).get("status") == "fitted"
+                        and meta.get("regularized_roof", {}).get("status") != "selected"):
+                    mesh, detail = resolve_local_roof_heights(pieces[0][1], poly, survey, tags)
+                    meta["local_roof_details"] = detail
+                    if detail["status"] == "selected":
+                        pieces = [("building", mesh)]
+                        top = mesh.vertices[np.unique(mesh.faces[mesh.face_normals[:, 1] > 1e-8]), 1]
+                        meta.update(min_roof_elevation_m=float(top.min()), max_roof_elevation_m=float(top.max()))
+                if (lidar_only_guides and select_planar_roofs and guide is not None and not clipped
+                        and len(polygons) == len(pieces) == 1 and pieces[0][0] == "building"
+                        and meta.get("facade", "").startswith("exterior shell")
+                        and not any(k in meta for k in ("open_canopy", "walking_deck", "open_shelter"))):
+                    # Fit the shell before building mapped entrances and passages on it.
+                    mesh, selection = select_planar_shell(pieces[0][1], guide, poly, survey)
+                    meta["planar_shell_selection"] = {**selection, "evidence": "lidar_surface_raster"}
+                    if selection["status"] == "selected":
+                        pieces = [("building", mesh)]
+                        top = mesh.vertices[np.unique(mesh.faces[mesh.face_normals[:, 1] > 1e-8]), 1]
+                        meta.update(roof_method="native planar survey reconstruction",
+                                    min_roof_elevation_m=float(top.min()), max_roof_elevation_m=float(top.max()))
+                if (roof_families and fid in roof_families and not clipped and len(pieces)==1
+                        and len(polygons)==1 and pieces[0][0]=="building"
+                        and meta.get("planar_shell_selection",{}).get("status")!="selected"
+                        and meta.get("facade", "").startswith("exterior shell")
+                        and not any(k in meta for k in ("open_canopy","open_shelter","walking_deck"))):
+                    mesh, roof = compose_roof(pieces[0][1],poly,tags,survey,roof_families[fid],
+                                              stale=meta.get("surface_predates_building",False),
+                                              streetscape=streetscape_roofs)
+                    meta["coordinated_roof"] = roof
+                    if roof["status"]=="selected":
+                        pieces = [("building",mesh)]
+                        meta.update(roof_method="coordinated architectural roof", min_roof_elevation_m=roof["eave_m"],
+                                    max_roof_elevation_m=roof["roof_range_m"][1])
+                if (preview_roofs and not clipped and len(pieces)==1 and pieces[0][0]=="building"
+                        and meta.get("roof_fit",{}).get("status")=="fitted"
+                        and meta.get("planar_shell_selection",{}).get("status")!="selected"
+                        and meta.get("coordinated_roof",{}).get("status")!="selected"
+                        and not any(k in meta for k in ("open_canopy","open_shelter","walking_deck"))):
+                    mesh, stabilized = stabilize_rough_roof(pieces[0][1],poly,survey,tags)
+                    meta["preview_roof_stabilization"] = stabilized
+                    if stabilized["status"]=="selected":
+                        pieces = [("building",mesh)]
+                        top = mesh.vertices[np.unique(mesh.faces[mesh.face_normals[:,1]>1e-8]),1]
+                        meta.update(roof_method="simplified lidar roof preview", min_roof_elevation_m=float(top.min()),
+                                    max_roof_elevation_m=float(top.max()))
                 if scenery.passage_links and len(pieces) == 1 and pieces[0][0] == "building":
                     mesh, passages = passage_shell(pieces[0][1], poly, survey, scenery)
                     if passages:
@@ -274,6 +358,7 @@ def compile_region(
                         meta["surveyed_wall_bands"] = records
                 if (
                     select_planar_roofs
+                    and not lidar_only_guides
                     and not clipped
                     and len(polygons) == 1
                     and len(pieces) == 1
@@ -349,14 +434,15 @@ def compile_region(
                 apply_groundcover(mesh, tile, terrain, material, survey),
                 f"{material}_{i}",
             )
-        filename = tile.key + ".glb"
-        digest = store_glb(local, tiles_dir / filename)
+        tile_files = {}
+        if write_glb:
+            filename = tile.key + ".glb"
+            tile_files = {"glb": "tiles/" + filename, "sha256": store_glb(local, tiles_dir / filename)}
         tile_reports.append(
             {
                 "id": tile.key,
                 "bounds_east_south_m": list(tile.bounds),
-                "glb": "tiles/" + filename,
-                "sha256": digest,
+                **tile_files,
                 "translation_in_assembled_m": (origin - center).tolist(),
                 "ground_posts": list(heights.shape),
                 "meshes": len(local.geometry),
@@ -364,8 +450,13 @@ def compile_region(
             }
         )
         print(f"{tile.key}  {tile_reports[-1]['triangles']:,} triangles", flush=True)
-    model = output / "campus.glb"
-    digest = store_glb(assembled, model)
+    if scene_sink is not None:
+        scene_sink(assembled)
+    assembly_files = {}
+    if write_glb:
+        model = output / "campus.glb"
+        assembly_files = {"assembly": model.name, "assembly_sha256": store_glb(assembled, model),
+                          "assembly_bytes": model.stat().st_size}
     info = {
         "schema": 1,
         "bounds_wsen": grid.bounds,
@@ -377,9 +468,7 @@ def compile_region(
         "meters_per_stud": METERS_PER_STUD,
         "axes": "X east, Y up, Z south",
         "assembled_origin_east_up_south_m": center.tolist(),
-        "assembly": "campus.glb",
-        "assembly_sha256": digest,
-        "assembly_bytes": model.stat().st_size,
+        **assembly_files,
         "policy": asdict(policy),
         "tiles": tile_reports,
         "features": feature_reports,
@@ -407,7 +496,8 @@ def compile_region(
     if canopy_over_paths:
         info["survey_canopy"]["pedestrian_overhang"] = "measured vegetation and walking clearance (v1)"
     write_json(output / "manifest.json", info)
-    write_helpers(output, info)
+    if write_glb:
+        write_helpers(output, info)
     write_json(
         output / "sources.json", {"map": map_source, "survey": survey.provenance,
                                  "brick_finish": {"rgb": list(brick_rgb), "sampled_features": brick_samples,
@@ -488,6 +578,8 @@ def main():
                         help="Replay regional research using available local surveys and registered facades")
     parser.add_argument("--trial-path-entrances", action="store_true",
                         help="Test estimated recesses at mapped path endpoints with unspecified doors")
+    parser.add_argument("--roblox-native", action="store_true",
+                        help="Package generated terrain and buildings directly into a local Studio place")
     args = parser.parse_args()
     grid = Grid(args.bounds)
     if args.output.exists():
@@ -506,6 +598,7 @@ def main():
         dir=args.output.parent, prefix=".worldblox-"
     ) as tmp:
         stage = Path(tmp) / "scene"
+        scenes = []
         info = compile_region(
             grid,
             survey,
@@ -525,9 +618,22 @@ def main():
             roof_guides=args.roof_guides,
             select_planar_roofs=args.select_planar_roofs,
             roof_observations=args.roof_observations,
+            write_glb=not args.roblox_native,
+            scene_sink=scenes.append if args.roblox_native else None,
         )
+        product = "campus.glb"
+        if args.roblox_native:
+            from .studio_preview import pack_compiled_region
+            from .verify import verify_live_scene
+
+            scene = mesh_snapshot(scenes.pop())
+            verify_live_scene(stage, info, scene)
+            with (stage / "sources.json").open("rb") as source:
+                source_sha = file_digest(source, "sha256").hexdigest()
+            product = "Roblox Studio/Worldblox Region.rbxlx"
+            pack_compiled_region(scene, stage / product, source_sha)
         stage.rename(args.output)
-    print(f"{len(info['tiles'])} tiles -> {args.output}/campus.glb", flush=True)
+    print(f"{len(info['tiles'])} tiles -> {args.output / product}", flush=True)
 
 
 if __name__ == "__main__":
