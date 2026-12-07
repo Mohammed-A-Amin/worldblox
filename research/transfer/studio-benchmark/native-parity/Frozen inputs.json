@@ -1,0 +1,24 @@
+{
+  "berkeley": {
+    "root": "build/berkeley-streetscape-v2",
+    "sha256": {
+      "build/berkeley-streetscape-v2/Generation evidence.json": "4fe605829820a3640697b0302c3785f73e6a3a0c451a42ba24a2941a1d81de40",
+      "build/berkeley-streetscape-v2/Rebuilt/geometry/manifest.json": "6510ea13f5a29e1df8496d98dac36f86d128f14d07121e14cc09fa629ab7629c",
+      "build/berkeley-streetscape-v2/Rebuilt/geometry/sources.json": "62b0c226e3d075b7a892a4ae1a236446e83b99ec40f53fe7d649f7b57336850d",
+      "build/berkeley-streetscape-v2/Roblox Studio/Campus/Berkeley Campus - Streetscape.rbxlx": "edab69a499f098831c208f51ba091773e26ded19cc63463c35bf2062906c6568",
+      "build/berkeley-streetscape-v2/Roblox Studio/Campus/conversion.json": "c192a829afe3c1a0c746962037e01de6954248af4d0352543a3e7b9dd4a0cf18",
+      "build/berkeley-streetscape-v2/cameras.json": "7f2834cfa22d71852e2ec217874fe95659b1f7b4848a0ede338c257458a74038"
+    }
+  },
+  "fremont": {
+    "root": "build/fremont-streetscape-v2",
+    "sha256": {
+      "build/fremont-streetscape-v2/Generation evidence.json": "3fbdf1cb0e3bdb029e234e085ecb9efbf7dd02d5d012b9010fc923092d4f0c4c",
+      "build/fremont-streetscape-v2/Rebuilt/geometry/manifest.json": "b3eb83ae43e9eb973902d1d3faf9a1c7663f75533beb065453af685c14f583df",
+      "build/fremont-streetscape-v2/Rebuilt/geometry/sources.json": "6d5cd5224ae79ed5ed27aa1b8104bfdf3a6476d80bb99e412cf24f1a184efa67",
+      "build/fremont-streetscape-v2/Roblox Studio/Fremont Downtown - Streetscape.rbxlx": "f813b07aa8779479fc017b7befe0f48989abd0bb70f14d50a373e5eac1a6a250",
+      "build/fremont-streetscape-v2/Roblox Studio/conversion.json": "3e3df991589973f62f43cf3ea7a90dab38d46342a8d02f8654d7209eae350520",
+      "build/fremont-streetscape-v2/cameras.json": "f8da6168f085e587f2e4d46be6d1d95b58a922b97d57187a845fd74935c0624b"
+    }
+  }
+}

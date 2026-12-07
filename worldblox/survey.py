@@ -401,6 +401,17 @@ class Survey:
         self._bands = bands
         self._photo_transform = photo_transform
         self.provenance = provenance
+        self._roof_support = None
+        if bands is None:
+            # Keep cohorts of similar-height lidar returns and drop isolated spikes.
+            # The halo keeps the rolled border outside the scene and scoring samples.
+            votes = np.zeros(surface.shape, dtype=np.uint8)
+            valid = np.isfinite(surface)
+            for dz, dx in ((-1, -1), (-1, 0), (-1, 1), (0, -1),
+                           (0, 1), (1, -1), (1, 0), (1, 1)):
+                neighbor = np.roll(surface, (dz, dx), axis=(0, 1))
+                votes += valid & np.isfinite(neighbor) & (abs(neighbor - surface) <= .85)
+            self._roof_support = np.where(valid, votes >= 2, False).astype(np.float32)
 
     def _sample(self, values, x, z, *, linear=False):
         x, z = np.broadcast_arrays(
@@ -445,6 +456,12 @@ class Survey:
     def reference_ground(self, x, z):
         return self._sample(self._reference_ground, x, z)
 
+    def roof_support(self, x, z):
+        """Screen isolated surface returns when the adapter has no spectral data."""
+        if self._roof_support is None:
+            return None
+        return self._sample(self._roof_support, x, z) == 1
+
     def _pixels(self, x, z):
         lon, lat = self.grid.lonlat(*np.broadcast_arrays(x, z))
         west, north, dx, dy = self._photo_transform
@@ -461,22 +478,22 @@ class Survey:
         return pixels
 
     def color(self, x, z):
-        return self._pixels(x, z)[..., :3]
+        return None if self._bands is None else self._pixels(x, z)[..., :3]
 
     def nir(self, x, z):
-        return self._pixels(x, z)[..., 3]
+        return None if self._bands is None else self._pixels(x, z)[..., 3]
 
 
-def _berkeley_survey(grid, cache_dir):
-    """Fetch the two Berkeley surveys and the matching photograph; reuse immutable local snapshots."""
+def _berkeley_survey(grid, cache_dir, *, imagery=True):
+    """Load immutable survey snapshots with optional orthophotography."""
     cache = Path(cache_dir) / "survey"
     with ThreadPoolExecutor(max_workers=3) as pool:
         primary = pool.submit(_cached_scan, grid, cache, PRIMARY)
         prior = pool.submit(_cached_scan, grid, cache, REFERENCE)
-        photograph = pool.submit(_photograph, grid, cache)
+        photograph = pool.submit(_photograph, grid, cache) if imagery else None
         ground, surface, pinfo = primary.result()
         refground, refsurface, rinfo = prior.result()
-        bands, transform, image_info = photograph.result()
+        bands, transform, image_info = photograph.result() if photograph else (None, None, None)
     region = (slice(HALO, -HALO), slice(HALO, -HALO))
     ground_difference = refground[region] - ground[region]
     both = np.isfinite(ground_difference)
@@ -523,8 +540,8 @@ def _berkeley_survey(grid, cache_dir):
 
     provenance = {
         "primary_lidar": summarize(pinfo),
+        "surface_survey_end_year": 2021,
         "evaluation_only_lidar": summarize(rinfo),
-        "naip": image_info,
         "observed_ground_comparison": stable_ground,
         "raster_cell_metres": RESOLUTION,
         "observations_halo_metres": HALO,
@@ -533,12 +550,16 @@ def _berkeley_survey(grid, cache_dir):
         "reference_metadata": "https://www.fisheries.noaa.gov/inport/item/58957",
         "ground_fill": "normalized convolution, then nearest ground for remaining unsupported cells",
     }
+    if imagery:
+        provenance["naip"] = image_info
+    else:
+        provenance["roof_support"] = "lidar surface cells with at least two similar-height neighboring returns"
     return Survey(
         grid, ground, surface, refground, refsurface, bands, transform, provenance
     )
 
 
-def prepare_survey(grid, cache_dir, source="auto"):
+def prepare_survey(grid, cache_dir, source="auto", *, imagery=True):
     """Select normalized observations by registered coverage, independently of mesh policy."""
     from .grid import BERKELEY
 
@@ -549,7 +570,7 @@ def prepare_survey(grid, cache_dir, source="auto"):
     # The area currently verified for all three high-resolution products.
     covered = west <= w < e <= east and south <= s < n <= north
     if source == "alameda" or (source == "auto" and covered):
-        return _berkeley_survey(grid, cache_dir)
+        return _berkeley_survey(grid, cache_dir, imagery=imagery)
     from .global_survey import prepare_global_survey
 
     return prepare_global_survey(grid, cache_dir)

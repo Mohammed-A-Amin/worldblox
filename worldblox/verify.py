@@ -19,6 +19,35 @@ def verify(path):
     with (path / manifest["assembly"]).open("rb") as f:
         if hashlib.file_digest(f, "sha256").hexdigest() != manifest["assembly_sha256"]:
             raise ValueError("Assembly hash mismatch")
+    def read_tile(t):
+        tile_path = path / t["glb"]
+        with tile_path.open("rb") as f:
+            if hashlib.file_digest(f, "sha256").hexdigest() != t["sha256"]:
+                raise ValueError(f"Hash mismatch: {t['id']}")
+        return trimesh.load(tile_path, force="scene", process=False)
+
+    return verify_scenes(path, manifest, scene, read_tile)
+
+
+def verify_live_scene(path, manifest, scene):
+    groups = {}
+    for node in scene.graph.nodes_geometry:
+        row, column, _ = node.split("_", 2)
+        tile = f"{row}_{column}"
+        groups.setdefault(tile, []).append(node)
+
+    def local_tile(tile):
+        local = trimesh.Scene()
+        for node in groups.get(tile["id"], ()):
+            _, key = scene.graph[node]
+            local.geometry[key] = scene.geometry[key]
+            local.graph.update(frame_to=node, geometry=key, matrix=np.eye(4))
+        return local
+
+    return verify_scenes(path, manifest, scene, local_tile, source="in-memory compiler mesh")
+
+
+def verify_scenes(path, manifest, scene, read_tile, *, source="reloaded GLB"):
     height_grids = {}
     edges = {}
     path_area = path_gap = 0.0
@@ -28,11 +57,7 @@ def verify(path):
     crossing = 0
     defects = []
     for t in manifest["tiles"]:
-        tile_path = path / t["glb"]
-        with tile_path.open("rb") as f:
-            if hashlib.file_digest(f, "sha256").hexdigest() != t["sha256"]:
-                raise ValueError(f"Hash mismatch: {t['id']}")
-        local = trimesh.load(tile_path, force="scene", process=False)
+        local = read_tile(t)
         edges[t["id"]] = profiles(local, t)
         tx = np.asarray(t["translation_in_assembled_m"])
         height_grids[t["id"]] = np.load(path / "terrain" / (t["id"] + ".npy"))
@@ -110,6 +135,7 @@ def verify(path):
         "triangles": triangles,
         "physical_extents_m": scene.extents.tolist(),
         "meshes_with_topology_defects": defects,
+        "geometry_source": source,
         "studio_import": "requires local Roblox Studio inspection",
     }
     write_json(path / "verification.json", report)

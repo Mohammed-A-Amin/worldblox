@@ -1,0 +1,42 @@
+{
+  "collidableMeshParts": 3692,
+  "boundsErrorStuds": 0.00013647876039613038,
+  "terrainTiles": 66,
+  "assemblyMeshParts": 5450,
+  "samples": {
+    "wall": {
+      "node": "r00_c00_w109187417_0_0_0_building-wall-finish",
+      "triangles": 664
+    },
+    "roof": {
+      "node": "r00_c00_w109187417_0_0_0_building-roof-finish",
+      "triangles": 8
+    },
+    "ground": {
+      "imageDimensions": {
+        "1": 239,
+        "2": 239
+      },
+      "node": "r00_c00_ground",
+      "pixelsExact": true,
+      "triangles": 68
+    }
+  },
+  "collisionProbes": {
+    "Telegraph and Bancroft": {
+      "y": 95.17102813720703,
+      "node": "r05_c05_asphalt_0"
+    },
+    "Sproul Plaza": {
+      "y": 85.3281478881836,
+      "node": "r03_c04_concrete_3"
+    },
+    "Hearst and Giannini": {
+      "y": 82.57927703857422,
+      "node": "r01_c01_ground"
+    }
+  },
+  "moduleCount": 41019,
+  "studioInstance": "Berkeley Campus - Streetscape.rbxlx",
+  "nativeSourceSha256": "62b0c226e3d075b7a892a4ae1a236446e83b99ec40f53fe7d649f7b57336850d"
+}

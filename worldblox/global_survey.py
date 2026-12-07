@@ -252,6 +252,9 @@ class GlobalSurvey:
     def color(self, x, z):
         return self.palette[self.landcover(x, z)]
 
+    # The terrain exporter identifies this categorical palette as mapped ground.
+    terrain_color = color
+
     def nir(self, x, z):
         return None
 

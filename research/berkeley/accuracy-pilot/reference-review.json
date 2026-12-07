@@ -1,0 +1,72 @@
+{
+  "crops": {
+    "commons-41856784.jpg": ["Q107294148", "classical_masonry", "front and side", [0.13, 0.08, 0.87, 0.76]],
+    "commons-68481369.jpg": ["Q116141740", "classical_masonry", "front", [0.02, 0.22, 0.99, 0.83]],
+    "commons-164101345.jpg": ["Q119361166", "concrete_fins", "exposed side", [0.22, 0.03, 0.98, 0.79]],
+    "commons-37601741.jpg": ["Q119397547", "wood_residential", "front", [0.18, 0.03, 0.97, 0.65]],
+    "commons-6638188.jpg": ["Q119778163", "classical_masonry", "front", [0.11, 0.18, 0.85, 0.76]],
+    "commons-1781872.jpg": ["Q12072823", "classical_masonry", "front and side", [0.31, 0.17, 0.95, 0.87]],
+    "commons-6638190.jpg": ["Q128107220", "classical_masonry", "front", [0.09, 0.08, 0.91, 0.77]],
+    "commons-151280633.jpg": ["Q128598118", "modern_grid", "front and side", [0.13, 0.03, 0.86, 0.84]],
+    "commons-6509450.jpg": ["Q14682479", "classical_masonry", "front", [0.0, 0.16, 0.96, 0.74]],
+    "commons-37601733.jpg": ["Q4854158", "classical_masonry", "front", [0.21, 0.23, 0.98, 0.81]],
+    "commons-5038802.jpg": ["Q8068797", "concrete_fins", "front and side", [0.05, 0.12, 0.98, 0.79]],
+    "commons-4399551.jpg": ["w24025027", "concrete_fins", "exposed side", [0.15, 0.14, 0.88, 0.65]],
+    "commons-64884710.jpg": ["w24025428", "modern_grid", "rear", [0.00, 0.03, 0.79, 0.82]],
+    "commons-58151586.jpg": ["w37061262", "street_retail", "courtyard frontage", [0.0, 0.14, 0.23, 0.61]],
+    "commons-6638187.jpg": ["Q119361209", "classical_masonry", "front", [0.06, 0.10, 0.96, 0.84]],
+    "commons-17136554.jpg": ["Q119397263", "classical_masonry", "front", [0.41, 0.02, 0.99, 0.48]],
+    "commons-6638183.jpg": ["Q123279454", "classical_masonry", "courtyard elevation", [0.035, 0.28, 0.24, 0.59]],
+    "commons-26551010.jpg": ["w109187413", "modern_grid", "exposed side detail", [0.0, 0.13, 0.54, 0.87]],
+    "commons-151006657.jpg": ["Q5318294", "classical_masonry", "front", [0.06, 0.12, 0.96, 0.64]],
+    "commons-37601736.jpg": ["Q118903541", "modern_grid", "front and side", [0.12, 0.20, 0.92, 0.77]],
+    "commons-41857038.jpg": ["Q119778246", "brick_residential", "exposed side", [0.15, 0.05, 0.78, 0.90]],
+    "commons-6645504.jpg": ["Q128106756", "wood_residential", "front and side", [0.07, 0.1, 0.94, 0.80]]
+  },
+  "reference_only": [
+    {
+      "building": "w1278116898",
+      "family": "modern_grid",
+      "view": "southwest oblique",
+      "capture_date": "2023-11",
+      "source": "https://capitalstrategies.berkeley.edu/sites/default/files/appendixd_hrtr.pdf#page=11",
+      "title": "Bancroft Parking Garage Historic Resources Technical Report, figure 16",
+      "credit": "Forget Me Not History",
+      "license": "No redistribution license identified. Architectural reference only.",
+      "visible": "Rectilinear vertical window grouping and projected wall sections."
+    },
+    {
+      "building": "w431330069",
+      "family": "street_retail",
+      "view": "southeast oblique",
+      "capture_date": "2023-11",
+      "source": "https://capitalstrategies.berkeley.edu/sites/default/files/appendixd_hrtr.pdf#page=11",
+      "title": "Bancroft Parking Garage Historic Resources Technical Report, figure 17",
+      "credit": "Forget Me Not History",
+      "license": "No redistribution license identified. Architectural reference only.",
+      "visible": "Ground-floor storefront glazing below projecting residential bays."
+    },
+    {
+      "building": "w29123466",
+      "family": "street_retail",
+      "view": "front",
+      "capture_date": null,
+      "source": "https://berkeleyca.gov/sites/default/files/documents/2023-09-12%20Item%2030%20Budget%20Referral%20Refer%20100%2C000.pdf#page=4",
+      "title": "City of Berkeley report, 2333 Telegraph Avenue",
+      "credit": "City of Berkeley public meeting attachment",
+      "license": "No redistribution license identified. Architectural reference only.",
+      "visible": "Ground-level commercial frontage."
+    },
+    {
+      "building": "w37061262",
+      "family": "street_retail",
+      "view": "courtyard frontage",
+      "capture_date": "2015-12-07",
+      "source": "https://commons.wikimedia.org/wiki/File:Durant-food-court.jpg",
+      "title": "Durant Food Court",
+      "credit": "Alfred Twu",
+      "license": "CC0 1.0",
+      "visible": "Retail openings and doors under a continuous storefront fascia."
+    }
+  ]
+}

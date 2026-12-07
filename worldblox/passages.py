@@ -46,6 +46,7 @@ def passage_shell(shell, polygon, survey, scenery):
     if not cutters:
         return shell, []
     result = trimesh.boolean.difference([shell, *cutters], engine="manifold")
+    result = clean_passage_mesh(result)
     if not result.is_volume or len(result.faces) > MAX_TRIANGLES:
         return shell, []
     _, distance, face = shell.nearest.on_surface(result.triangles_center)
@@ -53,3 +54,13 @@ def passage_shell(shell, polygon, survey, scenery):
     colors[distance > 0.002] = [125, 120, 113, 255]
     result.visual.face_colors = colors
     return result, records
+
+
+def clean_passage_mesh(mesh):
+    """Weld collapsed boolean edges and remove duplicate or zero-area faces."""
+    result = mesh.copy()
+    result.merge_vertices(merge_tex=True, merge_norm=True)
+    result.update_faces(result.nondegenerate_faces(height=1e-7))
+    result.update_faces(result.unique_faces())
+    result.remove_unreferenced_vertices()
+    return result
