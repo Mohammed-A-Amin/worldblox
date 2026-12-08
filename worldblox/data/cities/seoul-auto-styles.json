@@ -1,0 +1,23 @@
+{
+ "note": "Invented styles picked by building height. They do not describe any real building.",
+ "tiers": [
+  {"min_m": 60, "ground": "lobby", "styles": [
+   {"name": "tower-blue", "glass": [66, 100, 148], "frame": [150, 170, 196], "band": 0.14, "mullion": 0.06, "floor_m": 4.0, "bay_m": 1.5},
+   {"name": "tower-teal", "glass": [72, 118, 122], "frame": [188, 204, 202], "band": 0.10, "mullion": 0.10, "floor_m": 3.9, "bay_m": 1.4},
+   {"name": "tower-dark", "glass": [48, 62, 76], "frame": [104, 114, 126], "band": 0.20, "mullion": 0.04, "floor_m": 3.9, "bay_m": 1.6},
+   {"name": "tower-silver", "glass": [118, 140, 158], "frame": [210, 214, 218], "band": 0.26, "mullion": 0.06, "floor_m": 3.9, "bay_m": 1.5},
+   {"name": "tower-black", "glass": [34, 40, 48], "frame": [66, 72, 80], "band": 0.08, "mullion": 0.08, "floor_m": 4.0, "bay_m": 1.5},
+   {"name": "tower-bronze", "glass": [138, 108, 74], "frame": [196, 172, 134], "band": 0.16, "mullion": 0.07, "floor_m": 3.9, "bay_m": 1.5}
+  ]},
+  {"min_m": 15, "ground": "shops", "styles": [
+   {"name": "office-white", "glass": [72, 98, 114], "frame": [216, 214, 206], "band": 0.38, "mullion": 0.05, "floor_m": 3.5, "bay_m": 2.0},
+   {"name": "office-green", "glass": [70, 112, 100], "frame": [182, 186, 176], "band": 0.28, "mullion": 0.05, "floor_m": 3.5, "bay_m": 1.8},
+   {"name": "stone-front", "glass": [66, 84, 96], "frame": [190, 178, 156], "wall": [190, 178, 156], "columns": "gsgs", "band": 0.32, "mullion": 0.10, "floor_m": 3.4, "bay_m": 1.6},
+   {"name": "brick-front", "glass": [70, 88, 100], "frame": [158, 112, 90], "wall": [158, 112, 90], "columns": "ggsggs", "band": 0.36, "mullion": 0.12, "floor_m": 3.3, "bay_m": 1.4},
+   {"name": "dark-glass", "glass": [56, 76, 92], "frame": [140, 146, 150], "band": 0.16, "mullion": 0.07, "floor_m": 3.6, "bay_m": 1.5},
+   {"name": "white-tile", "glass": [68, 90, 104], "frame": [228, 228, 222], "wall": [228, 228, 222], "columns": "ggsggs", "band": 0.42, "mullion": 0.08, "floor_m": 3.3, "bay_m": 1.5},
+   {"name": "gray-concrete", "glass": [60, 76, 88], "frame": [150, 150, 146], "wall": [150, 150, 146], "columns": "gsgs", "band": 0.45, "mullion": 0.04, "floor_m": 3.4, "bay_m": 2.2}
+  ]}
+ ],
+ "signs_below_m": 15
+}

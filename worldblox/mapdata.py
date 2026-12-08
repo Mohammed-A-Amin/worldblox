@@ -26,7 +26,8 @@ from .entrances import index_entrances
 from .terrain import TerrainFaces, ground_grid
 
 PAVEMENT_OFFSET_M = 0.20
-POINT_PROPS = {"tree", "bench", "lamp", "bollard", "pillar_hydrant", "waste_basket"}
+POINT_PROPS = {"tree", "bench", "lamp", "bollard", "pillar_hydrant", "waste_basket", "traffic_signal",
+               "planter", "media_pole", "subway_entrance"}
 
 API = "https://api.openstreetmap.org/api/0.6"
 ROAD_WIDTH = {
@@ -271,6 +272,7 @@ class Scenery:
     low_relief_paving: bool = False
     deck_surfaces: dict = field(default_factory=dict)
     bridge_approaches: dict = field(default_factory=dict)
+    road_nodes: tuple = ()
 
 
 def attached_path_canopies(buildings, scenery):
@@ -651,6 +653,11 @@ def parse_map_objects(grid, objects, sources, relations, *, path_entries=False, 
         if not point.buffer(8).intersects(region):
             continue
         features.append(Feature("n" + str(node["id"]), kind, "", point, tags))
+    road_nodes = tuple(
+        (f"n{n['id']}", Point(coords[n["id"]]), n["tags"]) for n in nodes
+        if n.get("tags", {}).get("highway") in ("crossing", "traffic_signals")
+        or n.get("tags", {}).get("railway") == "subway_entrance"
+    )
     parent_ids = {}
     buildings = _buildings_without_overdraw(raw, parent_ids)
     features.sort(key=lambda f: f.id)
@@ -666,6 +673,7 @@ def parse_map_objects(grid, objects, sources, relations, *, path_entries=False, 
         ),
         region,
     )
+    scene.road_nodes = road_nodes
     if building_passages:
         scene.passage_links = _passage_links(features, nodes, ways)
     scene.entrances, entrance_stats = index_entrances(
@@ -867,7 +875,54 @@ def _prop(feature, tile, survey, *, support_height=None):
         )
         return m
 
-    if feature.kind == "tree":
+    if feature.kind == "traffic_signal":
+        toward = np.array([float(tags["toward_x"]), float(tags["toward_z"])])
+        arm, turn = float(tags["arm"]), math.atan2(-toward[1], toward[0])
+        spin = trimesh.transformations.rotation_matrix(turn, (0, 1, 0))
+
+        def block(material, size, along, height, forward=0.0):
+            m = trimesh.creation.box(extents=size)
+            m.apply_transform(spin)
+            # Local +x runs along the arm; local +z crosses it.
+            add(material, m, along * toward[0] - forward * toward[1], height,
+                along * toward[1] + forward * toward[0])
+
+        add("metal", pole(0.13, 6.2), 0, 3.1, 0)
+        block("metal", (arm, 0.14, 0.14), arm / 2, 6.0)
+        block("signal_housing", (1.5, 0.48, 0.30), arm - 0.8, 5.65)
+        for k, color in enumerate(("signal_red", "signal_amber", "signal_housing", "signal_green")):
+            if color != "signal_housing":
+                for face in (-0.17, 0.17):
+                    block(color, (0.28, 0.28, 0.05), arm - 1.35 + 0.37 * k, 5.65, face)
+    elif feature.kind in {"planter", "media_pole", "subway_entrance"}:
+        along = np.array([float(tags["toward_x"]), float(tags["toward_z"])])
+        spin = trimesh.transformations.rotation_matrix(math.atan2(-along[1], along[0]), (0, 1, 0))
+
+        def slab(material, size, forward, height, side=0.0):
+            m = trimesh.creation.box(extents=size)
+            m.apply_transform(spin)
+            add(material, m, forward * along[0] - side * along[1], height,
+                forward * along[1] + side * along[0])
+
+        if feature.kind == "planter":
+            slab("concrete", (1.6, 0.5, 0.6), 0, 0.25)
+            slab("foliage", (1.4, 0.35, 0.45), 0, 0.66)
+        elif feature.kind == "media_pole":
+            slab("signal_housing", (1.5, 9.0, 0.35), 0, 4.5)
+            screen = ("screen_blue", "screen_pink")[seed % 2]
+            for side in (-0.19, 0.19):
+                slab(screen, (1.3, 4.2, 0.04), 0, 5.8, side)
+                slab("paint_white", (1.3, 0.9, 0.04), 0, 2.6, side)
+        else:
+            # Low glass canopy over the stairs, with the line colour on a post.
+            for side in (-1.5, 1.5):
+                slab("metal", (4.8, 1.1, 0.12), 0, 0.55, side)
+                for forward in (-2.3, 2.3):
+                    slab("metal", (0.14, 2.8, 0.14), forward, 1.4, side)
+            slab("signal_housing", (5.2, 0.16, 3.4), 0, 2.88)
+            slab("subway_green", (0.22, 3.6, 0.22), 2.7, 1.8, 1.7)
+            slab("subway_green", (0.9, 0.9, 0.16), 2.7, 3.9, 1.7)
+    elif feature.kind == "tree":
         top = float(np.asarray(survey.surface(np.array([x]), np.array([z]))).ravel()[0])
         inferred = top - ground
         default = (
@@ -1449,6 +1504,9 @@ def build_scenery(scenery, tile_polygon, survey, terrain_heights=None):
         elif f.tags.get("highway") == "footway":
             shape = _footway_service_surface(f, scenery, shape)
         if shape.area < 1e-5:
+            continue
+        if f.kind == "marking":
+            layers[0.040 if scenery.low_relief_paving else 0.212, f.material, True].append(shape)
             continue
         if f.kind == "road" and any(f.tags.get(key) == "crossing" for key in ("footway", "cycleway", "path")):
             marking = _crossing_paint(f, scenery, tile)

@@ -1,0 +1,25 @@
+{
+  "title": "Seoul Gangnam",
+  "version": "1",
+  "bounds": [127.0246, 37.4957, 127.0306, 37.5001],
+  "views": {
+    "Gangnam Station": [127.0261, 37.4967, 127.0291, 37.4991]
+  },
+  "families": {
+    "retail": ["street_retail"],
+    "low_housing": ["brick_residential", "residential_bays"],
+    "housing": ["residential_bays", "brick_residential", "modern_grid"],
+    "employment": ["modern_grid", "modern_grid", "concrete_fins"],
+    "service": ["service"],
+    "small_untyped": ["street_retail", "brick_residential", "restrained"],
+    "untyped": ["modern_grid", "modern_grid", "street_retail", "concrete_fins"]
+  },
+  "wall_finishes": {
+    "residential_bays": ["stucco", "sand_brick", "russet_brick"],
+    "street_retail": ["concrete", "metal", "sand_brick", "stucco"],
+    "modern_grid": ["metal", "concrete", "metal", "stucco"],
+    "concrete_fins": ["concrete", "metal"],
+    "restrained": ["concrete", "stucco", "sand_brick"]
+  },
+  "sources": []
+}

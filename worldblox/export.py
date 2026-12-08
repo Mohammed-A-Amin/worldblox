@@ -22,6 +22,13 @@ PALETTE = {
     "water": (83, 139, 144),
     "wood": (133, 107, 81),
     "metal": (117, 125, 126),
+    "signal_housing": (38, 40, 42),
+    "signal_red": (226, 55, 45),
+    "signal_amber": (240, 178, 40),
+    "signal_green": (50, 196, 120),
+    "screen_blue": (64, 128, 214),
+    "screen_pink": (214, 82, 140),
+    "subway_green": (34, 150, 84),
 }
 MAX_TRIANGLES = 20000
 
