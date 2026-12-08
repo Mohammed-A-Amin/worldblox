@@ -2,6 +2,30 @@
 
 Start here if you’re taking over the Berkeley generator. We paused the research on December 2, 2026, after trial P508. This checkpoint lets you inspect the work immediately and rebuild the last pair when the team resumes. The current scope is exterior generation at walking distance. Gameplay, interiors and a campus-wide agent correction pass are outside this milestone.
 
+## Seoul Gangnam build
+
+Added December 7, 2026. About 500 m around Gangnam Station. After the setup below, install `fiona` (missing from `pyproject.toml`) and build into a new folder:
+
+```sh
+python -m pip install fiona
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/seoul \
+  --city-profile worldblox/data/cities/seoul-gangnam.json \
+  --streetscape --road-details \
+  --landmarks worldblox/data/cities/seoul-gangnam-landmarks.json \
+  --auto-styles worldblox/data/cities/seoul-auto-styles.json
+```
+
+Open the `.rbxlx` in `build/seoul/Roblox Studio/` and press Play. The city appears once loading finishes.
+
+- `--road-details` ([code](worldblox/road_details.py)) adds lane lines, crosswalks, traffic lights, guard rails, street objects and subway entrances.
+- `--landmarks` ([code](worldblox/landmarks.py)) gives 9 buildings a hand-picked glass color and window pattern.
+- `--auto-styles` styles the rest by height: glass towers from 60 m, offices from 15 m, and shop signs on lower buildings. Edit the JSON to change styles.
+- `--photo-walls` ([code](worldblox/photo_walls.py)) puts straightened photos on walls. The final build doesn't use it.
+
+**Real:** building outlines, road lines and mapped crossings, signals and station entrances from OpenStreetMap; heights from map and elevation data, some estimated. **Made up:** automatic building styles, shop signs, guard rails, street objects and some traffic lights. Building shapes are simple extrusions. No photos are used as textures and no computer vision reads them.
+
+The landmark colors were judged by eye from Wikimedia Commons photos: [Samsung headquarters](https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg) by Oskar Alexanderson (CC BY-SA 2.0), [Gangnam Station Exit 8](https://commons.wikimedia.org/wiki/File:Gangnam_Station_Exit_8.jpg) by Christian Bolz (CC BY-SA 4.0), and two Gangnam street views by Bohao Zhao (CC BY 3.0).
+
 ## What to open
 
 - [Project report and image gallery](WORLDBLOX.md) for the actual results, sources, baselines and failures. The report images in `research/progress-images/` ship in Git.

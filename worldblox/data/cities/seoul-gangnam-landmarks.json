@@ -1,0 +1,14 @@
+{
+ "note": "Colours and window rhythm judged by eye from openly licensed photos. No photo pixels are used.",
+ "buildings": [
+  {"name": "Daegak", "ids": ["w194455123"], "glass": [44, 72, 106], "frame": [128, 150, 172], "band": 0.10, "mullion": 0.05, "floor_m": 4.0, "bay_m": 1.6},
+  {"name": "Samsung Electronics", "ids": ["r8311185"], "glass": [108, 142, 190], "frame": [52, 76, 120], "band": 0.24, "mullion": 0.02, "floor_m": 4.1, "bay_m": 1.5},
+  {"name": "Samsung Life", "ids": ["r8311183", "r8311183:1", "w504227059"], "glass": [56, 86, 136], "frame": [124, 144, 178], "band": 0.14, "mullion": 0.07, "floor_m": 4.1, "bay_m": 1.5},
+  {"name": "Meritz", "ids": ["w379232116"], "glass": [78, 122, 128], "frame": [172, 198, 198], "band": 0.07, "mullion": 0.13, "floor_m": 3.9, "bay_m": 1.2},
+  {"name": "JOON", "ids": ["w561457414"], "glass": [74, 118, 118], "frame": [204, 210, 204], "band": 0.27, "mullion": 0.04, "floor_m": 3.7, "bay_m": 1.8},
+  {"name": "8258", "ids": ["w561457411"], "glass": [78, 100, 118], "frame": [220, 223, 226], "band": 0.32, "mullion": 0.07, "floor_m": 3.6, "bay_m": 2.2},
+  {"name": "Ara", "ids": ["w194455161"], "glass": [76, 108, 108], "frame": [178, 182, 174], "wall": [160, 145, 124], "columns": "ggssss", "band": 0.12, "mullion": 0.07, "floor_m": 4.0, "bay_m": 2.0},
+  {"name": "Montessori", "ids": ["w504506976", "w504506979"], "glass": [70, 124, 106], "frame": [202, 200, 190], "band": 0.34, "mullion": 0.05, "floor_m": 3.6, "bay_m": 1.5},
+  {"name": "I's Tower", "ids": ["w555228277"], "glass": [60, 90, 78], "frame": [124, 134, 120], "wall": [186, 183, 176], "columns": "gggggs", "band": 0.28, "mullion": 0.05, "floor_m": 3.7, "bay_m": 2.0}
+ ]
+}

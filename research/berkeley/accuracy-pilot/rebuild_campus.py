@@ -20,12 +20,16 @@ from facades import layout, plan_building_families
 from realism_study import house_nodes, read, replace_modules, shops_meshes, tint_shell
 from sites import SITES
 from streetscape import StreetscapeGround, tagged_sidewalks
+import json
 from worldblox.architectural_materials import authored_roof_role, authored_wall_role, refined_kit, wall_role
 from worldblox.build import compile_region
 from worldblox.buildings import DEFAULT_POLICY
 from worldblox.export import mesh_snapshot, store_glb, write_json
 from worldblox.grid import Grid
+from worldblox.landmarks import add_shop_signs, plan_by_height, restyle as restyle_landmarks
 from worldblox.mapdata import load_map
+from worldblox.photo_walls import mount as mount_photos
+from worldblox.road_details import dress_roads
 from worldblox.survey import prepare_survey
 from worldblox.verify import verify, verify_live_scene
 
@@ -137,7 +141,8 @@ def package_areas(root, grid, scene, proxies, modules, assets, walls, views, sou
 
 def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_guides=None, reported_camera=None,
           reuse_geometry=False, campus_studio=False, facade_detail=False, campus_refinement=False, city=None,
-          streetscape=False, export_glb=False):
+          streetscape=False, export_glb=False, road_details=False, photo_walls=None,
+          landmarks=None, auto_styles=None):
     use_glb = export_glb or skip_studio or reuse_geometry
     if city is not None:
         if roofer or roof_guides:
@@ -163,6 +168,10 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
     if streetscape:
         scenery, sidewalk_report = tagged_sidewalks(scenery, features)
         survey = StreetscapeGround(survey, scenery)
+    road_report = None
+    if road_details:
+        scenery, road_report = dress_roads(scenery, features)
+        print(f"Road details: {road_report}", flush=True)
     layouts = procedural_catalog(FAMILIES)
     by_family = defaultdict(list)
     for item in layouts:
@@ -249,10 +258,23 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         item["tile"] = indexed[item["wall"]]["tile"]
     allowed_inputs = {"mapped_use", "metric_mass", "street_context"}
     assert all(set(w["classifier"]["evidence"]) == allowed_inputs for w in walls)
-    targets = {w["id"] for w in walls if w["role"]=="front" and w["profile"]=="street_retail"}
+    landmark_spec = json.loads(landmarks.read_text()) if landmarks else {"buildings": []}
+    styled = {i for entry in landmark_spec["buildings"] for i in entry["ids"]}
+    auto_entries, low_buildings = [], []
+    if auto_styles:
+        auto_entries, low_buildings = plan_by_height(json.loads(auto_styles.read_text()),walls,styled)
+        styled |= {i for entry in auto_entries for i in entry["ids"]}
+    targets = {w["id"] for w in walls if w["role"]=="front" and w["profile"]=="street_retail"
+               and w["feature"] not in styled}
     additions,masks,shops = shops_meshes(scene,dict(origin_m=origin.tolist(),walls=walls),targets,vary=True,
                                         streetscape=streetscape)
     placed = replace_modules(placed,walls,masks,templates)
+    placed = [item for item in placed if item["feature"] not in styled]
+    photo_report = []
+    if photo_walls:
+        placed, photo_report = mount_photos(photo_walls,scene,features,origin,placed)
+        for row in photo_report:
+            print(f"Photo wall: {row}",flush=True)
     recesses = None
     cut_areas = []
     if facade_detail:
@@ -282,6 +304,18 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
                 roofs[node] = authored_roof_role(tags[fid],profile,sloped,seed)
     surface = tint_shell(scene,finishes,{node:role for node,_,role in additions},roof_roles=roofs,
                          recesses=recesses,cut_areas=cut_areas)
+    landmark_report = []
+    if landmarks:
+        landmark_report = restyle_landmarks(surface,landmark_spec,features,origin,survey.ground,scenery.bounds)
+        for row in landmark_report:
+            print(f"Landmark: {row}",flush=True)
+    auto_report = None
+    if auto_styles:
+        rows = restyle_landmarks(surface,{"buildings":auto_entries},features,origin,survey.ground,scenery.bounds)
+        signs = add_shop_signs(surface,low_buildings,features,scenery.features,origin,survey.ground,scenery.bounds)
+        auto_report = dict(by_style=dict(Counter(r["name"] for r in rows if r["status"]=="styled")),
+                           low_buildings=len(low_buildings), sign_bands=signs)
+        print(f"Styles by height: {auto_report}",flush=True)
     if facade_detail and abs(sum(cut_areas)-planned_area)>.002*planned_area:
         raise ValueError(f"Cut wall area {sum(cut_areas):.2f} m² disagrees with {planned_area:.2f} m² of openings")
     # Only split collision for nodes whose rendered wall finish actually became a separate mesh.
@@ -336,7 +370,9 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
                       for key in ("regularized_roof","regularized_eaves","fitted_parapet_levels","local_roof_details",
                                   "planar_shell_selection","preview_roof_stabilization","coordinated_roof")
                       if piece.get(key,{}).get("status")=="selected")
-    receipt = dict(imagery_files=0, photographed_building_overrides=0, building_materials="mapped tags and authored procedural material priors",
+    photographed = [row for row in photo_report if row["status"]=="mounted"]
+    receipt = dict(styles_by_height=auto_report, landmarks=landmark_report, photo_walls=photo_report, imagery_files=len(json.loads(photo_walls.read_text())["credits"]) if photo_walls else 0,
+                   photographed_building_overrides=len(photographed), building_materials="mapped tags and authored procedural material priors",
                    facade_evidence=sorted(allowed_inputs), reusable_layouts=len(layouts),
                    source_manifest_sha256=source_manifest_hash,
                    geometry_path="GLB research replay" if use_glb else "compiler to native MeshParts",
@@ -411,6 +447,10 @@ if __name__ == "__main__":
     parser.add_argument("--facade-detail",action="store_true",help="Generate recessed joinery and grouped facade bays")
     parser.add_argument("--campus-refinement",action="store_true",help="Fit local walking surfaces and mapped specialty structures")
     parser.add_argument("--streetscape",action="store_true",help="Fit tagged sidewalks and refine ground, facade rhythm, and inferred roofs")
+    parser.add_argument("--road-details",action="store_true",help="Add inferred lanes, crosswalks, signals and guard rails")
+    parser.add_argument("--photo-walls",type=Path,help="Mount rectified photos listed in this JSON on building walls")
+    parser.add_argument("--landmarks",type=Path,help="Give listed buildings their own curtain wall on all sides")
+    parser.add_argument("--auto-styles",type=Path,help="Pick facade styles for other buildings by their height")
     parser.add_argument("--roofer",type=Path,help="Fit native roof plane candidates from the cached lidar returns")
     parser.add_argument("--roof-guides",type=Path,help="Use source-matched photo-free roof candidates")
     parser.add_argument("--reported-camera",type=Path,help="Include a frozen Studio comparison camera")
@@ -429,4 +469,6 @@ if __name__ == "__main__":
     build(args.output,args.cache,args.skip_studio,art_directed=args.art_directed,roofer=args.roofer,
           roof_guides=args.roof_guides,reported_camera=args.reported_camera,reuse_geometry=args.reuse_geometry,
           campus_studio=args.campus_studio,facade_detail=args.facade_detail,campus_refinement=args.campus_refinement,
-          city=city,streetscape=args.streetscape,export_glb=args.export_glb)
+          city=city,streetscape=args.streetscape,export_glb=args.export_glb,
+          road_details=args.road_details,photo_walls=args.photo_walls,
+          landmarks=args.landmarks,auto_styles=args.auto_styles)
