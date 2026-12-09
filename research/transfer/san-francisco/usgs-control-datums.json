@@ -1,0 +1,42 @@
+{
+  "vertical_datum": "NAVD88 (EPSG:5703)",
+  "units": "meters",
+  "source_project_geoid_model": "GEOID18",
+  "source_project_report": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/USGS_CA_SanFrancisco_B23_Project_Report.pdf#page=3",
+  "tiles": {
+    "USGS_1M_10_x54y418_CA_SanFrancisco_B23.tif": {
+      "raster_etag": "\"1c0f6e6aff42b85ad10a24bbe6110f2d\"",
+      "xml_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/metadata/USGS_1M_10_x54y418_CA_SanFrancisco_B23.xml",
+      "xml_sha256": "fe3dbe39f8d8a41a9ccbae3ef87e41622923e379df523e1c14d6287261e81eac"
+    },
+    "USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif": {
+      "raster_etag": "\"b974b006fb3119ea0887217c051d5c59\"",
+      "xml_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/metadata/USGS_1M_10_x54y419_CA_SanFrancisco_B23.xml",
+      "xml_sha256": "121efc7c81b365e28fe8945f4555d6634d774fada12477fcc856d44793a4dbb5"
+    },
+    "USGS_1M_10_x55y418_CA_SanFrancisco_B23.tif": {
+      "raster_etag": "\"72d642b980ab866bb9a92b733efc2e12\"",
+      "xml_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/metadata/USGS_1M_10_x55y418_CA_SanFrancisco_B23.xml",
+      "xml_sha256": "bc7b0481b4f986f8a8fcf8105dda8fe20e2806cc583b4fb25793f6d30c29945f"
+    },
+    "USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif": {
+      "raster_etag": "\"45df67a1a83a61bcc23b1c2a2d0a41d4\"",
+      "xml_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/metadata/USGS_1M_10_x55y419_CA_SanFrancisco_B23.xml",
+      "xml_sha256": "77883b3693beb5ab5f2ed8a55df71b825eb81a2f6b1d32669ab6a78ccd11ed40"
+    }
+  },
+  "correction_grids": {
+    "us_nga_egm08_25.tif": {
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "sha256": "4191d471eefebf24091b56dbc604353cb3b8cf8cc70e448bb9ae56a272bef17a",
+      "bytes": 80585622,
+      "license_url": "https://cdn.proj.org/us_nga_README.txt"
+    },
+    "us_noaa_g2018u0.tif": {
+      "url": "https://cdn.proj.org/us_noaa_g2018u0.tif",
+      "sha256": "fa9a407ac7ee3f5a3694008e4bcd09ce9cc250452f0c3b11700a4960340abce2",
+      "bytes": 16742155,
+      "license_url": "https://cdn.proj.org/us_noaa_README.txt"
+    }
+  }
+}

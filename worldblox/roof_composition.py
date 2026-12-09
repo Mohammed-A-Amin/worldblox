@@ -8,6 +8,7 @@ from shapely.ops import split
 import trimesh
 
 from .buildings import _roof_rise
+from .export import contract_edges
 from .experiment import mesh_heights
 from .roof_fit import roof_observation_mask
 from .terrain_fit import raster_centers
@@ -289,7 +290,13 @@ def make_roof_shell(regions, foundation):
         faces.extend((e,i,j) for i,j in zip(right,right[1:]))
     if not faces:
         return None
+    # Wing intersections can leave micron-long edges that collapse when Studio stores
+    # tile coordinates as float32. Contract only connected slivers before coloring.
     result = trimesh.Trimesh(vertices=vertices,faces=faces,process=False)
+    short_edges = result.edges_unique[result.edges_unique_length < .0001]
+    if len(short_edges):
+        vertices, faces = contract_edges(result.vertices, result.faces, short_edges)
+        result = trimesh.Trimesh(vertices=vertices, faces=faces, process=False)
     result.fix_normals(multibody=True)
     if result.is_volume and result.nondegenerate_faces(height=1e-7).all():
         return result

@@ -68,6 +68,17 @@ def test_nearly_equal_planes_do_not_create_a_vertical_sliver_at_export():
     assert len(mesh.faces) == 20
 
 
+def test_micron_long_roof_edge_stays_closed_at_studio_precision():
+    z = 82.142098
+    footprint = shapely.Polygon([(0,z),(10,z),(10,z+.000001),(10,95),(0,95)])
+    mesh = make_roof_shell([(footprint, np.array([0., .13]), 105.)], 80.)
+    mesh.vertices = mesh.vertices.astype(np.float32)
+    mesh.merge_vertices()
+    assert mesh.is_volume and mesh.nondegenerate_faces().all()
+    np.testing.assert_allclose(mesh_heights(mesh, np.array([[5., 85.], [5., 90.]])),
+                               [105.+.13*85., 105.+.13*90.], atol=1e-5)
+
+
 def test_l_shaped_wings_share_a_closed_shell_and_eaves():
     footprint = shapely.union_all([box(0,0,23,12),box(0,12,11,30)])
     wings = split_wings(footprint)

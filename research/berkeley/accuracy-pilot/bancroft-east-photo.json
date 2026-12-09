@@ -1,0 +1,357 @@
+{
+  "feature": "w24024508",
+  "edge": "w24024508-e0001",
+  "survey_edge_sha256": "2a5fa47d0a3da6b0789f4d15fa1464695f11c7e9a67199db8d236c5d2dbb770b",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bancroft_Library_-_University_of_California,_Berkeley_-_DSC04902.JPG",
+    "credit": "Daderot",
+    "original_sha256": "ddb21df02d05ffbb5666257ba2b1f8016ec057a92d4e8b127ea846324afa8e0b",
+    "license": "CC0-1.0",
+    "capture_date": "2013-11-15",
+    "size_px": [
+      1350,
+      900
+    ]
+  },
+  "confirmation": [
+    "https://odac.berkeley.edu/wayfinding/campus-buildings/bancroft-library",
+    "https://www.taylorengineers.com/work-detail/bancroft-library",
+    "https://www.bciconcrete.com/project/uc-berkeley-doe-library/"
+  ],
+  "horizontal_controls": [
+    {
+      "pixel": 678,
+      "meters": 27.35,
+      "anchor": "center of surveyed entrance lintel band"
+    },
+    {
+      "pixel": 1270,
+      "meters": 2.02,
+      "anchor": "north end of continuous lower wall returns"
+    }
+  ],
+  "vertical_controls": [
+    {
+      "pixel": 369,
+      "meters": 105.68,
+      "anchor": "primary survey main cornice top"
+    },
+    {
+      "pixel": 488,
+      "meters": 100.29,
+      "anchor": "primary survey central lintel top"
+    },
+    {
+      "pixel": 600,
+      "meters": 95.3,
+      "anchor": "primary survey entrance landing"
+    }
+  ],
+  "held_out_checks": [
+    {
+      "pixel": 476,
+      "meters": 101.01,
+      "anchor": "primary survey middle window sill band"
+    }
+  ],
+  "scope_px": [
+    73,
+    371,
+    1266,
+    602
+  ],
+  "wall_depth_m": -0.847,
+  "windows": [
+    {
+      "row": "middle",
+      "left_px": [
+        450,
+        509,
+        570,
+        629,
+        689,
+        750,
+        810,
+        870,
+        930,
+        990,
+        1050,
+        1110,
+        1171
+      ],
+      "right_px": [
+        485,
+        545,
+        605,
+        665,
+        725,
+        785,
+        845,
+        905,
+        965,
+        1026,
+        1086,
+        1146,
+        1206
+      ],
+      "top_px": 417,
+      "bottom_px": 475,
+      "vertical_dividers": [
+        0.333,
+        0.667
+      ],
+      "horizontal_dividers": [
+        0.33,
+        0.66
+      ]
+    },
+    {
+      "row": "lower",
+      "left_px": [
+        453,
+        509,
+        568,
+        751,
+        810,
+        870,
+        930,
+        991,
+        1052,
+        1112,
+        1173
+      ],
+      "right_px": [
+        485,
+        545,
+        604,
+        786,
+        846,
+        906,
+        966,
+        1026,
+        1087,
+        1147,
+        1208
+      ],
+      "top_px": 506,
+      "bottom_px": 594,
+      "vertical_dividers": [
+        0.333,
+        0.667
+      ],
+      "horizontal_dividers": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "door_px": [
+    650,
+    513,
+    704,
+    600
+  ],
+  "door_trim_px": [
+    {
+      "bounds": [
+        632,
+        488,
+        728,
+        493
+      ],
+      "outer_depth_m": -0.12
+    },
+    {
+      "bounds": [
+        638,
+        493,
+        723,
+        498
+      ],
+      "outer_depth_m": -0.19
+    },
+    {
+      "bounds": [
+        643,
+        498,
+        718,
+        505
+      ],
+      "outer_depth_m": -0.29
+    },
+    {
+      "bounds": [
+        643,
+        504,
+        716,
+        511
+      ],
+      "outer_depth_m": -0.25
+    },
+    {
+      "bounds": [
+        640,
+        507,
+        650,
+        598
+      ],
+      "outer_depth_m": -0.43
+    },
+    {
+      "bounds": [
+        704,
+        507,
+        714,
+        598
+      ],
+      "outer_depth_m": -0.43
+    }
+  ],
+  "limits": "Two existing ground photos cover the opening rhythm of the selected lower east elevation. The wide near-frontal controls approximate small perspective and lens residuals. The oblique view fills five foliage-obscured window positions in each tall row. Recess depth, masonry profiles and glass divisions remain approximations. Attic openings, the other elevations and visually screened ground details are outside this record.",
+  "secondary_oblique": {
+    "source": "https://whichmuseum.com/museum/bancroft-library-berkeley-30087",
+    "corroborating_photo": "https://www.taylorengineers.com/work-detail/bancroft-library",
+    "asset": "https://image.wmsm.co/65cb9b0b8ca67/bancroft-library-berkeley-1.webp?quality=80&width=1280",
+    "sha256": "764381c7cd4adcf053a93fe6c8be1e88d227a35efda49986a81de9dfe8c192c7",
+    "source_size_px": [
+      1280,
+      960
+    ],
+    "transform": "Map x along each horizontal row to the frontal photograph with a 1D projective registration. Borrow row elevations only where both photos show the same continuous row.",
+    "shared_controls_secondary_to_primary_px": [
+      [
+        590,
+        406
+      ],
+      [
+        667,
+        466
+      ],
+      [
+        746,
+        527
+      ],
+      [
+        805,
+        587
+      ],
+      [
+        863,
+        647
+      ],
+      [
+        920,
+        707
+      ],
+      [
+        968,
+        767
+      ],
+      [
+        1012,
+        827
+      ],
+      [
+        1052,
+        887
+      ],
+      [
+        1088,
+        947
+      ],
+      [
+        1123,
+        1007
+      ],
+      [
+        1154,
+        1067
+      ],
+      [
+        1183,
+        1127
+      ],
+      [
+        1210,
+        1188
+      ]
+    ],
+    "unobscured_windows_by_row": {
+      "middle": [
+        [
+          119,
+          197
+        ],
+        [
+          243,
+          315
+        ],
+        [
+          362,
+          422
+        ],
+        [
+          473,
+          520
+        ],
+        [
+          566,
+          608
+        ]
+      ],
+      "lower": [
+        [
+          105,
+          187
+        ],
+        [
+          238,
+          312
+        ],
+        [
+          355,
+          424
+        ],
+        [
+          466,
+          523
+        ],
+        [
+          560,
+          610
+        ]
+      ]
+    }
+  },
+  "cornice_px": [
+    {
+      "bounds": [
+        73,
+        367,
+        1266,
+        376
+      ],
+      "outer_depth_m": -0.03
+    },
+    {
+      "bounds": [
+        73,
+        376,
+        1266,
+        385
+      ],
+      "outer_depth_m": -0.22
+    },
+    {
+      "bounds": [
+        73,
+        385,
+        1266,
+        392
+      ],
+      "outer_depth_m": -0.47
+    }
+  ]
+}

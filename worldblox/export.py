@@ -21,6 +21,7 @@ PALETTE = {
     "bark": (102, 80, 62),
     "water": (83, 139, 144),
     "wood": (133, 107, 81),
+    "wood-deck": (133, 107, 81),
     "metal": (117, 125, 126),
     "signal_housing": (38, 40, 42),
     "signal_red": (226, 55, 45),
@@ -97,6 +98,15 @@ def mesh_snapshot(scene):
         transform, key = scene.graph[node]
         staged.graph.update(frame_to=node, matrix=transform.copy(), geometry=key)
     return staged
+
+
+def contract_edges(vertices, faces, edges):
+    """Collapse each connected group of selected edges and drop its collapsed triangles."""
+    labels = trimesh.graph.connected_component_labels(edges, node_count=len(vertices))
+    _, representatives, remap = np.unique(labels, return_index=True, return_inverse=True)
+    triangles = remap[faces]
+    a, b, c = triangles.T
+    return vertices[representatives], triangles[(a != b) & (b != c) & (c != a)]
 
 
 def individual_meshes(mesh):

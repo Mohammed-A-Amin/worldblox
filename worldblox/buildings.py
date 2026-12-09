@@ -259,6 +259,23 @@ def _fallback_top(poly, xy, tags, ground, bottom, tag_height):
     return top - min(relief, (top - bottom) * 0.7) * (1 - profile)
 
 
+def _separate_touching_courtyards(poly):
+    if not poly.interiors:
+        return poly
+    rings = [poly.exterior, *poly.interiors]
+    tree = shapely.STRtree(rings)
+    left, right = tree.query(rings, predicate="intersects")
+    pairs = left < right
+    if not pairs.any():
+        return poly
+    # A courtyard touching another ring at one point is legal on a map, but
+    # extruding it puts four walls on one vertical edge. Close just the tip
+    # inside the exterior footprint so the walls have distinct corners.
+    contacts = shapely.intersection(tree.geometries[left[pairs]], tree.geometries[right[pairs]])
+    patch = shapely.union_all(contacts).buffer(.003, quad_segs=1)
+    return poly.union(patch.intersection(Polygon(poly.exterior)))
+
+
 def prepare_building(poly, tags, survey, *, complete_footprint=True):
     if (
         not isinstance(poly, Polygon)
@@ -269,6 +286,7 @@ def prepare_building(poly, tags, survey, *, complete_footprint=True):
         raise ValueError(
             "Expected a valid nonempty footprint polygon of at least 0.01 m²"
         )
+    poly = _separate_touching_courtyards(poly)
     dome = None
     if (
         complete_footprint

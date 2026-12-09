@@ -5,6 +5,7 @@ import numpy as np
 import shapely
 import trimesh
 from PIL import Image
+from .export import contract_edges
 
 REPEAT_M = (1.6, .8)
 DEFAULT_RGB = (159, 116, 97)
@@ -71,7 +72,7 @@ def material(rgb):
         normalTexture=Image.fromarray(normal),metallicFactor=0,roughnessFactor=.9)
 
 
-def finish(mesh, rgb, offset=(0,0,0)):
+def finish(mesh, rgb, offset=(0,0,0), *, tile_origin=None):
     """Project courses in metres, splitting only the UV seams between projection planes."""
     planes = np.argmax(abs(mesh.face_normals),axis=1)
     keys = np.c_[mesh.faces.ravel(), np.repeat(planes,3)]
@@ -90,5 +91,17 @@ def finish(mesh, rgb, offset=(0,0,0)):
         result=mesh.copy()
         xyz=result.vertices+np.asarray(offset)
         uv=xyz[:,[0,2]]*np.array([1/REPEAT_M[0],-1/REPEAT_M[1]])
+    elif tile_origin is not None and not result.is_watertight:
+        # The UV seams must also weld at the precision of the stored tile.
+        local = (mesh.vertices - tile_origin).astype(np.float32)
+        edges = mesh.edges_unique
+        collapsed = edges[(local[edges[:, 0]] == local[edges[:, 1]]).all(axis=1)]
+        if len(collapsed):
+            welded.vertices = (welded.vertices - tile_origin).astype(np.float32)
+            welded.merge_vertices(merge_tex=True, merge_norm=True)
+            if not welded.is_watertight or not welded.is_winding_consistent:
+                vertices, faces = contract_edges(mesh.vertices, mesh.faces, collapsed)
+                repaired = trimesh.Trimesh(vertices=vertices, faces=faces, process=False)
+                return finish(repaired, rgb, offset)
     result.visual=trimesh.visual.TextureVisuals(uv=uv,material=material(rgb))
     return result

@@ -157,6 +157,8 @@ def footprints(grid,features,roof_url):
 def road_clearance(scene,context):
     routes=[f for f in context.features if f.kind=="road" and f.centerline is not None and
             f.tags.get("highway") in ("pedestrian","footway","path","steps")]
+    if not routes:
+        return dict(total=0,paired=0,buried=0,routes=[])
     ground=[]
     paving=[]
     for node in scene.graph.nodes_geometry:
@@ -167,9 +169,6 @@ def road_clearance(scene,context):
         mesh=scene.geometry[key].copy()
         mesh.apply_transform(mesh_tf)
         (ground if node.endswith("_ground") else paving).append(mesh)
-    if not ground or not paving:
-        return {}
-    g,p=[trimesh.util.concatenate(a) for a in (ground,paving)]
     c=context.bounds
     xmin,zmin,xmax,zmax=c.bounds
     offset=np.array([(xmin+xmax)/2,(zmin+zmax)/2])
@@ -183,9 +182,10 @@ def road_clearance(scene,context):
         if pts:
             groups[route.id,route.tags.get("highway")]=pts
     if not groups:
-        return {}
+        return dict(total=0,paired=0,buried=0,routes=[])
     xy=np.concatenate(list(groups.values()))
-    ph,gh=mesh_heights(p,xy),mesh_heights(g,xy)
+    ph,gh=(mesh_heights(trimesh.util.concatenate(meshes),xy) if meshes else np.full(len(xy),np.nan)
+           for meshes in (paving,ground))
     route_results=[]
     start=0
     for (fid,kind),pts in groups.items():
@@ -225,8 +225,38 @@ def put_script(parent,name,source,kind="ModuleScript"):
     ET.SubElement(obj.find("Properties"),"ProtectedString",name="Source").text=source
 
 
+def generated_mesh_shading(mesh):
+    normals = mesh.vertex_normals
+    undefined = np.flatnonzero(np.linalg.norm(normals, axis=1) <= 1e-12)
+    if not len(undefined):
+        return mesh, normals
+    # Opposing triangles in clipped strips can cancel the smooth normal. Use
+    # the largest incident triangle's orientation at just those vertices.
+    normals = normals.copy()
+    remove_collapsed = False
+    for vertex in undefined:
+        adjacent = mesh.vertex_faces[vertex]
+        adjacent = adjacent[adjacent >= 0]
+        if len(adjacent):
+            face = adjacent[np.argmax(mesh.area_faces[adjacent])]
+            if mesh.area_faces[face] > 0:
+                a, b, c = mesh.triangles[face]
+                normals[vertex] = np.cross(b - a, c - a) / (2 * mesh.area_faces[face])
+                continue
+        remove_collapsed = True
+    if remove_collapsed:
+        # Float32 can collapse a narrow clipped strip. Vertices with no
+        # incident surface have no normal. Keep every positive-area triangle.
+        mesh = mesh.copy()
+        mesh.update_faces(mesh.area_faces != 0)
+        used = np.unique(mesh.faces)
+        mesh.remove_unreferenced_vertices()
+        normals = normals[used]
+    return mesh, normals
+
+
 def package(scene, title, folder_path, mesh_kits, modules, views, digest_source, *,
-            collision_proxies=None, walkable_nodes=(), spawn_view=None):
+            collision_proxies=None, walkable_nodes=(), spawn_view=None, overview_only=False):
     place=folder_path/(title+".rbxlx")
     root,payload,arrays,images,meta=preview.preview_document(place.stem,SCALE)
     extents=[]
@@ -244,7 +274,7 @@ def package(scene, title, folder_path, mesh_kits, modules, views, digest_source,
         authored={}
         hard_surfaces = node.endswith(("_building-wall-finish", "_building-roof-finish"))
         if not (uses_flat_normals(key) or uses_flat_normals(node) or hard_surfaces or node.startswith("Collision-")):
-            authored["vertex_normals"]=mesh.vertex_normals
+            mesh, authored["vertex_normals"] = generated_mesh_shading(mesh)
         if mesh.visual.kind=="vertex":
             authored["vertex_colors"]=mesh.visual.vertex_colors
         start=len(meta["meshes"])
@@ -253,22 +283,33 @@ def package(scene, title, folder_path, mesh_kits, modules, views, digest_source,
                                         extent_limit=128 if node.endswith("_ground") else preview.EXTENT_LIMIT))
         for part in meta["meshes"][start:]:
             part["walkable"]=node in walkable_nodes or node.endswith(("_ground","_building")) or any(
-                f"_{material}_" in node for material in ("pavers","concrete","brick","asphalt","gravel"))
+                f"_{material}_" in node for material in ("pavers","concrete","brick","asphalt","gravel","wood-deck"))
             if node in proxies:
                 part["walkable"]=False
             if node.startswith("Collision-"):
                 part["collisionProxy"]=True
                 part["walkable"]=True
     preview.write_preview(root,payload,meta,extents,place)
-    recipe = dict(kits=list(mesh_kits),modules=modules if spawn_view is None else [],views=views)
+    batch_placements = spawn_view is not None or overview_only
+    recipe = dict(kits=list(mesh_kits),modules=[] if batch_placements else modules,views=views)
     put(payload,"LocalFacadePlacements",json.dumps(recipe,separators=(",",":")))
-    if spawn_view is not None:
+    if batch_placements:
         batches = folder(payload,"Folder","FacadeBatches")
         for start in range(0,len(modules),400):
             put(batches,f"{start:06}",json.dumps(modules[start:start+400],separators=(",",":")))
-    put_script(payload,"AfterBuild","return function(root)\n"+BENCH["LIGHTING"]+
-               (HERE/"modules.luau").read_text()+"\nend")
-    eye=(spawn_view or views[0])["eye"]
+    after_build = (HERE/"modules.luau").read_text()
+    if overview_only:
+        # The standard preview camera reads these attributes after assembly in Play mode.
+        after_build += '\nlocal v=recipe.views[1]\nroot:SetAttribute("Eye",Vector3.new(table.unpack(v.eye)))\nroot:SetAttribute("Target",Vector3.new(table.unpack(v.target)))'
+    else:
+        add_player_start(root,(spawn_view or views[0])["eye"])
+    put_script(payload,"AfterBuild","return function(root)\n"+BENCH["LIGHTING"]+after_build+"\nend")
+    ET.ElementTree(root).write(place,encoding="utf-8",xml_declaration=True)
+    preview.write_launcher(place,meta)
+    return place
+
+
+def add_player_start(root,eye):
     camera=next(obj for obj in root.iter("Item") if obj.get("class")=="LocalScript")
     script=camera.find('Properties/ProtectedString[@name="Source"]')
     script.text=f"""local player=game:GetService("Players").LocalPlayer
@@ -294,9 +335,6 @@ character:PivotTo(CFrame.new({eye[0]}, {eye[1]+4}, {eye[2]}))
     for i in range(3):
         for j in range(3):
             ET.SubElement(cf,f"R{i}{j}").text="1" if i==j else "0"
-    ET.ElementTree(root).write(place,encoding="utf-8",xml_declaration=True)
-    preview.write_launcher(place,meta)
-    return place
 
 
 def compile_scene(site_dir,grid,survey,cache,features,scenery,map_source,enhanced, *, roof_guides=None):

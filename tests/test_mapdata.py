@@ -1,9 +1,11 @@
 import numpy as np
 import shapely
-from shapely.geometry import LineString, Polygon, box
+from shapely.geometry import LineString, Point, Polygon, box
 
 from worldblox.grid import Grid
 from worldblox.mapdata import (
+    Feature,
+    Scenery,
     _buildings_without_overdraw,
     _draped,
     _relation_polygon,
@@ -242,6 +244,29 @@ def test_split_path_has_same_pavement_as_unsplit_bend(monkeypatch, tmp_path):
     assert not branched["path_bends_added_area_m2_by_node"]
 
 
+def test_sidewalk_with_two_snapped_curb_joins_keeps_both_paved_bends():
+    from worldblox.mapdata import Feature, _join_split_paths
+
+    # Mapped SF sidewalk with a near-collinear crossing at its first curb.
+    sidewalk = LineString([(6.89534834, 3.81185668), (5.77645684, 4.02274185),
+                           (4.69280603, 5.99840299), (4.81614840, 7.48569845)])
+    crossings = [LineString([sidewalk.coords[0], (13.28272103, 2.61314093)]),
+                 LineString([sidewalk.coords[-1], (5.82050769, 12.86882007)])]
+
+    def pavement(line, role, material):
+        shape = line.buffer(.85, cap_style="flat", join_style="round", quad_segs=3)
+        return Feature(role, "road", material, shape, {}), (1.7, material, "footway", "0", "0", role)
+
+    side = pavement(sidewalk, "sidewalk", "concrete")
+    ends = {}
+    for i, (crossing, edge) in enumerate(zip(crossings, (sidewalk.coords[:2], sidewalk.coords[-2:][::-1]))):
+        ends[i] = [(*pavement(crossing, "crossing", "asphalt"), crossing.coords[:2]), (*side, edge)]
+    repaired = _join_split_paths(ends, {("node", i): {"tags": {"kerb": "lowered"}} for i in ends})
+    assert set(repaired) == {"0", "1"} and min(repaired.values()) > 0
+    assert side[0].geometry.geom_type == "Polygon" and side[0].geometry.is_valid
+    assert side[0].geometry.covers(sidewalk)
+
+
 def test_only_attached_roof_over_ground_route_receives_estimated_underside():
     from worldblox.mapdata import Feature, Scenery, attached_path_canopies
 
@@ -352,6 +377,19 @@ def test_draped_hole_touching_exterior_preserves_both_wall_sections():
     mesh = _draped(surface, Plane(), 0.2)
     assert mesh.is_watertight and mesh.is_winding_consistent
     np.testing.assert_allclose(mesh.volume, surface.area * 0.18)
+
+
+def test_draped_brick_keeps_closed_uv_seams_after_a_micron_edge_collapses():
+    from worldblox.brick import finish
+
+    z = 51.012694
+    surface = Polygon([(125, z), (129.465210, z), (129.465210, z+.000001),
+                       (130, 59), (125, 59)])
+    mesh = finish(_draped(surface, Plane(), .2), (142, 77, 56), tile_origin=np.zeros(3))
+    mesh.vertices = mesh.vertices.astype(np.float32)
+    mesh.merge_vertices(merge_tex=True, merge_norm=True)
+    assert mesh.is_volume and mesh.nondegenerate_faces().all()
+    np.testing.assert_allclose(mesh.volume, surface.area * .18, rtol=.0001)
 
 
 def test_crossing_join_uses_sidewalk_material_at_lowered_curb(tmp_path, monkeypatch):
@@ -526,3 +564,26 @@ def test_generic_paved_footway_can_join_explicit_asphalt_footway():
     assert _footway_service_surface(path, scenery, path.geometry).equals(expected)
     other.tags["footway"] = "crossing"
     assert _footway_service_surface(path, scenery, path.geometry).equals(path.geometry)
+
+
+def test_surveyed_timber_deck_and_approach_have_separate_surface_role_from_furniture():
+    bounds = box(0, 0, 20, 20)
+    span = LineString([(5, 9), (12, 9)])
+    approach = LineString([(12, 9), (19, 9)])
+    deck = Feature("bridge", "bridge", "wood", span.buffer(1, cap_style="flat"), {},
+                   centerline=span, deck_plane=(0., 0., 31.))
+    path = Feature("approach", "road", "wood", approach.buffer(1, cap_style="flat"), {},
+                   centerline=approach)
+    bench = Feature("bench", "bench", "wood", Point(4, 3), {})
+    scene = Scenery([deck, path, bench], shapely.STRtree([deck.geometry, path.geometry, bench.geometry]), bounds)
+    scene.bridge_approaches[path.id] = [(np.array([12., 9.]), np.array(deck.deck_plane))]
+    scene.walkable_wood = frozenset([deck.id, path.id])
+
+    meshes = build_scenery(scene, bounds, Plane())
+    decking = [mesh for kind, mesh in meshes if kind == "wood-deck"]
+    furniture = [mesh for kind, mesh in meshes if kind == "wood"]
+
+    assert decking and furniture
+    assert max(mesh.bounds[1, 0] for mesh in decking) == 19
+    assert min(mesh.bounds[0, 0] for mesh in decking) == 5
+    assert max(mesh.bounds[1, 2] for mesh in furniture) < 4

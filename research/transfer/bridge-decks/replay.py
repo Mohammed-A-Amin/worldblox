@@ -76,7 +76,7 @@ def fit(frame, cloud):
     )
 
 
-def apply_decks(s, regions, joins, rails=False):
+def apply_decks(s, regions, joins, rails=False, *, trace_rails=None):
     fitted = {}
     records = {}
     for regional in regions:
@@ -127,13 +127,14 @@ def apply_decks(s, regions, joins, rails=False):
             sidewalk.deck_plane = road.deck_plane
             records[sidewalk.id].update(surface_owner=road.id, plane=road.deck_plane)
     if rails:
-        from rails import trace
+        if trace_rails is None:
+            from rails import trace as trace_rails
 
         for regional in regions:
             fr = json.loads((regional / "frame.json").read_bytes())
             f = fitted[fr["feature"]]
             if records[f.id]["surface_owner"] == f.id:
-                f.deck_rails = trace(
+                f.deck_rails = trace_rails(
                     f, fr, records[f.id], np.load(regional / "primary-surface.npy")
                 )
                 records[f.id]["surveyed_edge_runs"] = f.deck_rails

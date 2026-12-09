@@ -273,6 +273,7 @@ class Scenery:
     deck_surfaces: dict = field(default_factory=dict)
     bridge_approaches: dict = field(default_factory=dict)
     road_nodes: tuple = ()
+    walkable_wood: frozenset[str] = frozenset()
 
 
 def attached_path_canopies(buildings, scenery):
@@ -454,7 +455,14 @@ def _join_split_paths(ends, objects):
         # Include a narrow strip of the existing pavement at the join. Unioning
         # only the missing sector leaves coincident edges after tile quantization.
         overlap = joined.intersection(gap.buffer(0.02))
-        first.geometry = shapely.union(first.geometry, overlap, grid_size=1e-6)
+        if overlap.geom_type == "GeometryCollection":
+            overlap = shapely.union_all(list(_polygons(overlap)))
+        paved = shapely.union(first.geometry, overlap, grid_size=1e-6)
+        # A snapped tip can leave a zero-area line attached to the pavement.
+        # Remove it before the next junction uses this surface in another overlay.
+        if paved.geom_type == "GeometryCollection":
+            paved = shapely.union_all(list(_polygons(paved)))
+        first.geometry = paved
         repaired[str(node)] = gap.area
     return repaired
 
@@ -1502,6 +1510,7 @@ def build_scenery(scenery, tile_polygon, survey, terrain_heights=None):
                 material_meshes[mat].append(m)
             continue
         shape = f.geometry.intersection(tile)
+        material = "wood-deck" if f.material == "wood" and f.id in scenery.walkable_wood else f.material
         for footprint, deck in scenery.deck_surfaces.get(f.id, ()):
             raised = shape.intersection(footprint)
             if raised.area < 1e-5:
@@ -1576,7 +1585,7 @@ def build_scenery(scenery, tile_polygon, survey, terrain_heights=None):
                 material_meshes["metal"].extend(_bridge_rails(rail, tile.bounds))
             m = _bridge(f, shape, survey)
             if m is not None:
-                material_meshes[f.material].append(m)
+                material_meshes[material].append(m)
         else:
             low_relief = scenery.low_relief_paving and f.kind in {"area", "road", "grove"} and f.material != "water"
             offset = _surface_offset(f, low_relief)
@@ -1620,10 +1629,10 @@ def build_scenery(scenery, tile_polygon, survey, terrain_heights=None):
                     weight = np.minimum(weight, np.clip(4 - np.linalg.norm(xy-endpoint,axis=1),0,1))
                     delta = weight * (xy @ plane[:2] + plane[2] - m.vertices[:n,1])
                     m.vertices[:,1] += np.tile(delta,2)
-                    material_meshes[f.material].append(m)
+                    material_meshes[material].append(m)
                 shape = shape.difference(apron)
             if not shape.is_empty:
-                layers[offset, f.material, follows_terrain].append(shape)
+                layers[offset, material, follows_terrain].append(shape)
     for inferred in _grove_trees(scenery, tile, survey):
         for mat, m in _prop(inferred, tile, survey):
             material_meshes[mat].append(m)
