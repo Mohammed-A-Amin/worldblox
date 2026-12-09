@@ -1,0 +1,265 @@
+{
+  "title": "San Francisco",
+  "version": "sf-facades-1",
+  "bounds": [
+    -123.1,
+    37.67,
+    -122.32,
+    37.85
+  ],
+  "views": {
+    "Washington Square": [
+      -122.4112,
+      37.7999,
+      -122.4095,
+      37.8016
+    ],
+    "Columbus and Broadway": [
+      -122.4076,
+      37.79725,
+      -122.40605,
+      37.79845
+    ],
+    "Green Street holdout": [
+      -122.40905,
+      37.7995,
+      -122.40715,
+      37.80045
+    ],
+    "Powell and Filbert": [
+      -122.41235,
+      37.8006,
+      -122.41075,
+      37.8023
+    ],
+    "Mission and 24th": [
+      -122.42,
+      37.7516,
+      -122.4165,
+      37.7536
+    ],
+    "Financial District": [
+      -122.4032,
+      37.7908,
+      -122.3995,
+      37.7934
+    ],
+    "Outer Sunset": [
+      -122.4983,
+      37.7515,
+      -122.4954,
+      37.7538
+    ],
+    "Dogpatch": [
+      -122.389,
+      37.7572,
+      -122.385,
+      37.7592
+    ],
+    "Alamo Square": [
+      -122.4347,
+      37.775,
+      -122.4314,
+      37.7774
+    ]
+  },
+  "families": {
+    "retail": [
+      "street_retail"
+    ],
+    "housing": [
+      "residential_bays",
+      "residential_bays",
+      "restrained"
+    ],
+    "low_housing": [
+      "residential_bays",
+      "wood_residential",
+      "restrained"
+    ],
+    "service": [
+      "service"
+    ]
+  },
+  "districts": [
+    {
+      "name": "North Beach",
+      "bounds": [
+        -122.4132,
+        37.7971,
+        -122.406,
+        37.8029
+      ],
+      "families": {
+        "retail": [
+          "street_retail"
+        ],
+        "housing": [
+          "residential_bays",
+          "residential_bays",
+          "restrained"
+        ],
+        "low_housing": [
+          "residential_bays",
+          "residential_bays",
+          "wood_residential"
+        ],
+        "service": [
+          "service"
+        ]
+      }
+    },
+    {
+      "name": "Financial District core",
+      "bounds": [
+        -122.4055,
+        37.789,
+        -122.394,
+        37.798
+      ],
+      "families": {
+        "employment": [
+          "modern_grid",
+          "classical_masonry",
+          "modern_grid"
+        ]
+      }
+    },
+    {
+      "name": "Mission housing",
+      "bounds": [
+        -122.4245,
+        37.749,
+        -122.407,
+        37.767
+      ],
+      "families": {
+        "low_housing": [
+          "residential_bays",
+          "wood_residential"
+        ],
+        "housing": [
+          "residential_bays",
+          "residential_bays",
+          "restrained"
+        ]
+      }
+    },
+    {
+      "name": "Alamo Square housing",
+      "bounds": [
+        -122.439,
+        37.7732,
+        -122.4305,
+        37.78
+      ],
+      "families": {
+        "low_housing": [
+          "residential_bays",
+          "residential_bays",
+          "wood_residential"
+        ]
+      }
+    },
+    {
+      "name": "Sunset housing",
+      "bounds": [
+        -122.509,
+        37.735,
+        -122.465,
+        37.7635
+      ],
+      "families": {
+        "low_housing": [
+          "restrained",
+          "residential_bays",
+          "restrained"
+        ],
+        "housing": [
+          "restrained",
+          "residential_bays"
+        ]
+      }
+    },
+    {
+      "name": "Dogpatch and Pier 70",
+      "bounds": [
+        -122.395,
+        37.7515,
+        -122.3815,
+        37.7638
+      ],
+      "families": {
+        "service": [
+          "service"
+        ]
+      }
+    },
+    {
+      "name": "Central SoMa",
+      "bounds": [
+        -122.416,
+        37.7735,
+        -122.398,
+        37.7835
+      ],
+      "families": {
+        "service": [
+          "service"
+        ]
+      }
+    }
+  ],
+  "wall_finishes": {
+    "residential_bays": [
+      "stucco",
+      "cream_siding",
+      "stucco",
+      "sage_siding"
+    ],
+    "wood_residential": [
+      "cream_siding",
+      "sage_siding",
+      "cedar"
+    ],
+    "street_retail": [
+      "stucco",
+      "sand_brick",
+      "stucco",
+      "cream_siding"
+    ],
+    "service": [
+      "concrete",
+      "metal"
+    ],
+    "classical_masonry": [
+      "cut_stone",
+      "stone"
+    ],
+    "modern_grid": [
+      "metal",
+      "concrete",
+      "glass"
+    ]
+  },
+  "bay_pitch_scale": {},
+  "sources": [
+    "https://sfplanning.org/project/neighborhood-commercial-buildings-historic-context-statement",
+    "https://sfplanning.org/project/sf-survey-citywide-cultural-resources-survey",
+    "https://default.sfplanning.org/Preservation/sunset_survey/Adopted_SunsetHCS.pdf",
+    "https://default.sfplanning.org/Preservation/imn_survey/Mission_District_Historic_Context_Statement.pdf",
+    "https://generalplan.sfplanning.org/Downtown.htm",
+    "https://generalplan.sfplanning.org/Central_SoMa.htm",
+    "https://commons.wikimedia.org/?curid=24268699",
+    "https://commons.wikimedia.org/?curid=53956175",
+    "https://commons.wikimedia.org/?curid=53956191",
+    "https://commons.wikimedia.org/?curid=121496565",
+    "https://commons.wikimedia.org/?curid=177617814",
+    "https://commons.wikimedia.org/?curid=6085581",
+    "https://commons.wikimedia.org/?curid=150593692",
+    "https://commons.wikimedia.org/?curid=76810493",
+    "https://commons.wikimedia.org/?curid=73502846",
+    "https://commons.wikimedia.org/?curid=30025451",
+    "https://commons.wikimedia.org/?curid=62701252"
+  ]
+}

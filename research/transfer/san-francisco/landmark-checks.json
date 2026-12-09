@@ -1,0 +1,72 @@
+{
+  "components": 364,
+  "triangles": 112148,
+  "by_role": {
+    "asphalt": {
+      "components": 287,
+      "triangles": 3736
+    },
+    "bridge_red": {
+      "components": 19,
+      "triangles": 28296
+    },
+    "stone": {
+      "components": 18,
+      "triangles": 1672
+    },
+    "bridge_gray": {
+      "components": 38,
+      "triangles": 49872
+    },
+    "glass": {
+      "components": 2,
+      "triangles": 28572
+    }
+  },
+  "invalid_or_open": [],
+  "landmark_building_ids": [
+    "r19887389",
+    "w136615987",
+    "w1568330382",
+    "w1568330383",
+    "w1568330384",
+    "w1568330385",
+    "w24222973",
+    "w28824850",
+    "w451331530",
+    "w451331532",
+    "w451331533",
+    "w451331534",
+    "w451331535",
+    "w451336893",
+    "w451336895",
+    "w451336898",
+    "w451336901",
+    "w451336902"
+  ],
+  "reference_checks": {
+    "golden-gate-towers-0": {
+      "published_m": 1280,
+      "osm_axis_m": 1280.573
+    },
+    "golden-gate-midspan": {
+      "upper_deck_m": 82.57,
+      "lower_deck_m": null,
+      "delta_m": 0.0
+    },
+    "bay-west-towers-0": {
+      "published_m": 704,
+      "osm_axis_m": 704.206
+    },
+    "bay-west-towers-1": {
+      "published_m": 704,
+      "osm_axis_m": 704.457
+    },
+    "bay-west-midspan": {
+      "upper_deck_m": 74.0,
+      "lower_deck_m": 63.3,
+      "delta_m": 10.700000000000003
+    }
+  },
+  "outside_corridor_returns_none": true
+}

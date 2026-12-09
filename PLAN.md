@@ -605,3 +605,113 @@ Merge the P516 source and evidence into `main`. The native campus should use the
 2. [x] Verify the mapped texture and junction rules with `python -m pytest -q tests`. The suite passed 184 tests and skipped two.
 3. [x] Compile and open the native Berkeley place. The build receipt verifies 66 tiles, 115 shared terrain edges, and zero unsupported facade placements. The viewport assembly is a separate Studio check.
 4. [x] Review the staged merge and run `git diff --cached --check` before publishing to `main`.
+
+## Earlier San Francisco compact-place experiment
+
+This experiment produced a separate lightweight city preview. The requested San Francisco generation uses the detailed native workflow below. Its acceptance checks supersede the compact preview checklist.
+
+**Goal.** Deliver the entire city and county in one local Studio place. North Beach is a street-level reference site. The build covers the mainland, bay islands, offshore islands and mapped crossings within the county.
+
+**Requirements and acceptance checks.** Compare output against each component of the official land mask. Inventory included buildings, roads, parks, observed heights and height fallbacks. Decode the shipped payload and check scale, mesh indices, coverage and tile bounds. Exercise local loading, collision and travel in Studio.
+
+**Constraints and assumptions.** Use a single metric frame, 0.28 metres per stud, public source snapshots and original procedural materials. Keep ocean-only space sparse. No Roblox publishing or paid services. Individual facade details inferred from reference families have no per-window accuracy claim.
+
+**Approach and data flow.** County land mask and OSM → metric feature tiles plus source-matched heights and terrain → compact native meshes and fitted facade records → Studio loads detail around the viewer. Keep source dates and evidence in the city recipe.
+
+**Implementation checklist.**
+
+1. [ ] Freeze the boundary, source snapshots, facade profile and reference checks.
+2. [ ] Build the citywide tile compiler and runtime. Check sample tiles before the full run.
+3. [ ] Generate and decode the full place. Compare building and land coverage with source inventory.
+4. [ ] Check Studio loading and walking, review defects, update the city receipt and recipe.
+
+**Decisions and tradeoffs.** Streaming the geometry keeps walking detail local while preserving geographic positions. A citywide overview uses simpler geometry than the street view. The district benchmark can still be built with the original native runner.
+
+**Verification and limitations.** Record measured outcomes in the San Francisco recipe after the build.
+
+### Detailed San Francisco generation using Rohit's pipeline
+
+The requested output uses the existing city-profile streetscape runner and its native MeshPart packager from commit `f561562`, on the merged `main` base `6daeeb0`. The compact citywide experiment is separate. Generation is the acceptance target. Studio walking and gameplay are outside this run.
+
+1. [x] Rebuild the exact North Beach reference selection using the repository command. The 25-tile reference contains 24,028 facade placements, 23,986 recessed openings and zero unsupported placements.
+2. [x] Select 390 geographic districts from county land and mapped infrastructure. Preserve one indexed east/up/south coordinate frame, the stock 0.28 m/stud scale, the common OSM date and the ordinary facade fitting step. The North Beach grid district also has a matched native baseline. All 1,146 feature IDs, camera positions and terrain/map sources matched across the two profiles.
+3. [x] Run the detailed compiler across all 390 districts and archive the original XML with a shared-frame transform. The final index contains 9,750 tiles, 3,965,914 facade placements and 3,879,215 recessed openings. The standalone FiDi-to-Embarcadero selection adds a directly openable 63-tile place. Its complete native geometry, camera and texture readback passed.
+4. [x] Decode and verify the 390 archived native places, compare source manifests and restore all 390 directly openable files. All 20 county land components are covered. The nine northeast districts represent all 4,510 mapped outdoor building and part IDs there. All 4,327 sampled road and bridge midpoints have paving, and 4,324 match the expected material. Maximum terrain mismatch across the 12 northeast district joins was 8.44 mm. The scoped replay passed 194 tests with two skips. The local report, clickable district index, and focused FiDi place are in `build/san-francisco-detailed/`.
+
+## Berkeley high-detail native replay
+
+**Goal.** Refine Rohit's latest full-campus streetscape at walking distance. Deliver a local native place and offline verification for the same bounds and 0.28 m/stud scale.
+
+**Requirements and acceptance checks.** Audit all mapped building features and owned tiles. Measure delivered geometry against available independent observations, protect the source IDs and extents, and check sampled pathways. Existing verified South Hall geometry sets the visual reference. Record which surfaces have measured support and which remain procedural.
+
+**Constraints and assumptions.** The latest verified remote native baseline is Rohit's `f561562` on merged main `6daeeb0`. Keep the current place and any SF work intact. Use cached surveys and validated local geometry. Use existing ground-level photographs to determine the visible architectural features of each individual wall. Keep Roblox Studio closed during this work.
+
+**Approach and data flow.** Reuse the native compiler, add source-matched wall relief and supported landmark/circulation replay, then reopen the packed place for independent comparison. Divide building work geographically and assign additional searches for missing ground views. Match each visible face to surveys, extract its opening and trim shapes, and verify the released geometry.
+
+**Implementation checklist.**
+
+1. [x] Freeze the native baseline, extent, scale, source snapshots and comparison sites.
+2. [x] Generate and verify the first campus-wide survey corrections, including the Wickson deck and the measured landmarks.
+3. [ ] Reconstruct faces from existing ground photos. Validate opening positions against a second view where available and ray-check the exact native payload.
+4. [ ] Deliver the place, comparison receipts and per-building evidence inventory.
+
+**Decisions and tradeoffs.** Use ground photos to place and shape visible architectural details and metric survey controls to place the observations. Record camera date, face orientation, fit error, unseen portions and any modeled depth. Unobserved walls retain the measurable shell and a marked procedural estimate.
+
+**Verification and limitations.** The latest native campus retains 66 tiles, 400 mapped features and 0.28 m/stud. The second photo package established 273 photo-fitted windows, and subsequent builds added separate photo-based entrance and roof corrections. All 58 Bancroft opening probes passed after the roof correction. The Campbell colonnade passed 16,720 interior support probes, 290 exterior path checks and 42 clear bay checks. V7 also includes the Greek Theatre stage, the Giannini southeast portal and five photo-fitted Davis House openings. The V7 package reopened offline with 2,198,561 triangles and 40,467 facade placements. Many exteriors still need metrically registered ground photographs. Studio testing is pending.
+
+V8 adds the Hillside 5 four-plane roof, the Birge roof well and ceramic perimeter, three surveyed eaves and the west Bancroft Steps ground correction. The combined file reopened offline with 2,201,425 triangles and the same 66 tiles. The Hillside roof improved mean absolute error from 64.8 cm to 8.2 cm across 156 earlier-flight samples. All 260 sampled west stair positions remain supported and clear of terrain in the packed data within 1 mm.
+
+V9 adds the Oxford Research Unit canopy, the O’Brien Breezeway eave, 18 individually located campus trees and two Foothill Lot solar canopies. The two canopy fits have mean height residuals of 3.2 cm and 2.8 cm against their 2021 fitting samples. The charger bodies are approximate, and the base pads remain unmodeled. Tree forms use measured locations, approximate inventory heights and survey-supported crown widths. The complete package reopened at 0.28 m/stud. [Berkleaf tree inventory](https://berkleaf.com/about/) · [Foothill charger locations](https://pt.berkeley.edu/ev-charging)
+
+V10 adds the measured Dwinelle roof, the Wheeler south landing and center sill, Spanish tile at Hertz Hall, and 28 more individually located campus trees. Dwinelle roof-height error fell from 2.35 m to 0.08 m on 4,479 earlier-flight samples. Its original collision proxy remains in place. The Wheeler approach reduced the largest gap at the center sill from 23.9 cm to 2.0 mm, with the sill height modeled to match the surveyed landing. The complete 66-tile place reopened offline with 2,232,808 triangles and the original scale. [Hertz Hall campus building survey](https://digicoll.lib.berkeley.edu/record/265182/files/berkeley_space_plan_v2_3.pdf#page=35)
+
+V11 rebuilds Hertz Hall’s gabled roof and lower wings, adds its three recessed south window groups, restores the Bowles roof and Gilman south cornice, and seats Haviland’s north landing. Hertz roof-height error fell from 2.61 m to 5.6 cm on 1,601 earlier-flight points. Both new Hertz building collision parts reopened as closed solids. Bowles fell from 2.09 m to 16.5 cm on 668 held-out points. Haviland paving dropped from 7.38 cm to 3.06 cm error on 58 returns. The full place reopened offline with 2,243,472 triangles. Hertz pane proportions and obscured divisions remain estimated, and the Chemistry Plaza circulation is unresolved. [Hertz Hall exterior views](https://dac.berkeley.edu/wayfinding/campus-buildings/hertz-hall) · [Bowles Hall historic roof documentation](https://npgallery.nps.gov/GetAsset/f922252f-f3d7-4152-8ade-9d61155f5a58/#page=5)
+
+V12 uses one surveyed-roof rule for Donner, Koshland, Hilgard, Lewis, Hildebrand, Morrison and the Faculty Club. All seven reduced roof-height error on the separate 2018 flight. Their eaves, footprint and roof material maps were preserved, as were their existing collision proxies. The northeast paved corner restores the documented missing wedge. The campus reopened offline with 2,265,412 triangles. [2021 LiDAR](https://www.fisheries.noaa.gov/inport/item/71712/full-list) · [2018 LiDAR](https://www.fisheries.noaa.gov/inport/item/58957)
+
+V13 rebuilds Starr Library's 35.49 m south bronze screen. All 120 packed sightline probes reached the new recessed screen, and the existing collision mesh remained byte-identical. V13 also adds Durant's measured west and south projections. The campus reopened offline with 2,310,325 triangles. The screen pattern, backing depth and individual trim profiles are approximations. [Starr Library architect archive](https://twbta.com/work/academic/c-v-starr-east-asian-library/)
+
+V14 integrates 16 parallel building patches into the single campus file. It also rebuilds Stanley's two roof decks, adds the Hesse north cornice, and seats the east Bancroft stair approach. The merge checks each changed native mesh and placement against its original building scope. Four parallel proposals were held because photos or survey controls did not support a reliable attachment. The complete 66-tile package reopened offline with 2,348,176 triangles at 0.28 m/stud. Studio playback remains untested for this pass.
+
+V15 adds 71 surveyed roof surfaces from 131 screened candidates. Weighted mean absolute roof-height error fell from 0.886 m to 0.108 m over 42,595 points from the independent flight. Existing eaves, materials and collision proxies were retained. It also adds 46 inventory-backed trees and the measured Sather Tower approach. All 6,174 mesh buffers and 213 material images in the 66-tile package reopened and passed index, payload length and material reference checks. The place has 2,501,179 triangles at 0.28 m/stud.
+
+V16 merges all 20 second-wave building patches plus the rebuilt Senior Hall, Ludwig's Fountain and the Sather Tower stair support. The fountain height error on 29 held-out LiDAR returns fell from 29.1 cm to 6.1 cm. The Sather support fills 11 riser gaps while all 741 sampled walking heights remain unchanged. The 66-tile place and all packed mesh and image payloads passed offline readback at 0.28 m/stud.
+
+V17 integrates the third set of 20 building patches, the Creekside Center roof, and Hearst Mining Circle's reflecting pool and Rondo II. The six modeled rings come from 2021 LiDAR. Nine of ten held-out older returns are within 20 cm of the packed sculpture.
+
+V18 replaces the Durant landing with the independently supported version and adds Tan Hall's north arcade and the west Chemistry Plaza. The plaza repair clears the two-flight surveyed south path through the volume that had incorrectly represented the underground Giauque laboratory. All 230 sampled stair stations have 1.8 m of packed collision clearance. Mean stair-height error fell from 2.90 m to 3.7 cm on 28 sampled returns. The complete place contains 6,286 meshes and 225 material images, which passed offline readback. The east terrace and Studio playtesting remain open. [UC Berkeley Chemistry Plaza history](https://chemistry.berkeley.edu/node/1963)
+
+V19 merges 20 independently scoped building updates, McCone's south entrance, the Campanile's Mitchell Fountain, the WWII Memorial Pool, the open Morrison–Hertz connector, the Grinnell Pathway bridge and the North Stairs terrain cut. Grinnell's mean height error fell from 80.2 to 9.8 cm across 50 independently flown LiDAR samples. Its packed geometry passed 615 walking probes with no detected overhead collision below 2.15 m. North Stairs retains the existing treads. Visible soil above those treads decreased from 334 to 19 of 540 dense lane probes, and independently surveyed walking-surface error fell from 24.2 to 20.1 cm over 65 returns. The corrected whole-campus route audit found paving at 37,055 of 37,133 mapped centerline samples and terrain above paving at 419 of those samples. That audit checks vertical intersections with packed geometry. It does not exercise Roblox collision or movement.
+
+The V19 place reopened offline with 6,328 mesh buffers, 231 material images and 2,601,937 triangles, preserving the 66 tiles, 400 mapped building features and 0.28 m/stud scale. The east Chemistry route, remaining stair obstructions, unobserved facade details and a Studio playtest remain open.
+
+V20 adds survey-supported terrain relief to 16 stair flights across 13 tiles. The exact native replay reduced soil over the treads from 2,577 to 6 of 4,848 lane probes. On 535 returns from the separate 2018 LiDAR campaign, weighted mean absolute walking-height error improved from 16.7 to 9.7 cm. Ten more parallel patches improved four local stair groups and six building details. The other ten area candidates were held where the evidence did not support release.
+
+V20 also adds the 19.35 m Chemistry Plaza connection beside Latimer, restores the lower east entrance at Zellerbach, adds a surveyed ginkgo near Hearst Mining and separates the Morrison–Hertz post collision from the ceiling. The Chemistry connector recovered all 33 missing walk-surface probes and passed its 970-probe clearance check. The campus centerline audit retained 37,055 route hits over 37,133 sampled points. Locations with terrain more than 2 cm above mapped paving fell from 419 to 338. The place reopened offline with 6,351 mesh buffers, 231 material images and 2,620,376 triangles. Studio playtesting, the farther east Chemistry approach and unobserved building details remain open.
+
+V21 removes Grinnell's duplicate deck, gives the measured deck its timber finish, and rebuilds ten creek trees at their existing stem positions. Grinnell's visible deck error fell from 40.7 to 2.4 cm on 258 classified returns. Mean crown-top error fell from 5.67 to 2.37 m on 697 matched older LiDAR cells. Dwinelle's east plaza has two reconstructed stair flights and a surveyed terrace. Its mean height error fell from 57.6 to 8.4 cm on 998 older survey points, and all 7,990 packed lane probes passed. The separate Valley Life Sciences south steps have 15 risers and four rail lines and reached 4.0 cm mean height error on 197 older returns. Neither case measures exact door thresholds. [Dwinelle entrance and photograph](https://odac.berkeley.edu/wayfinding/campus-buildings/dwinelle-hall)
+
+Six patches from the latest parallel wave add four building details, a northwestern creek bridge and the Esplanade memorial benches. Two previously running areas supplied photo- and survey-screened stair fixes. Thirty-six mapped curb warnings received fitted dome meshes. Their pattern, dimensions and color use the Berkeley pilot convention. The full place reopened offline at 0.28 m/stud with 6,430 meshes, 232 material images and 2,754,182 triangles. The route audit had 37,059 paving hits across 37,133 samples, with 330 comparisons showing terrain above paving by more than 2 cm. Studio playback and the unresolved east Chemistry approach remain open.
+
+V22 prioritizes building exteriors. Dwinelle's east frontage includes three photographed double-door banks, two flanking lower windows, 13 upper windows and the balcony. The packed reveals and underside passed 3,138 geometric samples across the two facade replays. Other scoped building changes add detail to Doe, Wheeler, Wellman, Evans, Bowles, the Hearst Mining Building and Physics North. The campus retains 66 tiles at 0.28 m/stud. The refreshed roof audit found an attributed non-proxy shell for 399 of 400 mapped building records, including the Campanile alias. This is broad shell coverage. It does not establish ground-photo accuracy for every building part. Independent survey controls still leave uncertainty at some entries and the separate International House dome.
+
+## Integrate the Berkeley and San Francisco updates
+
+**Goal.** Bring the local Berkeley refinements and San Francisco generator into GitHub `main` alongside the merged Seoul work.
+
+**Requirements and acceptance checks.** Every existing branch tip should be reachable from `main`. The pull request should carry all pending project source, tests and documentation and pass the generator checks.
+
+**Constraints and assumptions.** Generated Studio places, survey caches and tool logs stay local.
+
+**Approach and data flow.** Snapshot the local source into a separate worktree, replay it on the latest `main` and open one pull request for the shared generator changes and both regional workflows.
+
+**Implementation checklist.**
+
+1. [x] Fetch and check branch ancestry and capture the pending source files.
+2. [x] Reconcile the city and campus options in the shared runner and preserve both sets of mapped features.
+3. [x] Run the repository tests, check both CLI entry points and verify the San Francisco district selection.
+4. Verify the GitHub merge and confirm that the reviewed commit is on `main`.
+
+**Decisions and tradeoffs.** Keep both the city landmark configuration and the Berkeley landmark replay in the shared runner. Preserve the verified native workflows and their original settings.
+
+**Verification and limitations.** The San Francisco plan selected 390 distinct districts covering all 20 county land components. This integration does not regenerate the full set of Studio places.

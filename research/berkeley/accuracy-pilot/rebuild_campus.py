@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter, defaultdict
+from dataclasses import replace
 from hashlib import sha256
 from pathlib import Path
 
@@ -141,9 +142,20 @@ def package_areas(root, grid, scene, proxies, modules, assets, walls, views, sou
 
 def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_guides=None, reported_camera=None,
           reuse_geometry=False, campus_studio=False, facade_detail=False, campus_refinement=False, city=None,
-          streetscape=False, export_glb=False, road_details=False, photo_walls=None,
-          landmarks=None, auto_styles=None):
+          streetscape=False, export_glb=False, generation_only=False, wall_observations=None, campus_detail_replay=None, area_refinements=None,
+          ground_photo_facades=False, road_details=False, photo_walls=None, landmarks=None, auto_styles=None):
+    if ground_photo_facades and (campus_detail_replay is None or wall_observations is None):
+        raise ValueError("Ground-photo facades need the Berkeley detail replay and surveyed wall source")
+    if area_refinements is not None and (campus_detail_replay is None or wall_observations is None):
+        raise ValueError("Area refinements need the Berkeley detail replay and surveyed wall source")
+    if campus_detail_replay is not None and not (
+        city is None and campus_studio and campus_refinement and facade_detail and streetscape
+        and not (skip_studio or reuse_geometry or export_glb)
+    ):
+        raise ValueError("The Berkeley detail replay requires the full native campus streetscape")
     use_glb = export_glb or skip_studio or reuse_geometry
+    if wall_observations is not None and (city is not None or reuse_geometry):
+        raise ValueError("Wall observations require a fresh Berkeley survey compile")
     if city is not None:
         if roofer or roof_guides:
             raise ValueError("City profiles use the global survey adapter")
@@ -172,6 +184,25 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
     if road_details:
         scenery, road_report = dress_roads(scenery, features)
         print(f"Road details: {road_report}", flush=True)
+    crossings = canopy = None
+    if campus_detail_replay is not None:
+        from surveyed_crossings import prepare_crossings
+        from worldblox.canopy import infer_survey_canopy
+
+        # Use NIR to locate vegetation without changing the roof or terrain imagery inputs.
+        vegetation = prepare_survey(grid, cache/"worldblox", source="alameda", imagery=True)
+        enhanced, canopy = infer_survey_canopy(grid, vegetation, features, scenery, over_paths=True)
+        map_source["regional_vegetation"] = {
+            "mode": "survey-supported crowns and pedestrian clearance",
+            "primary": vegetation.provenance["primary_lidar"],
+            "naip": vegetation.provenance["naip"],
+            "mapped_scenery_counts": dict(Counter(item.kind for item in scenery.features)),
+            "inferred_crowns": len(canopy["accepted"]),
+        }
+        scenery = replace(scenery, features=enhanced.features, index=enhanced.index)
+        del vegetation
+        scenery, crossings = prepare_crossings(scenery, campus_detail_replay)
+        map_source["survey_bridge_trial"] = crossings["decks"]
     layouts = procedural_catalog(FAMILIES)
     by_family = defaultdict(list)
     for item in layouts:
@@ -211,6 +242,7 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
                                   regularize_roofs=city is None,
                                   roof_guides=guides,select_planar_roofs=guides is not None,preview_roofs=art_directed,
                                   roof_families={k:v["family"] for k,v in planned.items()} if planned else None,
+                                  wall_observations=wall_observations,
                                   streetscape_roofs=streetscape,write_glb=use_glb,
                                   scene_sink=None if use_glb else stages.append)
     store = read(source_path/"sources.json")
@@ -240,6 +272,48 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         custom_buildings.update(specialty["excluded_features"])
         for detail in (ground,stadium,specialty):
             walkable.update(detail.get("walkable_nodes",()))
+        if ground_photo_facades:
+            from ground_photo_bancroft_entrance import replay_bancroft_entrance
+
+            entrance = replay_bancroft_entrance(scene, origin, map_source)
+            refinements["ground_photo_bancroft_entrance"] = entrance
+            walkable.update(entrance["walkable_nodes"])
+    campus_landmarks = None
+    if campus_detail_replay is not None:
+        from native_landmarks import refine_landmarks, wheeler_south_wall_ids
+        from surveyed_crossings import add_sather_gate
+
+        gate = add_sather_gate(scene, grid, origin, campus_detail_replay)
+        if ground_photo_facades:
+            from ground_photo_gate import apply_ground_photo_gate
+
+            refinements["ground_photo_gate"] = apply_ground_photo_gate(
+                scene, gate, campus_detail_replay/"sather-gate-survey", origin,
+            )
+        campus_landmarks = refine_landmarks(scene, features, manifest, map_source, campus_detail_replay/"south-hall-final")
+        refinements.update(surveyed_crossings=crossings, sather_gate=gate, native_landmarks=campus_landmarks)
+        walkable.update(gate["walkable_nodes"])
+        walkable.update(campus_landmarks["walkable_nodes"])
+        custom_buildings.update(campus_landmarks["excluded_features"])
+    if area_refinements is not None:
+        from native_art_practice import add_art_practice
+        from native_crosswalk import add_big_c, add_north_gate_markings
+        from native_landmarks import refine_campanile_clock
+
+        surveyed_frontage = add_art_practice(scene, manifest, campus_detail_replay/"campus-art-bay-panels",
+                                             wall_observations)
+        refinements.update(art_practice=surveyed_frontage,
+                           north_gate_markings=add_north_gate_markings(scene, origin),
+                           big_c=add_big_c(scene,origin,area_refinements/"04",map_source),
+                           campanile_clock=refine_campanile_clock(scene,manifest,area_refinements/"10"))
+        if ground_photo_facades:
+            from native_esplanade_trees import replay_esplanade_trees
+            from native_mccone_canopy import replay_mccone_canopy
+
+            refinements["mccone_south_canopy"] = replay_mccone_canopy(scene, manifest, area_refinements/"53")
+            refinements["esplanade_trees"] = replay_esplanade_trees(
+                scene, manifest, grid, scenery, survey, area_refinements/"48",
+            )
     facade_hosts = [f for f in features if f[0] not in custom_buildings]
     if city is not None:
         facade_hosts = [f for f in facade_hosts if f[2].get("building") not in AUXILIARY]
@@ -253,6 +327,40 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         continuous_trim=True,art_directed=art_directed,planned_families=planned,
         roof_eaves={key:roof["eave_m"] for key,roof in fitted_roofs.items() if roof["shape"]!="stepped flat"},
         detailed=facade_detail,streetscape=streetscape)
+    suppressed_walls = set()
+    if campus_landmarks is not None:
+        suppressed_walls = wheeler_south_wall_ids(walls, campus_landmarks, origin)
+        removed = sum(p["wall"] in suppressed_walls for p in placed)
+        campus_landmarks.update(wheeler_suppressed_walls=sorted(suppressed_walls), wheeler_suppressed_modules=removed)
+        placed = [p for p in placed if p["wall"] not in suppressed_walls]
+    photo_patches = []
+    if ground_photo_facades:
+        from ground_photo_facades import BANCROFT_ATTIC, merge_photo_cut, prepare_ground_photo
+
+        photo_patches.append(prepare_ground_photo(scene, manifest, walls, placed, templates, wall_observations))
+        photo_patches.append(prepare_ground_photo(
+            scene, manifest, walls, placed, templates, wall_observations, record_path=BANCROFT_ATTIC,
+        ))
+        if area_refinements is not None:
+            from native_birge_entry import prepare_birge_entry
+            from native_california_hall import prepare_california_hall
+            from native_hearst_mining_front import prepare_hearst_mining_front
+            from native_physics_south import prepare_physics_south
+
+            photo_patches.append(prepare_physics_south(
+                scene, manifest, walls, placed, templates, wall_observations, area_refinements/"31",
+                include_neighbor_bays=True,
+            ))
+            photo_patches.append(prepare_california_hall(
+                scene, manifest, walls, placed, templates, wall_observations, area_refinements/"40",
+            ))
+            photo_patches.append(prepare_birge_entry(
+                scene, manifest, walls, placed, templates, wall_observations, area_refinements/"47",
+            ))
+            photo_patches.append(prepare_hearst_mining_front(
+                scene, manifest, walls, placed, templates, wall_observations, area_refinements/"49",
+            ))
+        refinements["ground_photo_facades"] = [patch[2] for patch in photo_patches]
     indexed = {w["id"]:w for w in walls}
     for item in placed:
         item["tile"] = indexed[item["wall"]]["tile"]
@@ -265,7 +373,7 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         auto_entries, low_buildings = plan_by_height(json.loads(auto_styles.read_text()),walls,styled)
         styled |= {i for entry in auto_entries for i in entry["ids"]}
     targets = {w["id"] for w in walls if w["role"]=="front" and w["profile"]=="street_retail"
-               and w["feature"] not in styled}
+               and w["feature"] not in styled and w["id"] not in suppressed_walls}
     additions,masks,shops = shops_meshes(scene,dict(origin_m=origin.tolist(),walls=walls),targets,vary=True,
                                         streetscape=streetscape)
     placed = replace_modules(placed,walls,masks,templates)
@@ -275,11 +383,29 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         placed, photo_report = mount_photos(photo_walls,scene,features,origin,placed)
         for row in photo_report:
             print(f"Photo wall: {row}",flush=True)
+    if ground_photo_facades and area_refinements is not None:
+        from native_campbell_colonnade import campbell_colonnade_stock_ids, replay_campbell_colonnade
+        from native_evans_photo_replay import evans_photo_stock_ids, replay_evans_photo_facades
+        from native_latimer_plaza import replay_latimer_plaza
+        from native_valley_portals import replay_valley_north_portals, valley_portal_stock_ids
+        from native_zellerbach_front import replay_zellerbach_upper, zellerbach_upper_stock_ids
+
+        evans_suppressed = evans_photo_stock_ids(placed, origin)
+        valley_suppressed = valley_portal_stock_ids(placed, origin)
+        zellerbach_suppressed = zellerbach_upper_stock_ids(placed, origin, templates)
+        campbell_suppressed = campbell_colonnade_stock_ids(placed, origin, templates)
+        suppressed = evans_suppressed | valley_suppressed | zellerbach_suppressed | campbell_suppressed
+        placed = [item for item in placed if item["id"] not in suppressed]
+        refinements["latimer_north_plaza"] = replay_latimer_plaza(scene, manifest, placed, area_refinements/"44")
     recesses = None
     cut_areas = []
     if facade_detail:
         recesses, treated_walls, planned_area, openings, clashes = plan_recesses(placed,indexed,sections,templates,mouths)
         print(f"Fitting {openings:,} recessed openings on {treated_walls:,} walls",flush=True)
+    for prefix, cutters, photo_evidence in photo_patches:
+        for cutter in cutters:
+            merge_photo_cut(recesses[prefix], [cutter])
+        planned_area += photo_evidence["replaced_wall_m2"]
     for node,mesh,_ in additions:
         scene.add_geometry(mesh,node_name=node,geom_name=node)
     tags = {fid:meta for fid,_,meta in features}
@@ -321,6 +447,32 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
     # Only split collision for nodes whose rendered wall finish actually became a separate mesh.
     names = set(surface.graph.nodes_geometry)
     proxies = {n:v for n,v in proxies.items() if n+"-wall-finish" in names or n+"-roof-finish" in names}
+    if ground_photo_facades and area_refinements is not None:
+        from native_hearst_mining_front import HOST as HEARST_MINING_HOST, match_hearst_mining_granite
+        from native_library_roofs import replay_library_roofs
+
+        refinements["hearst_mining_granite"] = match_hearst_mining_granite(surface, finishes[HEARST_MINING_HOST])
+        refinements["library_roofs"] = replay_library_roofs(surface, proxies, manifest, area_refinements/"28")
+        placed, refinements["evans_photo_facades"] = replay_evans_photo_facades(
+            surface, placed, origin, proxies, finishes, map_source, campus_detail_replay/"berkeley-campus-evans-paired",
+            already_suppressed=evans_suppressed,
+        )
+        refinements["valley_north_portals"] = replay_valley_north_portals(
+            surface, placed, origin, proxies, map_source,
+            area_refinements/"45"/"valley-north-portals-assembled.glb", suppressed_stock=valley_suppressed,
+        )
+        refinements["zellerbach_upper"] = replay_zellerbach_upper(
+            surface, placed, origin, proxies, finishes, map_source,
+            area_refinements/"51"/"upper-safety"/"zellerbach-upper.glb", suppressed_stock=zellerbach_suppressed,
+        )
+        campbell = replay_campbell_colonnade(
+            surface, placed, origin, proxies, map_source, area_refinements/"50"/"campbell-north-patch.glb",
+            suppressed_stock=campbell_suppressed,
+        )
+        refinements["campbell_north_colonnade"] = campbell
+        walkable.update(campbell["walkable_nodes"])
+    if canopy is not None:
+        write_json(root/"survey-canopy.json",canopy)
     output = dest/("Measured scene.glb" if city is None else "City scene.glb")
     use = {p["kit"] for p in placed}
     assets = {k:templates[k] for k in use}
@@ -347,11 +499,12 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
     if city is not None and not skip_studio:
         overview = views["Overview"]
         street = [v for name, poses in views.items() if name != "Overview" for v in poses if v["id"]=="Across sidewalk"]
-        if not street:
+        if not street and not generation_only:
             raise ValueError("No mapped frontage produced a walkable Studio starting view")
         title = city.title + (" - Streetscape" if streetscape else "")
         places.append(package(surface,title,root/"Roblox Studio",assets,placed,[*street,*overview],source_hash,
-                              collision_proxies=proxies,walkable_nodes=walkable,spawn_view=street[0]))
+                              collision_proxies=proxies,walkable_nodes=walkable,spawn_view=street[0] if street else None,
+                              overview_only=not street))
     elif campus_studio:
         title = "Berkeley Campus - Coordinated Roofs" if art_directed else "Berkeley Campus - Map and Lidar"
         if facade_detail:
@@ -360,8 +513,26 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
             title = "Berkeley Campus - Paths and Landmarks"
         if streetscape:
             title = "Berkeley Campus - Streetscape"
+        if campus_detail_replay is not None:
+            title = "Berkeley Campus - Survey and Facade Detail"
+        if ground_photo_facades:
+            title = "Berkeley Campus - Ground Photo Detail"
         places.append(package(surface,title,root/"Roblox Studio"/"Campus",assets,placed,views["Campus"],source_hash,
                               collision_proxies=proxies,walkable_nodes=walkable,spawn_view=views["Sproul Plaza"][0]))
+        if ground_photo_facades and area_refinements is not None:
+            from native_bancroft_eave import replay_bancroft_eave
+            from native_doe_north_portico import replay_doe_north_portico
+            from native_physics_clerestory import replay_packed_physics_clerestory
+
+            doe_portico = replay_doe_north_portico(places[-1], manifest, area_refinements/"54")
+            bancroft_eave = replay_bancroft_eave(places[-1], manifest, area_refinements/"56")
+            refinements["doe_north_portico"] = doe_portico
+            refinements["bancroft_east_eave"] = bancroft_eave
+            refinements["physics_south_clerestory"] = replay_packed_physics_clerestory(
+                places[-1], manifest, area_refinements/"27",
+            )
+            suppressed = set(doe_portico["suppressed_stock_ids"]) | set(bancroft_eave["suppressed_stock_ids"])
+            placed = [placement for placement in placed if placement["id"] not in suppressed]
     elif not skip_studio:
         title = "Berkeley Coordinated Roofs" if art_directed else "Berkeley Map and Lidar"
         places = package_areas(root,grid,surface,proxies,placed,assets,indexed,views,source_hash,title,walkable=walkable)
@@ -370,9 +541,14 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
                       for key in ("regularized_roof","regularized_eaves","fitted_parapet_levels","local_roof_details",
                                   "planar_shell_selection","preview_roof_stabilization","coordinated_roof")
                       if piece.get(key,{}).get("status")=="selected")
+    photo_hosts = len({patch[2]["feature"] for patch in photo_patches})
+    photo_hosts += len(refinements.keys() & {
+        "evans_photo_facades", "latimer_north_plaza", "valley_north_portals",
+        "mccone_south_canopy", "zellerbach_upper", "doe_north_portico", "campbell_north_colonnade",
+    })
     photographed = [row for row in photo_report if row["status"]=="mounted"]
     receipt = dict(styles_by_height=auto_report, landmarks=landmark_report, photo_walls=photo_report, imagery_files=len(json.loads(photo_walls.read_text())["credits"]) if photo_walls else 0,
-                   photographed_building_overrides=len(photographed), building_materials="mapped tags and authored procedural material priors",
+                   photographed_building_overrides=photo_hosts + len(photographed), building_materials="mapped tags and authored procedural material priors",
                    facade_evidence=sorted(allowed_inputs), reusable_layouts=len(layouts),
                    source_manifest_sha256=source_manifest_hash,
                    geometry_path="GLB research replay" if use_glb else "compiler to native MeshParts",
@@ -387,6 +563,12 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
                    texture_materials=textures, tile_checks=tile_checks)
     if use_glb:
         receipt["assembled_sha256"] = source_hash
+    if "wall_observations" in manifest:
+        surveyed = {feature["id"]: [band for piece in feature["pieces"] for band in piece.get("surveyed_wall_bands", ())]
+                    for feature in manifest["features"]}
+        surveyed = {fid: bands for fid, bands in surveyed.items() if bands}
+        receipt["wall_observations"] = dict(manifest["wall_observations"], building_members=surveyed,
+                                           buildings=len(surveyed), members=sum(map(len, surveyed.values())))
     if facade_detail:
         receipt["recessed_facades"] = dict(openings=openings,walls=treated_walls,
             recessed_modules=sum(p["kit"].startswith(DETAIL_PREFIX) for p in placed),
@@ -420,17 +602,23 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         return receipt
     deliverables = (["[Full campus GLB](Rebuilt/Measured%20scene.glb)"] if use_glb else
                     [f"[{p.stem}]({p.relative_to(root).as_posix().replace(' ', '%20')})" for p in places])
+    photo_summary = (
+        "Measured ground-photo details are recorded separately from the procedural facades. "
+        "The photographic references are used for geometry and are kept out of the exported place.\n\n"
+        if ground_photo_facades else ""
+    )
     (root/"Berkeley map and lidar build.md").write_text(
         "# Berkeley map and lidar build\n\n"
         "The build uses OpenStreetMap, lidar heights, mapped paving polygons, and shared procedural materials. "
         "The terrain colors come from mapped land use and paving. Mapped doors and paths provide site-specific "
         "entrance evidence. Other façade details are inferred from the wall geometry and street context.\n\n"
+        f"{photo_summary}"
         f"The reopened export contains {receipt['tile_checks']['tiles']} tiles, "
         f"{receipt['tile_checks']['unique_building_features']} mapped building features, and "
         f"{receipt['facade_modules']:,} supported facade modules.\n\n"
         " · ".join(["[Generation evidence](Generation%20evidence.json)", *deliverables]) + "\n",
         encoding="utf-8")
-    print(f"Rebuilt {receipt['tile_checks']['tiles']} tiles and {shops} storefront bays without photographs",flush=True)
+    print(f"Rebuilt {receipt['tile_checks']['tiles']} tiles and {shops} storefront bays",flush=True)
 
 
 if __name__ == "__main__":
@@ -453,8 +641,13 @@ if __name__ == "__main__":
     parser.add_argument("--auto-styles",type=Path,help="Pick facade styles for other buildings by their height")
     parser.add_argument("--roofer",type=Path,help="Fit native roof plane candidates from the cached lidar returns")
     parser.add_argument("--roof-guides",type=Path,help="Use source-matched photo-free roof candidates")
+    parser.add_argument("--campus-detail-replay",type=Path,help="Replay supported Berkeley landmarks and surveyed crossings from the given artifact directory")
+    parser.add_argument("--area-refinements",type=Path,help="Area review directory with the Big C trace; adds verified site detail")
+    parser.add_argument("--wall-observations",type=Path,help="Fit Berkeley wall projections from source-matched lidar observations")
+    parser.add_argument("--ground-photo-facades", action="store_true", help="Apply verified ground-photo exterior patches")
     parser.add_argument("--reported-camera",type=Path,help="Include a frozen Studio comparison camera")
     parser.add_argument("--reuse-geometry",action="store_true",help="Repack verified staged tile geometry")
+    parser.add_argument("--generation-only",action="store_true",help="Keep an overview without a walking spawn when a city selection has no mapped frontage")
     parser.add_argument("--export-glb",action="store_true",help="Use the original GLB research and render workflow")
     args = parser.parse_args()
     if args.bounds is not None and args.city_profile is None:
@@ -469,6 +662,8 @@ if __name__ == "__main__":
     build(args.output,args.cache,args.skip_studio,art_directed=args.art_directed,roofer=args.roofer,
           roof_guides=args.roof_guides,reported_camera=args.reported_camera,reuse_geometry=args.reuse_geometry,
           campus_studio=args.campus_studio,facade_detail=args.facade_detail,campus_refinement=args.campus_refinement,
-          city=city,streetscape=args.streetscape,export_glb=args.export_glb,
+          city=city,streetscape=args.streetscape,export_glb=args.export_glb,generation_only=args.generation_only,
+          wall_observations=args.wall_observations,campus_detail_replay=args.campus_detail_replay,
+          area_refinements=args.area_refinements,ground_photo_facades=args.ground_photo_facades,
           road_details=args.road_details,photo_walls=args.photo_walls,
           landmarks=args.landmarks,auto_styles=args.auto_styles)

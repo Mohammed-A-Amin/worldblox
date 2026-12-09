@@ -1,0 +1,119 @@
+{
+  "feature": "w24024508",
+  "edge": "w24024508-e0001",
+  "survey_edge_sha256": "2a5fa47d0a3da6b0789f4d15fa1464695f11c7e9a67199db8d236c5d2dbb770b",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bancroft_Library_-_University_of_California,_Berkeley_-_DSC04902.JPG",
+    "credit": "Daderot",
+    "original_sha256": "ddb21df02d05ffbb5666257ba2b1f8016ec057a92d4e8b127ea846324afa8e0b",
+    "license": "CC0-1.0",
+    "capture_date": "2013-11-15",
+    "size_px": [
+      1350,
+      900
+    ]
+  },
+  "confirmation": [
+    "https://odac.berkeley.edu/wayfinding/campus-buildings/bancroft-library",
+    "https://www.taylorengineers.com/work-detail/bancroft-library",
+    "https://www.bciconcrete.com/project/uc-berkeley-doe-library/"
+  ],
+  "horizontal_controls": [
+    {
+      "pixel": 678,
+      "meters": 27.35,
+      "anchor": "center of surveyed entrance lintel band"
+    },
+    {
+      "pixel": 1270,
+      "meters": 2.02,
+      "anchor": "north end of continuous lower wall returns"
+    }
+  ],
+  "vertical_controls": [
+    {
+      "pixel": 313,
+      "meters": 108.76,
+      "anchor": "surveyed east attic roof eave, behind main cornice"
+    },
+    {
+      "pixel": 365,
+      "meters": 106.48,
+      "anchor": "surveyed band at attic base behind front cornice"
+    }
+  ],
+  "held_out_checks": [],
+  "section": "attic",
+  "scope_px": [
+    305,
+    309,
+    1215,
+    369
+  ],
+  "wall_depth_m": -1.91,
+  "windows": [
+    {
+      "row": "attic",
+      "left_px": [
+        317,
+        356,
+        395,
+        434,
+        473,
+        511,
+        550,
+        589,
+        628,
+        667,
+        706,
+        745,
+        784,
+        822,
+        862,
+        901,
+        939,
+        979,
+        1017,
+        1057,
+        1096,
+        1135,
+        1174
+      ],
+      "right_px": [
+        336,
+        375,
+        414,
+        453,
+        492,
+        531,
+        570,
+        609,
+        648,
+        687,
+        725,
+        764,
+        803,
+        842,
+        881,
+        920,
+        958,
+        997,
+        1036,
+        1075,
+        1114,
+        1153,
+        1192
+      ],
+      "top_px": 322,
+      "bottom_px": 352,
+      "vertical_dividers": [
+        0.5
+      ],
+      "horizontal_dividers": [
+        0.33,
+        0.66
+      ]
+    }
+  ],
+  "limits": "23 unobscured leading upper sash positions come from the 2013 east image. The left segment is hidden by foliage and no aperture is asserted there. The survey supports the approximate rear position of the attic face. This patch does not resolve the stock roof-to-attic eave seam."
+}

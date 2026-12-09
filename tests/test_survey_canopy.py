@@ -138,3 +138,20 @@ def test_optional_path_pass_preserves_submillimeter_radius_at_an_unrelated_wall(
     _, expanded = infer_survey_canopy(grid, Survey(), [], source, over_paths=True)
     assert regular["accepted"][0]["radius_m"] == 2.0195
     assert regular["accepted"] == expanded["accepted"]
+
+
+def test_canopy_augmentation_preserves_fitted_paving_and_bridge_connections():
+    grid = simple_grid()
+    source = scenery(grid)
+    source.low_relief_paving = True
+    source.deck_surfaces["deck"] = [(box(0, 0, 2, 3), {"plane": [0., 0., 4.]})]
+    source.bridge_approaches["approach"] = [(np.array([0., 2.]), np.array([0., 0., 4.]))]
+
+    candidate, report = infer_survey_canopy(grid, Survey(), [], source, over_paths=True)
+
+    assert report["accepted"]
+    assert candidate.low_relief_paving
+    assert candidate.deck_surfaces == source.deck_surfaces
+    (location, plane), = candidate.bridge_approaches["approach"]
+    np.testing.assert_array_equal(location, [0., 2.])
+    np.testing.assert_array_equal(plane, [0., 0., 4.])

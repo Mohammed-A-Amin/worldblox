@@ -433,7 +433,7 @@ def compile_region(
             scenery_groups(build_scenery(scenery, tile.polygon, survey, heights))
         ):
             if material == "brick" and mesh.visual.kind != "texture":
-                mesh = brick.finish(mesh, brick_rgb)
+                mesh = brick.finish(mesh, brick_rgb, tile_origin=origin)
             add(
                 apply_groundcover(mesh, tile, terrain, material, survey),
                 f"{material}_{i}",

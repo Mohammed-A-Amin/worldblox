@@ -1,0 +1,152 @@
+{
+  "version": "sf-facades-1",
+  "scope": "Eight individual 256 m tiles, selected by named locations. Counts use draw_tile with parcel assignments applied at classification, including both buildings and parts owned by that tile. Facade strips are the compiled wall candidates including clipped border geometry. These are coverage counts without a photo-based fidelity score.",
+  "samples": {
+    "North Beach and Washington Square": {
+      "lonlat": [
+        -122.4102,
+        37.8006
+      ],
+      "cell": [
+        41,
+        17
+      ],
+      "families": {
+        "restrained": 53,
+        "street_retail": 32,
+        "residential_bays": 32,
+        "wood_residential": 2,
+        "service": 2
+      },
+      "family_assignments": 121,
+      "packed_wall_strips": 394
+    },
+    "Mission near 24th Street": {
+      "lonlat": [
+        -122.4186,
+        37.7524
+      ],
+      "cell": [
+        38,
+        37
+      ],
+      "families": {
+        "street_retail": 28,
+        "restrained": 66,
+        "residential_bays": 46,
+        "wood_residential": 5
+      },
+      "family_assignments": 145,
+      "packed_wall_strips": 693
+    },
+    "Mission near Capp and 20th": {
+      "lonlat": [
+        -122.4175,
+        37.7592
+      ],
+      "cell": [
+        38,
+        35
+      ],
+      "families": {
+        "residential_bays": 29,
+        "restrained": 40,
+        "street_retail": 18,
+        "wood_residential": 6,
+        "service": 1
+      },
+      "family_assignments": 94,
+      "packed_wall_strips": 524
+    },
+    "Financial District core": {
+      "lonlat": [
+        -122.4017,
+        37.7921
+      ],
+      "cell": [
+        44,
+        20
+      ],
+      "families": {
+        "classical_masonry": 14,
+        "modern_grid": 21,
+        "restrained": 25,
+        "street_retail": 7,
+        "service": 1
+      },
+      "family_assignments": 68,
+      "packed_wall_strips": 226
+    },
+    "Central SoMa": {
+      "lonlat": [
+        -122.4054,
+        37.7783
+      ],
+      "cell": [
+        42,
+        26
+      ],
+      "families": {
+        "restrained": 41,
+        "service": 11,
+        "street_retail": 14,
+        "residential_bays": 25
+      },
+      "family_assignments": 91,
+      "packed_wall_strips": 313
+    },
+    "Alamo Square": {
+      "lonlat": [
+        -122.4327,
+        37.7762
+      ],
+      "cell": [
+        33,
+        27
+      ],
+      "families": {
+        "residential_bays": 49,
+        "street_retail": 4,
+        "wood_residential": 8,
+        "restrained": 22
+      },
+      "family_assignments": 83,
+      "packed_wall_strips": 441
+    },
+    "Western Addition outside pilot": {
+      "lonlat": [
+        -122.4314,
+        37.7832
+      ],
+      "cell": [
+        33,
+        24
+      ],
+      "families": {
+        "restrained": 13,
+        "street_retail": 12,
+        "residential_bays": 4,
+        "service": 2
+      },
+      "family_assignments": 31,
+      "packed_wall_strips": 208
+    },
+    "Tenderloin outside pilot": {
+      "lonlat": [
+        -122.413,
+        37.7847
+      ],
+      "cell": [
+        40,
+        23
+      ],
+      "families": {
+        "residential_bays": 21,
+        "restrained": 38,
+        "street_retail": 8
+      },
+      "family_assignments": 67,
+      "packed_wall_strips": 326
+    }
+  }
+}

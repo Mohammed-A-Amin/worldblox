@@ -134,7 +134,7 @@ def campanile(footprint):
     return groups
 
 
-def wheeler(footprint, south_door):
+def wheeler_wall_frame(footprint, south_door):
     # Select the principal south wall through the mapped doorway and its collinear segments.
     ring = np.asarray(footprint.exterior.coords)
     door = np.asarray(south_door["east_south_m"])
@@ -152,6 +152,12 @@ def wheeler(footprint, south_door):
         normal *= -1
     width = east - west
     assert 55 < width < 70 and abs(limits.min()) > 5
+    return door, tangent, normal, west, east
+
+
+def wheeler(footprint, south_door):
+    door, tangent, normal, west, east = wheeler_wall_frame(footprint, south_door)
+    width = east - west
     floor = south_door["threshold_elevation_m"]
     groups = defaultdict(list)
     wall = Relief([door[0], floor, door[1]], tangent, normal, groups)

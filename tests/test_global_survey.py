@@ -5,6 +5,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import numpy as np
+import rasterio
+from rasterio.transform import from_origin
 
 from worldblox.global_survey import _available, _fetch_grid
 from worldblox.grid import Grid
@@ -60,6 +62,25 @@ class GlobalSurveyTests(unittest.TestCase):
                 next(Path(directory).rglob("terrain.npz")).write_bytes(b"bad snapshot")
                 with self.assertRaisesRegex(ValueError, "checksum"):
                     prepare_survey(self.grid, directory)
+
+    def test_frozen_tiffs_keep_public_provenance_and_skip_network(self):
+        with tempfile.TemporaryDirectory() as cache:
+            tile = Path(cache) / "frozen.tif"
+            with rasterio.open(
+                tile, "w", driver="GTiff", width=4, height=4, count=1,
+                dtype="uint8", crs="EPSG:4326", transform=from_origin(1.6, 48.4, .1, .1),
+            ) as out:
+                out.write(np.full((4, 4), 30, dtype=np.uint8), 1)
+
+            with patch("worldblox.global_survey._available", side_effect=AssertionError("network")):
+                ground, cover, info = _fetch_grid(
+                    self.grid, resolve_tile=lambda url: (True, "frozen version", str(tile))
+                )
+        np.testing.assert_array_equal(ground, 30)
+        np.testing.assert_array_equal(cover, 30)
+        self.assertEqual([s["layer"] for s in info["sources"]], ["dem30", "cover"])
+        self.assertTrue(all(s["url"].startswith("https://") for s in info["sources"]))
+        self.assertTrue(all(s["source_version"] == "frozen version" for s in info["sources"]))
 
     def test_permission_failure_is_not_absent_coverage(self):
         url = "https://example.test/tile.tif"

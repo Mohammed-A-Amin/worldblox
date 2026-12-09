@@ -1,0 +1,82 @@
+{
+  "title": "San Francisco North Beach",
+  "version": "sf-facades-1",
+  "bounds": [
+    -122.4132,
+    37.7971,
+    -122.406,
+    37.8029
+  ],
+  "views": {
+    "Washington Square": [
+      -122.4112,
+      37.7999,
+      -122.4095,
+      37.8016
+    ],
+    "Columbus and Broadway": [
+      -122.4076,
+      37.79725,
+      -122.40605,
+      37.79845
+    ],
+    "Green Street holdout": [
+      -122.40905,
+      37.7995,
+      -122.40715,
+      37.80045
+    ],
+    "Powell and Filbert": [
+      -122.41235,
+      37.8006,
+      -122.41075,
+      37.8023
+    ]
+  },
+  "families": {
+    "retail": [
+      "street_retail"
+    ],
+    "housing": [
+      "residential_bays",
+      "residential_bays",
+      "restrained"
+    ],
+    "low_housing": [
+      "residential_bays",
+      "residential_bays",
+      "wood_residential"
+    ],
+    "service": [
+      "service"
+    ]
+  },
+  "districts": [],
+  "wall_finishes": {
+    "residential_bays": [
+      "stucco",
+      "cream_siding",
+      "stucco",
+      "sage_siding"
+    ],
+    "wood_residential": [
+      "cream_siding",
+      "sage_siding",
+      "cedar"
+    ],
+    "street_retail": [
+      "stucco",
+      "sand_brick",
+      "stucco",
+      "cream_siding"
+    ]
+  },
+  "bay_pitch_scale": {},
+  "sources": [
+    "https://sfplanning.org/project/neighborhood-commercial-buildings-historic-context-statement",
+    "https://commons.wikimedia.org/?curid=24268699",
+    "https://commons.wikimedia.org/?curid=53956175",
+    "https://commons.wikimedia.org/?curid=53956191",
+    "https://commons.wikimedia.org/?curid=121496565"
+  ]
+}

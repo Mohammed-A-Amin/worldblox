@@ -96,7 +96,7 @@ def _window_samples(url, lon, lat, categorical):
         GDAL_HTTP_MAX_RETRY=3,
         GDAL_HTTP_RETRY_DELAY=1,
     ):
-        with rasterio.open("/vsicurl/" + url) as src:
+        with rasterio.open("/vsicurl/" + url if url.startswith(("http://", "https://")) else url) as src:
             # ETOPO uses the compound WGS84 + EGM2008 height CRS (EPSG:9518).
             wgs84 = CRS(src.crs).to_2d().equals(CRS(4326), ignore_axis_order=True)
             transform = src.transform
@@ -125,7 +125,7 @@ def _window_samples(url, lon, lat, categorical):
     )
 
 
-def _sample_layer(layer, lon, lat, wanted, evidence, absent=None):
+def _sample_layer(layer, lon, lat, wanted, evidence, absent=None, *, resolve_tile=None):
     values = np.full(lon.shape, np.nan, dtype="float32")
     if not np.any(wanted):
         return values
@@ -137,7 +137,11 @@ def _sample_layer(layer, lon, lat, wanted, evidence, absent=None):
     for west, south in sorted(set(zip(x.tolist(), y.tolist()))):
         ids = points[(x == west) & (y == south)]
         url = _tile_url(layer, west, south)
-        exists, version = _available(url)
+        if resolve_tile is None:
+            exists, version = _available(url)
+            location = url
+        else:
+            exists, version, location = resolve_tile(url)
         evidence.append(
             {"layer": layer, "url": url, "source_version": version, "available": exists}
         )
@@ -145,7 +149,7 @@ def _sample_layer(layer, lon, lat, wanted, evidence, absent=None):
             if absent is not None:
                 absent.flat[ids] = True
             continue
-        result = _window_samples(url, lon.flat[ids], lat.flat[ids], layer == "cover")
+        result = _window_samples(location, lon.flat[ids], lat.flat[ids], layer == "cover")
         if layer == "cover":
             result[result == 0] = np.nan
         values.flat[ids] = result
@@ -157,7 +161,8 @@ def _counts(values):
     return {str(k): int(n) for k, n in zip(classes, counts)}
 
 
-def _fetch_grid(grid):
+def _fetch_grid(grid, *, resolve_tile=None):
+    options = {"resolve_tile": resolve_tile} if resolve_tile is not None else {}
     cols = math.ceil((grid.width + 2 * MARGIN) / SPACING) + 1
     rows = math.ceil((grid.height + 2 * MARGIN) / SPACING) + 1
     x, z = np.meshgrid(
@@ -168,16 +173,16 @@ def _fetch_grid(grid):
     evidence = []
     absent30 = np.zeros(lon.shape, dtype=bool)
     absent90 = np.zeros(lon.shape, dtype=bool)
-    heights = _sample_layer("dem30", lon, lat, mask, evidence, absent30)
+    heights = _sample_layer("dem30", lon, lat, mask, evidence, absent30, **options)
     tiers = np.where(np.isfinite(heights), 30, 0).astype(np.uint16)
     missing = ~np.isfinite(heights)
-    coarse = _sample_layer("dem90", lon, lat, missing, evidence, absent90)
+    coarse = _sample_layer("dem90", lon, lat, missing, evidence, absent90, **options)
     fill = missing & np.isfinite(coarse)
     heights[fill], tiers[fill] = coarse[fill], 90
 
-    cover = _sample_layer("cover", lon, lat, mask, evidence)
+    cover = _sample_layer("cover", lon, lat, mask, evidence, **options)
     missing = ~np.isfinite(heights)
-    relief = _sample_layer("relief", lon, lat, missing, evidence)
+    relief = _sample_layer("relief", lon, lat, missing, evidence, **options)
     fill = missing & np.isfinite(relief)
     heights[fill], tiers[fill] = relief[fill], 450
     # Both Copernicus products omit ocean tiles. A 404 alone cannot identify water:
@@ -264,13 +269,14 @@ class GlobalSurvey:
     observed_ground = reference_ground = reference_surface = holdout_surface = surface
 
 
-def prepare_global_survey(grid, cache_dir):
+def prepare_global_survey(grid, cache_dir, *, resolve_tile=None):
     """Window public GeoTIFFs at native resolution and checksum the sampled snapshot."""
     folder = Path(cache_dir) / "global-survey-v2" / _fingerprint(grid)
     meta_file = folder / "sources.json"
     data_file = folder / "terrain.npz"
     if not meta_file.exists() or not data_file.exists():
-        heights, cover, info = _fetch_grid(grid)
+        options = {"resolve_tile": resolve_tile} if resolve_tile is not None else {}
+        heights, cover, info = _fetch_grid(grid, **options)
         stream = io.BytesIO()
         np.savez_compressed(stream, ground=heights, landcover=cover)
         payload = stream.getvalue()

@@ -32,6 +32,21 @@ def test_courtyard_and_narrow_wing_survive_glb_export():
     np.testing.assert_allclose(height[[1, 2]], [118.25, 117.95], atol=0.35)
 
 
+def test_courtyards_touching_at_one_corner_have_distinct_walls():
+    # The first courtyard touches the exterior and the second touches the first.
+    poly = Polygon(box(0, 0, 25, 20).exterior, holes=[
+        [(0, 10), (4, 7), (8, 10), (4, 13)],
+        [(8, 10), (12, 7), (16, 10), (12, 13)],
+    ])
+    [(_, mesh)], _ = build_building(poly, {}, SlopedSurvey())
+    mesh.vertices = mesh.vertices.astype(np.float32)
+    mesh.merge_vertices()
+    assert mesh.is_volume and mesh.nondegenerate_faces().all()
+    assert np.isnan(mesh_heights(mesh, np.array([[4., 10.], [12., 10.]]))).all()
+    floor_area = mesh.area_faces[mesh.face_normals[:, 1] < -.99].sum()
+    assert abs(floor_area - poly.area) < .0001
+
+
 def test_no_returns_use_tagged_feet_height_and_preserve_air_below_part():
     class NoRoof(SlopedSurvey):
         def surface(self, x, z):

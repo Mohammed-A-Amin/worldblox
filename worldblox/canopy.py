@@ -1,14 +1,14 @@
 """Infer additional tree crowns from coincident above-ground returns and vegetation."""
 
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import numpy as np
 import shapely
 from scipy import ndimage
 from shapely import Point, STRtree
 
-from .mapdata import Feature, Scenery
+from .mapdata import Feature
 from .terrain_fit import raster_centers
 
 # All distances are horizontal meters on the shared one-meter survey lattice.
@@ -263,6 +263,4 @@ def infer_survey_canopy(grid, survey, buildings, scenery, *, over_paths=False):
             }
         )
     index = STRtree([*scenery.index.geometries, *envelopes])
-    return Scenery(
-        scenery.features + extra, index, scenery.bounds, scenery.entrances, scenery.passage_links
-    ), {**report, "status": "evaluated"}
+    return replace(scenery, features=scenery.features + extra, index=index), {**report, "status": "evaluated"}
