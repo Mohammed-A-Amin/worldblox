@@ -1,0 +1,67 @@
+name: Publish report to Vercel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'report/site/**'
+      - '.github/workflows/publish-report.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worldblox-live-report
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the current report
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: refs/heads/main
+          path: source
+          sparse-checkout: report/site
+
+      - name: Check out the public deployment repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: Mohammed-A-Amin/worldblox-report-deploy
+          ref: refs/heads/main
+          path: publish
+          ssh-key: ${{ secrets.REPORT_MIRROR_DEPLOY_KEY }}
+
+      - name: Mirror the report files and trigger Vercel
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C source cat-file -e HEAD:report/site/index.html
+          # Reject symbolic links and submodules at the private-to-public boundary.
+          git -C source ls-tree -r HEAD:report/site | awk '
+            $1 !~ /^100(644|755)$/ || $2 != "blob" { bad = 1 }
+            END { if (bad) { print "The report must contain only regular files."; exit 1 } }
+          '
+          git -C publish rm -qr --ignore-unmatch -- .
+          git -C source ls-tree -rz --name-only HEAD:report/site |
+            rsync -rp --from0 --files-from=- source/report/site/ publish/
+          git -C publish add -f -A -- .
+          if git -C publish diff --cached --quiet; then
+            echo "The public report already matches main."
+            exit 0
+          fi
+
+          # A newer report push gets its own run. Unrelated pushes can proceed.
+          git -C source fetch --quiet --no-tags --depth=1 origin refs/heads/main
+          if ! git -C source diff --quiet HEAD FETCH_HEAD -- report/site .github/workflows/publish-report.yml; then
+            echo "A newer report or publishing workflow is on main."
+            exit 0
+          fi
+          git -C publish -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Publish Worldblox report"
+          git -C publish push origin HEAD:refs/heads/main

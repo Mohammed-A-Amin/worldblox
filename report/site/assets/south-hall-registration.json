@@ -1,0 +1,138 @@
+{
+  "source": "Daderot 2013, Wikimedia Commons, CC0",
+  "images": {
+    "east-b": {
+      "page": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04888.JPG",
+      "sha256": "9b9017f3dae1e24a68d222555628311666ee290c1092b8c9197af660d1bd274e"
+    },
+    "east-a": {
+      "page": "https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04885.JPG",
+      "sha256": "5126109e54794342ff74fad8b32455620264ef10f6a5eb8d5558ded2302dee68"
+    }
+  },
+  "method": "Team register_facade.py SIFT descriptor test, RANSAC and reprojection stages. Coordinates in pixels on the two 1000 px working images. H maps primary to peer.",
+  "replay_opencv": "5.0.0",
+  "ratio": 0.7,
+  "ransac_threshold_px": 3.0,
+  "primary_keypoints": 5448,
+  "peer_keypoints": 4220,
+  "candidates": 186,
+  "inliers": 43,
+  "inlier_median_px": 1.0875587064907826,
+  "inlier_p90_px": 2.1891246036441285,
+  "homography": [
+    [
+      2.3145235266294515,
+      0.014308282614401178,
+      -355.69939773894487
+    ],
+    [
+      0.5765903849379768,
+      1.8238474847313788,
+      -457.06073655750254
+    ],
+    [
+      0.0011243361721738974,
+      -2.474441253623312e-05,
+      1.0
+    ]
+  ],
+  "marked_feature_pairs": [
+    {
+      "number": 1,
+      "primary_px": [
+        291.1994934082031,
+        257.86175537109375
+      ],
+      "peer_px": [
+        243.09286499023438,
+        136.7366180419922
+      ],
+      "predicted_peer_px": [
+        243.7335562067574,
+        137.12271813658288
+      ],
+      "reprojection_error_px": 0.7480364416074318
+    },
+    {
+      "number": 2,
+      "primary_px": [
+        754.7611083984375,
+        499.0532531738281
+      ],
+      "peer_px": [
+        761.284423828125,
+        483.81976318359375
+      ],
+      "predicted_peer_px": [
+        761.5241053725812,
+        483.769186387894
+      ],
+      "reprojection_error_px": 0.24495970080025278
+    },
+    {
+      "number": 3,
+      "primary_px": [
+        739.6687622070312,
+        193.5395050048828
+      ],
+      "peer_px": [
+        742.452392578125,
+        177.88426208496094
+      ],
+      "predicted_peer_px": [
+        743.9322130601606,
+        176.48530067927445
+      ],
+      "reprojection_error_px": 2.0364090143319595
+    },
+    {
+      "number": 4,
+      "primary_px": [
+        156.69676208496094,
+        503.6427001953125
+      ],
+      "peer_px": [
+        14.806525230407715,
+        475.0868835449219
+      ],
+      "predicted_peer_px": [
+        12.189562162834978,
+        474.2186863825251
+      ],
+      "reprojection_error_px": 2.7572199784989064
+    },
+    {
+      "number": 5,
+      "primary_px": [
+        477.40185546875,
+        446.7432556152344
+      ],
+      "peer_px": [
+        495.4266052246094,
+        414.6736755371094
+      ],
+      "predicted_peer_px": [
+        495.27934505147107,
+        414.8874287284872
+      ],
+      "reprojection_error_px": 0.25956884523555684
+    },
+    {
+      "number": 6,
+      "primary_px": [
+        474.1375732421875,
+        219.93516540527344
+      ],
+      "peer_px": [
+        489.5548095703125,
+        142.56976318359375
+      ],
+      "predicted_peer_px": [
+        487.57968737949886,
+        142.3434245277257
+      ],
+      "reprojection_error_px": 1.9880485043842913
+    }
+  ]
+}

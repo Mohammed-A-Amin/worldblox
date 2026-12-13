@@ -1,0 +1,494 @@
+{
+  "description": "UC Berkeley roof evaluation. Original records preserved under separate keys so each Worldblox build is tied to its own scores.",
+  "presentation": {
+    "url": "https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.worldblox_berkeley_benchmark",
+    "slide": "Berkeley Benchmark",
+    "notes_and_chart_description": {
+      "paired_positions": 807,
+      "within_one_metre": {
+        "Worldblox V22": 606,
+        "Arnis Insane": 43
+      },
+      "above_twelve_metres": {
+        "Worldblox V22": 3,
+        "Arnis Insane": 80
+      }
+    }
+  },
+  "v22_vs_arnis_insane": {
+    "method": "The original Berkeley benchmark's 11 building IDs and observation positions. Vertical hits on archived Arnis insane shell triangles and the actual V22 native building meshes. Arnis shell bases registered to the same observed ground datum. Absolute error is on paired hits. The earlier airborne survey provides the reference surface, which can contain vegetation or temporal differences. Visuals are centered on South Hall and Sather Tower. The roof sample covers a separate campus cohort. The survey reference predates both builds and may overlap with data inspected during V22 refinement.",
+    "stats": {
+      "buildings": 11,
+      "target_positions": 1113,
+      "paired_hits": 807,
+      "arnis_hits": 807,
+      "worldblox_hits": 807,
+      "arnis_paired_median_abs_m": 3.7119853210449207,
+      "arnis_paired_p90_abs_m": 10.722779144287077,
+      "worldblox_paired_median_abs_m": 0.17692327278186326,
+      "worldblox_paired_p90_abs_m": 2.703908682474861
+    },
+    "building_results": {
+      "w267565292": {
+        "name": "w267565292",
+        "buildings": 1,
+        "target_positions": 20,
+        "paired_hits": 0,
+        "arnis_hits": 0,
+        "worldblox_hits": 0,
+        "arnis_paired_median_abs_m": null,
+        "arnis_paired_p90_abs_m": null,
+        "worldblox_paired_median_abs_m": null,
+        "worldblox_paired_p90_abs_m": null
+      },
+      "w473598493": {
+        "name": "w473598493",
+        "buildings": 1,
+        "target_positions": 25,
+        "paired_hits": 25,
+        "arnis_hits": 25,
+        "worldblox_hits": 25,
+        "arnis_paired_median_abs_m": 5.29684219360351,
+        "arnis_paired_p90_abs_m": 5.418833160400385,
+        "worldblox_paired_median_abs_m": 0.0983428955078125,
+        "worldblox_paired_p90_abs_m": 2.478353881835938
+      },
+      "w473598418": {
+        "name": "w473598418",
+        "buildings": 1,
+        "target_positions": 34,
+        "paired_hits": 34,
+        "arnis_hits": 34,
+        "worldblox_hits": 34,
+        "arnis_paired_median_abs_m": 3.7931446838378804,
+        "arnis_paired_p90_abs_m": 4.504146270751943,
+        "worldblox_paired_median_abs_m": 0.31924437522889093,
+        "worldblox_paired_p90_abs_m": 0.7902252292632965
+      },
+      "w1013182110": {
+        "name": "w1013182110",
+        "buildings": 1,
+        "target_positions": 46,
+        "paired_hits": 46,
+        "arnis_hits": 46,
+        "worldblox_hits": 46,
+        "arnis_paired_median_abs_m": 2.304322357177739,
+        "arnis_paired_p90_abs_m": 2.3643351745605514,
+        "worldblox_paired_median_abs_m": 0.10356134414672624,
+        "worldblox_paired_p90_abs_m": 3.1885680580139137
+      },
+      "w473599692": {
+        "name": "Foothill Hillside 9",
+        "buildings": 1,
+        "target_positions": 50,
+        "paired_hits": 50,
+        "arnis_hits": 50,
+        "worldblox_hits": 50,
+        "arnis_paired_median_abs_m": 1.6488258361816577,
+        "arnis_paired_p90_abs_m": 2.693827056884783,
+        "worldblox_paired_median_abs_m": 0.39221094708221926,
+        "worldblox_paired_p90_abs_m": 0.9283715923254164
+      },
+      "w473598572": {
+        "name": "w473598572",
+        "buildings": 1,
+        "target_positions": 68,
+        "paired_hits": 28,
+        "arnis_hits": 28,
+        "worldblox_hits": 28,
+        "arnis_paired_median_abs_m": 8.038532257080078,
+        "arnis_paired_p90_abs_m": 8.159531402587891,
+        "worldblox_paired_median_abs_m": 0.14720766027966903,
+        "worldblox_paired_p90_abs_m": 0.5362959207270607
+      },
+      "w473598462": {
+        "name": "Alpha Phi",
+        "buildings": 1,
+        "target_positions": 92,
+        "paired_hits": 92,
+        "arnis_hits": 92,
+        "worldblox_hits": 92,
+        "arnis_paired_median_abs_m": 8.892944488525387,
+        "arnis_paired_p90_abs_m": 9.896942291259762,
+        "worldblox_paired_median_abs_m": 0.1636576516199142,
+        "worldblox_paired_p90_abs_m": 3.9096357551042518
+      },
+      "w473598508": {
+        "name": "w473598508",
+        "buildings": 1,
+        "target_positions": 101,
+        "paired_hits": 101,
+        "arnis_hits": 101,
+        "worldblox_hits": 101,
+        "arnis_paired_median_abs_m": 5.738011627197267,
+        "arnis_paired_p90_abs_m": 8.268010406494142,
+        "worldblox_paired_median_abs_m": 0.16973454661730614,
+        "worldblox_paired_p90_abs_m": 1.274066369666059
+      },
+      "w1371942534": {
+        "name": "Earl F. Cheit Hall",
+        "buildings": 1,
+        "target_positions": 128,
+        "paired_hits": 128,
+        "arnis_hits": 128,
+        "worldblox_hits": 128,
+        "arnis_paired_median_abs_m": 3.220025939941408,
+        "arnis_paired_p90_abs_m": 5.3149731445312485,
+        "worldblox_paired_median_abs_m": 1.8062138635503828,
+        "worldblox_paired_p90_abs_m": 5.999352213076321
+      },
+      "w431329071": {
+        "name": "Bauer Wurster Hall",
+        "buildings": 1,
+        "target_positions": 213,
+        "paired_hits": 213,
+        "arnis_hits": 213,
+        "worldblox_hits": 213,
+        "arnis_paired_median_abs_m": 1.5837519836425713,
+        "arnis_paired_p90_abs_m": 2.75174972534179,
+        "worldblox_paired_median_abs_m": 0.07491302490234375,
+        "worldblox_paired_p90_abs_m": 1.143089294433594
+      },
+      "w319200451": {
+        "name": "National Energy Research Scientific Computing Center (NERSC)",
+        "buildings": 1,
+        "target_positions": 336,
+        "paired_hits": 90,
+        "arnis_hits": 90,
+        "worldblox_hits": 90,
+        "arnis_paired_median_abs_m": 24.93860794067382,
+        "arnis_paired_p90_abs_m": 25.099611053466788,
+        "worldblox_paired_median_abs_m": 0.17010590032317907,
+        "worldblox_paired_p90_abs_m": 5.025111628676991
+      }
+    },
+    "v22_native_sha256": "518c1a62d9c75d3f7483b4587e984d735d8cf8cf9fe9f122e2867373a5b297e3",
+    "arnis_commit": "ff7984f990336da1d9f303d54b3f2e223bfdab35",
+    "arnis_profile": "insane",
+    "meters_per_stud": 0.28,
+    "camera_east_up_south_m": {
+      "center": [
+        -8,
+        35,
+        7
+      ],
+      "eye": [
+        94,
+        153,
+        190
+      ],
+      "target": [
+        -12,
+        53,
+        9
+      ],
+      "fov": 42.5
+    },
+    "campanile": {
+      "height_metric": "Vertical extent of each named building mesh. Arnis has only the low shell at this site. The measured V22 extent spans its seven visible landmark mesh groups.",
+      "arnis_mesh_m": 8.865558624267578,
+      "v22_mesh_m": 89.29570007324219,
+      "uc_berkeley_reported_m": 93.5736,
+      "reference": "https://visit.berkeley.edu/campus-attractions/campanile"
+    },
+    "image_method": "Matched Blender renders of the Arnis insane-profile compiled mesh preview and the full Berkeley V22 native mesh payload. Camera and lighting are identical. The V22 render includes all 66 campus tiles and every visible mesh and facade instance from the payload. The skyline beyond the campus extent is outside the generated area.",
+    "v22_render_inventory": {
+      "tiles": 66,
+      "non_proxy_scene_meshes": 6102,
+      "facade_instances": 39805
+    }
+  },
+  "earlier_frozen_policy_vs_arnis_balanced": {
+    "method": "Vertical double-sided first hits on decoded Arnis shellMesh and reloaded Worldblox GLB. Arnis building bases aligned to Worldblox ground, retaining minHeight. Errors are absolute vertical discrepancies on the intersection of shell hits against airborne surface proxies; height only, unscored points and unmatched IDs remain in coverage denominators.",
+    "source_snapshot": {
+      "map": {
+        "https://api.openstreetmap.org/api/0.6/map.json?bbox=-122.2680,37.8672,-122.2482,37.8763": "721ae133876248b8728d4782737cdef8d07da17004c53ddebf5ecd0063bb8cd8",
+        "https://api.openstreetmap.org/api/0.6/relation/10610173/full.json": "4293b811f2a07d936b23b5300367145370234804cfb844392f2d8e1affec92e1"
+      },
+      "survey": "0b48bb3478b8e52dd8ef00370e6e3af201c8156bd14c15ababdcade7cce02760"
+    },
+    "arnis_meta": {
+      "worldName": "ExportedWorld",
+      "generator": "arbx_roblox_export",
+      "source": "pipeline-export",
+      "metersPerStud": 0.28,
+      "chunkSizeStuds": 256,
+      "bbox": {
+        "minLat": 37.8681,
+        "minLon": -122.267,
+        "maxLat": 37.8754,
+        "maxLon": -122.2492
+      },
+      "totalFeatures": 6944,
+      "notes": [
+        "exported via chunker from features"
+      ]
+    },
+    "arnis_manifest_sha256": "dd5bdb33295b7e10a57f2c6332062a7099b107f0d53de609be39cb768c73afc0",
+    "arnis_chunks": 437,
+    "arnis_building_ids": 384,
+    "frozen_policy": "r3-a6",
+    "policy_sha256": "236d30a3596714460e4a4bc9dcc48e08c5950cc3b825fdabd1e5d92cd48d5dea",
+    "all": {
+      "buildings": 11,
+      "target_positions": 1113,
+      "paired_hits": 807,
+      "arnis_hits": 807,
+      "worldblox_hits": 1113,
+      "arnis_paired_median_abs_m": 3.7119853210449207,
+      "arnis_paired_p90_abs_m": 10.722779144287077,
+      "worldblox_paired_median_abs_m": 0.2743637167721005,
+      "worldblox_paired_p90_abs_m": 1.1241002911804117
+    },
+    "by_reference": {
+      "independent earlier airborne survey": {
+        "buildings": 11,
+        "target_positions": 1113,
+        "paired_hits": 807,
+        "arnis_hits": 807,
+        "worldblox_hits": 1113,
+        "arnis_paired_median_abs_m": 3.7119853210449207,
+        "arnis_paired_p90_abs_m": 10.722779144287077,
+        "worldblox_paired_median_abs_m": 0.2743637167721005,
+        "worldblox_paired_p90_abs_m": 1.1241002911804117
+      }
+    },
+    "per_building": {
+      "w267565292": {
+        "arnis_id": "osm_267565292",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 20,
+        "paired_hits": 0,
+        "arnis_hits": 0,
+        "worldblox_hits": 20,
+        "arnis_paired_median_abs_m": null,
+        "arnis_paired_p90_abs_m": null,
+        "worldblox_paired_median_abs_m": null,
+        "worldblox_paired_p90_abs_m": null
+      },
+      "w473598493": {
+        "arnis_id": "osm_473598493",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 25,
+        "paired_hits": 25,
+        "arnis_hits": 25,
+        "worldblox_hits": 25,
+        "arnis_paired_median_abs_m": 5.29684219360351,
+        "arnis_paired_p90_abs_m": 5.418833160400385,
+        "worldblox_paired_median_abs_m": 0.20263924310975767,
+        "worldblox_paired_p90_abs_m": 1.2050771217043414
+      },
+      "w473598418": {
+        "arnis_id": "osm_473598418",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 34,
+        "paired_hits": 34,
+        "arnis_hits": 34,
+        "worldblox_hits": 34,
+        "arnis_paired_median_abs_m": 3.7931446838378804,
+        "arnis_paired_p90_abs_m": 4.504146270751943,
+        "worldblox_paired_median_abs_m": 0.26010802984882275,
+        "worldblox_paired_p90_abs_m": 0.9037403790857552
+      },
+      "w1013182110": {
+        "arnis_id": "osm_1013182110",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 46,
+        "paired_hits": 46,
+        "arnis_hits": 46,
+        "worldblox_hits": 46,
+        "arnis_paired_median_abs_m": 2.304322357177739,
+        "arnis_paired_p90_abs_m": 2.3643351745605514,
+        "worldblox_paired_median_abs_m": 0.4659474910341004,
+        "worldblox_paired_p90_abs_m": 2.6533443665880156
+      },
+      "w473599692": {
+        "arnis_id": "osm_473599692",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 50,
+        "paired_hits": 50,
+        "arnis_hits": 50,
+        "worldblox_hits": 50,
+        "arnis_paired_median_abs_m": 1.6488258361816577,
+        "arnis_paired_p90_abs_m": 2.693827056884783,
+        "worldblox_paired_median_abs_m": 0.3549978679280059,
+        "worldblox_paired_p90_abs_m": 0.7790231731973591
+      },
+      "w473598572": {
+        "arnis_id": "osm_473598572",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 68,
+        "paired_hits": 28,
+        "arnis_hits": 28,
+        "worldblox_hits": 68,
+        "arnis_paired_median_abs_m": 8.038532257080078,
+        "arnis_paired_p90_abs_m": 8.159531402587891,
+        "worldblox_paired_median_abs_m": 0.09551357001134164,
+        "worldblox_paired_p90_abs_m": 0.39928296692880283
+      },
+      "w473598462": {
+        "arnis_id": "osm_473598462",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 92,
+        "paired_hits": 92,
+        "arnis_hits": 92,
+        "worldblox_hits": 92,
+        "arnis_paired_median_abs_m": 8.892944488525387,
+        "arnis_paired_p90_abs_m": 9.896942291259762,
+        "worldblox_paired_median_abs_m": 0.31471210854269316,
+        "worldblox_paired_p90_abs_m": 1.42921966849444
+      },
+      "w473598508": {
+        "arnis_id": "osm_473598508",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 101,
+        "paired_hits": 101,
+        "arnis_hits": 101,
+        "worldblox_hits": 101,
+        "arnis_paired_median_abs_m": 5.738011627197267,
+        "arnis_paired_p90_abs_m": 8.268010406494142,
+        "worldblox_paired_median_abs_m": 0.2624973959139396,
+        "worldblox_paired_p90_abs_m": 0.8962954528290794
+      },
+      "w1371942534": {
+        "arnis_id": "osm_1371942534",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 128,
+        "paired_hits": 128,
+        "arnis_hits": 128,
+        "worldblox_hits": 128,
+        "arnis_paired_median_abs_m": 3.220025939941408,
+        "arnis_paired_p90_abs_m": 5.3149731445312485,
+        "worldblox_paired_median_abs_m": 0.41805760151887483,
+        "worldblox_paired_p90_abs_m": 0.7879876477204419
+      },
+      "w431329071": {
+        "arnis_id": "osm_431329071",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 213,
+        "paired_hits": 213,
+        "arnis_hits": 213,
+        "worldblox_hits": 213,
+        "arnis_paired_median_abs_m": 1.5837519836425713,
+        "arnis_paired_p90_abs_m": 2.75174972534179,
+        "worldblox_paired_median_abs_m": 0.19683532546437732,
+        "worldblox_paired_p90_abs_m": 0.9542452935903929
+      },
+      "w319200451": {
+        "arnis_id": "osm_319200451",
+        "shell_in_manifest": true,
+        "reference": "independent earlier airborne survey",
+        "buildings": 1,
+        "target_positions": 336,
+        "paired_hits": 90,
+        "arnis_hits": 90,
+        "worldblox_hits": 336,
+        "arnis_paired_median_abs_m": 24.93860794067382,
+        "arnis_paired_p90_abs_m": 25.099611053466788,
+        "worldblox_paired_median_abs_m": 0.14199252348028324,
+        "worldblox_paired_p90_abs_m": 3.774191176147859
+      }
+    }
+  },
+  "arnis_balanced_and_insane_payload_audit": {
+    "bbox": {
+      "minLat": 37.8681,
+      "minLon": -122.267,
+      "maxLat": 37.8754,
+      "maxLon": -122.2492
+    },
+    "meters_per_stud": 0.28,
+    "balanced": {
+      "counts": {
+        "terrain_cells": 1789952,
+        "buildings": 384,
+        "roads": 4392,
+        "rails": 0,
+        "water": 92,
+        "props": 931,
+        "landuse": 333,
+        "barriers": 375,
+        "buildings_with_roof_color": 0,
+        "shell_triangles": 4904544,
+        "material_grid_cells": 815104,
+        "chunks": 437
+      },
+      "terrain_materials": {
+        "Grass": 702122,
+        "Asphalt": 33319,
+        "Brick": 14319,
+        "Limestone": 10152,
+        "LeafyGrass": 48977,
+        "SmoothPlastic": 1587,
+        "Mud": 169,
+        "Water": 1699,
+        "Concrete": 1631,
+        "Sandstone": 1129
+      }
+    },
+    "maximum": {
+      "counts": {
+        "terrain_cells": 28639232,
+        "material_grid_cells": 28639232,
+        "buildings": 384,
+        "roads": 4392,
+        "rails": 0,
+        "water": 92,
+        "props": 931,
+        "landuse": 333,
+        "barriers": 375,
+        "buildings_with_roof_color": 384,
+        "shell_triangles": 4904544,
+        "chunks": 437
+      },
+      "terrain_materials": {
+        "Concrete": 3045025,
+        "Pavement": 4218012,
+        "Asphalt": 7451319,
+        "Ground": 2345660,
+        "Rock": 1918906,
+        "LeafyGrass": 8427828,
+        "Grass": 768537,
+        "Brick": 229137,
+        "Limestone": 161785,
+        "SmoothPlastic": 25398,
+        "Mud": 2713,
+        "Water": 27282,
+        "Sandstone": 17630
+      }
+    },
+    "same_chunk_ids": true,
+    "matching_building_geometry": 384
+  },
+  "arnis_insane_and_direct_aerial_overlay_audit": {
+    "verified_textures": 437,
+    "texture_dimensions": [
+      512,
+      512
+    ],
+    "black_pixels": 0,
+    "base_payloads_identical": 437,
+    "terrain_over_60000_vertices": 437,
+    "terrain_over_20000_faces": 437
+  }
+}

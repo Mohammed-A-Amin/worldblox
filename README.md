@@ -2,9 +2,13 @@
 
 Worldblox turns a WGS84 rectangle into real-scale exterior meshes for Roblox Studio. The first build covers a 1,566 × 810 m rectangle around UC Berkeley, including the main campus, Greek Theatre and Memorial Stadium. Coordinates determine the boundary. Assets include every part of the agreed rectangle, including the blocks on its edges.
 
+[Live CS180 report](https://worldblox-cs180.vercel.app/) · [Edit and deploy the report](report/README.md) · [Submission PDF](report/Worldblox-Team-52.pdf)
+
 [Teammate handoff](HANDOFF.md) · [Progress report and visual comparisons](WORLDBLOX.md) · [Repository agent skill](.agents/skills/worldblox-generator/SKILL.md)
 
 [Generation trial ledger](research/TRIALS.md) · [Regional generation strategy](research/region-to-roblox.md)
+
+The [report checks](research/report-checks/README.md), [Jev evaluation](research/transfer/san-francisco/jev-evaluation/README.md) and [historical experiment scripts](research/experiment-archive/README.md) are in `research/`. The [generator package](worldblox/) and [its tests](tests/) are separate from the [editable report](report/site/index.html).
 
 ## Generate the Berkeley campus
 

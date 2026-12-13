@@ -1,0 +1,9 @@
+tile_name,cell_x,cell_z,total_assignments,map_only_generic,map_only_specific,with_parcels_generic,with_parcels_specific,with_parcels_projecting_bays,with_parcels_retail
+North Beach and Washington Square,41,17,121,112,9,53,68,32,32
+Mission near 24th Street,38,37,145,144,1,66,79,46,28
+Mission near Capp and 20th,38,35,94,90,4,40,54,29,18
+Financial District core,44,20,68,64,4,25,43,0,7
+Central SoMa,42,26,91,77,14,41,50,25,14
+Alamo Square,33,27,83,81,2,22,61,49,4
+Western Addition outside pilot,33,24,31,23,8,13,18,4,12
+Tenderloin outside pilot,40,23,67,64,3,38,29,21,8

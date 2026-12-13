@@ -1,0 +1,769 @@
+{
+  "after": {
+    "facade_placements": 24510,
+    "place_sha256": "f5b2fa5d8dba8e4543d414422258e18ed60706561bfe021a7939614d470ddc7d",
+    "receipt_sha256": "d7e20a390415230562900cfeb4552c1c430b850209e8c0e5de05dbc83bc49dd4",
+    "recessed_openings": 25324,
+    "walls": 3912
+  },
+  "applied_responses": 29,
+  "baseline_note": "Fixed-rule fallback run with no matched cached responses, verified against the original archived district placements.",
+  "before": {
+    "facade_placements": 24425,
+    "place_sha256": "629aea955d8097ed00c6a3bf35f1efaf454cfcaa98cc3bc8660648cbc9fb6db8",
+    "receipt_sha256": "af8bbaa3998e1249b536efafbb7c517b940c9f6689887e5c3ead6f32b5d1c9b8",
+    "recessed_openings": 25385,
+    "walls": 3912
+  },
+  "buildings_with_changed_module_counts": 22,
+  "cached_responses": 31,
+  "changed_buildings": [
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 1,
+        "Inset-BayWindow": 4,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "SillBand": 2
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 1,
+        "Inset-Entry": 1,
+        "Inset-TallSash": 5
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.16,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.21,
+          "employment": 0.2,
+          "housing": 0.33,
+          "retail": 0.2,
+          "service": 0.06
+        },
+        "request_sha256": "5943ff292d703bac258e87e5916f5a8a2c062a384b464d7edd5fc35d69f49f01",
+        "status": "cached"
+      },
+      "osm_id": "w1245636263"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 2,
+        "SillBand": 1
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-Entry": 1,
+        "Inset-Sash": 4,
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.32,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.07,
+          "employment": 0.06,
+          "housing": 0.46,
+          "retail": 0.39,
+          "service": 0.02
+        },
+        "request_sha256": "5071e6d18c72fc4fb662f856d29f0d18510412bd03f310e8f045b29e0b0778b5",
+        "status": "cached"
+      },
+      "osm_id": "w257000922"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 3,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 6,
+        "SillBand": 2
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-Sash": 6,
+        "Inset-TallSash": 6
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.32,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.12,
+          "employment": 0.08,
+          "housing": 0.46,
+          "retail": 0.32,
+          "service": 0.02
+        },
+        "request_sha256": "60a37f05208aea4ea304872c1929b7d3c2aa8bfc84e3c2a93501168759af44b4",
+        "status": "cached"
+      },
+      "osm_id": "w262102558"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 7,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 9,
+        "SillBand": 2
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-BrickTwin": 3,
+        "Inset-Entry": 1,
+        "Inset-Sash": 3,
+        "Inset-TallSash": 5
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.52,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.06,
+          "employment": 0.06,
+          "housing": 0.62,
+          "retail": 0.25,
+          "service": 0.01
+        },
+        "request_sha256": "881e9e6045ca3db0c7f9a49773619d469cdafb26c74d3f1800dbc91211814032",
+        "status": "cached"
+      },
+      "osm_id": "w262104208"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 7,
+        "Inset-BayWindow": 4,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 5,
+        "SillBand": 4
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 7,
+        "Inset-BrickTwin": 2,
+        "Inset-Entry": 1,
+        "Inset-Sash": 2,
+        "Inset-TallSash": 2
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.4,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.09,
+          "employment": 0.06,
+          "housing": 0.52,
+          "retail": 0.3,
+          "service": 0.03
+        },
+        "request_sha256": "c6e0d3d118eb2cab06c54e53a9ceb0d1d3f36ba660d68e7a707b2d2e7dff52c3",
+        "status": "cached"
+      },
+      "osm_id": "w262121242"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 5,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 4,
+        "SillBand": 3
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-BrickTwin": 4,
+        "Inset-Entry": 1,
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.25,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.17,
+          "employment": 0.21,
+          "housing": 0.4,
+          "retail": 0.17,
+          "service": 0.05
+        },
+        "request_sha256": "f132cde60ef83a5528a4453d986c8c9cae2be40c7623eb675cb1000f0faddaf5",
+        "status": "cached"
+      },
+      "osm_id": "w262246878"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "Inset-BayWindow": 1,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 7,
+        "SillBand": 2
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "Inset-BrickTwin": 3,
+        "Inset-Entry": 1,
+        "Inset-Sash": 4,
+        "Inset-TallSash": 2
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.1,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.15,
+          "employment": 0.26,
+          "housing": 0.28,
+          "retail": 0.23,
+          "service": 0.08
+        },
+        "request_sha256": "b997c036da18b0316c0bb4603755934fb5288bb2412932ea33a8479acfcb872d",
+        "status": "cached"
+      },
+      "osm_id": "w262246885"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 3,
+        "Inset-BayWindow": 1,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 4,
+        "SillBand": 3
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 3,
+        "Inset-BrickTwin": 4,
+        "Inset-Entry": 1,
+        "Inset-TallSash": 2
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.25,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.12,
+          "employment": 0.21,
+          "housing": 0.4,
+          "retail": 0.22,
+          "service": 0.05
+        },
+        "request_sha256": "7e7193ab9a6c0c6dfbf72cd772fc95d294c6414313d25d702199fd8bbc802153",
+        "status": "cached"
+      },
+      "osm_id": "w262246902"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 6,
+        "Inset-BayWindow": 10,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 16,
+        "SillBand": 3
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 6,
+        "Inset-BrickTwin": 8,
+        "Inset-Entry": 1,
+        "Inset-Sash": 12,
+        "Inset-TallSash": 11
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.27,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.24,
+          "employment": 0.2,
+          "housing": 0.42,
+          "retail": 0.12,
+          "service": 0.02
+        },
+        "request_sha256": "685ad3b34670c628e76d31e5b9512eac4dac26a479fffef62c33e6e265c66f42",
+        "status": "cached"
+      },
+      "osm_id": "w262246940"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 4,
+        "Inset-BayWindow": 2,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 9,
+        "SillBand": 5
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 4,
+        "Inset-BrickTwin": 5,
+        "Inset-Entry": 1,
+        "Inset-Sash": 3,
+        "Inset-TallSash": 7
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.2,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.16,
+          "employment": 0.19,
+          "housing": 0.36,
+          "retail": 0.2,
+          "service": 0.09
+        },
+        "request_sha256": "188eac6c5ff1fa76823b0d69b2c341149d0b5369da193c9156a747cbeb5a776e",
+        "status": "cached"
+      },
+      "osm_id": "w262251279"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "Inset-BayWindow": 2,
+        "Inset-BrickTwin": 1,
+        "SillBand": 1
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.14,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.12,
+          "employment": 0.26,
+          "housing": 0.31,
+          "retail": 0.25,
+          "service": 0.06
+        },
+        "request_sha256": "ec52bc9f351064f3d94d35acfbe247d6a151b6a1456e570800d877f368d5ec5f",
+        "status": "cached"
+      },
+      "osm_id": "w262257194"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 10,
+        "Inset-BayWindow": 8,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 14,
+        "SillBand": 7
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 10,
+        "Inset-BrickTwin": 12,
+        "Inset-Entry": 1,
+        "Inset-TallSash": 14
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.2,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.17,
+          "employment": 0.27,
+          "housing": 0.36,
+          "retail": 0.17,
+          "service": 0.03
+        },
+        "request_sha256": "c5b4f8c19d236b2e507bb9ea8f29e62470d8bc2760851aa46d9c0daa46a0760c",
+        "status": "cached"
+      },
+      "osm_id": "w262269843"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 3,
+        "Inset-BayWindow": 8,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 32,
+        "SillBand": 6
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 3,
+        "Inset-BrickTwin": 8,
+        "Inset-Sash": 9,
+        "Inset-TallSash": 14
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.2,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.19,
+          "employment": 0.21,
+          "housing": 0.36,
+          "retail": 0.14,
+          "service": 0.1
+        },
+        "request_sha256": "a6e538a646f2f63fe663891c74b33d14cd5cd048b0b6bde721a39ff123618414",
+        "status": "cached"
+      },
+      "osm_id": "w262273475"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 9,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 6,
+        "SillBand": 5
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-BrickTwin": 4,
+        "Inset-TallSash": 7
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.18,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.15,
+          "employment": 0.25,
+          "housing": 0.34,
+          "retail": 0.2,
+          "service": 0.06
+        },
+        "request_sha256": "ea902600f33cf9ee62135b91990873ba14e11d907a15409ed15ff6678c3fb2b1",
+        "status": "cached"
+      },
+      "osm_id": "w262273483"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 7,
+        "Inset-BayWindow": 4,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 15,
+        "SillBand": 7
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 7,
+        "Inset-BrickTwin": 18,
+        "Inset-Entry": 1,
+        "Inset-TallSash": 8
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.34,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.1,
+          "employment": 0.22,
+          "housing": 0.47,
+          "retail": 0.15,
+          "service": 0.06
+        },
+        "request_sha256": "972ee09424154975867b33f33db14af3ac9adaabbfc21d5638560b5d53d5d43e",
+        "status": "cached"
+      },
+      "osm_id": "w262284462"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 4,
+        "Inset-BayWindow": 2,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 8,
+        "SillBand": 4
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 4,
+        "Inset-BrickTwin": 4,
+        "Inset-Entry": 1,
+        "Inset-Sash": 4,
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.19,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.22,
+          "employment": 0.2,
+          "housing": 0.35,
+          "retail": 0.17,
+          "service": 0.06
+        },
+        "request_sha256": "1ae86a5d1ef2af59458491ed66557a22fb510164bef8f5f43a6268820070838e",
+        "status": "cached"
+      },
+      "osm_id": "w262285549"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "Inset-BayWindow": 2,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 3,
+        "SillBand": 1
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "Inset-Entry": 1,
+        "Inset-Sash": 3,
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.32,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.13,
+          "employment": 0.23,
+          "housing": 0.46,
+          "retail": 0.14,
+          "service": 0.04
+        },
+        "request_sha256": "67726d6fc373d7be11bc4142f8516f4ba285ce31e782d9a952ca0d6a179898c7",
+        "status": "cached"
+      },
+      "osm_id": "w262562760"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 4,
+        "Inset-BayWindow": 3,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 9,
+        "SillBand": 4
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 4,
+        "Inset-BrickTwin": 6,
+        "Inset-Sash": 3,
+        "Inset-TallSash": 4
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.24,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.13,
+          "employment": 0.22,
+          "housing": 0.39,
+          "retail": 0.22,
+          "service": 0.04
+        },
+        "request_sha256": "a618e1f2469cb6e4da6413d3eceebd0060a83a1cd1b894490cc4fe41532deb3f",
+        "status": "cached"
+      },
+      "osm_id": "w262566674"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 8,
+        "Inset-BayWindow": 1,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 14,
+        "SillBand": 4
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 8,
+        "Inset-Entry": 1,
+        "Inset-Sash": 2,
+        "Inset-TallSash": 17
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.39,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.22,
+          "employment": 0.05,
+          "housing": 0.51,
+          "retail": 0.2,
+          "service": 0.02
+        },
+        "request_sha256": "5b695266d938f40bc3b399e3a79ffa9408e6dfb714bb390af9dd6e9eb314c9b6",
+        "status": "cached"
+      },
+      "osm_id": "w262579882"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 14,
+        "Inset-BayWindow": 14,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 41,
+        "SillBand": 7
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 14,
+        "Inset-BrickTwin": 6,
+        "Inset-Entry": 1,
+        "Inset-Sash": 6,
+        "Inset-TallSash": 35
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.2,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.19,
+          "employment": 0.24,
+          "housing": 0.36,
+          "retail": 0.15,
+          "service": 0.06
+        },
+        "request_sha256": "802b8ddc370f3aac3ecd465a1e83ce0000239c7c39375c8d64cdfe7aadcdae1b",
+        "status": "cached"
+      },
+      "osm_id": "w262579883"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 2,
+        "Inset-BrickTwin": 1,
+        "Inset-HouseEntry": 1,
+        "Inset-Sash": 1,
+        "SillBand": 1
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-Entry": 1,
+        "Inset-Sash": 1,
+        "Inset-TallSash": 3
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.32,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.11,
+          "employment": 0.21,
+          "housing": 0.46,
+          "retail": 0.17,
+          "service": 0.05
+        },
+        "request_sha256": "4f7a8a1f88c8531d262408a45629ed296dc3b433089378263c24fc47e24902e1",
+        "status": "cached"
+      },
+      "osm_id": "w262579886"
+    },
+    {
+      "after_family": "residential_bays",
+      "after_modules": {
+        "BaseCourse": 2,
+        "Inset-BayWindow": 3,
+        "Inset-BrickTwin": 1,
+        "Inset-Sash": 6,
+        "SillBand": 3
+      },
+      "before_family": "restrained",
+      "before_modules": {
+        "BaseCourse": 2,
+        "Inset-BrickTwin": 3,
+        "Inset-Sash": 3,
+        "Inset-TallSash": 4
+      },
+      "jev": {
+        "applied": true,
+        "choice": "housing",
+        "confidence": 0.45,
+        "model": "jev-1.14.0",
+        "probabilities": {
+          "abstain": 0.05,
+          "employment": 0.08,
+          "housing": 0.56,
+          "retail": 0.29,
+          "service": 0.02
+        },
+        "request_sha256": "e5789c73db758aff3e24cca238501f7d40ab5d44ff97eddbef5d4c1c2600ee5b",
+        "status": "cached"
+      },
+      "osm_id": "w262585108"
+    }
+  ],
+  "compiled_features": 1146,
+  "family_changes": 22,
+  "inputs": {
+    "placement_question_sha256": "2b01b22443f8c22c57d5113f67d1028297bac80f62656e18f7737499c4e92269",
+    "source_project_commit": "6f393658281652b117472088debaf26826b2f77b",
+    "washington_square_blinded_sha256": "312d16c5949bd3051027cd5e34112cad426dfd7194a52cba160c13cd7b5bf717",
+    "washington_square_returned_sha256": "685dd821824e729541aa22ef4fdc26d7e6a4b3b36ed7a2a1a23d1e6a1bb92358"
+  },
+  "original_archive": {
+    "compressed_sha256": "4228704a002e791dc3dc9f98b3020c3a3985cd0b785b680ac47e7e66c265328d",
+    "matches_all_baseline_placement_records": true,
+    "place_sha256": "ffe664b908450cc6b1323dc8078e02b77161d78a2923d92e82147a4a01f993de"
+  },
+  "readback": "Decoded the FacadeBatches from both produced RBXLX files. Counted placed mesh-kit instances for each building ID.",
+  "study": "Washington Square native-place replay",
+  "unit": "1,146 compiled building and building-part IDs in district x16_z6"
+}

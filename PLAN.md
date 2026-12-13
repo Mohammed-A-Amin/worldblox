@@ -1,5 +1,15 @@
 # Worldblox implementation plan
 
+## Report publishing and teammate handoff
+
+- **Goal.** Keep the report, generator and Jev integration on the team’s private `main` and publish the report on Vercel.
+- **Requirements and acceptance checks.** Preserve the original public link and every report asset. Trace a push through GitHub Actions to a ready Vercel production deployment. Verify the live article, evidence download, media and legacy routes.
+- **Constraints and assumptions.** All three teammates have GitHub write access. The personal Vercel Hobby account hosts the course projects. A public release repository contains only the site files that visitors can access.
+- **Approach and data flow.** Team members edit `report/site/` on GitHub. Actions copies that folder to the publishing repository. Vercel follows its main branch. The previous Sites address forwards to Vercel.
+- **Implementation checklist.** Audit the contributor branches and stash. Integrate Jev and the report. Preserve experimental source and confirm its provenance. Test the generator and the report checks. Push to main and verify production.
+- **Decisions and tradeoffs.** Commit the editable sources, public data and submission PDF. Exclude private service credentials, vendor installations and generated places. Keep archival scripts in their original layout and document machine-local inputs.
+- **Verification and limitations.** The integrated compiler suite passed with 228 tests and one skip. The archive index records original paths and hashes. The live publishing record is available from GitHub Actions and Vercel.
+
 ## Goal
 
 Build an offline generator that takes a geographic selection and produces real-scale exterior meshes for Roblox Studio. Milestone 1 is one reproducible build of the entire selected Berkeley grid. The optimization goal is to minimize how often agents must refine individual buildings, walkways or other features while meeting measured accuracy, coverage and rendering budgets on unfamiliar regions. Count repeat visits to the same feature. Berkeley is the development pilot.

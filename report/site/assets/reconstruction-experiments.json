@@ -1,0 +1,4015 @@
+{
+  "title": "Worldblox reconstruction experiments",
+  "provenance": "This index was prepared for the report from the original project files. Numeric extracts retain the units and support of each original experiment. File names are relative to the project checkout at source_commit. The ledger index locates named rows, narrative checkpoints and dated updates. They can describe overlapping work and cannot be added up as independent experiments.",
+  "source_commit": "6f393658281652b117472088debaf26826b2f77b",
+  "process_studies": [
+    {
+      "study": "Spatial frame and map input",
+      "finding": "OpenStreetMap building parts, courtyards and linear features are projected into one local metre frame before clipping. Shared borders and metric extent were checked on a reopened build.",
+      "project_files": [
+        "worldblox/grid.py",
+        "worldblox/mapdata.py",
+        "research/berkeley/verification.json"
+      ]
+    },
+    {
+      "study": "Worldwide fallback",
+      "finding": "Global elevation and land cover supply broad terrain where regional survey data are unavailable. Source availability and independence were audited across regions.",
+      "project_files": [
+        "worldblox/global_survey.py",
+        "research/transfer/global-source-audit/README.md",
+        "research/region-to-roblox.md"
+      ]
+    },
+    {
+      "study": "Survey and classification",
+      "finding": "Newer ground and surface returns supply terrain and roof geometry. Earlier LiDAR acts as a dated reference, while four-band aerial imagery screens vegetation.",
+      "project_files": [
+        "worldblox/survey.py",
+        "worldblox/buildings.py",
+        "research/berkeley/source-assessment.md"
+      ]
+    },
+    {
+      "study": "Terrain fit and walking clearance",
+      "finding": "Unconstrained robust fitting created new stair and bridge findings. The route-protected fit constrained their supporting triangles and improved final ground accuracy.",
+      "project_files": [
+        "research/terrain-fit/build-check.json",
+        "research/berkeley/constrained-ground-fit/README.md",
+        "research/berkeley/constrained-ground-fit/export-ground.json",
+        "research/review-groups/way-cost.json"
+      ]
+    },
+    {
+      "study": "Roof-rule search",
+      "finding": "Frozen western development and eastern evaluation cases compared handwritten, program-search and seeded random rules under one triangle budget.",
+      "project_files": [
+        "research/berkeley/split.json",
+        "research/berkeley/development.json",
+        "research/berkeley/results.json"
+      ]
+    },
+    {
+      "study": "Evaluation budget",
+      "finding": "Successive halving was compared with exhaustive candidate evaluation. The reduced budget selected a different roof rule.",
+      "project_files": [
+        "research/berkeley/evaluator-budget/results.json",
+        "research/berkeley/evaluator-budget/README.md"
+      ]
+    },
+    {
+      "study": "City3D",
+      "finding": "The larger crop and smaller control both reached reconstruction and timed out. Neither generated a mesh to score.",
+      "project_files": [
+        "research/berkeley/city3d-status.json",
+        "research/berkeley/city3d-run.md"
+      ]
+    },
+    {
+      "study": "Native Roofer inputs",
+      "finding": "Reduced clouds, returns sampled to 30 cm cells and full raw crops were graded on common roof samples. Missing solids retained the original shell.",
+      "project_files": [
+        "research/berkeley/roofer/campus-protocol.md",
+        "research/berkeley/roofer/matched.json",
+        "research/berkeley/roofer/campus-results.json"
+      ]
+    },
+    {
+      "study": "Selective fusion and foundations",
+      "finding": "Local plane agreement guided existing vertices. Reopened assemblies were checked for tail error, foundation gaps and new severe roof errors.",
+      "project_files": [
+        "research/berkeley/roofer/fusion.json",
+        "research/berkeley/roofer/foundations.json",
+        "research/berkeley/roofer/foundations-supported.json",
+        "research/berkeley/roofer/campus-results.json"
+      ]
+    },
+    {
+      "study": "Dates and roofs with large error",
+      "finding": "Comparing two survey dates identified possible physical change. These locations were flagged separately from the unfiltered score.",
+      "project_files": [
+        "research/berkeley/roof-residuals/README.md",
+        "research/berkeley/roofer/source-epoch.json",
+        "research/berkeley/roofer/library-oracle.json"
+      ]
+    },
+    {
+      "study": "Photo controls on South Hall",
+      "finding": "Extra detector crops produced the same verified opening profiles. A later photograph exposed missing dormers.",
+      "project_files": [
+        "research/berkeley/automatic-openings/README.md",
+        "research/berkeley/automatic-openings/metric-results.json",
+        "research/berkeley/south-hall/heldout-2018.json"
+      ]
+    },
+    {
+      "study": "Camera registration at Hilgard and International House",
+      "finding": "A low image reprojection error could coexist with uncertain metric scale or camera pose. Both studies retained explicit limits on building geometry.",
+      "project_files": [
+        "research/berkeley/hilgard/capture-split.json",
+        "research/berkeley/hilgard/results.json",
+        "research/berkeley/wall-camera-support/outcome.json"
+      ]
+    },
+    {
+      "study": "Wall position from surveyed planes",
+      "finding": "A wall setback was graded only where the earlier flight observed the same wall. Many proposed walls had no independent surface to score.",
+      "project_files": [
+        "research/berkeley/wall-observability/p87-export-grade.json",
+        "research/berkeley/wall-observability/setback-export-grade.json",
+        "research/berkeley/wall-observability/setback-trial.md"
+      ]
+    },
+    {
+      "study": "Oakland roof transfer",
+      "finding": "A Berkeley construction-only gate preserved survey-hit coverage on Oakland. Unconditional replacements achieved lower mean error but lost hits.",
+      "project_files": [
+        "research/transfer/oakland-roofs/protocol.md",
+        "research/transfer/oakland-roofs/results.json"
+      ]
+    },
+    {
+      "study": "Rotterdam supplied geometry",
+      "finding": "Dutch surveyed solids were imported and tested against flat and refitted variants in two areas. The supplied roof had the lowest mean per-building tail error in both.",
+      "project_files": [
+        "research/transfer/rotterdam/receipt.json",
+        "research/transfer/rotterdam/roof-transfer.json",
+        "research/transfer/rotterdam/roof-second.json"
+      ]
+    },
+    {
+      "study": "Calibrated ETH3D windows",
+      "finding": "Whole-frame proposals were combined across calibrated construction views, then assessed against separate photos, solid-wall controls and laser distances.",
+      "project_files": [
+        "research/transfer/eth3d-facade/PROTOCOL.md",
+        "research/transfer/eth3d-facade/results.json",
+        "research/transfer/eth3d-facade/README.md"
+      ]
+    },
+    {
+      "study": "Independent architectural sources",
+      "finding": "IFC host and void relationships aided exterior import. Window repetition rules gave mixed results on different PLATEAU buildings.",
+      "project_files": [
+        "research/transfer/ifc-exterior/results.json",
+        "research/transfer/tokyo-openings/transfer.json"
+      ]
+    },
+    {
+      "study": "Street-level and native checks",
+      "finding": "Campus walking review and fixture-specific collision readbacks tested what survived native output. A second site supplied a geographic replay.",
+      "project_files": [
+        "research/berkeley/p516-review.json",
+        "research/transfer/studio-benchmark/native-parity/README.md",
+        "research/transfer/san-francisco/README.md"
+      ]
+    }
+  ],
+  "original_measurement_extracts": {
+    "ground_grade_all": {
+      "candidate": {
+        "above_20cm": 28164,
+        "median_m": 0.05876293742493033,
+        "p90_m": 0.11230884818411938,
+        "p99_m": 0.34276605124752685,
+        "samples": 1016943,
+        "signed_median_m": 0.05658185735904908
+      },
+      "original": {
+        "above_20cm": 36670,
+        "median_m": 0.060040540883676385,
+        "p90_m": 0.1222015542803974,
+        "p99_m": 0.3849504545256282,
+        "samples": 1016943,
+        "signed_median_m": 0.05740653882322988
+      }
+    },
+    "new_findings_unconstrained_ground": {
+      "bridge": 2,
+      "steps": 10
+    },
+    "roof_input_packages_matched": {
+      "all_features_with_reference_lattice": 395,
+      "common_sites": 43122,
+      "eligible_sites": 43478,
+      "hits": {
+        "decimated": 43478,
+        "raw-campus": 43122,
+        "reduced": 43478,
+        "worldblox": 43478
+      },
+      "mean_building_p90_m": {
+        "decimated": 1.231539519857551,
+        "raw-campus": 1.2954080772210494,
+        "reduced": 7.3250890271065625,
+        "worldblox": 1.558616266822758
+      },
+      "measured_features": 273,
+      "over_2m": {
+        "decimated": 38,
+        "raw-campus": 39,
+        "reduced": 209,
+        "worldblox": 38
+      }
+    },
+    "native_package_cost": {
+      "reduced": {
+        "cached_end_to_end_seconds": 6.422159917012323,
+        "valid_exports": 337
+      },
+      "decimated": {
+        "cached_end_to_end_seconds": 220.07473158300854,
+        "valid_exports": 337
+      },
+      "full-density": {
+        "cached_end_to_end_seconds": 581.5838335420121,
+        "valid_exports": 327
+      }
+    },
+    "campus_roof_fusion": {
+      "combined": {
+        "common_reference_hits": 43477,
+        "grade": {
+          "improved_over_5cm": 183,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.475443931212707
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            39
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679",
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 31
+        }
+      },
+      "conservative": {
+        "common_reference_hits": 43477,
+        "grade": {
+          "improved_over_5cm": 182,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.4987188186312523
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            41,
+            38
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 30
+        }
+      },
+      "foundation_checked": {
+        "common_reference_hits": 43477,
+        "grade": {
+          "improved_over_5cm": 27,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.5519762423342987
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            42
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 2
+        }
+      },
+      "native_textured": {
+        "common_reference_hits": 43477,
+        "grade": {
+          "improved_over_5cm": 33,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.5444579490965746
+          ],
+          "new_over_2m": [
+            "w1013182110",
+            "w473598528"
+          ],
+          "over_2m": [
+            41,
+            42
+          ],
+          "resolved_over_2m": [
+            "w482840642"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 2
+        }
+      },
+      "normal_compiler": {
+        "common_reference_hits": 43477,
+        "grade": {
+          "improved_over_5cm": 182,
+          "mean_p90_m": [
+            1.5942447679929435,
+            1.499180103445696
+          ],
+          "new_over_2m": [],
+          "over_2m": [
+            41,
+            38
+          ],
+          "resolved_over_2m": [
+            "w24024353",
+            "w24024508",
+            "w24024679"
+          ],
+          "scored": 275,
+          "worsened_over_5cm": 30
+        }
+      }
+    },
+    "south_hall_held_out_window_profiles": {
+      "original": {
+        "profiles": 12,
+        "reference_control_p90_px": 7.072839364151386,
+        "screened_pixels": {
+          "dormer_glass_px": {
+            "covered": 0,
+            "points": 8
+          },
+          "facade_window_glass_px": {
+            "covered": 11,
+            "points": 16
+          },
+          "solid_wall_or_roof_px": {
+            "covered": 0,
+            "points": 12
+          }
+        }
+      },
+      "sliced": {
+        "profiles": 12,
+        "reference_control_p90_px": 7.072839364151386,
+        "screened_pixels": {
+          "dormer_glass_px": {
+            "covered": 0,
+            "points": 8
+          },
+          "facade_window_glass_px": {
+            "covered": 11,
+            "points": 16
+          },
+          "solid_wall_or_roof_px": {
+            "covered": 0,
+            "points": 12
+          }
+        }
+      }
+    },
+    "hilgard_colmap": {
+      "metric_alignment": "unregistered",
+      "construction_images": 20,
+      "evaluated_photo_pairs": 190,
+      "inputs_with_exif_camera_position": 0
+    },
+    "hilgard_component": {
+      "mean_reprojection_px": 0.45999577367516875,
+      "sparse_points": 134
+    },
+    "hilgard_registered_images": 4,
+    "oakland_roofs": {
+      "all_valid_native": {
+        "better_over_5cm": 19,
+        "features": 36,
+        "hits": 1092,
+        "mean_per_building_p90_m": 0.6514300989619044,
+        "measured": 21,
+        "over_2m": 2,
+        "select_native": 35,
+        "triangles": 4578,
+        "worse_over_5cm": 1
+      },
+      "construction_gate": {
+        "better_over_5cm": 8,
+        "features": 36,
+        "hits": 1114,
+        "mean_per_building_p90_m": 0.9315731868652396,
+        "measured": 21,
+        "over_2m": 3,
+        "select_native": 13,
+        "triangles": 10650,
+        "worse_over_5cm": 0
+      },
+      "frozen_berkeley_ridge": {
+        "better_over_5cm": 13,
+        "features": 36,
+        "hits": 1114,
+        "mean_per_building_p90_m": 0.8218112336029618,
+        "measured": 21,
+        "over_2m": 4,
+        "select_native": 23,
+        "triangles": 7488,
+        "worse_over_5cm": 1
+      },
+      "worldblox": {
+        "better_over_5cm": 0,
+        "features": 36,
+        "hits": 1114,
+        "mean_per_building_p90_m": 1.2080841160116167,
+        "measured": 21,
+        "over_2m": 3,
+        "select_native": 0,
+        "triangles": 14724,
+        "worse_over_5cm": 0
+      }
+    },
+    "rotterdam_second_roof_test": {
+      "scored_parents": 37,
+      "scored_common_sites": 8976,
+      "mean_building_p90_m": {
+        "survey": 0.2560870692569056,
+        "flat": 1.1650116946246178,
+        "refit": 0.3032880929594197
+      }
+    },
+    "eth3d_heldout": {
+      "a-selective": {
+        "exported_quads": 24,
+        "heldout_matched_boxes_at_iou_0_5": 20,
+        "heldout_reference_boxes": 33,
+        "solid_control_hits": 0,
+        "solid_control_total": 10
+      },
+      "a-sparse": {
+        "exported_quads": 24,
+        "heldout_matched_boxes_at_iou_0_5": 20,
+        "heldout_reference_boxes": 33,
+        "solid_control_hits": 0,
+        "solid_control_total": 10
+      },
+      "b-selective": {
+        "exported_quads": 6,
+        "heldout_matched_boxes_at_iou_0_5": 6,
+        "heldout_reference_boxes": 17,
+        "solid_control_hits": 0,
+        "solid_control_total": 10
+      },
+      "b-sparse": {
+        "exported_quads": 5,
+        "heldout_matched_boxes_at_iou_0_5": 5,
+        "heldout_reference_boxes": 17,
+        "solid_control_hits": 0,
+        "solid_control_total": 10
+      }
+    }
+  },
+  "source_file_sha256": {
+    "research/TRIALS.md": "ebc42796592d724e20d15a738aa4fe6e24f18bb6448049cd97c399089eef041b",
+    "research/berkeley/automatic-openings/README.md": "b74c7bb908bed4d32014efabf84b176bd157ad474d66a0033c4a859ec470b334",
+    "research/berkeley/automatic-openings/metric-results.json": "e29757376298050917b4533f934bbe4a59be0b59cfb9c9612c879da0ef972b3e",
+    "research/berkeley/city3d-run.md": "75b49f95682b96a0bdb4b5cb79350a2d9affc9fc6c7f3dea39f78010e0df8c7d",
+    "research/berkeley/city3d-status.json": "1b56862e6275813f2c7c9b40920cc64b3f953bf6c285ebc9d91d1da5d2d0aa2e",
+    "research/berkeley/constrained-ground-fit/README.md": "ba3fff63025523fd7c0698ab4976a61aea23a5f06abcea468ebbd77f1bf0c765",
+    "research/berkeley/constrained-ground-fit/export-ground.json": "f5585820a3368c7b6355ac4146fb0aa6bee4eda5a3fb769c90727724aadd4f8e",
+    "research/berkeley/development.json": "9947faeaafb92cbb2438538d8ecb7e40cf8d8b730dc177660aa47e98a9134017",
+    "research/berkeley/evaluator-budget/README.md": "4ab5b94e392d1b1c038160ec6c7019757df3310075b1b3d73ba932361afe23fb",
+    "research/berkeley/evaluator-budget/results.json": "3523e82e06d70f0f7f349fcf04841f61ccc0e60b91c04132f967f7fb86b89bf5",
+    "research/berkeley/hilgard/capture-split.json": "8c28f4ae593bb7c573045add92519edf5533c9b41b4789b3a4099cc8f89b5418",
+    "research/berkeley/hilgard/results.json": "e2a389e3f6051c62fc2255ce4ef0c977c9edb3d7fcd42b83d975f3af43d794c1",
+    "research/berkeley/p516-review.json": "d3fdbcd3ab20c59763eb59ebb65d7b4a52738144e518f039376299584d0b753d",
+    "research/berkeley/results.json": "6bc98f08fef21732c590d3b54f9686698c39a9bed55a246b8d972cb6058bcd49",
+    "research/berkeley/roof-residuals/README.md": "9110651d153c8c0dfa8d8610b5ed14eacab0f7c767521bbfe3f7c3ab88826188",
+    "research/berkeley/roofer/campus-protocol.md": "a2638e623d5ab95abc098a22740aae333009d1cab07cec3c1b9da441f4fefbf2",
+    "research/berkeley/roofer/campus-results.json": "259337e3b647f473841abe3e2ea35c69d8be5ed23b8189c29857bfa9ec18eefc",
+    "research/berkeley/roofer/foundations-supported.json": "4776ace74d8da793d0b5938f16bdd1fe82dcec85ada1e62a690566b0e2b2827c",
+    "research/berkeley/roofer/foundations.json": "a632c4bd0d9e545e183463676a9ae516907b877fd7f1b112bf05247f6256e763",
+    "research/berkeley/roofer/fusion.json": "4cc7c886dad5f0901d11c09d7b679de23209d15b958f5301dd2bf16742e85cbd",
+    "research/berkeley/roofer/library-oracle.json": "0487d050a00cc0b6221af90e027db4b4ab930f34447c7316a226db75955819ab",
+    "research/berkeley/roofer/matched.json": "a5ff394ff0ce44d2fc4cb1a47ac0beb0d0d9aff085def2dbbf26901963868e9f",
+    "research/berkeley/roofer/source-epoch.json": "7899987c0d0e3e3b3c663a765d1ad858ef9c981dc24a8906afc9a03f6caa8a51",
+    "research/berkeley/source-assessment.md": "a31d39cb58844587141c5806c3bc51c695c8ead2ba879b97ce6fa5ac7460e261",
+    "research/berkeley/south-hall/heldout-2018.json": "3f141359090ceba565b95a3b88f52b530f31d103dfe02c0af1712052f2e1763e",
+    "research/berkeley/split.json": "4787f0cf6ae882ace7eab2d7215f62624cff8e3614499de1c53bf9de7db00773",
+    "research/berkeley/verification.json": "798278ef8ee063a23c937b4d6aa0750935c33d2f1bd3a33e11b667373b5f611f",
+    "research/berkeley/wall-camera-support/outcome.json": "5914d21eabaa4759de6e82471a5cd4ee572731118cccec1fc194e7f4a62642d9",
+    "research/berkeley/wall-observability/p87-export-grade.json": "bc1d41964cdf37aa96b33cdd51c146e527f60914d27dbfb7fb31977bb343b3eb",
+    "research/berkeley/wall-observability/setback-export-grade.json": "8aa7a4cf387f0a9b35cd6b581562e3215d5cc718034d0a00db0a6551fe3e79c7",
+    "research/berkeley/wall-observability/setback-trial.md": "212bd0b822b74b984ea104b3479b9aed50a0c5f182b7916b4e9b224ccafb585b",
+    "research/region-to-roblox.md": "5345ad3c7c69437a597d141bddb87195920a47182982b5f43cc90166505ed446",
+    "research/review-groups/way-cost.json": "b44de653600d4a36aa68640e5fe1dcf923c79e6ef2c4bc42b282d61f0cd0410a",
+    "research/terrain-fit/build-check.json": "0cc0457bcc3427e9b759e93ea2c9cf96f61ab03a2af827cc823871a4e9c32519",
+    "research/transfer/eth3d-facade/PROTOCOL.md": "6ef6fb811bf56fde38263ccf942f3a82611fb94e9f5edb7386a352d54af71a30",
+    "research/transfer/eth3d-facade/README.md": "d3eb4ba036afc0ec79c01e6c127f2650d270f9d52081f87eee9eda2406a29e19",
+    "research/transfer/eth3d-facade/results.json": "4aa287de419a30ca27dd298a4a0cfe8c727c6b83691ec69e2fa088910e818fe2",
+    "research/transfer/global-source-audit/README.md": "7c2313d8d9376da5fcf6749351e8fb1c4a924167e1a069ea86d838b7e32a31fd",
+    "research/transfer/ifc-exterior/results.json": "b382753d6c093314d4afbfc7b0dc94ec45622212a22432ece638a93b3c3cf27d",
+    "research/transfer/oakland-roofs/protocol.md": "3daa5c86a4c72c6e43527ef57c9d1c3694da99634cfa5bfb987a0c294c201e8d",
+    "research/transfer/oakland-roofs/results.json": "22e1008b5ed6023eb93e7991f40ec393b7cafaee2f7fd662924d54362da1f90a",
+    "research/transfer/rotterdam/receipt.json": "688f76da391598a79730450e24b6bb9f93f93332308975f8116ce9d77d32f9f9",
+    "research/transfer/rotterdam/roof-second.json": "dbe5933fe7a1e24e9815bbaac7542a4f3923b79f6778cf2ef7cbf96d5fd8fb59",
+    "research/transfer/rotterdam/roof-transfer.json": "f587e92dc3b6b549243275df1b1443bc7a317cccec764a2fbbae5d94bc15af50",
+    "research/transfer/san-francisco/README.md": "e28c8d05997ead86c0402c0ea1aee184f04283ec3d8bf9a8d903092da7b30b78",
+    "research/transfer/studio-benchmark/native-parity/README.md": "1d3d22c611193c79eaa882e70370c8560f8392efbd47e49eed2eea2f59389b1f",
+    "research/transfer/tokyo-openings/transfer.json": "39b8ccd5fcbb347919f57a55adc5414b459a7f8910bca516c8eed2443f838c2d",
+    "worldblox/buildings.py": "13f48234a95b2d2bd82ba617083fe142a653d1e0dbfd0031d0798cb5f0d486f8",
+    "worldblox/global_survey.py": "4afe30a7821e86822fd4ff79b0a15bfab5da0ab8b9c24325e931b4fbeaf93613",
+    "worldblox/grid.py": "800d53a9bcd6836188256db9b6a5c888f6f32f24b22a23bb9bb6d219d7bf018c",
+    "worldblox/mapdata.py": "6ebae595035a35e7a6aeda7496959b2ad75526354cd4e5980dd4a6f045537615",
+    "worldblox/survey.py": "540b3640ccf8fa253841bb093ac12166aba3068db3b731f2a3e7c98bed59f647"
+  },
+  "ledger_file": "research/TRIALS.md",
+  "ledger_record_types": {
+    "table entry": 192,
+    "progress entry": 224,
+    "dated update": 13
+  },
+  "ledger_index": [
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B01 - Arnis-Roblox",
+      "ledger_line": 11,
+      "recorded_decision": "Control",
+      "linked_local_records": [
+        "research/berkeley/arnis-run.md",
+        "research/berkeley/arnis-comparison.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B02 - Handwritten roof generator",
+      "ledger_line": 12,
+      "recorded_decision": "Control",
+      "linked_local_records": [
+        "research/berkeley/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B03 - Agent-proposed rules",
+      "ledger_line": 13,
+      "recorded_decision": "Keep the frozen rule as a baseline",
+      "linked_local_records": [
+        "research/berkeley/development.json",
+        "research/berkeley/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B04 - Random-search control",
+      "ledger_line": 14,
+      "recorded_decision": "Keep as a required comparator",
+      "linked_local_records": [
+        "research/berkeley/development.json",
+        "research/berkeley/split.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B05 - Robust roof planes",
+      "ledger_line": 15,
+      "recorded_decision": "Reject",
+      "linked_local_records": [
+        "research/berkeley/ground-roof-evaluation/development-planes.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B06 - Regional parameter calibration",
+      "ledger_line": 16,
+      "recorded_decision": "Retain existing rule",
+      "linked_local_records": [
+        "research/berkeley/region-calibration/profile.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B07 - Native Roofer, original classifications",
+      "ledger_line": 17,
+      "recorded_decision": "Insufficient solid geometry",
+      "linked_local_records": [
+        "research/berkeley/roofer/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B08 - Native Roofer, inferred class 6",
+      "ledger_line": 18,
+      "recorded_decision": "Candidate, one roof",
+      "linked_local_records": [
+        "research/berkeley/ground-roof-evaluation/paired-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B09 - Native Roofer across campus, reduced input",
+      "ledger_line": 19,
+      "recorded_decision": "Reject unconditional substitution",
+      "linked_local_records": [
+        "research/berkeley/roofer/campus-reduced.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B10 - Native Roofer campus input variants",
+      "ledger_line": 20,
+      "recorded_decision": "Measured",
+      "linked_local_records": [
+        "research/berkeley/roofer/matched.json",
+        "research/berkeley/roofer/campus-full-density.json",
+        "research/berkeley/roofer/campus-decimated.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B11 - City3D, multi-building control",
+      "ledger_line": 21,
+      "recorded_decision": "No comparable mesh",
+      "linked_local_records": [
+        "research/berkeley/city3d-run.md",
+        "research/berkeley/city3d-status.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B12 - City3D, smallest-building retry",
+      "ledger_line": 22,
+      "recorded_decision": "No comparable mesh",
+      "linked_local_records": [
+        "research/berkeley/city3d-status.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B13 - Full-campus fixed-topology roof fitting",
+      "ledger_line": 23,
+      "recorded_decision": "Candidate",
+      "linked_local_records": [
+        "research/berkeley/roof-residuals/results.json",
+        "research/berkeley/roof-residuals/verification.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B14 - Cross-acquisition change screen",
+      "ledger_line": 24,
+      "recorded_decision": "Keep as a reference-quality flag",
+      "linked_local_records": [
+        "research/berkeley/roof-residuals/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B15 - Dutch surveyed shell ingestion",
+      "ledger_line": 25,
+      "recorded_decision": "Keep where supplied",
+      "linked_local_records": [
+        "research/transfer/rotterdam/receipt.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B16 - Rotterdam roof transfer, first area",
+      "ledger_line": 26,
+      "recorded_decision": "Keep supplied surface",
+      "linked_local_records": [
+        "research/transfer/rotterdam/roof-transfer.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B17 - Rotterdam roof transfer, second area",
+      "ledger_line": 27,
+      "recorded_decision": "Retain the same decision",
+      "linked_local_records": [
+        "research/transfer/rotterdam/roof-second.json",
+        "research/transfer/rotterdam/roof-transfer-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Building generation and grading",
+      "label": "B18 - Rotterdam review triage",
+      "ledger_line": 28,
+      "recorded_decision": "Prioritization only",
+      "linked_local_records": [
+        "research/transfer/rotterdam/roof-screen.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F01 - South Hall registered windows and entrance",
+      "ledger_line": 34,
+      "recorded_decision": "Keep for this landmark",
+      "linked_local_records": [
+        "worldblox/data/facades/README.md",
+        "research/berkeley/south-hall/photo-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F02 - South Hall mansard and roof detail",
+      "ledger_line": 35,
+      "recorded_decision": "Keep for this landmark",
+      "linked_local_records": [
+        "research/berkeley/south-hall-roof/grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F03 - South Hall complete exterior",
+      "ledger_line": 36,
+      "recorded_decision": "Keep for Berkeley",
+      "linked_local_records": [
+        "research/berkeley/south-hall/heldout-2018.json",
+        "research/berkeley/south-hall/campus-facade-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F04 - Existing-photo acquisition",
+      "ledger_line": 37,
+      "recorded_decision": "Keep for source discovery only",
+      "linked_local_records": [
+        "research/berkeley/kartaview-coverage.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F05 - Hilgard sparse reconstruction",
+      "ledger_line": 38,
+      "recorded_decision": "Reject as a metric replacement",
+      "linked_local_records": [
+        "research/berkeley/hilgard/capture-split.json",
+        "research/berkeley/hilgard/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F06 - Full-frame versus sliced opening detection",
+      "ledger_line": 39,
+      "recorded_decision": "Candidate for finding evidence",
+      "linked_local_records": [
+        "research/berkeley/automatic-openings/results.json",
+        "research/berkeley/automatic-openings/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F07 - South Hall sliced detector → metric openings",
+      "ledger_line": 40,
+      "recorded_decision": "No independent gain in this test",
+      "linked_local_records": [
+        "research/berkeley/automatic-openings/metric-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F08 - Hilgard location/scale anchoring",
+      "ledger_line": 41,
+      "recorded_decision": "Abstain",
+      "linked_local_records": [
+        "research/berkeley/automatic-openings/anchor.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F09 - Nijmegen IFC exterior import",
+      "ledger_line": 42,
+      "recorded_decision": "Keep for design-model import",
+      "linked_local_records": [
+        "research/transfer/ifc-exterior/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F10 - DigitalHub cross-authoring transfer",
+      "ledger_line": 43,
+      "recorded_decision": "Keep with provenance",
+      "linked_local_records": [
+        "research/transfer/ifc-exterior/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F11 - IFC survey check",
+      "ledger_line": 44,
+      "recorded_decision": "Report separately from source fidelity",
+      "linked_local_records": [
+        "research/transfer/ifc-exterior/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F12 - Tokyo repeated windows",
+      "ledger_line": 45,
+      "recorded_decision": "Hypotheses only",
+      "linked_local_records": [
+        "research/transfer/tokyo-openings/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F13 - Cross-row window translation",
+      "ledger_line": 46,
+      "recorded_decision": "Reject automatic filling",
+      "linked_local_records": [
+        "research/transfer/tokyo-openings/transfer.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F14 - ETH3D courtyard metric opening",
+      "ledger_line": 47,
+      "recorded_decision": "One measured candidate",
+      "linked_local_records": [
+        "research/transfer/eth3d-openings/split.json",
+        "research/transfer/eth3d-openings/geometry.json",
+        "research/transfer/eth3d-openings/evaluation.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F15 - ETH3D sliced-input follow-up",
+      "ledger_line": 48,
+      "recorded_decision": "Reject extra crops on this test",
+      "linked_local_records": [
+        "research/transfer/eth3d-openings/slicing-protocol.json",
+        "research/transfer/eth3d-openings/sliced-0288-evaluation.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F16 - Visibility-aware metric facade plane",
+      "ledger_line": 49,
+      "linked_local_records": [
+        "research/transfer/eth3d-openings/README.md",
+        "research/transfer/eth3d-openings/sweep-geometry.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F17 - Sparse-first facade recovery on a second camera group",
+      "ledger_line": 50,
+      "linked_local_records": [
+        "research/transfer/eth3d-openings/README.md",
+        "research/transfer/eth3d-openings/plane-sweep-evaluation.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F18 - Hilgard archive-assisted facade scale",
+      "ledger_line": 51,
+      "linked_local_records": [
+        "research/berkeley/automatic-openings/archival-registration.json",
+        "research/berkeley/automatic-openings/archival-results.json",
+        "research/berkeley/automatic-openings/eave-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F24 - KartaView cross-session reconstruction",
+      "ledger_line": 52,
+      "recorded_decision": "Reject metric façade promotion for both excerpts",
+      "linked_local_records": [
+        "research/berkeley/kartaview-facades/README.md",
+        "research/berkeley/kartaview-facades/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F25 - Survey-check historic stage elevations",
+      "ledger_line": 53,
+      "recorded_decision": "Standalone metric candidate",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/README.md",
+        "research/berkeley/measured-elevations/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F26 - Drawing opening proposals",
+      "ledger_line": 54,
+      "recorded_decision": "Greek style only",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/layout.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F27 - Open-vocabulary door proposals on archival sheets",
+      "ledger_line": 55,
+      "recorded_decision": "Partial transfer",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/layout-vision-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F28 - One traced opening per drawing family",
+      "ledger_line": 56,
+      "recorded_decision": "One correction propagated within a sheet",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/layout-exemplar-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F29 - Prospectively chosen single exemplar on a third building",
+      "ledger_line": 57,
+      "recorded_decision": "Reject raw repeat count for routing",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/third-building/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F30 - Corroborated repeat families",
+      "ledger_line": 58,
+      "recorded_decision": "Abstained on both unseen elevations",
+      "linked_local_records": [
+        "research/berkeley/measured-elevations/third-building/guarded/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Façades and visible architecture",
+      "label": "F32 - Sparse-first transfer to a separate ETH3D scene",
+      "ledger_line": 59,
+      "recorded_decision": "Separate-scene partial transfer",
+      "linked_local_records": [
+        "research/transfer/eth3d-facade/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E01 - Roof inspection ranking",
+      "ledger_line": 65,
+      "recorded_decision": "Prioritize only",
+      "linked_local_records": [
+        "research/berkeley/refinement-routing/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E02 - Roof residual + relief and random audit",
+      "ledger_line": 66,
+      "recorded_decision": "Candidate",
+      "linked_local_records": [
+        "research/berkeley/roof-residuals/results.json",
+        "research/berkeley/refinement-routing/audit-budget.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E03 - Mechanism-based agent packets",
+      "ledger_line": 67,
+      "recorded_decision": "Keep for proposing shared rules",
+      "linked_local_records": [
+        "research/review-groups/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E04 - Ordinary road and path draping",
+      "ledger_line": 68,
+      "recorded_decision": "Keep",
+      "linked_local_records": [
+        "research/berkeley/ground-roof-evaluation/route-comparison.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E05 - Ground cover and visible pitches",
+      "ledger_line": 69,
+      "recorded_decision": "Keep for mesh consistency",
+      "linked_local_records": [
+        "research/berkeley/groundcover-comparison.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E06 - Uniform terrain refinement",
+      "ledger_line": 70,
+      "recorded_decision": "Reject as a blanket default",
+      "linked_local_records": [
+        "research/berkeley/ground-roof-evaluation/terrain-resolution.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E07 - Existing-grid terrain fitting",
+      "ledger_line": 71,
+      "recorded_decision": "Keep as opt-in",
+      "linked_local_records": [
+        "research/terrain-fit/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E08 - Corridor and contact ablations",
+      "ledger_line": 72,
+      "recorded_decision": "Candidate",
+      "linked_local_records": [
+        "research/berkeley/circulation-refinement/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E09 - Rigid-contact terrain fit + clearance guard",
+      "ledger_line": 73,
+      "recorded_decision": "Candidate with measured transfer",
+      "linked_local_records": [
+        "research/review-groups/way-cost.md",
+        "research/berkeley/constrained-ground-fit/fit.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E10 - Survey-driven tree placement",
+      "ledger_line": 74,
+      "recorded_decision": "Candidate",
+      "linked_local_records": [
+        "research/berkeley/survey-canopy-comparison.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E11 - Individual crown shape fitting",
+      "ledger_line": 75,
+      "recorded_decision": "Retain the original",
+      "linked_local_records": [
+        "research/berkeley/crown-fitting/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Agent routing and environment trials",
+      "label": "E12 - Global adapter fallback",
+      "ledger_line": 76,
+      "recorded_decision": "Keep as fallback",
+      "linked_local_records": [
+        "research/region-to-roblox.md",
+        "research/review-groups/verification.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B19 - Native diagnostics",
+      "ledger_line": 82,
+      "recorded_decision": "Candidate",
+      "linked_local_records": [
+        "research/berkeley/roofer/diagnostics-decimated.json",
+        "research/berkeley/roofer/diagnostics-full-density.json",
+        "research/berkeley/roofer/diagnostics-reduced.json",
+        "research/berkeley/roofer/diagnostics-raw.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B20 - Textured native roof integration",
+      "ledger_line": 83,
+      "recorded_decision": "Superseded by the ground-contact guard",
+      "linked_local_records": [
+        "research/berkeley/roofer/textured-review.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "E13 - Successive halving",
+      "ledger_line": 84,
+      "linked_local_records": [
+        "research/berkeley/evaluator-budget/protocol.md",
+        "research/berkeley/evaluator-budget/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "E14 - Shared learned roof selector",
+      "ledger_line": 85,
+      "recorded_decision": "Keep as a comparator",
+      "linked_local_records": [
+        "research/berkeley/roofer/learning.json",
+        "research/berkeley/roofer/learning-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B22 - Fuse native planes into the existing textured topology",
+      "ledger_line": 86,
+      "recorded_decision": "Keep as opt-in",
+      "linked_local_records": [
+        "research/berkeley/roofer/fusion.json",
+        "research/berkeley/roofer/fusion-verification.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B23 - Test roof replacements at ground level",
+      "ledger_line": 87,
+      "recorded_decision": "Keep",
+      "linked_local_records": [
+        "research/berkeley/roofer/foundations.json",
+        "research/berkeley/roofer/foundations-supported.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B24 - Combined campus",
+      "ledger_line": 88,
+      "recorded_decision": "Compact option",
+      "linked_local_records": [
+        "research/berkeley/roofer/campus-results.json",
+        "research/berkeley/roofer/foundations-combined.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B21 - Native Oakland geographic transfer",
+      "ledger_line": 89,
+      "recorded_decision": "Conservative gate transfers",
+      "linked_local_records": [
+        "research/transfer/oakland-roofs/README.md",
+        "research/transfer/oakland-roofs/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B26 - Disagreement guard",
+      "ledger_line": 90,
+      "recorded_decision": "Prefer the simpler fixed-topology option as default candidate",
+      "linked_local_records": [
+        "research/berkeley/roofer/campus-results.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "E15 - Oracle over the tested library",
+      "ledger_line": 91,
+      "recorded_decision": "Diagnostic only",
+      "linked_local_records": [
+        "research/berkeley/roofer/library-oracle.json",
+        "research/berkeley/roofer/campus-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B27 - Opt-in normal compiler",
+      "ledger_line": 92,
+      "linked_local_records": [
+        "research/berkeley/roofer/campus-results.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "E16 - Survey-date triage",
+      "ledger_line": 93,
+      "linked_local_records": [
+        "research/berkeley/roofer/source-epoch.json",
+        "research/berkeley/roofer/campus-results.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B25 - Rotterdam native classified point transfer",
+      "ledger_line": 94,
+      "recorded_decision": "Keep supplied Dutch models",
+      "linked_local_records": [
+        "research/transfer/rotterdam-native/README.md",
+        "research/transfer/rotterdam-native/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "E17 - Geographic separation of building parts",
+      "ledger_line": 95,
+      "linked_local_records": [
+        "research/review-groups/physical-parents.json",
+        "research/review-groups/physical-parent-queue.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "B25b - Second Dutch raw block",
+      "ledger_line": 96,
+      "recorded_decision": "Supplied remains the default",
+      "linked_local_records": [
+        "research/transfer/rotterdam-native/second-protocol.md",
+        "research/transfer/rotterdam-native/second-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "R01 - Unrestricted stair raise",
+      "ledger_line": 97,
+      "recorded_decision": "Reject",
+      "linked_local_records": [
+        "research/berkeley/route-profile-trials/README.md",
+        "research/berkeley/route-profile-trials/berkeley.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "R02 - Ground- and clearance-guarded treads",
+      "ledger_line": 98,
+      "recorded_decision": "Keep original",
+      "linked_local_records": [
+        "research/berkeley/route-profile-trials/berkeley.json",
+        "research/berkeley/route-profile-trials/oakland.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "R03 - Add directly observed tread heights",
+      "ledger_line": 99,
+      "recorded_decision": "Keep original",
+      "linked_local_records": [
+        "research/berkeley/route-profile-trials/observed-surface-protocol.md",
+        "research/berkeley/route-profile-trials/berkeley-v2.json",
+        "research/berkeley/route-profile-trials/oakland-v2.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "V01 - Raw-return crown volumes",
+      "ledger_line": 100,
+      "recorded_decision": "Candidate requiring control",
+      "linked_local_records": [
+        "research/berkeley/crown-volume/berkeley.json",
+        "research/berkeley/crown-volume/oakland.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "V02 - Fixed-size crown placebo",
+      "ledger_line": 101,
+      "recorded_decision": "Keep current default",
+      "linked_local_records": [
+        "research/berkeley/crown-volume/README.md",
+        "research/berkeley/crown-volume/control-protocol.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G01 - Signed roof-line breaks",
+      "ledger_line": 102,
+      "recorded_decision": "Keep as a roof-contour signal",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/README.md",
+        "research/berkeley/eave-edges/berkeley.json",
+        "research/berkeley/eave-edges/oakland.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G02 - Cross-flight eave clearance",
+      "ledger_line": 103,
+      "recorded_decision": "Abstain from generating overhangs",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/protocol.md",
+        "research/berkeley/eave-edges/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G03 - Physical roof-only strips",
+      "ledger_line": 104,
+      "recorded_decision": "Keep as a partial roof measurement preview",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/README.md",
+        "research/berkeley/eave-edges/berkeley-preview.json",
+        "research/berkeley/eave-edges/oakland-preview.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G04 - Complete-shell roof edge integration",
+      "ledger_line": 105,
+      "recorded_decision": "Keep interior-height repair as a research candidate; abstain on walls",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/README.md",
+        "research/berkeley/eave-edges/berkeley-shell.json",
+        "research/berkeley/eave-edges/berkeley-shell-corners.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G05 - Unchanged complete-shell rule in Oakland",
+      "ledger_line": 106,
+      "recorded_decision": "Retain for source-supported local roof heights",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/README.md",
+        "research/berkeley/eave-edges/shell-transfer.json",
+        "research/berkeley/eave-edges/oakland-shell.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "G06 - Tile-consistent Berkeley composition",
+      "ledger_line": 107,
+      "recorded_decision": "Verified opt-in Studio candidate",
+      "linked_local_records": [
+        "research/berkeley/eave-edges/README.md",
+        "research/berkeley/eave-edges/combined-berkeley.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "V03 - Separate trunk and crown clearance",
+      "ledger_line": 108,
+      "linked_local_records": [
+        "research/berkeley/path-canopy/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "D01 - Trigger image crops by source photo",
+      "ledger_line": 109,
+      "linked_local_records": [
+        "research/transfer/etrims-windows/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "D02 - Train a crop budget on eTRIMS and transfer to CMP",
+      "ledger_line": 110,
+      "linked_local_records": [
+        "research/transfer/etrims-windows/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "D03 - Grade detector schedules after 3D reconstruction",
+      "ledger_line": 111,
+      "linked_local_records": [
+        "research/transfer/etrims-windows/calibrated-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F31 - Select cameras for an uncovered wall",
+      "ledger_line": 112,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/README.md",
+        "research/transfer/facade-view-coverage/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F33 - Search additional planes and camera origins",
+      "ledger_line": 113,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/README.md",
+        "research/transfer/facade-view-coverage/planes-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F34 - Test an existing on-target anchor photograph",
+      "ledger_line": 114,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/README.md",
+        "research/transfer/facade-view-coverage/observability-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F35 - Use several windows to infer wall offsets",
+      "ledger_line": 115,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/README.md",
+        "research/transfer/facade-view-coverage/layout-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F36 - Measure the actual facade prior",
+      "ledger_line": 116,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/README.md",
+        "research/transfer/facade-view-coverage/survey-courtyard-grades.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F37 - Build 3D surface relief from measured depth",
+      "ledger_line": 117,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/relief-protocol.md",
+        "research/transfer/facade-view-coverage/surface-grades.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F38 - Reduce detail without changing observed contours",
+      "ledger_line": 118,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/simplification-protocol.md",
+        "research/transfer/facade-view-coverage/surface-grades.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F39 - Fill only where a coarser observed surface exists",
+      "ledger_line": 119,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/free-space-results.md",
+        "research/transfer/facade-view-coverage/surface-grades.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F40 - Compress and freeze the measured hierarchy",
+      "ledger_line": 120,
+      "linked_local_records": [
+        "research/transfer/facade-view-coverage/final-surface-protocol.md",
+        "research/transfer/facade-view-coverage/surface-grades.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F41 - Check existing window geometry against a coarse wall survey",
+      "ledger_line": 121,
+      "recorded_decision": "Two corrected depths",
+      "linked_local_records": [
+        "research/transfer/eth3d-facade/depth-guard/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "F42 - Combine measured opening correction with detailed relief",
+      "ledger_line": 122,
+      "recorded_decision": "Mixed on two repaired apertures",
+      "linked_local_records": [
+        "research/transfer/eth3d-facade/depth-guard/composition/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W01 - Inspect airborne wall coverage across the entire grid",
+      "ledger_line": 123,
+      "linked_local_records": [
+        "research/berkeley/wall-observability/coverage.json",
+        "research/berkeley/wall-observability/plane-anchors.geojson"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W02 - Test street photo registration on the International House wall",
+      "ledger_line": 124,
+      "linked_local_records": [
+        "research/berkeley/wall-camera-support/outcome.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W03 - Transfer the terrestrial surface method to campus airborne returns",
+      "ledger_line": 125,
+      "linked_local_records": [
+        "research/berkeley/wall-relief-transfer/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W04 - Use aerial landmarks and measured ground to locate a campus drone capture",
+      "ledger_line": 126,
+      "linked_local_records": [
+        "research/berkeley/campanile-views/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W05 - Run camera recovery on an existing Berkeley multi-camera archive",
+      "ledger_line": 127,
+      "linked_local_records": [
+        "research/berkeley/citric-views/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W06 - Recover a measured campus entrance from calibrated photographs",
+      "ledger_line": 128,
+      "linked_local_records": [
+        "research/berkeley/giannini-views/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W07 - Select construction cameras for real openings",
+      "ledger_line": 129,
+      "linked_local_records": [
+        "research/berkeley/giannini-openings/outcome.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W08 - Attach facade geometry to the campus",
+      "ledger_line": 130,
+      "linked_local_records": [
+        "research/berkeley/giannini-views/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W09 - Four-view stereo on an actual campus facade",
+      "ledger_line": 131,
+      "linked_local_records": [
+        "research/berkeley/giannini-depth/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W10 - Freeze Berkeley stereo and repeat on an actual external wall",
+      "ledger_line": 132,
+      "linked_local_records": [
+        "research/transfer/giannini-stereo/README.md",
+        "research/transfer/giannini-stereo/laser-results.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W11 - Recover continuous masonry with bounded planar patches",
+      "ledger_line": 133,
+      "linked_local_records": [
+        "research/berkeley/giannini-planes/protocol.md",
+        "research/berkeley/giannini-planes/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W12 - Build a continuous entrance with measured recesses",
+      "ledger_line": 134,
+      "linked_local_records": [
+        "research/berkeley/giannini-portal/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "W13 - Reduce the number of marked views and points",
+      "ledger_line": 135,
+      "linked_local_records": [
+        "research/berkeley/giannini-portal-budget/protocol.md",
+        "research/berkeley/giannini-portal-budget/results.json",
+        "research/berkeley/giannini-portal-budget/fresh-camera.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P01 - Honor mapped gable orientation in procedural fallback",
+      "ledger_line": 136,
+      "linked_local_records": [
+        "tests/test_buildings.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P02–P05 - Repeated facade bays, rails, surface shading and local eaves",
+      "ledger_line": 137
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P06–P08 - Stair corridors and closed window pockets",
+      "ledger_line": 138
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P09 - Measure the assembled campus",
+      "ledger_line": 139,
+      "linked_local_records": [
+        "research/berkeley/walking-detail/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P10 - Can mapped counts and incline recover individual stair profiles?",
+      "ledger_line": 140,
+      "linked_local_records": [
+        "research/berkeley/walking-detail/stair_profiles.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P11 - Generate from worldwide sources and test an additional global height field",
+      "ledger_line": 141,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P12 - Recover mapped roof storeys",
+      "ledger_line": 142,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/roof-levels-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P13 - Preserve planar surface shading through the ordinary exporter",
+      "ledger_line": 143
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P14 - Place pedestrian crossing markings from worldwide map tags",
+      "ledger_line": 144,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/crossings-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P15 - Do connected pedestrian paths establish realistic entrances?",
+      "ledger_line": 145,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/access-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P16 - Recover cameras from worldwide street imagery before matching walls",
+      "ledger_line": 146,
+      "linked_local_records": [
+        "research/transfer/kartaview-poses/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P17 - Train a footprint-only height estimator before viewing street photos",
+      "ledger_line": 147,
+      "linked_local_records": [
+        "research/transfer/global-height-prior/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P18 - Use pretrained satellite-derived heights before facade analysis",
+      "ledger_line": 148,
+      "linked_local_records": [
+        "research/transfer/global-atlas-heights/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P19 - Preserve pedestrian bends across map way splits",
+      "ledger_line": 149,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/path-bends-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P20 - Generate dome roofs from mapped shape and footprint",
+      "ledger_line": 150,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/domes-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P21 - Unblock mapped paths under attached roof-only structures",
+      "ledger_line": 151,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/path-canopies-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P22 - Generate handrails on mapped outdoor stairways",
+      "ledger_line": 152,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/stair-rails-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P23 - Seat mapped exterior door frames on their approaches",
+      "ledger_line": 153,
+      "linked_local_records": [
+        "research/transfer/global-source-audit/door-thresholds-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P24 - Inventory outdoor feature classes and generate point bollards",
+      "ledger_line": 154,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P25 - Resolve retaining-wall relief from global terrain and mapped way direction",
+      "ledger_line": 155,
+      "linked_local_records": [
+        "research/transfer/retaining-walls/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P26 - Mesh a retaining face and a tapered bank above the ordinary terrain",
+      "ledger_line": 156,
+      "linked_local_records": [
+        "research/transfer/retaining-walls/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P27 - Build seats along mapped bench ways",
+      "ledger_line": 157,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/linear-benches-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P28 - Predict window placement before seeing the target facade",
+      "ledger_line": 158,
+      "linked_local_records": [
+        "research/transfer/blank-facades/evaluate.py",
+        "research/transfer/blank-facades/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P29 - Trace an exported door-to-door walking route",
+      "ledger_line": 159,
+      "linked_local_records": [
+        "research/berkeley/door-to-door/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P30 - Preserve planar shading on mapped entrance panels and frames",
+      "ledger_line": 160
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P31 - Reconstruct mapped pedestrian passages through solid building shells",
+      "ledger_line": 161,
+      "linked_local_records": [
+        "research/transfer/building-passages/trial.py",
+        "research/transfer/building-passages/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P32 - Connect passage ends to covered steps and short mapped footways",
+      "ledger_line": 162,
+      "linked_local_records": [
+        "research/transfer/building-passages/mouths.json",
+        "research/transfer/building-passages/mouths-links.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P33 - Transfer frozen Berkeley passage geometry to Cambridge, England",
+      "ledger_line": 163,
+      "linked_local_records": [
+        "research/transfer/building-passages/cambridge.json",
+        "research/transfer/building-passages/cambridge-mouths.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P34 - Follow a mapped passage to an entrance, including the turn",
+      "ledger_line": 164,
+      "linked_local_records": [
+        "research/transfer/building-passages/cambridge-office-turns.json",
+        "research/transfer/building-passages/cambridge-rounded-mouths.json",
+        "research/transfer/building-passages/berkeley-rounded-mouths.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P35 - Integrate passage construction in the ordinary global-source compiler",
+      "ledger_line": 165,
+      "linked_local_records": [
+        "research/transfer/building-passages/standard-build.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P36 - Reconstruct a four-faced clock tower and its separately mapped pyramidal crown",
+      "ledger_line": 166,
+      "linked_local_records": [
+        "research/transfer/clock-towers/shared-results.json",
+        "research/transfer/clock-towers/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P37 - Cut a procedural belfry and grade openings separately",
+      "ledger_line": 167,
+      "linked_local_records": [
+        "research/transfer/clock-towers/arch-pixels.json",
+        "research/transfer/clock-towers/belfry-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P38 - Separate tower-envelope registration from belfry openings",
+      "ledger_line": 168,
+      "linked_local_records": [
+        "research/transfer/clock-towers/cornice-alignment.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P39 - Fit arch width and spacing, testing actual meshes on withheld views",
+      "ledger_line": 169,
+      "linked_local_records": [
+        "research/transfer/clock-towers/bay-width-fit.json",
+        "research/transfer/clock-towers/width-validation.json",
+        "research/transfer/clock-towers/width-survey.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P40 - Measure the belfry wall behind the projecting cornice",
+      "ledger_line": 170,
+      "linked_local_records": [
+        "research/transfer/clock-towers/setback-measurement.json",
+        "research/transfer/clock-towers/setback-validation.json",
+        "research/transfer/clock-towers/setback-survey.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P41 - Constrain procedural roof triangles to the prescribed ridges and hip lines",
+      "ledger_line": 171,
+      "linked_local_records": [
+        "research/transfer/roof-creases/irregular-results.json",
+        "research/transfer/roof-creases/cambridge.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P42 - Fuse floor counts with global satellite building-height predictions",
+      "ledger_line": 172,
+      "linked_local_records": [
+        "research/transfer/roof-height-fusion/results.json",
+        "research/transfer/roof-height-fusion/fusion.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P43 - Transfer the frozen floor-count/Atlas rule",
+      "ledger_line": 173,
+      "linked_local_records": [
+        "research/transfer/roof-height-fusion/oakland-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P44 - Generate above-ground pillar hydrants at mapped locations",
+      "ledger_line": 174,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/pillar-hydrants-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P45 - Estimate crossing widths from a second crossing on the same road",
+      "ledger_line": 175,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/curb_widths.py",
+        "research/transfer/world-feature-inventory/curb-width-meshes.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P46 - Size local paving from both mapped curbs and read existing pavement first",
+      "ledger_line": 176,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/curb-width-all-meshes.json",
+        "research/transfer/world-feature-inventory/curb_width_build.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P47 - Reduce the raised lip along ground-level paving",
+      "ledger_line": 177,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/pavement-relief.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P48 - Build a mapped freestanding shelter around its benches",
+      "ledger_line": 178,
+      "linked_local_records": [
+        "research/transfer/open-shelters/berkeley.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P49 - Compare greenhouse height and roof-form priors separately",
+      "ledger_line": 179,
+      "linked_local_records": [
+        "research/transfer/greenhouses/results.json",
+        "research/transfer/greenhouses/trial.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P50 - Learn effective building height per mapped floor before image analysis",
+      "ledger_line": 180,
+      "linked_local_records": [
+        "research/transfer/storey-height/berkeley.json",
+        "research/transfer/storey-height/oakland.json",
+        "research/transfer/storey-height/trial.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P51 - Can floor counts locate individual windows before imagery?",
+      "ledger_line": 181,
+      "linked_local_records": [
+        "research/transfer/window-rows/results.json",
+        "research/transfer/window-rows/south-hall.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P52 - Recover missing facade openings using reflected visible pairs",
+      "ledger_line": 182,
+      "linked_local_records": [
+        "research/transfer/anchored-facades/results.json",
+        "research/transfer/anchored-facades/south-hall.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P53 - Generate ground-level railings and barred fences at mapped positions",
+      "ledger_line": 183,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/fence-probes.json",
+        "research/transfer/world-feature-inventory/cambridge-fence-probes.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P54 - Generate stands from mapped bicycle-parking rows",
+      "ledger_line": 184,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/berkeley-bike-stands.json",
+        "research/transfer/world-feature-inventory/cambridge-bike-stands.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P55 - Test support surfaces below mapped bicycle parking",
+      "ledger_line": 185,
+      "linked_local_records": [
+        "research/transfer/rack-surfaces/berkeley.json",
+        "research/transfer/rack-surfaces/transects.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P56 - Connect rack rows to mapped paved routes",
+      "ledger_line": 186,
+      "linked_local_records": [
+        "research/transfer/rack-surfaces/connection-results.json",
+        "research/transfer/rack-surfaces/connect.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P57 - Round paved corners at shared path intersections across campus",
+      "ledger_line": 187,
+      "linked_local_records": [
+        "research/transfer/path-junctions/results.json",
+        "research/transfer/path-junctions/trial.py"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P58 - Join junction fills at the height of the paths",
+      "ledger_line": 188,
+      "linked_local_records": [
+        "research/transfer/path-junctions/topology.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P59 - Infer sidewalks from explicit side tags and test their offset",
+      "ledger_line": 189,
+      "linked_local_records": [
+        "research/transfer/sidewalk-bands/center-offsets.json",
+        "research/transfer/sidewalk-bands/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P60 - Borrow sidewalk setbacks from nearby segments of the same street",
+      "ledger_line": 190,
+      "linked_local_records": [
+        "research/transfer/sidewalk-bands/local-offsets.json",
+        "research/transfer/sidewalk-bands/local-mesh-results.json",
+        "research/transfer/sidewalk-bands/local-connections.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P61 - Grade mapped entrance-to-crossing routes and fit stair treads against exported terrain",
+      "ledger_line": 191,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/results.json",
+        "research/transfer/entrance-routes/stair-routes.json",
+        "research/transfer/entrance-routes/stair-readback.json",
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-edges-readback.json",
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-edges-ends.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P62 - Cut exported terrain beneath stair treads and clip overlapping grass",
+      "ledger_line": 192,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-with-grass.json",
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-wide-ends.json",
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-extent-0.0001m.json",
+        "research/transfer/entrance-routes/cambridge-terrain-fit-stairs-cut-gated-shared-full-grass-with-grass.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P63 - Fit the flight to the adjoining approach and check real elevation differences",
+      "ledger_line": 193,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/berkeley-terrain-fit-stairs-cut-gated-shared-full-grass-distributed-wide-ends.json",
+        "research/transfer/entrance-routes/landing-survey.json",
+        "research/transfer/entrance-routes/landing-flight-survey.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P64 - Reconstruct tagged stair climbs and fit their surrounding terrain",
+      "ledger_line": 194,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/count-original-flight.json",
+        "research/transfer/entrance-routes/count-unseen-ways.json",
+        "research/transfer/entrance-routes/count-ground-posts.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P65 - Use observed bare earth for terrain and above-ground returns for building heights",
+      "ledger_line": 195,
+      "linked_local_records": [
+        "research/transfer/terrain-resolution/grade.json",
+        "research/transfer/terrain-resolution/climbs.json",
+        "research/transfer/terrain-resolution/README.md"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P66 - Generate path-anchored doorway recesses and mapped plaza skylights",
+      "ledger_line": 196,
+      "linked_local_records": [
+        "research/transfer/entrance-relief/berkeley.json",
+        "research/transfer/mapped-skylights/results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P67 - Diagnose plaza support and test automatic outline alignment",
+      "ledger_line": 197,
+      "linked_local_records": [
+        "research/transfer/mapped-skylights/support-audit.json",
+        "research/transfer/mapped-skylights/edge-trial.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P68 - Fit the host roof without skylight returns",
+      "ledger_line": 198,
+      "linked_local_records": [
+        "research/transfer/mapped-skylights/host-results.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P69 - Fit locally smooth roof returns without photos",
+      "ledger_line": 199,
+      "linked_local_records": [
+        "research/transfer/terrain-resolution/local-roof-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P70 - Recover roof geometry beneath high first returns",
+      "ledger_line": 200,
+      "linked_local_records": [
+        "research/transfer/return-roofs/grade.json",
+        "research/transfer/return-roofs/dsm-grade.json",
+        "research/transfer/return-roofs/coverage.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P71 - Frozen roof transfer across four footprint sizes",
+      "ledger_line": 201,
+      "linked_local_records": [
+        "research/transfer/return-roofs/transfer-protocol.md",
+        "research/transfer/return-roofs/transfer-summary.json",
+        "research/transfer/return-roofs/transfer-fallback.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P72 - Campus-wide last-return reconstruction",
+      "ledger_line": 202,
+      "linked_local_records": [
+        "research/transfer/return-roofs/campus-summary.json",
+        "research/transfer/return-roofs/campus-regressions.json",
+        "research/transfer/return-roofs/campus-mesh-diff.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P73 - Fill missing planar roof samples with first returns",
+      "ledger_line": 203,
+      "linked_local_records": [
+        "research/transfer/return-roofs/campus-gap-summary.json",
+        "research/transfer/return-roofs/campus-gap-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P74 - Screen each first-return gap against nearby planes or local smoothness",
+      "ledger_line": 204,
+      "linked_local_records": [
+        "research/transfer/return-roofs/campus-screened-summary.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P75 - Screen gap filling using excess first returns per building piece",
+      "ledger_line": 205,
+      "linked_local_records": [
+        "research/transfer/return-roofs/campus-risk-summary.json",
+        "research/transfer/return-roofs/campus-risk-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P76 - Locate a five-step flight within its tagged way",
+      "ledger_line": 206,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/tread-evidence.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P77 - Compile the localized flight and its long landing",
+      "ledger_line": 207,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/short-flight-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P78 - Fit adjoining terrain to the localized stair landings",
+      "ledger_line": 208,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/joined-flight-grade.json",
+        "research/transfer/entrance-routes/landing-neighborhood.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P79 - Fit the two stair landing heights to the existing approaches",
+      "ledger_line": 209,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/endfit-flight-grade.json",
+        "research/transfer/entrance-routes/endfit-neighborhood.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P80 - Clip intersecting pedestrian paving at the measured flight",
+      "ledger_line": 210,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/trim-flight-grade.json",
+        "research/transfer/entrance-routes/trim-neighborhood.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P81 - Transfer measured stair runs to other campus flights",
+      "ledger_line": 211,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/batch-profiles.json",
+        "research/transfer/entrance-routes/batch-geometry-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P82 - Retain control geometry when a transfer increases the number of bad landing joins",
+      "ledger_line": 212,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/guarded-geometry-grade.json",
+        "research/transfer/entrance-routes/batch-posts.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P83 - Constrain measured stair elevations with real approach surfaces",
+      "ledger_line": 213,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/balanced-geometry-grade.json",
+        "research/transfer/entrance-routes/flight-transfer-diagnosis.json",
+        "research/transfer/entrance-routes/balanced-seam-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P84 - Distinguish the landing seam from a nearby intentional riser",
+      "ledger_line": 214,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/restored-seam-grade.json",
+        "research/transfer/entrance-routes/restored-posts.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P85 - Seat shallow masonry treads on survey-supported terrain",
+      "ledger_line": 215,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/stair-support-evidence.json",
+        "research/transfer/entrance-routes/tread-support-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P86 - Fit undersides against already-cut terrain",
+      "ledger_line": 216,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/cut-support-grade.json"
+      ]
+    },
+    {
+      "kind": "table entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P87 - Confine after-cut support to overlapping stairs inside tile borders",
+      "ledger_line": 217,
+      "linked_local_records": [
+        "research/transfer/entrance-routes/junction-support-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P90 found 44/60 physical attributes in the Berkeley selection, 32 in Cambridge, 26 in Oakland and 11 in Nairobi.",
+      "ledger_line": 225,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/README.md",
+        "research/transfer/world-feature-inventory/physical-attributes.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P92 stress-tests the ordinary generator on a low-lying landscape with canals near Kinderdijk.",
+      "ledger_line": 227
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P91 tests explicit tactile-paving locations with mapped crossing orientation and actual supporting surfaces.",
+      "ledger_line": 229
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P93 follows the P92 Kinderdijk failure.",
+      "ledger_line": 231
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P92–P93 generated 12 tiles near Kinderdijk with 17 buildings, eight mapped waterway records and two bridge records.",
+      "ledger_line": 233,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/kinderdijk-surface-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P89's matched ordinary builds recovered all 21 eligible Berkeley and three eligible Cambridge baskets, including the recessed floor and all four rim samples at each location.",
+      "ledger_line": 235,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/waste-baskets.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P88 proposed one measured setback per eligible simple building envelope, with the roof held fixed.",
+      "ledger_line": 237,
+      "linked_local_records": [
+        "research/berkeley/wall-observability/setback-export-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P91's single rigid panel fit one of 11 Berkeley curb approaches and zero of 10 in Oakland.",
+      "ledger_line": 239,
+      "linked_local_records": [
+        "research/transfer/tactile-paving/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P94 tests whether missing support at the 12 previously incomplete Berkeley/Oakland curb approaches follows from flat caps where the crossing and sidewalk centerlines meet at an angle.",
+      "ledger_line": 243
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P94 recovered 610 Berkeley and 893 Oakland missing pavement probe positions without losing any existing hits.",
+      "ledger_line": 245,
+      "linked_local_records": [
+        "research/transfer/tactile-paving/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P95 tests a 3D exception to the flat entrance obstruction test.",
+      "ledger_line": 247
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P95 recovered the mapped hinged entrances at Morrison Hall and Hertz Hall under the same elevated roof.",
+      "ledger_line": 249,
+      "linked_local_records": [
+        "research/transfer/entrance-relief/covered-entries.json",
+        "research/transfer/entrance-relief/covered_grade.py"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P96 samples five positions across each mapped threshold, at 8 cm from its wall.",
+      "ledger_line": 251
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P97 preserved all 77 previously generated entrances.",
+      "ledger_line": 255,
+      "linked_local_records": [
+        "research/transfer/entrance-relief/supported-change-grade.json",
+        "research/transfer/entrance-relief/sill-proximity-check.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P98 investigates standing columns mapped as closed footprints with material tags.",
+      "ledger_line": 257
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P98 rejected both footprints in the full campus run.",
+      "ledger_line": 259
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P99 produced two closed column meshes.",
+      "ledger_line": 261
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P99 generated both columns.",
+      "ledger_line": 263,
+      "linked_local_records": [
+        "research/transfer/mapped-columns/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P101 investigates mapped colonnades where the ordinary building volume may enclose the ground-level path.",
+      "ledger_line": 265
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P101 opened all 408 body-height probes, retained 11 supports and preserved the sampled roof.",
+      "ledger_line": 267
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P102 fitted the colonnade floor in the full export.",
+      "ledger_line": 269,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/fitted-floor-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P103 traced mapped paths, pavement and the adjoining two-step stair at both gallery ends.",
+      "ledger_line": 271,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/approach-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P104 tested a separate GLB of survey-supported approach sections, keeping the older flight out of construction.",
+      "ledger_line": 273,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/observed-paths-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P105 recovered a mapped two-step west entrance flight that ordinary terrain-relative filtering discarded.",
+      "ledger_line": 275,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P106 recovered 195.62 m² around the west stair using contiguous surface returns.",
+      "ledger_line": 279,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P109 used multiple flights to extend the landing where the newer survey lost visibility.",
+      "ledger_line": 281,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P110 bridged the west connector between the exported gallery floor and the first continuous measured landing hits on seven transverse tracks.",
+      "ledger_line": 283,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/gap-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P111 tested whether the open gallery lip was being mistaken for its inner walking elevation.",
+      "ledger_line": 285,
+      "linked_local_records": [
+        "research/transfer/mapped-colonnades/crossfall-grade.json",
+        "research/transfer/mapped-colonnades/preserved-edge-grade.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P113–114 scanned all eligible mapped grandstand and bleacher buildings in the Berkeley box.",
+      "ledger_line": 287,
+      "linked_local_records": [
+        "research/transfer/grandstands/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P115 selected 57 of 135 grandstand sections using a tier fit on one construction strip and a check on other strips.",
+      "ledger_line": 289,
+      "linked_local_records": [
+        "research/transfer/grandstands/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P118–119 recovered 116 curved seating sections at the Greek Theatre and stadium bowl using mapped outline arcs and primary survey profiles.",
+      "ledger_line": 291,
+      "linked_local_records": [
+        "research/transfer/grandstands/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P121 attributed visible interference at the Greek Theatre to terrain meshes.",
+      "ledger_line": 293,
+      "linked_local_records": [
+        "research/transfer/grandstands/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P124 found 141 mapped path/building intersections in the full export, including routes tagged above ground.",
+      "ledger_line": 295,
+      "linked_local_records": [
+        "research/transfer/walkway-obstructions/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P129 reproduced the Evans Hall clearance check using the top of the assembled terrain, paving and shell floor.",
+      "ledger_line": 297,
+      "linked_local_records": [
+        "research/transfer/walkway-obstructions/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P132 tested periodic upper-wall depth against a flat station baseline across held-out strips and a separate survey.",
+      "ledger_line": 299,
+      "linked_local_records": [
+        "research/transfer/world-feature-inventory/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P134–136 cut measured upper-facade depths into the Evans Hall shell.",
+      "ledger_line": 301,
+      "linked_local_records": [
+        "research/transfer/facade-depth/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P137–139 fitted continuous facade planes, scored the periodic and flat variants on separate acquisitions and withheld storey intervals, and packaged Evans and Davis Hall together.",
+      "ledger_line": 303,
+      "linked_local_records": [
+        "research/transfer/facade-depth/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P140–143 tested evidence-bounded vertical planes, attached projections, outline simplification and repeated horizontal ledges.",
+      "ledger_line": 305,
+      "linked_local_records": [
+        "research/transfer/facade-depth/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P144–147 compared LAS intensity across flight strips, then reconstructed 98 recurring exterior recesses from paired return-density gaps and measured edge depths on Evans Hall.",
+      "ledger_line": 307,
+      "linked_local_records": [
+        "research/transfer/facade-depth/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P148–151 screened junction heights, tested a broad post fit, and used measured height layers to reconstruct the 39 m library footbridge and its adjoining stairs.",
+      "ledger_line": 309,
+      "linked_local_records": [
+        "research/transfer/junction-elevations/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P152–157 tested automatic bridge selection, approach-constrained deck estimates, combined landing profiles, corner solids and local terrain clearance.",
+      "ledger_line": 311,
+      "linked_local_records": [
+        "research/transfer/junction-elevations/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P158–159 tested smaller bridge clearance margins against the same surveyed creek-bank cells.",
+      "ledger_line": 313,
+      "linked_local_records": [
+        "research/transfer/junction-elevations/README.md"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P160 split deck clearance by material.",
+      "ledger_line": 315
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P161 localized the water deformation to the deck plus a 15 cm transition, recovered the visible creek, and retained dry walking surfaces in the two tested crossings.",
+      "ledger_line": 317
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P162–164 screened 708 campus wall runs for recurring survey bands, tested all mapped footprint faces of four shortlisted buildings and packaged one Weill Hall projection and seven IGI…",
+      "ledger_line": 319
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P165–166 tested a rectangular fit on the Weill projection and 60 other exterior wall runs.",
+      "ledger_line": 321
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P167–168 packaged Barker Hall and tested flight-strip agreement on six further buildings selected using primary observations alone.",
+      "ledger_line": 323
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P169–170 separated front and backing depths at Hildebrand and packaged the improved fit into the 66-tile campus.",
+      "ledger_line": 325
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P171–172 audited existing exterior door geometry and recovered two mapped hillside entrances on upper-numbered floors.",
+      "ledger_line": 327
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P173–174 corrected roof-color blending on shared building vertices in ordinary GLB export and verified 532 tagged wall triangles plus two upper-floor door assemblies in the research…",
+      "ledger_line": 329
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P175–176 tested seven recessed bands at Valley Life Sciences.",
+      "ledger_line": 331
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P177–178 produced 17 photograph-aligned relief bays and 45 crossbars on the Valley Life Sciences north elevation.",
+      "ledger_line": 333
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P179–181 recovered the three north entrance canopies, photo-derived door bays, and two stair flights at Valley Life Sciences.",
+      "ledger_line": 335
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P182–185 transferred stair fitting to 79 tagged flights.",
+      "ledger_line": 337
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P186–188 localized the terrain cut and built a continuous supported stair flight.",
+      "ledger_line": 339
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P189–191 inspected 841 handrail posts and seated 22 on 17 flights, with GLB readback and fixed cameras.",
+      "ledger_line": 341
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P192–195 recovered the three diagonal entry grilles and seven fluted piers from the registered north elevation of Valley Life Sciences.",
+      "ledger_line": 343
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P196–203 recovered the Valley roof ornaments and surveyed ledge, then searched 231 cached walls without specifying an absolute elevation.",
+      "ledger_line": 345
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P204–208 generated 82 photo-supported framed openings on Evans Hall's south elevation.",
+      "ledger_line": 347
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P209–211 transferred window detection to Evans west with a separately registered lawn view.",
+      "ledger_line": 349
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P212–214 corrected a west window column and recovered nine additional Evans openings from the same photograph.",
+      "ledger_line": 351
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P215–216 added support for tagged bench fittings in ordinary generation.",
+      "ledger_line": 353
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P217–219 recovered the full seat footprint at the tile boundary, identified 159 unique seats across 160 mapped point records, and seated 14 suspended legs on 12 benches.",
+      "ledger_line": 355
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P220–223 traced a 1.53 m seat gap to a four-metre terrain break.",
+      "ledger_line": 357
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P224–226 transferred the surveyed terrain fit to 12 regions on ten mapped retaining walls.",
+      "ledger_line": 359
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P227–230 fixed the grass contact on a 363 m² lawn and protected pedestrian plazas during the terrain fit.",
+      "ledger_line": 361
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P231–233 replaced the gray fallback on mapped brick with a metric procedural material in ordinary generation.",
+      "ledger_line": 363
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P234 checked the generated plaza tile in Roblox Studio.",
+      "ledger_line": 365
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P235 graded 19 building inner rings across the initial and current campus exports.",
+      "ledger_line": 367
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P236–237 recovered four elevated vegetation patches in Dwinelle using the newer survey and four-band aerial imagery.",
+      "ledger_line": 369
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P238–239 tested a 1.08 m inset on one Dwinelle courtyard wall.",
+      "ledger_line": 371
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P240–241 recovered 40 courtyard-window symbols from two Facilities Office floor plans and built recessed geometry on two Dwinelle elevations.",
+      "ledger_line": 373
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P242 tested separate corner normals on the wall shading revealed by the P241 pedestrian render.",
+      "ledger_line": 375
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P243 interpolated the original wall surface colors after cutting its 40 plan-derived windows.",
+      "ledger_line": 377
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P244–246 used connected courtyard outlines and triple-stroke window symbols to extract 102 windows across three floors.",
+      "ledger_line": 379
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P247–248 fitted the courtyard wall finish from one photograph and checked it on a second.",
+      "ledger_line": 381
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P249 registered a walked level-B courtyard segment using 23 level-C hallway controls.",
+      "ledger_line": 383
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P250–251 tested a horizontal water surface for mapped rooftop pools in the assembled campus.",
+      "ledger_line": 385
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P252 integrated rooftop-pool elevation fitting into build_scenery.",
+      "ledger_line": 387
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P253–255 tested reconstruction of Hearst Gym's stepped envelope.",
+      "ledger_line": 389
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P256–259 routed pairs of adjacent roof triangles through identical edge vertices at native plane height breaks.",
+      "ledger_line": 391
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P260–262 reconstructed horizontal roof terraces directly from construction-flight surface cells and the mapped footprint.",
+      "ledger_line": 393
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P263–267 tested matching each native Roofer plane to construction-flight measurements inside its outline.",
+      "ledger_line": 395
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P268–270 traced the North Gate walking camera to a single 57.70 m mapped wall and compared two flight profiles.",
+      "ledger_line": 397
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P271–273 evaluated 27 photo-to-wall alignments on North Gate Hall, then cut and reopened one recessed casement in a full-campus GLB.",
+      "ledger_line": 399
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P274–277 found two usable KartaView frames of North Gate Hall's larger studio window, registered six street cameras, triangulated window-grid spacing and generated four recessed bays.",
+      "ledger_line": 401
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P278–280 used two crosswalks and a longer 13-camera drive as independent ground controls for North Gate.",
+      "ledger_line": 403
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P281–282 fitted asymmetric curb widths to LiDAR cross-sections at Hearst and Euclid.",
+      "ledger_line": 405
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P283–284.",
+      "ledger_line": 407
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P285–286.",
+      "ledger_line": 409
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P287–288 regenerated the full rectangular Berkeley campus and verified 66 tiles, 400 building features and all 115 terrain edges.",
+      "ledger_line": 411
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P289–290.",
+      "ledger_line": 413
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P291–293.",
+      "ledger_line": 415
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P294–296.",
+      "ledger_line": 417
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P297–299.",
+      "ledger_line": 419
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P300.",
+      "ledger_line": 421
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P301–302 registered the photo model using an orientation-preserving horizontal fit to four camera positions and 49 roadway ties for elevation.",
+      "ledger_line": 423
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P303–304.",
+      "ledger_line": 425
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P305–306.",
+      "ledger_line": 427
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P307–308.",
+      "ledger_line": 429
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P309–311.",
+      "ledger_line": 431
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P312–313.",
+      "ledger_line": 433
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P314–316.",
+      "ledger_line": 435
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P317–319.",
+      "ledger_line": 437
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P320.",
+      "ledger_line": 439
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P321–322.",
+      "ledger_line": 441
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P323–325.",
+      "ledger_line": 443
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P326–330.",
+      "ledger_line": 445
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P331.",
+      "ledger_line": 447
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P332–334.",
+      "ledger_line": 449
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P335.",
+      "ledger_line": 451
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P338–339.",
+      "ledger_line": 453
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P340–343.",
+      "ledger_line": 455
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P342 separate planar infill added 9.53 m² and matched 28/52 older returns on that added area vs 9/52 previously, but the fixed path render showed a visible seam.",
+      "ledger_line": 457
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P344–345.",
+      "ledger_line": 459
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P346–347.",
+      "ledger_line": 461
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P348–349.",
+      "ledger_line": 463
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P350.",
+      "ledger_line": 465
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P351–354.",
+      "ledger_line": 467
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P353 connected the first tread to the current modeled ring floor (101.093 m), interpolated the unsupported inner treads and kept existing per-tread dimensions.",
+      "ledger_line": 469
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P355–357.",
+      "ledger_line": 471
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P356 fitted a constant-elevation candidate to low-spread survey patches within 1.3 m of the closed route.",
+      "ledger_line": 473
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P357 at nine near-route cells from the independent 2018 flight: surface heights sampled at the nearest ring stations averaged 0.047 m absolute error, down from 5.717 m; nine of nine fell…",
+      "ledger_line": 475
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P358–360.",
+      "ledger_line": 477
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P361–364.",
+      "ledger_line": 481
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P365–370.",
+      "ledger_line": 485
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P371–375.",
+      "ledger_line": 489
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P376–380.",
+      "ledger_line": 493
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P381–386.",
+      "ledger_line": 499
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P387–392.",
+      "ledger_line": 503
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P393–398.",
+      "ledger_line": 505
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P399.",
+      "ledger_line": 507
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P400–405.",
+      "ledger_line": 509
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P406–409.",
+      "ledger_line": 515
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P409 used the same fitting thresholds on 47 Oakland edges.",
+      "ledger_line": 517
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P410.",
+      "ledger_line": 521
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P411.",
+      "ledger_line": 523
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P412.",
+      "ledger_line": 525
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P413–415.",
+      "ledger_line": 527
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P416.",
+      "ledger_line": 531
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P417.",
+      "ledger_line": 533
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P418.",
+      "ledger_line": 535
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P419.",
+      "ledger_line": 537
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P420.",
+      "ledger_line": 539
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P421–422.",
+      "ledger_line": 541
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P423.",
+      "ledger_line": 543
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P424.",
+      "ledger_line": 545
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P425.",
+      "ledger_line": 547
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P426–428.",
+      "ledger_line": 549
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P429–430.",
+      "ledger_line": 551
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P431–433.",
+      "ledger_line": 553
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P434.",
+      "ledger_line": 555
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P435.",
+      "ledger_line": 557
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P436.",
+      "ledger_line": 559
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P437–438.",
+      "ledger_line": 561
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P439.",
+      "ledger_line": 563
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P440.",
+      "ledger_line": 565
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P441–443.",
+      "ledger_line": 567
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P444.",
+      "ledger_line": 569
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P445.",
+      "ledger_line": 571
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P446.",
+      "ledger_line": 573
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P447.",
+      "ledger_line": 575
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P448–449.",
+      "ledger_line": 577
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P450–451.",
+      "ledger_line": 579
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P452.",
+      "ledger_line": 581
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P453.",
+      "ledger_line": 583
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P454.",
+      "ledger_line": 585
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P455.",
+      "ledger_line": 587
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P456.",
+      "ledger_line": 589
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P457.",
+      "ledger_line": 591
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P458–459.",
+      "ledger_line": 593
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P460.",
+      "ledger_line": 595
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P461.",
+      "ledger_line": 597
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P462.",
+      "ledger_line": 599
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P463.",
+      "ledger_line": 601
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P464.",
+      "ledger_line": 603
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P465.",
+      "ledger_line": 605
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P466.",
+      "ledger_line": 607
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P467.",
+      "ledger_line": 609
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P468–469.",
+      "ledger_line": 611
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P470.",
+      "ledger_line": 613
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P471.",
+      "ledger_line": 615
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P472–473.",
+      "ledger_line": 617
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P474.",
+      "ledger_line": 619
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P475–476.",
+      "ledger_line": 621
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P477.",
+      "ledger_line": 623
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P478.",
+      "ledger_line": 625
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P479.",
+      "ledger_line": 627
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P480.",
+      "ledger_line": 629
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P481.",
+      "ledger_line": 631
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P482.",
+      "ledger_line": 633
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P483–484.",
+      "ledger_line": 635
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P485–486.",
+      "ledger_line": 637
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P487.",
+      "ledger_line": 639
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P488–489.",
+      "ledger_line": 641
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P489 view check.",
+      "ledger_line": 643
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P490–492.",
+      "ledger_line": 645
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P493–494.",
+      "ledger_line": 647
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P495–496.",
+      "ledger_line": 649
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P497–499.",
+      "ledger_line": 651
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P500.",
+      "ledger_line": 653
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P501.",
+      "ledger_line": 655
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P502.",
+      "ledger_line": 657
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P503.",
+      "ledger_line": 659
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P504.",
+      "ledger_line": 661
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P505.",
+      "ledger_line": 663
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P506–507.",
+      "ledger_line": 665
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508.",
+      "ledger_line": 667
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 full replay, December 3, 2026.",
+      "ledger_line": 669,
+      "linked_local_records": [
+        "research/checkpoint/service-replay-digests.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 surface-depth readback.",
+      "ledger_line": 671,
+      "linked_local_records": [
+        "research/transfer/path-junctions/service-replay-cameras.json"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 Studio preview.",
+      "ledger_line": 673
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 full-campus Studio readback and camera diagnostics.",
+      "ledger_line": 675
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 residual attribution.",
+      "ledger_line": 677
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P508 rendered Studio comparison.",
+      "ledger_line": 679
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P509 candidate.",
+      "ledger_line": 681
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P509 integration.",
+      "ledger_line": 683,
+      "linked_local_records": [
+        "worldblox/mapdata.py",
+        "tests/test_mapdata.py"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P509 full campus replay.",
+      "ledger_line": 685,
+      "linked_local_records": [
+        "research/transfer/path-junctions/grade_service_vertex_replay.py"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P509 combined campus and standard Studio import.",
+      "ledger_line": 687
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P509 Studio Play Solo.",
+      "ledger_line": 689
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P510 generic paved junctions.",
+      "ledger_line": 691
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P510 rendered Studio comparison.",
+      "ledger_line": 693
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P511 and P512 walking surfaces.",
+      "ledger_line": 695
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P513 and P516 landmarks.",
+      "ledger_line": 697,
+      "linked_local_records": [
+        "research/berkeley/p516-review.json",
+        "research/progress-images/figures/p516-campanile.jpg",
+        "research/progress-images/figures/p516-wheeler.jpg"
+      ]
+    },
+    {
+      "kind": "progress entry",
+      "section": "Additional generator and evaluator experiments",
+      "label": "P514 to P516 ground and parallel paving.",
+      "ledger_line": 699,
+      "linked_local_records": [
+        "research/berkeley/p516-review.json",
+        "research/progress-images/figures/p516-memorial-glade.jpg",
+        "research/progress-images/figures/p516-donner.jpg"
+      ]
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Sproul Plaza textured facade preview in Studio",
+      "ledger_line": 701
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Textured GLB import into Roblox Studio",
+      "ledger_line": 705
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "GLB and direct Studio artistic detail comparison",
+      "ledger_line": 711
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Berkeley-first regional accuracy pilot",
+      "ledger_line": 715
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Berkeley campus exterior rebuild",
+      "ledger_line": 719
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Berkeley map and lidar build without photos",
+      "ledger_line": 723
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Photo-free Berkeley exterior art pass",
+      "ledger_line": 727
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Berkeley roofs coordinated with facades",
+      "ledger_line": 731
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Single-place Berkeley campus preview",
+      "ledger_line": 735
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Recessed Berkeley facade details",
+      "ledger_line": 739
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Berkeley walking surfaces and specialty structures",
+      "ledger_line": 743
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Fixed-look streetscape comparison in Berkeley and Fremont",
+      "ledger_line": 747
+    },
+    {
+      "kind": "dated update",
+      "section": "Additional generator and evaluator experiments",
+      "label": "Direct native Studio packaging",
+      "ledger_line": 751
+    }
+  ]
+}

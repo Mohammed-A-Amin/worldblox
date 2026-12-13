@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="202" preserveAspectRatio="xMinYMin meet" viewBox="0 0 550 202" version="1.0" fill-rule="evenodd" role="img" aria-labelledby="title desc">
+	<title id="title">Assignments to a specific façade family</title><desc id="desc">Eight selected San Francisco tiles. Of 700 façade assignments, 45 received a specific family with map tags alone and 402 with parcel evidence, a gain of 51 percentage points. Both bars use the same scale from zero to one hundred percent.</desc><clipPath id="clip">
+		<rect x="0" y="0" width="550" height="202" />
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-202)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="550" height="202" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,11%,13%); fill-rule: evenodd;" />
+			<text x="24" y="166" style="font-family: Helvetica-Bold; font-size: 18px;fill: rgb(96%,96%,97%); stroke:none;" transform="translate(0,332) scale(1,-1)">Map tags alone</text>
+			<text x="414.497" y="166" style="font-family: Helvetica; font-size: 17px;fill: rgb(96%,96%,97%); stroke:none;" transform="translate(0,332) scale(1,-1)">6.4%  (45/700)</text>
+			<rect x="24" y="134" width="502" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(23%,25%,28%); fill-rule: evenodd;" />
+			<rect x="24" y="134" width="32.27142857142857" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,76%,81%); fill-rule: evenodd;" />
+			<text x="24" y="88" style="font-family: Helvetica-Bold; font-size: 18px;fill: rgb(96%,96%,97%); stroke:none;" transform="translate(0,176) scale(1,-1)">Map tags and parcel use</text>
+			<text x="395.59299999999996" y="88" style="font-family: Helvetica; font-size: 17px;fill: rgb(96%,96%,97%); stroke:none;" transform="translate(0,176) scale(1,-1)">57.4%  (402/700)</text>
+			<rect x="24" y="56" width="502" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(23%,25%,28%); fill-rule: evenodd;" />
+			<rect x="24" y="56" width="288.2914285714286" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,68%,100%); fill-rule: evenodd;" />
+			<path d="M 24,36 L 24,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+			<text x="24.0" y="16" style="font-family: Helvetica; font-size: 14px;fill: rgb(80%,81%,84%); stroke:none;" transform="translate(0,32) scale(1,-1)">0%</text>
+			<path d="M 149.5,36 L 149.5,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+			<text x="135.493" y="16" style="font-family: Helvetica; font-size: 14px;fill: rgb(80%,81%,84%); stroke:none;" transform="translate(0,32) scale(1,-1)">25%</text>
+			<path d="M 275,36 L 275,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+			<text x="260.993" y="16" style="font-family: Helvetica; font-size: 14px;fill: rgb(80%,81%,84%); stroke:none;" transform="translate(0,32) scale(1,-1)">50%</text>
+			<path d="M 400.5,36 L 400.5,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+			<text x="386.493" y="16" style="font-family: Helvetica; font-size: 14px;fill: rgb(80%,81%,84%); stroke:none;" transform="translate(0,32) scale(1,-1)">75%</text>
+			<path d="M 526,36 L 526,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+			<text x="490.202" y="16" style="font-family: Helvetica; font-size: 14px;fill: rgb(80%,81%,84%); stroke:none;" transform="translate(0,32) scale(1,-1)">100%</text>
+			<path d="M 24,42 L 526,42 Z" style="stroke: rgb(52%,54%,59%); stroke-linecap: butt; stroke-width: 1;" />
+		</g>
+	</g>
+</svg>

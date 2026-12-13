@@ -1,0 +1,127 @@
+{
+  "bounds_wsen": [
+    -122.267,
+    37.8681,
+    -122.2492,
+    37.8754
+  ],
+  "meters_per_stud": 0.28,
+  "arnis": {
+    "projection": "Web Mercator",
+    "native_selection_dimensions_studs": [
+      7076.739057570023,
+      3676.597982047938
+    ],
+    "native_selection_dimensions_m_scaled": [
+      1981.4869361196065,
+      1029.4474349734228
+    ],
+    "terrain_mesh_dimensions_xyz_studs": [
+      7176.0,
+      764.7135162353516,
+      4104.0
+    ],
+    "nominal_terrain_chunk_coverage_fraction_in_selection": 0.97274172676575,
+    "missing_intersecting_chunk_xy": [
+      [
+        -11,
+        4
+      ],
+      [
+        -11,
+        6
+      ],
+      [
+        -9,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        10,
+        -7
+      ],
+      [
+        10,
+        -6
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        12,
+        -5
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        -2
+      ]
+    ],
+    "records": {
+      "chunks": 437,
+      "roads": 4392,
+      "rails": 0,
+      "buildings": 384,
+      "water": 92,
+      "props": 931,
+      "tree_props": 187,
+      "landuse": 333,
+      "barriers": 375
+    },
+    "unique_ids_by_layer": {
+      "roads": 2656,
+      "rails": 0,
+      "buildings": 384,
+      "water": 18,
+      "props": 931,
+      "landuse": 333,
+      "barriers": 207
+    },
+    "shell_triangles": 4904544
+  },
+  "worldblox": {
+    "projection": "Local WGS84 metric grid",
+    "selection_dimensions_studs": [
+      5593.345044695426,
+      2893.7734760851918
+    ],
+    "selection_dimensions_m": [
+      1566.1366125147194,
+      810.2565733038538
+    ],
+    "terrain_tiles": 66,
+    "building_features": 400,
+    "evidence_cells": {
+      "cells": 1268460,
+      "direct_ground": 844686,
+      "elevated_green": 18871,
+      "four_band_nonzero": 1268460,
+      "measured_surface": 1262987,
+      "paired_surface": 1238004,
+      "reference_ground": 798067,
+      "reference_surface": 1241673
+    },
+    "parsed_map_scenery_counts": {
+      "area": 251,
+      "bench": 160,
+      "bridge": 37,
+      "grove": 29,
+      "lamp": 45,
+      "road": 2143,
+      "steps": 401,
+      "tree": 188,
+      "waterway": 3
+    }
+  }
+}

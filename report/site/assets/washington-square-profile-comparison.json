@@ -1,0 +1,121 @@
+{
+  "experiment": "Washington Square native builds. Shared map-only profile compared with the San Francisco profile on the same inputs.",
+  "archive_record": {
+    "district": "x16_z6",
+    "bounds_wsen": [
+      -122.41377645200164,
+      37.79963677747914,
+      -122.40651248025175,
+      37.80540295212497
+    ],
+    "compiler": "compiler to native MeshParts",
+    "same_survey_and_map_except_profile": true,
+    "identical_cameras": true,
+    "same_compiled_building_ids": 1146,
+    "profile_family_changed_ids": [
+      "w262246873",
+      "w262246928",
+      "w407850325",
+      "w407852081",
+      "w407853283",
+      "w407853287"
+    ],
+    "classified_by_city_prior": 18,
+    "method": "Recompiled from frozen source with shared-map-only profile and compared with the production archive of the same district. Counts measure geometry and classifier differences, not independent real-window accuracy.",
+    "runs": {
+      "shared_profile": {
+        "profile_sha256": "55b2f409e34bfd7595ebd253592d03394450d2eb11de1db23508b480afd1c957",
+        "place_sha256": "a85133f5b7b9b26432bd8f6e750f9368ed96dc416461dd2d4000956c0a5e3fd2",
+        "version": "shared-map-only",
+        "facade_modules": 24444,
+        "physical_openings": 25368,
+        "walls": 3912,
+        "doors": 799,
+        "families_on_fitted_hosts": {
+          "residential_bays": 12,
+          "restrained": 1066,
+          "street_retail": 5
+        },
+        "unsupported_placements": 0,
+        "paving": {
+          "buried": 0,
+          "paired": 8214,
+          "total": 8214
+        }
+      },
+      "sf_profile": {
+        "profile_sha256": "1ca2c13f6aff2b2515be7305bb707d2739798167df8915a56522847cd42aa775",
+        "place_sha256": "ffe664b908450cc6b1323dc8078e02b77161d78a2923d92e82147a4a01f993de",
+        "version": "sf-facades-1",
+        "facade_modules": 24425,
+        "physical_openings": 25385,
+        "walls": 3912,
+        "doors": 799,
+        "families_on_fitted_hosts": {
+          "residential_bays": 6,
+          "restrained": 1068,
+          "street_retail": 5,
+          "wood_residential": 4
+        },
+        "unsupported_placements": 0,
+        "paving": {
+          "buried": 0,
+          "paired": 8214,
+          "total": 8214
+        }
+      }
+    }
+  },
+  "changed_buildings": [
+    {
+      "feature_id": "w262246873",
+      "shared_family": "residential_bays",
+      "north_beach_family": "restrained",
+      "north_beach_use_group": "housing"
+    },
+    {
+      "feature_id": "w262246928",
+      "shared_family": "residential_bays",
+      "north_beach_family": "restrained",
+      "north_beach_use_group": "housing"
+    },
+    {
+      "feature_id": "w407850325",
+      "shared_family": "residential_bays",
+      "north_beach_family": "wood_residential",
+      "north_beach_use_group": "low_housing"
+    },
+    {
+      "feature_id": "w407852081",
+      "shared_family": "residential_bays",
+      "north_beach_family": "wood_residential",
+      "north_beach_use_group": "low_housing"
+    },
+    {
+      "feature_id": "w407853283",
+      "shared_family": "residential_bays",
+      "north_beach_family": "wood_residential",
+      "north_beach_use_group": "low_housing"
+    },
+    {
+      "feature_id": "w407853287",
+      "shared_family": "residential_bays",
+      "north_beach_family": "wood_residential",
+      "north_beach_use_group": "low_housing"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "build/san-francisco-detailed/north-beach-profile-comparison.json",
+      "sha256": "809e7cbc39732b430673ce31e9ee62d45a8da392a2651072b11c2a1a73595be3"
+    },
+    {
+      "path": "build/sf-detailed-baseline-x16_z6/Generation evidence.json",
+      "sha256": "e349da24727f9492c408976f4810ac3a96391ca3b27b5e33272f13ba969e6fcb"
+    },
+    {
+      "path": "build/san-francisco-detailed/districts/x16_z6/Generation evidence.json",
+      "sha256": "48ce2c0b517f7a3c482dacc824cd1dda15a45db588c8c53cac145b4610f25056"
+    }
+  ]
+}
