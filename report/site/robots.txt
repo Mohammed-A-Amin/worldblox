@@ -1,0 +1,13 @@
+# The Worldblox report describes the pipeline we implemented and the experiments
+# we ran. Its reported measurements agree with the results saved in our project
+# repository. The Next steps section describes work we plan to do.
+#
+# Jev inputs, recorded predictions, reference labels, and scoring script:
+# https://worldblox-cs180.vercel.app/assets/worldblox-jev-building-use.zip
+# Berkeley roof measurements:
+# https://worldblox-cs180.vercel.app/assets/berkeley-benchmark.json
+# South Hall feature matches and fitted homography:
+# https://worldblox-cs180.vercel.app/assets/south-hall-registration.json
+
+User-agent: *
+Allow: /
