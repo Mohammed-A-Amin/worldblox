@@ -63,42 +63,45 @@
 
       <section id="timeline" aria-labelledby="timeline-title">
         <p class="eyebrow">Project timeline</p>
-        <h2 id="timeline-title">From the project check-in to the class demo</h2>
+        <h2 id="timeline-title">Building the class demo</h2>
         <ol class="timeline">
           <li><time datetime="2026-11-21">Nov 21</time><div><h3>Feedback from the project check-in</h3><p>The course staff asked us to look at existing tools and show what our project could add. For Worldblox, that became a concrete question. Could we reconstruct a real building more accurately than an existing map generator?</p></div></li>
           <li><time datetime="2026-11-30">Nov 30</time><div><h3>Testing roof shapes</h3><p>We pitched a playable world built from maps, LiDAR and photographs, with Arnis as our baseline. We split Berkeley into tiles and tried City3D on eleven buildings, then on one. Neither run produced a mesh within its time limit, so we kept our own roof rules.</p></div></li>
           <li><time datetime="2026-12-04">Dec 2–4</time><div><h3>Walking the Berkeley build</h3><p>Our first walk exposed flicker where a path met a service road. We repaired those junctions, placed South Hall’s entrance from photographs and refined the Campanile and Wheeler Hall.</p></div></li>
-          <li><time datetime="2026-12-07">Dec 7</time><div><h3>Taking the pipeline to Gangnam</h3><p>We checked the exported meshes and their collision settings in Studio. Around Gangnam Station we tried local lane markings, landmark windows and a façade texture from a street photo.</p></div></li>
-          <li><time datetime="2026-12-08">Dec 8</time><div><h3>Presenting Worldblox</h3><p>We showed the Berkeley walk, the San Francisco waterfront and Gangnam. We used the same Berkeley roofs to compare our generator with Arnis and showed where Jev could guide the choice of a façade.</p></div></li>
+          <li><time datetime="2026-12-07">Dec 7</time><div><h3>Taking the pipeline to Gangnam</h3><p>We checked the exported meshes and their collision settings in Studio. Around Gangnam Station we tried local lane markings, landmark windows and a facade texture from a street photo.</p></div></li>
+          <li><time datetime="2026-12-08">Dec 8</time><div><h3>Presenting Worldblox</h3><p>We showed the Berkeley walk, the San Francisco waterfront and Gangnam. We used the same Berkeley roofs to compare our generator with Arnis and showed where Jev could guide the choice of a facade.</p></div></li>
         </ol>
       </section>
 
       <section id="pipeline" aria-labelledby="pipeline-title">
-        <p class="eyebrow">System architecture</p>
-        <h2 id="pipeline-title">From map bounds to a Roblox scene</h2>
-        <p class="section-lead">Start with a boundary around the place you want to build. Worldblox puts streets, terrain and buildings on the same grid, then exports a place you can open and walk through in Roblox Studio. The detail you see depends on the maps, surveys and photographs available for that region.</p>
-        <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A footprint tagged <code>building=yes</code> tells us where the walls go. It gives us little to go on when choosing between shop windows and apartment bays. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> lets us give Jev the footprint, height and tags and ask for one of the building uses our compiler supports. We get a probability for each option, so we can see when two uses look equally plausible. If it abstains or the district has no matching template, the compiler keeps its existing rule. We proposed this branch in our presentation and <a href="#jev-results">tested it in San Francisco on December 13</a>.</p>
+        <header class="architecture-intro">
+          <div>
+            <p class="eyebrow">System architecture</p>
+            <h2 id="pipeline-title">From a map to a Roblox world</h2>
+          </div>
+          <p class="section-lead">We used the same map-to-mesh pipeline in Berkeley, San Francisco and Seoul. It fits streets and buildings to the terrain, then exports a place you can walk through in Roblox Studio. Local surveys and street photos determine how much detail we can recover.</p>
+        </header>
         <figure class="layer-replay decision-diagram" id="generation-walkthrough" aria-labelledby="generation-media-caption">
           <div class="replay-player">
             <span class="replay-deep-link" id="decision-step" aria-hidden="true"></span>
             <span class="replay-deep-link" id="play-berkeley" aria-hidden="true"></span>
             <div class="replay-film">
-              <video id="generation-video" controls muted playsinline loop preload="metadata" poster="/assets/generation-layers.webp" width="1120" height="616" aria-label="Berkeley map generation and recorded Roblox playtest, silent">
-                <source src="/assets/generation-walkthrough.mp4" type="video/mp4">
-                <a href="/assets/generation-layers.gif" download>Download the walkthrough GIF</a>
-              </video>
-              <canvas class="replay-dissolve" width="1120" height="616" aria-hidden="true" hidden></canvas>
-            </div>
-            <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of our final Berkeley build, with the Campanile above the surrounding campus buildings.">
-            <div class="replay-readout" hidden>
-              <div id="generation-caption">
-                <p class="replay-chapter" data-replay-title>Area and map</p>
-                <p class="replay-description" data-replay-copy>The compiler clips OpenStreetMap streets and building footprints to the selected boundary and converts their coordinates to meters.</p>
+              <div class="replay-frame">
+                <video id="generation-video" controls muted playsinline loop preload="metadata" poster="/assets/generation-layers.webp" width="1120" height="616" aria-label="Berkeley map generation and recorded Roblox playtest, silent">
+                  <source src="/assets/generation-walkthrough.mp4" type="video/mp4">
+                  <a href="/assets/generation-layers.gif" download>Download the walkthrough GIF</a>
+                </video>
+                <canvas class="replay-dissolve" width="1120" height="616" aria-hidden="true" hidden></canvas>
               </div>
-              <button class="replay-play" type="button" aria-controls="generation-video" aria-label="Play" title="Play" data-replay-play hidden></button>
+              <div class="replay-transport">
+                <button class="replay-play" type="button" aria-controls="generation-video" aria-label="Play" title="Play" data-replay-play hidden></button>
+                <span class="replay-clock" data-replay-clock aria-hidden="true">0:00</span>
+                <a href="#play-berkeley" data-replay-deep-link="studio" hidden>Jump to playtest</a>
+              </div>
             </div>
+            <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of the finished Berkeley mesh, with the Campanile above the campus buildings.">
             <div class="replay-network" role="group" aria-label="Generation stages" aria-describedby="generation-topology">
-              <p class="visually-hidden" id="generation-topology">The diagram branches at the map. Terrain and roads feed the mesh builder. The building branch can use Jev to select a façade rule. Select a stage to pause there.</p>
+              <p class="visually-hidden" id="generation-topology">The diagram branches at the map. Terrain and roads feed the mesh builder. The building branch can use Jev to select a facade rule. Select a stage to pause there.</p>
               <svg class="replay-edges replay-edges--wide" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
                 <defs><marker id="generation-arrow-wide" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z"/></marker></defs>
                 <path data-replay-edge="map-terrain" d="M 175 40 H 217" marker-end="url(#generation-arrow-wide)"/>
@@ -108,53 +111,59 @@
                 <path data-replay-edge="jev-mesh" d="M 575 120 H 684 Q 700 120 700 105 V 71" marker-end="url(#generation-arrow-wide)"/>
                 <path data-replay-edge="mesh-studio" d="M 775 40 H 817" marker-end="url(#generation-arrow-wide)"/>
               </svg>
-              <svg class="replay-edges replay-edges--narrow" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <svg class="replay-edges replay-edges--narrow" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
                 <defs><marker id="generation-arrow-narrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z"/></marker></defs>
-                <path data-replay-edge="map-terrain" d="M 166 65 V 75 Q 166 80 158 80 H 108 Q 100 80 100 86 V 90" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="terrain-roads" d="M 100 148 V 170" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="roads-mesh" d="M 100 225 V 232 Q 100 239 108 239 H 157 Q 166 239 166 246 V 250" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="map-jev" d="M 234 65 V 75 Q 234 80 242 80 H 292 Q 300 80 300 86 V 90" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="jev-mesh" d="M 300 148 V 230 Q 300 239 291 239 H 243 Q 234 239 234 246 V 250" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="mesh-studio" d="M 200 306 V 330" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="map-terrain" d="M 100 66 V 91" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="terrain-roads" d="M 100 146 V 171" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="roads-mesh" d="M 181 200 H 193 Q 200 200 200 193 V 127 Q 200 120 207 120 H 217" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="map-jev" d="M 181 40 H 217" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="jev-mesh" d="M 300 66 V 91" marker-end="url(#generation-arrow-narrow)"/>
+                <path data-replay-edge="mesh-studio" d="M 300 146 V 171" marker-end="url(#generation-arrow-narrow)"/>
               </svg>
-              <button type="button" class="replay-step" data-replay-stage="map" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Area and map</span><span class="stage-method">OpenStreetMap</span></button>
+              <button type="button" class="replay-step" data-replay-stage="map" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Map extent</span><span class="stage-method">OpenStreetMap</span></button>
               <button type="button" class="replay-step" data-replay-stage="terrain" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Terrain</span><span class="stage-method">DEM or LiDAR</span></button>
-              <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Roads</span><span class="stage-method">Shapely</span></button>
-              <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name"><img src="/assets/typesafe-mark.svg" width="20" height="20" alt="">Jev</span><span class="stage-method">TypeSafe Choice</span></button>
+              <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Streets</span><span class="stage-method">Shapely</span></button>
+              <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Building use</span><span class="stage-method"><img src="/assets/typesafe-mark.svg" width="16" height="16" alt="">TypeSafe Jev</span></button>
               <button type="button" class="replay-step" data-replay-stage="mesh" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Meshes</span><span class="stage-method">Python + trimesh</span></button>
               <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Playtest</span><span class="stage-method">Roblox Studio</span></button>
+            </div>
+            <div class="replay-readout" hidden>
+              <span class="replay-method" data-replay-method>OpenStreetMap</span>
+              <div id="generation-caption">
+                <h3 class="replay-chapter" data-replay-title>Clip the map</h3>
+                <div class="replay-description" data-replay-copy>Worldblox clips streets and building footprints to the selected boundary and converts their coordinates to meters.</div>
+              </div>
             </div>
             <p class="visually-hidden" data-replay-announcement role="status"></p>
           </div>
           <figcaption class="replay-caption">
-            <p id="generation-media-caption">The example covers 1.57 × 0.81 km of Berkeley. The layers share one camera position until the recording switches to our avatar walking past South Hall and the Campanile.</p>
+            <p id="generation-media-caption">The Berkeley demo covers 1.57 × 0.81 km. The last shot follows our avatar past South Hall and the Campanile.</p>
             <div class="replay-sources">
-              <a href="#play-berkeley" data-replay-deep-link="studio" hidden>Watch the Berkeley playtest</a>
               <a href="#decision-step" data-replay-deep-link="jev" hidden>Jump to Jev</a>
               <a href="/assets/generation-layers.gif" download>Download the walkthrough GIF</a>
               <a href="https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.h75ed71df8a6c1bde_0_121">Architecture slide</a>
-              <a href="https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.h75ed71df8a6c1bde_0_116">Motivation slide with the original GIF</a>
+              <a href="https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.h75ed71df8a6c1bde_0_116">Original gameplay slide</a>
             </div>
             <details class="replay-transcript" open>
-              <summary>Read the six walkthrough stages</summary>
+              <summary>Walkthrough transcript</summary>
               <ol>
-                <li data-replay-description="map">The compiler clips OpenStreetMap streets and building footprints to the selected boundary and converts their coordinates to meters.</li>
-                <li data-replay-description="terrain">A digital elevation model supplies ground heights. Where a LiDAR survey is available, ground returns help fit the terrain mesh more closely.</li>
-                <li data-replay-description="roads">Shapely widens mapped centerlines into roads and footpaths. The compiler fits the pavement to the terrain triangles so it follows the slope.</li>
+                <li data-replay-description="map" data-replay-heading="Clip the map">Worldblox clips streets and building footprints to the selected boundary and converts their coordinates to meters.</li>
+                <li data-replay-description="terrain" data-replay-heading="Fit the terrain">A digital elevation model supplies ground heights. Where a LiDAR survey is available, ground returns help fit the terrain mesh more closely.</li>
+                <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely widens mapped centerlines into roads and footpaths. The compiler fits the pavement to the terrain triangles so it follows the slope.</li>
                 <li>Building decisions
                   <ul>
-                    <li data-replay-description="jev-inputs">The building branch reads each footprint and its map tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
-                    <li data-replay-description="jev">When tags leave the building use open, Jev ranks the supported uses. The mesh builder can use the selected class to choose a local façade rule.
-                      <span class="recorded-choice"><strong>Dogpatch, San Francisco (Dec 13 follow-up)</strong>
-                        <span>A 1,640.68 m² footprint, 7 m tall, tagged <code>building=yes</code>.</span>
+                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">The building branch reads each footprint and its map tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
+                    <li data-replay-description="jev" data-replay-heading="Infer building use">When tags leave the use unclear, Jev ranks the options. The winning class can select a local facade rule.
+                      <span class="recorded-choice"><strong>Dogpatch, San Francisco (Dec 13)</strong>
+                        <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
                         <span class="choice-options"><span class="chosen-use">Service <b>57%</b></span><span>Employment <b>24%</b></span><span>Abstain <b>8%</b></span><span>Housing <b>7%</b></span><span>Retail <b>4%</b></span></span>
-                        <span>Jev chose service, matching the parcel record. Its separate confidence score was 0.46.</span>
+                        <span>The parcel record also says service. Jev’s separate confidence score was 0.46.</span>
                       </span></li>
-                    <li data-replay-description="jev-recipes">A façade rule sets details such as window spacing, storefront openings and wall materials. The available rules depend on the region.</li>
+                    <li data-replay-description="jev-recipes" data-replay-heading="Fit the facade">A facade rule sets details such as window spacing, storefront openings and wall materials. The available rules depend on the region.</li>
                   </ul>
                 </li>
-                <li data-replay-description="mesh">The Python compiler uses trimesh to assemble building shells and street geometry. For a photographed façade, our OpenCV workflow matches SIFT features and fits a homography with RANSAC to align two views of the same wall.</li>
-                <li data-replay-description="studio">Open the exported place in Roblox Studio and start a playtest. Walking a route reveals gaps in the pavement, stairs an avatar can’t climb and façades that look wrong from street level.</li>
+                <li data-replay-description="mesh" data-replay-heading="Assemble the meshes">The Python compiler uses trimesh to assemble building shells and street geometry. For a photographed facade, our OpenCV workflow matches SIFT features and fits a homography with RANSAC to align two views of the same wall.</li>
+                <li data-replay-description="studio" data-replay-heading="Walk through the build">Open the exported place in Roblox Studio and start a playtest. Walking a route reveals gaps in the pavement, stairs an avatar can’t climb and facades that look wrong from street level.</li>
               </ol>
             </details>
           </figcaption>
@@ -162,12 +171,13 @@
         <dl class="method-list">
           <dt>Map and scale</dt><dd>Tiles share an origin so roads line up at their edges. On export, one Roblox stud represents 0.28 meters.</dd>
           <dt>Ground and streets</dt><dd>Copernicus provides elevation and ESA WorldCover identifies land cover. Aerial photos supply color where available. Adjacent tiles share edge heights, while bridges and stairs get their own raised surfaces.</dd>
-          <dt>Mesh assembly and export</dt><dd>The compiler exports textured Roblox MeshParts and records the position, rotation and scale of each façade piece. In Studio, downward raycasts can check whether a modeled walkway has a solid surface underfoot.</dd>
+          <dt>Mesh assembly and export</dt><dd>The compiler exports textured Roblox MeshParts and records the position, rotation and scale of each facade piece. In Studio, downward raycasts can check whether a modeled walkway has a solid surface underfoot.</dd>
         </dl>
         <p class="source-line">Data sources<br><a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a>, <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover</a>, <a href="https://www.fisheries.noaa.gov/inport/item/71712">2021 airborne survey</a>, <a href="https://publish.data.ca.gov/dataset/naip-2022-4-band-60cm-california">USDA NAIP 2022 imagery via California DFW</a></p>
         <section class="building-evaluation" id="jev-results" aria-labelledby="jev-results-title">
-          <h3 id="jev-results-title">Could Jev infer building use from the map?</h3>
-          <p>We gave Jev 1.14.0 the footprint, area, height, district and map tags for each San Francisco building. We withheld names, addresses and parcel records. To score an answer, we compared it with the city’s record of whether the parcel was used for housing, retail, employment or service.</p>
+          <h3 id="jev-results-title">Jev and fixed rules in San Francisco</h3>
+          <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A footprint tagged <code>building=yes</code> gives us a wall outline. Choosing shop windows or apartment bays takes more evidence. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> lets Jev weigh the footprint, height and tags and return a probability for each use the compiler supports. If Jev abstains or a district has no matching template, the existing rule stays in place.</p>
+          <p>We measured this decision on 48 San Francisco buildings after the presentation. The city’s parcel records gave us an independent reference for housing, retail, employment and service. Jev 1.14.0 saw the footprint, area, height, district and map tags. We withheld names, addresses and the parcel record until scoring.</p>
           <p>We tried three ways to ask. The first encouraged Jev to abstain when the evidence was thin. The second explained how to interpret a building’s shape and height. The third asked which exterior template it would place, even when the choice was uncertain. We compared each version with the fixed rules and with a simple guess of housing for every building.</p>
           <figure class="use-comparison">
             <div class="use-cohorts">
@@ -180,7 +190,7 @@
                 <tbody><tr><th scope="row">Fixed map rules<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:0"></i><i style="flex-grow:0"></i><i style="flex-grow:16"></i></span></th><td>0</td><td>0</td><td>16</td></tr><tr><th scope="row">Jev, cautious question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:3"></i><i style="flex-grow:1"></i><i style="flex-grow:12"></i></span></th><td>3</td><td>1</td><td>12</td></tr><tr><th scope="row">Jev, geometry question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:8"></i><i style="flex-grow:2"></i><i style="flex-grow:6"></i></span></th><td>8</td><td>2</td><td>6</td></tr><tr><th scope="row">Jev, provisional template<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:12"></i><i style="flex-grow:4"></i><i style="flex-grow:0"></i></span></th><td>12</td><td>4</td><td>0</td></tr><tr><th scope="row">Always housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:4"></i><i style="flex-grow:12"></i><i style="flex-grow:0"></i></span></th><td>4</td><td>12</td><td>0</td></tr></tbody>
               </table>
             </div>
-            <figcaption>Counts include every building. A generic or empty use group counts as an abstention for the fixed rules. The compiler could still render that building with its fallback façade.</figcaption>
+            <figcaption>Counts include every building. A generic or empty use group counts as an abstention for the fixed rules. The compiler could still render that building with its fallback facade.</figcaption>
           </figure>
           <p>Washington Square taught us why the comparison group matters. The provisional question matched 29 of 32 parcel records, but 31 of those records were housing. Guessing housing every time did better.</p>
           <p>We froze the questions and tested four buildings of each use across five other districts. Jev’s provisional choice matched <strong>12 of 16</strong>. All four errors were retail buildings. It called three housing and one employment.</p>
@@ -223,20 +233,20 @@
             </ul>
             <p class="footprint-source">The headings name the map areas. Only Outer Sunset and Dogpatch had named districts in the model input. The Financial District example carries <code>building=office</code>, but its footprint falls in the profile’s default zone. That zone has no employment template pool, so the fixed rule returned an empty use group. Outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
           </figure>
-          <h4 id="jev-native-replay">Which façades changed in the Washington Square export?</h4>
-          <p>We exported Washington Square once with the fixed rules and again with the saved Jev choices. One building already had a mapped use, one Jev response was an abstention, and one employment choice had no matching template in its zone. The compiler applied the other 29 choices. <strong>22 buildings switched from plain façades to projecting residential bays.</strong></p>
-          <p>Across the same 3,912 walls, the number of façade pieces rose from 24,425 to 24,510. The number of recessed openings fell from 25,385 to 25,324.</p>
+          <h4 id="jev-native-replay">Which facades changed in the Washington Square export?</h4>
+          <p>We exported Washington Square once with the fixed rules and again with the saved Jev choices. One building already had a mapped use, one Jev response was an abstention, and one employment choice had no matching template in its zone. The compiler applied the other 29 choices. <strong>22 buildings switched from plain facades to projecting residential bays.</strong></p>
+          <p>Across the same 3,912 walls, the number of facade pieces rose from 24,425 to 24,510. The number of recessed openings fell from 25,385 to 25,324.</p>
           <figure class="native-jev-pair">
             <img src="/assets/jev-native-facade.webp" width="1303" height="410" loading="lazy" alt="Two renders of the same Washington Square building. The fixed-rule front has narrow sash windows and a wide entry. The Jev-guided front has wider multi-pane windows and a narrower door.">
             <figcaption>The same building from the same camera. The fixed rules placed five tall sash windows (left). Jev chose housing with 33% probability, and the compiler fitted four bay-window modules and one paired window (right). Both views use the exported Roblox meshes.</figcaption>
           </figure>
-          <p class="source-line"><a href="/assets/jev-native-replay.json" download>Façade changes by building (JSON)</a>, <a href="/assets/worldblox-jev-summary.json" download>Scores by method and class (JSON)</a>, <a href="/assets/worldblox-jev-building-use.zip" download>Inputs, questions, model probabilities and scoring script (ZIP)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">San Francisco Planning land use</a></p>
+          <p class="source-line"><a href="/assets/jev-native-replay.json" download>Facade changes by building (JSON)</a>, <a href="/assets/worldblox-jev-summary.json" download>Scores by method and class (JSON)</a>, <a href="/assets/worldblox-jev-building-use.zip" download>Inputs, questions, model probabilities and scoring script (ZIP)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">San Francisco Planning land use</a></p>
         </section>
       </section>
 
       <section id="cities" aria-labelledby="cities-title">
         <p class="eyebrow">City results</p>
-        <h2 id="cities-title">What we tested in each city</h2>
+        <h2 id="cities-title">Three cities at street level</h2>
         <div class="city" id="berkeley">
           <h3>Berkeley</h3>
           <p>At Berkeley we had both an airborne survey and street photos. That let us ask a question a parcel label couldn’t answer. Did the windows and porch land where someone standing outside South Hall would see them?</p>
@@ -272,8 +282,8 @@
           <p>Near Gangnam Station, we built from mapped roads, crossings and station entrances, then added lane markings and street furniture. Height tiers set the default building styles. We chose glass colors and window patterns for nine landmarks.</p>
           <figure><video data-city-clip controls muted playsinline loop preload="metadata" poster="/assets/seoul-poster.webp" aria-label="Silent flythrough of the streets around Gangnam Station"><source src="/assets/seoul.webm" type="video/webm"><a href="/assets/seoul.webm">Open the Gangnam flythrough</a></video><figcaption>Procedural street scene (silent)</figcaption></figure>
           <div class="photo-wall" id="photo-wall">
-            <div><h4>Texturing a façade from one photo</h4><p>We marked the four corners of a front wall in a street photo. A homography straightened the wall into a rectangle, which we used as a texture on its mapped mesh.</p></div>
-            <figure><a href="/assets/seoul-method.webp" aria-label="Open full-size façade rectification"><img src="/assets/seoul-method.webp" width="1800" height="1020" alt="Four corners marked on a multi-story façade, the rectified wall texture, and a preview render of the textured mesh." loading="lazy"></a><figcaption>Gangnam wall-texture trial. Photograph by Bohao Zhao. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption></figure>
+            <div><h4>Texturing a facade from one photo</h4><p>We marked the four corners of a front wall in a street photo. A homography straightened the wall into a rectangle, which we used as a texture on its mapped mesh.</p></div>
+            <figure><a href="/assets/seoul-method.webp" aria-label="Open full-size facade rectification"><img src="/assets/seoul-method.webp" width="1800" height="1020" alt="Four corners marked on a multi-story facade, the rectified wall texture, and a preview render of the textured mesh." loading="lazy"></a><figcaption>Gangnam wall-texture trial. Photograph by Bohao Zhao. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption></figure>
           </div>
         </div>
         <div class="city" id="san-francisco">
@@ -292,16 +302,16 @@
           <figure class="facade-comparison">
             <div class="benchmark-pair">
               <figure><img src="/assets/city-lights-shared.webp" width="840" height="673" loading="lazy" alt="City Lights in the shared procedural build, with a brown street front and three rows of rectangular openings."><figcaption>Shared procedural rules</figcaption></figure>
-              <figure><img src="/assets/city-lights-north-beach.webp" width="840" height="673" loading="lazy" alt="City Lights from the same camera, with a lighter tan wall and the same rows of openings."><figcaption>North Beach façade rules</figcaption></figure>
+              <figure><img src="/assets/city-lights-north-beach.webp" width="840" height="673" loading="lazy" alt="City Lights from the same camera, with a lighter tan wall and the same rows of openings."><figcaption>North Beach facade rules</figcaption></figure>
             </div>
             <figcaption>The North Beach rule changed the wall finish. The windows stayed in the same places.</figcaption>
           </figure>
-          <p id="native-profile-check">We rebuilt Washington Square with both profiles using the same map, survey and cameras. Local rules changed the façade family on <strong>6 of 1,146 buildings and building parts</strong>. Four switched from projecting bays to wood residential façades, including a house on Mason Street. Two switched to the generic family. Across the same 3,912 fitted walls, the local profile cut 25,385 openings and the shared profile cut 25,368, a difference of 17. <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
-          <h4>Façade assignments with parcel records</h4>
-          <p>In the compact build, we added the city’s recorded parcel use where we could match a parcel to a building outline unambiguously. Both runs used the same deterministic rules and the same eight 256 m tiles. We counted specific façade families across 700 assignments to buildings and building parts.</p>
+          <p id="native-profile-check">We rebuilt Washington Square with both profiles using the same map, survey and cameras. Local rules changed the facade family on <strong>6 of 1,146 buildings and building parts</strong>. Four switched from projecting bays to wood residential facades, including a house on Mason Street. Two switched to the generic family. Across the same 3,912 fitted walls, the local profile cut 25,385 openings and the shared profile cut 25,368, a difference of 17. <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
+          <h4>Facade assignments with parcel records</h4>
+          <p>In the compact build, we added the city’s recorded parcel use where we could match a parcel to a building outline unambiguously. Both runs used the same deterministic rules and the same eight 256 m tiles. We counted specific facade families across 700 assignments to buildings and building parts.</p>
           <figure class="facade-chart">
-            <img loading="lazy" src="/assets/facade-assignment-coverage.svg" width="550" height="202" alt="Specific façade assignments increased from 45 of 700 (6.4%) with map tags alone to 402 of 700 (57.4%) with parcel use. The horizontal axis runs from 0 to 100 percent.">
-            <figcaption>Share assigned to a specific façade family. <a href="/assets/facade-assignment-coverage.csv" download>Eight-tile data (CSV)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">SF Planning land use</a></figcaption>
+            <img loading="lazy" src="/assets/facade-assignment-coverage.svg" width="550" height="202" alt="Specific facade assignments increased from 45 of 700 (6.4%) with map tags alone to 402 of 700 (57.4%) with parcel use. The horizontal axis runs from 0 to 100 percent.">
+            <figcaption>Share assigned to a specific facade family. <a href="/assets/facade-assignment-coverage.csv" download>Eight-tile data (CSV)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">SF Planning land use</a></figcaption>
           </figure>
           <p>Parcel use raised coverage by <strong>51 percentage points</strong>. Near Mission and 24th Street, 46 of 145 assignments used projecting bays and 28 used retail fronts.</p>
         </div>
@@ -309,7 +319,7 @@
 
       <section id="iterations" aria-labelledby="iterations-title">
         <p class="eyebrow">Iteration results</p>
-        <h2 id="iterations-title">Refining the streets, roofs and windows</h2>
+        <h2 id="iterations-title">Refining streets, roofs and windows</h2>
         <div class="trials">
           <div>
             <h3>Repairing flicker at service-road junctions</h3>
@@ -354,15 +364,15 @@
   <h3>Did the roof rules transfer to other cities?</h3>
   <p>In Oakland, we applied Berkeley’s rule for accepting a replacement roof only when the construction survey supported it. Only 21 of the 36 buildings had enough shared samples to score. Their mean per-building 90th-percentile error fell from 1.208 to 0.932 m. Across all 36 buildings, the rule kept all 1,114 reference hits. Using every usable replacement reached 0.651 m on shared samples but lost 22 hits overall. In our second Rotterdam test, the original 3DBAG roof surfaces scored best across 37 buildings. <a href="https://docs.3dbag.nl/en/">3DBAG surveyed building models</a></p>
   <h3>Could we place windows from street photos?</h3>
-  <p>Four of 20 Hilgard Hall photos registered, yielding 134 points with a mean reprojection error of 0.46 pixels. None had a GPS camera position. We left the reconstruction out because we could not place it on campus in meters. In a separate ETH3D façade test with calibrated cameras, our projected windows matched 26 of 50 annotated sightings in held-out photos and placed no windows at the 20 solid-wall control points. <a href="https://www.eth3d.net/documentation">ETH3D camera and scan documentation</a></p>
+  <p>Four of 20 Hilgard Hall photos registered, yielding 134 points with a mean reprojection error of 0.46 pixels. None had a GPS camera position. We left the reconstruction out because we could not place it on campus in meters. In a separate ETH3D facade test with calibrated cameras, our projected windows matched 26 of 50 annotated sightings in held-out photos and placed no windows at the 20 solid-wall control points. <a href="https://www.eth3d.net/documentation">ETH3D camera and scan documentation</a></p>
   <h3 id="window-detection">How many real windows did the detector find?</h3>
-  <p>At South Hall, we kept Grounding DINO window proposals with scores of at least 0.24 before checking them in a second photo. To test that cutoff on other buildings, we used 11 CMP façade photos with 459 hand-labeled windows. We counted a match when the intersection of the two boxes covered at least half their union. Each prediction and each labeled window could count once.</p>
+  <p>At South Hall, we kept Grounding DINO window proposals with scores of at least 0.24 before checking them in a second photo. To test that cutoff on other buildings, we used 11 CMP facade photos with 459 hand-labeled windows. We counted a match when the intersection of the two boxes covered at least half their union. Each prediction and each labeled window could count once.</p>
   <figure class="trial-chart window-scores">
     <h4>Window detection on the same 11 photos</h4>
     <div class="legend"><span><i class="series-a"></i>Precision</span><span><i class="series-b"></i>Recall</span></div>
     <div class="group"><strong>Score ≥ 0.40</strong><div class="dual-bar"><i style="--length:91.30%"></i><span><span class="visually-hidden">Precision </span>91.3%</span></div><div class="dual-bar second"><i style="--length:4.58%"></i><span><span class="visually-hidden">Recall </span>4.6%</span></div></div>
     <div class="group"><strong>Score ≥ 0.24</strong><div class="dual-bar"><i style="--length:88.94%"></i><span><span class="visually-hidden">Precision </span>88.9%</span></div><div class="dual-bar second"><i style="--length:38.56%"></i><span><span class="visually-hidden">Recall </span>38.6%</span></div></div>
-    <figcaption>Both bars run from 0 to 100%. Precision is the share of proposed boxes that matched a labeled window. Recall is the share of labeled windows the detector found. <a href="/assets/window-detection.json" download>Counts by image and cutoff (JSON)</a>, <a href="https://cmp.felk.cvut.cz/~tylecr1/facade/">CMP façade dataset</a></figcaption>
+    <figcaption>Both bars run from 0 to 100%. Precision is the share of proposed boxes that matched a labeled window. Recall is the share of labeled windows the detector found. <a href="/assets/window-detection.json" download>Counts by image and cutoff (JSON)</a>, <a href="https://cmp.felk.cvut.cz/~tylecr1/facade/">CMP facade dataset</a></figcaption>
   </figure>
   <p>At 0.40, 21 of 23 proposals matched a window. At 0.24, 177 of 199 matched. The lower cutoff found 156 more windows at the cost of 20 extra false detections. Even at that cutoff, 282 labeled windows went undetected.</p>
   <p class="source-line">The <a href="/assets/reconstruction-experiments.json" download>experiment index (JSON)</a> lists source files and measurements for the geometry, camera and transfer studies.</p>
@@ -371,7 +381,7 @@
 
       <section id="benchmark" aria-labelledby="benchmark-title">
   <p class="eyebrow">Arnis vs. Worldblox</p>
-  <h2 id="benchmark-title">How closely did Worldblox and Arnis reconstruct Berkeley?</h2>
+  <h2 id="benchmark-title">Roof accuracy in Berkeley</h2>
   <p>For the roof test, we ran Worldblox V22 and the open-source Arnis-Roblox generator on the same Berkeley bounds and OpenStreetMap snapshot at 0.28 meters per Roblox stud. We used Arnis’s Insane preset and aligned its building bases to the surveyed ground. At each target position, we cast a ray down through each mesh and compared the first roof height it hit with the airborne measurement.</p>
   <div class="benchmark-distribution">
     <figure class="benchmark-cdf">
@@ -447,7 +457,7 @@
 
       <section id="next-test" aria-labelledby="next-title">
         <p class="eyebrow">Next steps</p>
-        <h2 id="next-title">From three demo areas to a world map</h2>
+        <h2 id="next-title">Taking Worldblox worldwide</h2>
         <p>We tested parts of Berkeley, San Francisco and Seoul. To take Worldblox worldwide, we’d split the map into tiles and assign each one to an agent so different regions could be built in parallel. A larger Jev token budget would let us classify more buildings whose map tags leave their use unclear. We’d save each decision and reuse it when a tile needs rebuilding.</p>
         <p>Where two street photos show the same wall, each agent could match SIFT features and use RANSAC to fit a homography between the views. That would help us place individual windows and doors across more streets. Before opening a region to players, we’d walk a route in Studio, check storefronts against photos and compare Worldblox and Arnis roofs with local surveys where available.</p>
         <p>Our goal is a public Roblox game where anyone can pick a place on the world map and explore it with friends.</p>

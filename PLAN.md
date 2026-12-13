@@ -1,5 +1,15 @@
 # Worldblox implementation plan
 
+## Architecture walkthrough design
+
+- **Goal.** Make the map-to-playtest sequence easy to follow in motion and when selecting a single stage.
+- **Requirements and checks.** Keep the six-stage topology, the recorded model values, regional scope, working deep links, autoplay, keyboard operation and reduced-motion support. Inspect both mobile and desktop.
+- **Constraints and assumptions.** Use the existing map imagery and gameplay. Put the measured San Francisco results in the context of the three city builds. Use the English spelling “facade” in display copy.
+- **Approach and data flow.** The film, stage diagram and active chapter use the same timing. Stage actions seek to the corresponding image. The diagram stays anchored while the explanation changes.
+- **Implementation checklist.** Review the existing player; refine chapter titles and footage; check motion, evidence and layout; push to main and verify Vercel.
+- **Decisions and tradeoffs.** Pair the film with a reading panel on wide screens. Put navigation ahead of changing details on phones. Preserve the original experimental records.
+- **Verification and limitations.** The MP4 and GIF retain the 50.24-second run time. A second render reproduced all three media files. Chromium checks covered chapter selection, rapid seeks, autoplay, keyboard play and pause, reduced motion, the transcript, and viewport widths from 320 to 1,440 pixels. The Dogpatch display reads the recorded San Francisco holdout response.
+
 ## Report publishing and teammate handoff
 
 - **Goal.** Keep the report, generator and Jev integration on the team’s private `main` and publish the report on Vercel.

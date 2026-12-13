@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="550" height="202" preserveAspectRatio="xMinYMin meet" viewBox="0 0 550 202" version="1.0" fill-rule="evenodd" role="img" aria-labelledby="title desc">
-	<title id="title">Assignments to a specific façade family</title><desc id="desc">Eight selected San Francisco tiles. Of 700 façade assignments, 45 received a specific family with map tags alone and 402 with parcel evidence, a gain of 51 percentage points. Both bars use the same scale from zero to one hundred percent.</desc><clipPath id="clip">
+	<title id="title">Assignments to a specific facade family</title><desc id="desc">Eight selected San Francisco tiles. Of 700 facade assignments, 45 received a specific family with map tags alone and 402 with parcel evidence, a gain of 51 percentage points. Both bars use the same scale from zero to one hundred percent.</desc><clipPath id="clip">
 		<rect x="0" y="0" width="550" height="202" />
 	</clipPath>
 	<g id="group" transform="scale(1,-1) translate(0,-202)" style="clip-path: url(#clip)">

@@ -731,7 +731,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F01 - South Hall registered windows and entrance",
       "ledger_line": 34,
       "recorded_decision": "Keep for this landmark",
@@ -742,7 +742,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F02 - South Hall mansard and roof detail",
       "ledger_line": 35,
       "recorded_decision": "Keep for this landmark",
@@ -752,7 +752,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F03 - South Hall complete exterior",
       "ledger_line": 36,
       "recorded_decision": "Keep for Berkeley",
@@ -763,7 +763,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F04 - Existing-photo acquisition",
       "ledger_line": 37,
       "recorded_decision": "Keep for source discovery only",
@@ -773,7 +773,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F05 - Hilgard sparse reconstruction",
       "ledger_line": 38,
       "recorded_decision": "Reject as a metric replacement",
@@ -784,7 +784,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F06 - Full-frame versus sliced opening detection",
       "ledger_line": 39,
       "recorded_decision": "Candidate for finding evidence",
@@ -795,7 +795,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F07 - South Hall sliced detector → metric openings",
       "ledger_line": 40,
       "recorded_decision": "No independent gain in this test",
@@ -805,7 +805,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F08 - Hilgard location/scale anchoring",
       "ledger_line": 41,
       "recorded_decision": "Abstain",
@@ -815,7 +815,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F09 - Nijmegen IFC exterior import",
       "ledger_line": 42,
       "recorded_decision": "Keep for design-model import",
@@ -825,7 +825,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F10 - DigitalHub cross-authoring transfer",
       "ledger_line": 43,
       "recorded_decision": "Keep with provenance",
@@ -835,7 +835,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F11 - IFC survey check",
       "ledger_line": 44,
       "recorded_decision": "Report separately from source fidelity",
@@ -845,7 +845,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F12 - Tokyo repeated windows",
       "ledger_line": 45,
       "recorded_decision": "Hypotheses only",
@@ -855,7 +855,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F13 - Cross-row window translation",
       "ledger_line": 46,
       "recorded_decision": "Reject automatic filling",
@@ -865,7 +865,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F14 - ETH3D courtyard metric opening",
       "ledger_line": 47,
       "recorded_decision": "One measured candidate",
@@ -877,7 +877,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F15 - ETH3D sliced-input follow-up",
       "ledger_line": 48,
       "recorded_decision": "Reject extra crops on this test",
@@ -888,7 +888,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F16 - Visibility-aware metric facade plane",
       "ledger_line": 49,
       "linked_local_records": [
@@ -898,7 +898,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F17 - Sparse-first facade recovery on a second camera group",
       "ledger_line": 50,
       "linked_local_records": [
@@ -908,7 +908,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F18 - Hilgard archive-assisted facade scale",
       "ledger_line": 51,
       "linked_local_records": [
@@ -919,10 +919,10 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F24 - KartaView cross-session reconstruction",
       "ledger_line": 52,
-      "recorded_decision": "Reject metric façade promotion for both excerpts",
+      "recorded_decision": "Reject metric facade promotion for both excerpts",
       "linked_local_records": [
         "research/berkeley/kartaview-facades/README.md",
         "research/berkeley/kartaview-facades/results.json"
@@ -930,7 +930,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F25 - Survey-check historic stage elevations",
       "ledger_line": 53,
       "recorded_decision": "Standalone metric candidate",
@@ -941,7 +941,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F26 - Drawing opening proposals",
       "ledger_line": 54,
       "recorded_decision": "Greek style only",
@@ -951,7 +951,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F27 - Open-vocabulary door proposals on archival sheets",
       "ledger_line": 55,
       "recorded_decision": "Partial transfer",
@@ -961,7 +961,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F28 - One traced opening per drawing family",
       "ledger_line": 56,
       "recorded_decision": "One correction propagated within a sheet",
@@ -971,7 +971,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F29 - Prospectively chosen single exemplar on a third building",
       "ledger_line": 57,
       "recorded_decision": "Reject raw repeat count for routing",
@@ -981,7 +981,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F30 - Corroborated repeat families",
       "ledger_line": 58,
       "recorded_decision": "Abstained on both unseen elevations",
@@ -991,7 +991,7 @@
     },
     {
       "kind": "table entry",
-      "section": "Façades and visible architecture",
+      "section": "Facades and visible architecture",
       "label": "F32 - Sparse-first transfer to a separate ETH3D scene",
       "ledger_line": 59,
       "recorded_decision": "Separate-scene partial transfer",

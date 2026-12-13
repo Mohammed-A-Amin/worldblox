@@ -16,13 +16,18 @@ function initializeGenerationWalkthrough() {
     { key: 'jev', start: 13.04, edges: ['map-jev'] },
     { key: 'jev-recipes', start: 17.96, edges: ['jev-mesh'] },
   ];
+  // On a paused chapter, show the settled image just past the film's transition.
+  const chapterOffset = .8;
 
   const video = figure.querySelector('#generation-video');
   const dissolve = figure.querySelector('.replay-dissolve');
   const frameContext = dissolve.getContext('2d', { alpha: false });
   const playButton = figure.querySelector('[data-replay-play]');
+  const clock = figure.querySelector('[data-replay-clock]');
   const readout = figure.querySelector('.replay-readout');
+  const captionPanel = figure.querySelector('#generation-caption');
   const title = figure.querySelector('[data-replay-title]');
+  const method = figure.querySelector('[data-replay-method]');
   const description = figure.querySelector('[data-replay-copy]');
   const announcement = figure.querySelector('[data-replay-announcement]');
   const transcript = figure.querySelector('.replay-transcript');
@@ -49,63 +54,94 @@ function initializeGenerationWalkthrough() {
   let frameRequest = null;
   let displayedStep = '';
   let displayedPhase;
-  let dissolveAt = null;
+  let seekFade = null;
+  let captionFade = null;
   let loadingSeekSource = false;
   let seekSourceURL = '';
   let hasError = false;
   let transcriptWasOpen = false;
 
-  function blendChapterCut(time, end) {
-    // Blend the outgoing video frame at a chapter boundary. Seeking always shows the destination.
-    if (motionPreference.matches || video.paused || video.seeking || !frameContext) {
-      dissolveAt = null;
-      dissolve.hidden = true;
-      return;
-    }
-    const elapsed = time - dissolveAt;
-    if (dissolveAt !== null && elapsed >= 0 && elapsed < .42) {
-      const mix = elapsed / .42;
-      dissolve.style.opacity = 1 - mix * mix * (3 - 2 * mix);
-      dissolve.hidden = false;
-      return;
-    }
+  function clearSeekFrame() {
+    seekFade?.cancel();
+    seekFade = null;
     dissolve.hidden = true;
-    if (end < video.duration && end !== dissolveAt && end - time < .18 && video.readyState >= 2) {
+  }
+
+  function holdSeekFrame() {
+    if (motionPreference.matches || !frameContext || typeof dissolve.animate !== 'function') return;
+    if (video.seeking || video.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) return;
+    // If another jump interrupts the fade, hold the composite the viewer actually sees.
+    frameContext.globalAlpha = dissolve.hidden ? 1 : 1 - Number(getComputedStyle(dissolve).opacity);
+    try {
       frameContext.drawImage(video, 0, 0, dissolve.width, dissolve.height);
-      dissolveAt = end;
+    } catch {
+      clearSeekFrame();
+      return;
+    } finally {
+      frameContext.globalAlpha = 1;
     }
+    seekFade?.cancel();
+    seekFade = null;
+    dissolve.hidden = false;
+  }
+
+  function revealSeekFrame() {
+    if (dissolve.hidden || seekFade || video.seeking || requestedTime !== null ||
+        video.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) return;
+    const fade = dissolve.animate([{ opacity: 1 }, { opacity: 0 }], {
+      duration: 440, easing: 'ease-in-out', fill: 'forwards'
+    });
+    seekFade = fade;
+    fade.onfinish = () => {
+      if (seekFade === fade) clearSeekFrame();
+    };
+  }
+
+  let displayedSecond = -1;
+  function clockTime(seconds) {
+    return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
   }
 
   function render(time = requestedTime ?? video.currentTime) {
+    if (hasError) return;
+    const second = Math.floor(time);
+    if (second !== displayedSecond && Number.isFinite(video.duration)) {
+      displayedSecond = second;
+      clock.textContent = clockTime(second) + ' / ' + clockTime(Math.floor(video.duration));
+    }
     const index = stages.findLastIndex(stage => time >= stage.start);
     const stage = stages[Math.max(index, 0)];
     const phase = stage.key === 'jev' ? jevPhases.findLast(item => time >= item.start) : stage;
-    const nextPhase = stage.key === 'jev' && jevPhases.find(item => item.start > time);
-    const end = nextPhase?.start ?? stages[index + 1]?.start ?? video.duration;
-
     if (stage.key !== displayedStep) {
       displayedStep = stage.key;
       for (const [key, button] of buttons) {
         if (key === stage.key) button.setAttribute('aria-current', 'step');
         else button.removeAttribute('aria-current');
       }
-      title.textContent = buttons.get(stage.key).querySelector('.stage-name').textContent;
+      if (method) method.textContent = buttons.get(stage.key).querySelector('.stage-method').textContent;
     }
     if (displayedPhase !== phase.key) {
-      displayedPhase = phase.key;
       for (const edge of edges) {
         edge.classList.toggle('is-active', phase.edges.includes(edge.dataset.replayEdge));
       }
       const caption = descriptions.get(phase.key);
+      title.textContent = caption.dataset.replayHeading ?? buttons.get(stage.key).querySelector('.stage-name').textContent;
       description.replaceChildren(...Array.from(caption.childNodes, node => node.cloneNode(true)));
+      if (displayedPhase && !motionPreference.matches && typeof captionPanel.animate === 'function') {
+        captionFade?.cancel();
+        captionFade = captionPanel.animate([{ opacity: .65 }, { opacity: 1 }], {
+          duration: 210, easing: 'ease-out'
+        });
+      }
+      displayedPhase = phase.key;
     }
     if (!motionPreference.matches) {
       network.style.setProperty('--current-offset', -(time * 65 % 100));
     }
-    blendChapterCut(time, end);
   }
 
   function jumpTo(time) {
+    holdSeekFrame();
     requestedTime = time;
     applySeek();
     render(time);
@@ -171,20 +207,24 @@ function initializeGenerationWalkthrough() {
     const stage = stages.find(item => item.key === link.dataset.replayDeepLink);
     video.pause();
     allowAutoplay = !motionPreference.matches;
-    jumpTo(motionPreference.matches ? stage.inspect ?? stage.start : stage.start);
+    const start = stage.start + chapterOffset;
+    jumpTo(motionPreference.matches ? stage.inspect ?? start : start);
     updateAutoplay();
   }
 
   function showMediaError() {
     if (hasError) return;
     hasError = true;
-    dissolve.hidden = true;
+    clearSeekFrame();
+    captionFade?.cancel();
     video.pause();
     video.controls = true;
     playButton.hidden = true;
     chapterLinks.forEach(link => { link.hidden = true; });
     buttons.forEach(button => { button.disabled = true; });
+    transcript.open = true;
     title.textContent = 'Walkthrough video unavailable';
+    if (method) method.textContent = '';
     description.textContent = 'Open the GIF or read the six stages below.';
   }
 
@@ -200,7 +240,7 @@ function initializeGenerationWalkthrough() {
     button.addEventListener('click', () => {
       allowAutoplay = false;
       video.pause();
-      jumpTo(stage.inspect ?? stage.start);
+      jumpTo(stage.inspect ?? stage.start + chapterOffset);
       announcement.textContent = 'Paused at ' + title.textContent + '. ' + description.textContent;
     });
   }
@@ -219,7 +259,10 @@ function initializeGenerationWalkthrough() {
     render();
     updateAutoplay();
   });
-  video.addEventListener('seeked', () => render());
+  video.addEventListener('seeked', () => {
+    render();
+    revealSeekFrame();
+  });
   video.addEventListener('play', () => {
     updatePlaybackButton();
     if (frameRequest === null) frameRequest = requestAnimationFrame(animate);
@@ -231,7 +274,11 @@ function initializeGenerationWalkthrough() {
   video.addEventListener('error', showMediaError);
   video.querySelector('source').addEventListener('error', showMediaError);
   motionPreference.addEventListener('change', () => {
-    if (motionPreference.matches) video.pause();
+    if (motionPreference.matches) {
+      video.pause();
+      clearSeekFrame();
+      captionFade?.cancel();
+    }
     else updateAutoplay();
     if (!hasError) render();
   });
@@ -260,7 +307,8 @@ function initializeGenerationWalkthrough() {
 
   render();
   openLinkedChapter();
-  if (video.error) showMediaError();
+  // A cached source error can arrive before this deferred script attaches its listeners.
+  if (video.error || (video.currentSrc && video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE)) showMediaError();
 }
 
 initializeGenerationWalkthrough();
