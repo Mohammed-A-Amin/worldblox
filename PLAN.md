@@ -8,7 +8,7 @@
 - **Approach and data flow.** Team members edit `report/site/` on GitHub. Actions copies that folder to the publishing repository. Vercel follows its main branch. The previous Sites address forwards to Vercel.
 - **Implementation checklist.** Audit the contributor branches and stash. Integrate Jev and the report. Preserve experimental source and confirm its provenance. Test the generator and the report checks. Push to main and verify production.
 - **Decisions and tradeoffs.** Commit the editable sources, public data and submission PDF. Exclude private service credentials, vendor installations and generated places. Keep archival scripts in their original layout and document machine-local inputs.
-- **Verification and limitations.** The integrated compiler suite passed with 228 tests and one skip. The archive index records original paths and hashes. The live publishing record is available from GitHub Actions and Vercel.
+- **Verification and limitations.** The integrated suite passed with 228 tests and one skip. The archive has 619 distinct sources across 624 original locations. [GitHub Actions run 49165987413](https://github.com/Mohammed-A-Amin/worldblox/actions/runs/49165987413) published the report from main. Vercel served all 60 files with matching hashes, accepted a partial video request and passed the playback checks at 320, 390, 768 and 1,440 pixels. The original Sites address retained the timeline and South Hall deep links.
 
 ## Goal
 
