@@ -16,6 +16,7 @@ from build_pilot import BENCH, PAVING, SCALE, digest, kits, package, road_cleara
 from campus_catalog import FAMILIES, procedural_catalog
 from campus_kits import expand
 from city_profile import AUXILIARY, load_city_profile
+from jev_building_use import JevBuildingUse
 from facade_detail import DETAIL_PREFIX, plan_recesses, recessed_kits
 from facades import layout, plan_building_families
 from realism_study import house_nodes, read, replace_modules, shops_meshes, tint_shell
@@ -594,7 +595,8 @@ def build(root, cache, skip_studio, *, art_directed=False, roofer=None, roof_gui
         )
         receipt["city_buildings"] = [
             dict(id=fid, family=result["family"], composition_source=result.get("composition_source","mapped evidence"),
-                 district=result.get("city_district"), use_group=result.get("city_style_group"))
+                 district=result.get("city_district"), use_group=result.get("city_style_group"),
+                 **({"jev": result["jev"]} if "jev" in result else {}))
             for fid,result in sorted(planned.items()) if fid in compiled
         ]
     write_json(root/"Generation evidence.json",receipt)
@@ -626,6 +628,9 @@ if __name__ == "__main__":
     parser.add_argument("output",type=Path)
     parser.add_argument("--cache",type=Path,default=Path(".cache"))
     parser.add_argument("--city-profile",type=Path,help="Build a photo-free city selection from a city facade profile")
+    parser.add_argument("--jev-max-calls", type=int, metavar="N",
+                        help="Fill missing SF building uses with cached Jev choices and at most N API attempts. "
+                             "Use 0 for offline replay. Requires --city-profile. Default: fixed rules only.")
     parser.add_argument("--bounds",nargs=4,type=float,metavar=("WEST","SOUTH","EAST","NORTH"),
                         help="Build a different selection with the same city profile")
     studio = parser.add_mutually_exclusive_group()
@@ -653,6 +658,14 @@ if __name__ == "__main__":
     if args.bounds is not None and args.city_profile is None:
         parser.error("--bounds requires --city-profile")
     city = load_city_profile(args.city_profile,bounds=args.bounds) if args.city_profile else None
+    if args.jev_max_calls is not None:
+        if city is None or not city.title.startswith("San Francisco"):
+            parser.error("--jev-max-calls requires a San Francisco --city-profile")
+        if args.jev_max_calls < 0:
+            parser.error("--jev-max-calls requires a nonnegative integer")
+        if args.reuse_geometry:
+            parser.error("--jev-max-calls requires a fresh build so that facade geometry follows its decisions")
+        city = replace(city, jev=JevBuildingUse(args.cache / "jev-building-use", args.jev_max_calls))
     if city is not None and (args.roofer or args.roof_guides):
         parser.error("--city-profile uses the global survey adapter")
     if city is None and args.facade_detail and not args.art_directed:

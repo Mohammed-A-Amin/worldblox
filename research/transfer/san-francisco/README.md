@@ -32,6 +32,40 @@ python research/berkeley/accuracy-pilot/rebuild_campus.py build/sf-north-beach-r
   --city-profile worldblox/data/cities/san-francisco-north-beach.json --streetscape
 ```
 
+### Use Jev for buildings with missing map use
+
+The optional Jev path assigns a provisional exterior family when the San Francisco map rules reach an untyped building. It sends sanitized building-use tags, district, map height or a flagged default, and a footprint centered on its own origin. It keeps mapped use, dated buildings and mapped material authoritative. The returned use selects a compatible family in the existing district profile. On abstention, an unsupported family, exhausted calls, a missing key or an API failure, the compiler uses its existing rules. A building's geometry and mapped position still come from the usual sources.
+
+Set `TYPESAFE_API_KEY` in your environment for new requests. Use the research environment for the existing city runner, including Fiona. From the repository root, this command allows at most four live requests for missing cached decisions:
+
+```sh
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/sf-jev-example \
+  --city-profile worldblox/data/cities/san-francisco-north-beach.json \
+  --cache .cache --streetscape --jev-max-calls 4
+```
+
+Use `--jev-max-calls 0` with a fresh output directory to replay cached decisions offline. Omit the option to use only the original rules. The request uses TypeSafe's System One Choice API, model `jev-1.14.0`, and the checked-in `jev-placement.json` question. The request hash covers the model, question and map state. It treats object-key order, equivalent polygon ring order, and a polygon wrapped as a one-part multipolygon consistently. Each queried building's record in `Generation evidence.json` includes the decision status, request hash and whether the profile applied it. A recorded answer includes all five choice probabilities, the selected class, separate confidence and the returned model identifier. [TypeSafe API](https://docs.typesafe.ai/api/system-one) · [Choice format](https://docs.typesafe.ai/primitives/choice)
+
+To replay the team’s Washington Square run, download the [building-use evidence archive](https://worldblox-cs180.mohammedamin4973.chatgpt.site/assets/worldblox-jev-building-use.zip) and extract it as shown below. Inputs contain `case_id` and the map-state fields. Responses contain that same `case_id` and the original API object under `response`. The importer checks the recorded question, model, choice distribution and complete case set before writing the cache.
+
+```sh
+curl -fL -o /tmp/worldblox-jev.zip https://worldblox-cs180.mohammedamin4973.chatgpt.site/assets/worldblox-jev-building-use.zip
+mkdir -p .cache/jev-study
+unzip -o /tmp/worldblox-jev.zip -d .cache/jev-study
+python research/berkeley/accuracy-pilot/jev_building_use.py \
+  .cache/jev-study/pilot/blinded-inputs.jsonl .cache/jev-study/pilot/placement-responses.jsonl \
+  .cache/jev-study/questions/placement.json .cache/jev-building-use
+```
+
+For the same geographic selection as the replay, pass the citywide profile and the Washington Square district bounds:
+
+```sh
+PYTHONPATH=. python research/berkeley/accuracy-pilot/rebuild_campus.py build/sf-jev-washington-square \
+  --city-profile worldblox/data/cities/san-francisco.json \
+  --bounds -122.41377645200164 37.79963677747914 -122.40651248025175 37.80540295212497 \
+  --cache .cache --streetscape --generation-only --jev-max-calls 0
+```
+
 The 25-tile North Beach reference packed 1,080 building features, 599,650 triangles, 73 textures and 24,028 facade placements. The compiler cut 23,986 recessed openings. The generation-only replay matched the native chunks, textures, placements and camera. Building-level accuracy still depends on source coverage. A repeated mapped ID at a district boundary can identify a clipped piece of the same source building.
 
 The production grid puts Washington Square in district `x16_z6`. That rectangle differs from the standalone North Beach reference. A second native build used the shared map-only facade profile on that exact grid district. Its 1,146 building feature IDs, source geometry, terrain and cameras matched the San Francisco run. The SF profile changed the assigned family for six features. The shared run cut 25,368 openings and the SF run cut 25,385. Both fitted the same 3,912 walls and had zero unsupported placements. These figures measure the effect of the profile on generated geometry. The reference photos do not locate each individual window.

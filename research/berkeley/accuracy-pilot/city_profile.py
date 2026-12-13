@@ -7,6 +7,7 @@ import json
 from shapely import box
 
 from campus_catalog import FAMILIES
+from jev_building_use import JevBuildingUse, building_state
 from worldblox.architectural_materials import PERIOD_M, ROOF_ROLES, authored_wall_role
 from worldblox.grid import Grid
 
@@ -19,6 +20,8 @@ USES = {
                    "university", "hospital", "fire_station"},
     "service": AUXILIARY | {"industrial", "warehouse", "service", "parking", "outbuilding"},
 }
+
+KNOWN_USES = frozenset().union(*USES.values())
 
 
 @dataclass(frozen=True)
@@ -33,6 +36,7 @@ class CityProfile:
     finishes: dict
     pitches: dict
     sources: tuple
+    jev: JevBuildingUse | None = None
 
     def classify(self, baseline, tags, height, footprint, seed):
         """Use the city's compatible family pool when direct style tags are absent."""
@@ -56,11 +60,20 @@ class CityProfile:
         point = footprint.representative_point()
         district, rules = next(((name, rules) for name, area, rules in self.districts if area.covers(point)),
                                ("default", self.defaults))
+        source = "city use and footprint prior"
+        if self.jev is not None and group in {"untyped", "small_untyped"}:
+            decision = self.jev.decide(building_state(tags, district, footprint, KNOWN_USES))
+            predicted = decision.get("choice")
+            applied = predicted in USES and bool(rules.get(predicted, self.defaults.get(predicted)))
+            baseline = {**baseline, "jev": {**decision, "applied": applied}}
+            if applied:
+                group = predicted
+                source = "Jev building-use choice"
         choices = rules.get(group, self.defaults.get(group))
         if not choices:
             return baseline
         return {**baseline, "family": choices[seed % len(choices)], "city_style_group": group,
-                "city_district": district, "composition_source": "city use and footprint prior"}
+                "city_district": district, "composition_source": source}
 
     def wall_finish(self, tags, family, seed):
         choices = self.finishes.get(family)

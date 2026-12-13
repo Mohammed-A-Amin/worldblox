@@ -59,6 +59,14 @@ In a retrospective test, a queue ranked using roof elevation range from the comp
 
 ## Implementation checklist
 
+### Optional Jev building-use selection
+
+- [x] Trace the San Francisco city profile through family selection and the saved building receipt.
+- [x] Send the frozen placement question and blinded map evidence only. Bound requests and replay responses by request hash.
+- [x] Check the full family planner, offline cache replay, invalid and unavailable responses, explicit mapped evidence and unavailable family pools.
+- [x] Verify CLI help, import the recorded 48 responses and rebuild Washington Square. Every one of the 22 changed families also changed its native facade module inventory. The 24,425 baseline placement records matched the team’s archived district. The full project suite passed with `PYTHONPATH=.:research/transfer/return-roofs python -m pytest -q` (228 passed, one skipped, two existing raster warnings).
+
+
 ### Shared-rule research round
 
 1. [x] Freeze local-fit controls and independent geographic checks, then compare fixed-budget terrain corrections in Berkeley and Rotterdam. [Protocol](research/terrain-fit/protocol.md)
