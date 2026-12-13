@@ -98,7 +98,7 @@
               <div class="replay-transport">
                 <button class="replay-play" type="button" aria-controls="generation-video" aria-label="Play" title="Play" data-replay-play hidden></button>
                 <span class="replay-clock" data-replay-clock aria-hidden="true">0:00</span>
-                <a href="#play-berkeley" data-replay-deep-link="studio" hidden>Jump to playtest</a>
+                <a href="#play-berkeley" data-replay-deep-link="studio" hidden>Jump to gameplay</a>
               </div>
             </div>
             <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of the finished Berkeley mesh, with the Campanile above the campus buildings.">
@@ -127,7 +127,7 @@
               <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Streets</span><span class="stage-method">Shapely</span></button>
               <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Building use</span><span class="stage-method"><img src="/assets/typesafe-mark.svg" width="16" height="16" alt="">TypeSafe Jev</span></button>
               <button type="button" class="replay-step" data-replay-stage="mesh" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Meshes</span><span class="stage-method">Python + trimesh</span></button>
-              <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Playtest</span><span class="stage-method">Roblox Studio</span></button>
+              <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Explore</span><span class="stage-method">Roblox Studio</span></button>
             </div>
             <div class="replay-readout" hidden>
               <span class="replay-method" data-replay-method>OpenStreetMap</span>
@@ -165,7 +165,7 @@
                   </ul>
                 </li>
                 <li data-replay-description="mesh" data-replay-heading="Assemble the meshes">The Python compiler uses trimesh to assemble building shells and street geometry. For a photographed facade, our OpenCV workflow matches SIFT features and fits a homography with RANSAC to align two views of the same wall.</li>
-                <li data-replay-description="studio" data-replay-heading="Walk through the build">Open the exported place in Roblox Studio and start a playtest. Walking a route reveals gaps in the pavement, stairs an avatar can’t climb and facades that look wrong from street level.</li>
+                <li data-replay-description="studio" data-replay-heading="Open the playable world">Press Play in Roblox Studio to explore the generated streets as your avatar. In a future version, you could type a place name in the game. Worldblox would generate that part of the map on demand and teleport you there once it loads.</li>
               </ol>
             </details>
           </figcaption>
@@ -462,7 +462,7 @@
         <h2 id="next-title">Taking Worldblox worldwide</h2>
         <p>We tested parts of Berkeley, San Francisco and Seoul. To take Worldblox worldwide, we’d split the map into tiles and assign each one to an agent so different regions could be built in parallel. A larger Jev token budget would let us classify more buildings whose map tags leave their use unclear. We’d save each decision and reuse it when a tile needs rebuilding.</p>
         <p>Where two street photos show the same wall, each agent could match SIFT features and use RANSAC to fit a homography between the views. That would help us place individual windows and doors across more streets. Before opening a region to players, we’d walk a route in Studio, check storefronts against photos and compare Worldblox and Arnis roofs with local surveys where available.</p>
-        <p>Our goal is a public Roblox game where anyone can pick a place on the world map and explore it with friends.</p>
+        <p>We’d publish Worldblox as a multiplayer Roblox game so friends could meet in the same neighborhood and explore it together.</p>
       </section>
     </article>
   </main>
