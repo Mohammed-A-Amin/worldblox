@@ -68,7 +68,7 @@ def decision_view():
     im = Image.new("RGB", SIZE, BACKGROUND)
     draw = ImageDraw.Draw(im)
     draw.text((48, 41), "Dogpatch", font=font(45, "SemiBold"), fill=WHITE)
-    draw.text((50, 103), "San Francisco, Dec 13 follow-up", font=font(25), fill=MUTED)
+    draw.text((50, 103), "San Francisco", font=font(25), fill=MUTED)
     draw.rounded_rectangle((48, 168, 496, 448), radius=8, fill=PANEL)
     scale = 6.35
     ring = building["footprint_m"]["coordinates"][0][0]

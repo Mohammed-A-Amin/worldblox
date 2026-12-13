@@ -154,7 +154,7 @@
                   <ul>
                     <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">The building branch reads each footprint and its map tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
                     <li data-replay-description="jev" data-replay-heading="Infer building use">When tags leave the use unclear, Jev ranks the options. The winning class can select a local facade rule.
-                      <span class="recorded-choice"><strong>Dogpatch, San Francisco (Dec 13)</strong>
+                      <span class="recorded-choice"><strong>Dogpatch, San Francisco</strong>
                         <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
                         <span class="choice-options"><span class="chosen-use">Service <b>57%</b></span><span>Employment <b>24%</b></span><span>Abstain <b>8%</b></span><span>Housing <b>7%</b></span><span>Retail <b>4%</b></span></span>
                         <span>The parcel record also says service. Jev’s separate confidence score was 0.46.</span>
@@ -177,7 +177,7 @@
         <section class="building-evaluation" id="jev-results" aria-labelledby="jev-results-title">
           <h3 id="jev-results-title">Jev and fixed rules in San Francisco</h3>
           <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A footprint tagged <code>building=yes</code> gives us a wall outline. Choosing shop windows or apartment bays takes more evidence. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> lets Jev weigh the footprint, height and tags and return a probability for each use the compiler supports. If Jev abstains or a district has no matching template, the existing rule stays in place.</p>
-          <p>We measured this decision on 48 San Francisco buildings after the presentation. The city’s parcel records gave us an independent reference for housing, retail, employment and service. Jev 1.14.0 saw the footprint, area, height, district and map tags. We withheld names, addresses and the parcel record until scoring.</p>
+          <p>We tested Jev and the fixed rules on 48 San Francisco buildings. The city’s parcel records gave us an independent reference for housing, retail, employment and service. Jev 1.14.0 saw the footprint, area, height, district and map tags. We withheld names, addresses and the parcel record until scoring.</p>
           <p>We tried three ways to ask. The first encouraged Jev to abstain when the evidence was thin. The second explained how to interpret a building’s shape and height. The third asked which exterior template it would place, even when the choice was uncertain. We compared each version with the fixed rules and with a simple guess of housing for every building.</p>
           <figure class="use-comparison">
             <div class="use-cohorts">
