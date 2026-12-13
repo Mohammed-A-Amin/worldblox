@@ -1,0 +1,113 @@
+{
+  "archived_compiler_crosscheck": {
+    "missing": 1,
+    "same": 15
+  },
+  "attrition": {
+    "coverage_or_area_filter": 329,
+    "eligible": 1416,
+    "invalid_or_edge": 156,
+    "multiple_buildings_or_geometry": 393,
+    "no_unique_substantial_parcel": 374,
+    "parts_excluded": 164,
+    "selected": 16,
+    "unsupported_reference": 125,
+    "whole_buildings": 2793
+  },
+  "baseline_counts": {
+    "abstain": 16
+  },
+  "named_views": {
+    "Alamo Square": "x13_z11",
+    "Dogpatch": "x19_z14",
+    "Financial District": "x17_z8",
+    "Mission and 24th": "x15_z15",
+    "Outer Sunset": "x4_z15"
+  },
+  "original_washington_square_parcel_envelopes_checked": 967,
+  "output_sha256": {
+    "blinded-inputs.jsonl": "b0cd8817146fb67fa154129426916e2c5960bbe501a9cbcf6e2e206a14c360aa",
+    "reference-and-baseline.csv": "882495b0cea8035a0b29b9f51f0325ef6c0f066cdf0af277291f3aff65daec2c"
+  },
+  "parcel_source": "https://data.sf.gov/d/c5ge-t6pj",
+  "parcel_vintage": "2026-08-17T00:00:00",
+  "per_class_eligible": {
+    "employment": 109,
+    "housing": 1221,
+    "retail": 70,
+    "service": 16
+  },
+  "per_class_selected": {
+    "employment": 4,
+    "housing": 4,
+    "retail": 4,
+    "service": 4
+  },
+  "pilot_blind_sha256": "312d16c5949bd3051027cd5e34112cad426dfd7194a52cba160c13cd7b5bf717",
+  "selected_by_tile": {
+    "x13_z11": 4,
+    "x15_z15": 1,
+    "x17_z8": 5,
+    "x19_z14": 4,
+    "x4_z15": 2
+  },
+  "source_hashes": {
+    ".cache/san-francisco/features.sqlite": "36e3afc36c3aa040e834f875549a916dd331e783d275980cf65c4863a8fcfe56",
+    "build/san-francisco-detailed/districts/x13_z11/Generation evidence.json": "bf85364bc782d2fa851465935e21cded4546a49a2fcd8b29fe8472426a0d6934",
+    "build/san-francisco-detailed/districts/x13_z11/district.json": "cd27dd37d8277cd080784dbe506148e4fa47d03f3463613f87c90b2361c90335",
+    "build/san-francisco-detailed/districts/x15_z15/Generation evidence.json": "e70290537aabdd9bc9c3a878a41a10a33286385bebce41b320884e7287a649e9",
+    "build/san-francisco-detailed/districts/x15_z15/district.json": "71aaf575846bcc1e485cc693f1db442e02b3133c69784190b8a5b819f4003e39",
+    "build/san-francisco-detailed/districts/x16_z6/district.json": "730d086f0dae9a82157497ddfcc472f4175f15f224e7415938bad6dad762daea",
+    "build/san-francisco-detailed/districts/x17_z8/Generation evidence.json": "72d14e5539958f87cc43365c4a089f2fe3f5299d20afd0f7a637c77b6027e621",
+    "build/san-francisco-detailed/districts/x17_z8/district.json": "7fc7ced741b584b6cbca45e22f648405b350fa28e900fb08a39ce23d5d68494f",
+    "build/san-francisco-detailed/districts/x19_z14/Generation evidence.json": "e0c020ff45f3e74232a122bc66faf02470d50f12a9852e281c7e5a8903bc5fe5",
+    "build/san-francisco-detailed/districts/x19_z14/district.json": "232b8790fef80420ed61596c965d608e3c80efc7550ffa5876caa7a745c0b17f",
+    "build/san-francisco-detailed/districts/x4_z15/Generation evidence.json": "d2cee107f08e5655ea770e3ebaabf161ba0054ca2de256eab9ca3109842cb0fa",
+    "build/san-francisco-detailed/districts/x4_z15/district.json": "60fe96c8c1a6e05519fc6122e69fd602e6f8582cb44c6b34e4f19f6874b35145",
+    "research/berkeley/accuracy-pilot/city_profile.py": "62b3808500aef545070883096b79ad7122c52cf13bf83b66936ec5835d03b079",
+    "research/transfer/san-francisco/parcel-use-receipt.json": "52ed901addaba58f3fc6de2c7347e0267ef3cdbc3ce13074bd32b0e6352e45f4",
+    "worldblox/data/cities/san-francisco.json": "1ca2c13f6aff2b2515be7305bb707d2739798167df8915a56522847cd42aa775",
+    "worldblox/grid.py": "800d53a9bcd6836188256db9b6a5c888f6f32f24b22a23bb9bb6d219d7bf018c"
+  },
+  "source_map_pbf": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261206.osm.pbf",
+  "source_map_timestamp": "2026-12-06T21:21:20Z",
+  "tile_bounds": {
+    "x13_z11": [
+      -122.43556836725134,
+      37.77080590424995,
+      -122.42830439550144,
+      37.77657207889578
+    ],
+    "x15_z15": [
+      -122.42104042375153,
+      37.74774120566659,
+      -122.41377645200164,
+      37.75350738031243
+    ],
+    "x16_z6": [
+      -122.41377645200164,
+      37.79963677747914,
+      -122.40651248025175,
+      37.80540295212497
+    ],
+    "x17_z8": [
+      -122.40651248025175,
+      37.78810442818746,
+      -122.39924850850184,
+      37.793870602833294
+    ],
+    "x19_z14": [
+      -122.39198453675195,
+      37.75350738031243,
+      -122.38472056500206,
+      37.75927355495827
+    ],
+    "x4_z15": [
+      -122.50094411300041,
+      37.74774120566659,
+      -122.49368014125051,
+      37.75350738031243
+    ]
+  },
+  "version": "worldblox-five-district-holdout-v1"
+}

@@ -1,0 +1,17 @@
+case_id,reference_class,fixed_rules,original_choice,original_confidence,original_p_housing,original_p_retail,original_p_employment,original_p_service,original_p_abstain,revised_choice,revised_confidence,revised_p_housing,revised_p_retail,revised_p_employment,revised_p_service,revised_p_abstain,placement_choice,placement_confidence,placement_p_housing,placement_p_retail,placement_p_employment,placement_p_service,placement_p_abstain
+0fd3e1561f004b361f8ab438322bcdd01edd2f2b852716bb1d17919e1d3f21dd,employment,abstain,employment,1,0,0,1,0,0,employment,1,0,0,1,0,0,employment,0.99,0,0,0.99,0,0.01
+0c63d4871487e4d1e2726313f6bd9f05fe8b22871f53ae58e0772737c639194b,service,abstain,abstain,0.77,0.01,0,0.02,0.15,0.82,service,0.51,0.02,0.04,0.07,0.61,0.26,service,0.46,0.07,0.04,0.24,0.57,0.08
+07fe094d971b9014dfac6844d8dbf5fb13bab1d0eadf4499e494258ba93e2deb,retail,abstain,abstain,0.98,0.02,0,0,0,0.98,abstain,0.37,0.15,0.1,0.13,0.12,0.5,housing,0.18,0.34,0.16,0.25,0.08,0.17
+145e7cf61aac98e3e0fc706886f0866146cd273ad0233e55ec49e827b6d221f2,retail,abstain,housing,0.7,0.76,0,0,0,0.24,housing,0.51,0.61,0.05,0.05,0.06,0.23,housing,0.85,0.88,0.03,0.03,0.03,0.03
+0144550a3589b5d2e45e68e46a614aa883669451793ea337ebc1ae72f2276b1b,housing,abstain,housing,0.74,0.79,0,0,0,0.21,housing,0.62,0.7,0.05,0.05,0.04,0.16,housing,0.9,0.92,0.03,0.02,0.01,0.02
+2164f32825a29088fab7364a65e37a8ce04a3b25de44dc90ec29534b8b7143ae,service,abstain,abstain,0.74,0.01,0,0.03,0.17,0.79,service,0.47,0.02,0.06,0.07,0.58,0.27,service,0.37,0.08,0.07,0.25,0.5,0.1
+008907ff2f58fb7c6d8c953a8652e1d834946a8a4e3b97944f9e31947feadebf,housing,abstain,abstain,0.96,0.02,0,0.01,0,0.97,abstain,0.37,0.26,0.08,0.09,0.07,0.5,housing,0.29,0.43,0.17,0.22,0.07,0.11
+0248ad8e38471afcb1a0fcbcfaf1ab94f6abf6e6f72fd38fac6ad8f1416936cd,service,abstain,abstain,0.76,0.01,0,0.02,0.16,0.81,service,0.44,0.03,0.02,0.07,0.55,0.33,service,0.42,0.05,0.03,0.2,0.54,0.18
+04b1404397a27256a696c52730633f2a6cb8cb59d7e503102e1f550d7f4ecde0,employment,abstain,abstain,0.64,0,0,0.29,0,0.71,abstain,0.26,0.03,0.15,0.4,0.01,0.41,employment,0.86,0.02,0.05,0.89,0.01,0.03
+0ab97aa0a252649f5b6e49f283a03d45704cba446e0aa5787dcfa4a1b8abb98f,service,abstain,abstain,0.75,0.01,0,0.02,0.17,0.8,service,0.56,0.02,0.06,0.08,0.65,0.19,service,0.39,0.07,0.06,0.27,0.51,0.09
+05b2bb8914247b7453562609901139a3f838a28f377fd04682dfc618b00e2b4f,employment,abstain,abstain,0.98,0.01,0,0.01,0,0.98,abstain,0.36,0.13,0.03,0.33,0.02,0.49,employment,0.27,0.29,0.1,0.42,0.01,0.18
+1b42ba21fb2af4adc29d5696ca730a4500bff36844de6bba3f2d8454f5f610c9,retail,abstain,abstain,0.96,0.03,0,0,0,0.97,abstain,0.34,0.16,0.19,0.07,0.11,0.47,housing,0.19,0.35,0.22,0.18,0.1,0.15
+010ce7bbbe923cc0b67c0b7ad957d8baa0c5a7141ca55b09259bad14c0ff64a7,housing,abstain,abstain,0.96,0.03,0,0,0,0.97,abstain,0.4,0.24,0.05,0.12,0.07,0.52,housing,0.29,0.43,0.13,0.16,0.06,0.22
+00c49dfd9b19992ccd5d1569d76995d84cf26e6730a736a3d2ea96fcfec59fec,housing,abstain,housing,0.8,0.84,0,0,0,0.16,housing,0.69,0.75,0.04,0.04,0.03,0.14,housing,0.92,0.94,0.02,0.02,0.01,0.01
+0aa16b761241c5e837066e9e81d7b8d1a6bf0f2e386f41f7a2d6510f5ca70c85,employment,abstain,abstain,0.62,0,0,0.3,0,0.7,employment,0.9,0.01,0.01,0.92,0,0.06,employment,0.89,0.01,0.01,0.91,0,0.07
+16661e6f6720b18abe3f2c2fcbf586715dbe298ff6d77b4c76985f704373b8e4,retail,abstain,abstain,0.57,0,0.01,0.33,0,0.66,employment,0.29,0.02,0.18,0.43,0.03,0.34,employment,0.82,0.01,0.06,0.86,0.01,0.06

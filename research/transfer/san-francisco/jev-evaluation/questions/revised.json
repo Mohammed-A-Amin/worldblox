@@ -1,0 +1,13 @@
+{
+  "building_use": {
+    "type": "choice",
+    "instructions": "Choose the most plausible primary use of this San Francisco building for an exterior game mesh. First check for an explicit use, shop or office tag. A generic building=yes tag carries no use information. When tags are sparse, compare the area, height, outline proportions, setbacks and repeated bays with the options. A narrow deep footprint, house-sized floor plate and repeated small bays can support housing; a deep wide floor plate with broad uninterrupted frontage can support retail; a tall building with large regular floor plates can support employment; a broad low shed or a small utility structure can support service. These clues overlap. Treat a named district as weak context and a default district or fallback height as missing evidence. Choose the leading use when the clues favor it and reflect competing explanations in the probabilities. Abstain when the surviving uses are equally plausible or the structure falls outside the choices.",
+    "criteria": {
+      "housing": "A home or residential building, including multi-unit housing.",
+      "retail": "A building used for shops, sales or other commercial retail activity.",
+      "employment": "An office, school, health care or other civic or institutional workplace.",
+      "service": "An industrial, warehouse, parking, utility or other service structure.",
+      "abstain": "Available evidence is insufficient, mixed or outside these uses."
+    }
+  }
+}

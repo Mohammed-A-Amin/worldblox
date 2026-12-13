@@ -1,0 +1,13 @@
+{
+  "building_use": {
+    "type": "choice",
+    "instructions": "Based on the supplied map tags and footprint data, which use best describes this building? Choose abstain when the evidence does not support a single use.",
+    "criteria": {
+      "housing": "A home or residential building, including multi-unit housing.",
+      "retail": "A building used for shops, sales or other commercial retail activity.",
+      "employment": "An office, school, health care or other civic or institutional workplace.",
+      "service": "An industrial, warehouse, parking, utility or other service structure.",
+      "abstain": "Available evidence is insufficient, mixed or outside these uses."
+    }
+  }
+}

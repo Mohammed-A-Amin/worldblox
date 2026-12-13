@@ -1,0 +1,168 @@
+--- a/src/ReplicatedStorage/Shared/WorldConfig.lua
++++ b/src/ReplicatedStorage/Shared/WorldConfig.lua
+@@ -85,7 +85,7 @@
+     -- the Rust pipeline and index it via `building.atlasUv` instead of running
+     -- the per-building EditableImage hero PBR path. Default off; flip on once
+     -- the runtime atlas applier lands.
+-    EnableBuildingAtlas = false,
++    EnableBuildingAtlas = true,
+     EnableBuildingNameLabels = true,
+     -- When true, BuildingBuilder.MeshBuildAll emits an ARNIS_BUILDER_PERF
+     -- marker per chunk summarising time spent in shell / roof / facade /
+--- a/src/ServerScriptService/ImportService/ManifestLoader.lua
++++ b/src/ServerScriptService/ImportService/ManifestLoader.lua
+@@ -297,7 +297,10 @@
+     local chunksById = {}
+     local chunkOrder = {}
+ 
+-    for _, shardName in ipairs(index.shards or {}) do
++    for shardIndex, shardName in ipairs(index.shards or {}) do
++        if shardIndex % 8 == 0 then
++            task.wait()
++        end
+         local shardModule = shardFolder:FindFirstChild(shardName)
+             or shardFolder:WaitForChild(shardName, timeoutSeconds or SAMPLE_DATA_TIMEOUT_SECONDS)
+         if not shardModule then
+@@ -322,7 +325,10 @@
+     local chunkRefsById = {}
+     local chunkOrder = {}
+ 
+-    for _, shardName in ipairs(index.shards or {}) do
++    for shardIndex, shardName in ipairs(index.shards or {}) do
++        if shardIndex % 8 == 0 then
++            task.wait()
++        end
+         local shardData
+         if type(shardDataLoader) == "function" then
+             shardData = shardDataLoader(shardName)
+--- a/src/ServerScriptService/ImportService/Builders/TerrainBuilder.lua
++++ b/src/ServerScriptService/ImportService/Builders/TerrainBuilder.lua
+@@ -33,7 +33,7 @@
+ -- 512x512 RGBA = 1MB each; 10 chunks = ~10MB well within 32MB limit.
+ -- Dynamically computed from active chunk count rather than a monotonic
+ -- counter, so evicted chunks free their budget automatically.
+-local satelliteOverlayBudget = { max = 10 }
++local satelliteOverlayBudget = { max = 437 }
+ 
+ function TerrainBuilder.GetActiveSatelliteOverlayCount()
+     -- Count EditableImage-backed SurfaceAppearance instances in Workspace.
+@@ -1114,10 +1114,11 @@
+         local meshResD = math.min(gridD, 64)
+ 
+         -- Create the EditableMesh
+-        local editMesh = AssetService:CreateEditableMesh()
++        local editMesh = assert(AssetService:CreateEditableMesh(), "EditableMesh budget exhausted")
+ 
+         -- Build vertex grid: (meshResW+1) x (meshResD+1) vertices
+         local vertexIds = table.create((meshResW + 1) * (meshResD + 1))
++        local uvIds = table.create((meshResW + 1) * (meshResD + 1))
+         local stepX = (gridW * cellSize) / meshResW
+         local stepZ = (gridD * cellSize) / meshResD
+ 
+@@ -1131,7 +1132,8 @@
+                 local fracZ = iz / meshResD * (gridD - 1)
+                 local surfaceY = 0
+                 if sampleInterpolatedHeight then
+-                    surfaceY = sampleInterpolatedHeight(plan, fracX, fracZ) or 0
++                    local cellX, cellZ = math.floor(fracX), math.floor(fracZ)
++                    surfaceY = sampleInterpolatedHeight(cellX, cellZ, fracX - cellX, fracZ - cellZ)
+                 else
+                     -- Fallback: nearest-neighbor from heights array
+                     local cx = math.floor(fracX + 0.5)
+@@ -1144,59 +1146,48 @@
+                 local worldY = origin.y + surfaceY + 0.05 -- just above voxel surface
+ 
+                 local vertId = editMesh:AddVertex(Vector3.new(worldX, worldY, worldZ))
+-                editMesh:SetVertexNormal(vertId, Vector3.new(0, 1, 0))
+ 
+                 -- UV: 0..1 linearly across the chunk (NW = 0,0; SE = 1,1)
+                 local u = ix / meshResW
+                 local v = iz / meshResD
+-                editMesh:SetUV(vertId, Vector2.new(u, v))
+-
+-                vertexIds[iz * (meshResW + 1) + ix + 1] = vertId
++                local index = iz * (meshResW + 1) + ix + 1
++                vertexIds[index] = vertId
++                uvIds[index] = editMesh:AddUV(Vector2.new(u, v))
+             end
+         end
+ 
+         -- Build triangle faces from the vertex grid
+         for iz = 0, meshResD - 1 do
+             for ix = 0, meshResW - 1 do
+-                local topLeft = vertexIds[iz * (meshResW + 1) + ix + 1]
+-                local topRight = vertexIds[iz * (meshResW + 1) + (ix + 1) + 1]
+-                local bottomLeft = vertexIds[(iz + 1) * (meshResW + 1) + ix + 1]
+-                local bottomRight = vertexIds[(iz + 1) * (meshResW + 1) + (ix + 1) + 1]
+-
+-                -- Two triangles per quad (CCW winding for upward-facing normals)
+-                editMesh:AddTriangle(topLeft, bottomLeft, topRight)
+-                editMesh:AddTriangle(topRight, bottomLeft, bottomRight)
++                local tl = iz * (meshResW + 1) + ix + 1
++                local tr = tl + 1
++                local bl = tl + meshResW + 1
++                local br = bl + 1
++                local first = editMesh:AddTriangle(vertexIds[tl], vertexIds[bl], vertexIds[tr])
++                editMesh:SetFaceUVs(first, { uvIds[tl], uvIds[bl], uvIds[tr] })
++                local second = editMesh:AddTriangle(vertexIds[tr], vertexIds[bl], vertexIds[br])
++                editMesh:SetFaceUVs(second, { uvIds[tr], uvIds[bl], uvIds[br] })
+             end
+         end
+ 
+-        -- Create MeshPart from the EditableMesh
+-        local meshContent = Content.fromEditableMesh(editMesh)
+-        local meshPart = Instance.new("MeshPart")
++        local meshPart = AssetService:CreateMeshPartAsync(Content.fromObject(editMesh))
+         meshPart.Name = "SatelliteOverlay"
+         meshPart.Anchored = true
+         meshPart.CanCollide = false
+         meshPart.CanQuery = false
+         meshPart.CanTouch = false
+         meshPart.CastShadow = false
+-        meshPart.MeshContent = meshContent
+ 
+-        -- Position at chunk center
+-        local centerX = origin.x + (gridW * cellSize) * 0.5
+-        local centerZ = origin.z + (gridD * cellSize) * 0.5
+-        local centerY = origin.y + (plan.rMaxY - plan.rMinY) * 0.5
+-        meshPart.CFrame = CFrame.new(centerX, centerY, centerZ)
+-
+         -- Create EditableImage and write the satellite texture
+         local TEXTURE_SIZE = 512
+-        local editImage = AssetService:CreateEditableImage({
++        local editImage = assert(AssetService:CreateEditableImage({
+             Size = Vector2.new(TEXTURE_SIZE, TEXTURE_SIZE),
+-        })
++        }), "EditableImage budget exhausted")
+         editImage:WritePixelsBuffer(Vector2.new(0, 0), Vector2.new(TEXTURE_SIZE, TEXTURE_SIZE), textureData)
+ 
+         -- Create SurfaceAppearance with the texture as ColorMap
+-        local surfaceAppearance = Instance.new("SurfaceAppearance")
++        local surfaceAppearance = AssetService:CreateSurfaceAppearanceAsync({ ColorMap = Content.fromObject(editImage) })
+         surfaceAppearance.Name = "SatelliteTexture"
+-        surfaceAppearance.ColorMap = Content.fromEditableImage(editImage)
+         surfaceAppearance.Parent = meshPart
+ 
+         game:GetService("CollectionService"):AddTag(meshPart, "ArnisTerrainSatelliteOverlay")
+--- a/src/ServerScriptService/ImportService/Builders/BuildingBuilder.lua
++++ b/src/ServerScriptService/ImportService/Builders/BuildingBuilder.lua
+@@ -4135,7 +4135,7 @@
+         local atlasOk, atlasImg = pcall(function()
+             -- Decode base64 → raw RGBA pixel buffer via EncodingService (2025+).
+             -- JSONDecode does NOT base64-decode — it only processes JSON escapes.
+-            local rgbaBuf = game:GetService("EncodingService"):Base64Decode(chunk.buildingAtlas.rgbaBase64)
++            local rgbaBuf = game:GetService("EncodingService"):Base64Decode(buffer.fromstring(chunk.buildingAtlas.rgbaBase64))
+             local img = AssetService:CreateEditableImage({
+                 Size = Vector2.new(
+                     chunk.buildingAtlas.atlasWidth or 256,
+@@ -4749,8 +4749,8 @@
+                     for _, child in ipairs(shellFolder:GetChildren()) do
+                         if child:IsA("MeshPart") and pbrBudget.used < HERO_PBR_MAX_PER_CHUNK then
+                             local saOk, _ = pcall(function()
+-                                local surf = Instance.new("SurfaceAppearance")
+-                                surf.ColorMap = Content.fromObject(croppedImg)
++                                local surf = AssetService:CreateSurfaceAppearanceAsync({ ColorMap = Content.fromObject(croppedImg) })
++                                surf.Name = "BerkeleyBuildingAtlas"
+                                 surf.Parent = child
+                             end)
+                             if saOk then

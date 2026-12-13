@@ -1,0 +1,567 @@
+{
+  "model": "jev-1.14.0",
+  "metric": "Unweighted agreement with the municipal parcel-use reference; all cases in denominator.",
+  "question_file_sha256": {
+    "original": "6053ce372df880b69989de57b705c169884e5c05ae9c202fe0ea84eaf6f8ada5",
+    "revised": "f4d14602560400727f3f17e39db8023af6c1544dda3e963e8c3aa1c8d10afad7",
+    "placement": "2b01b22443f8c22c57d5113f67d1028297bac80f62656e18f7737499c4e92269"
+  },
+  "pilot": {
+    "buildings": 32,
+    "reference_counts": {
+      "housing": 31,
+      "retail": 0,
+      "employment": 0,
+      "service": 1
+    },
+    "methods": {
+      "fixed_rules": {
+        "n": 32,
+        "correct": 1,
+        "wrong": 0,
+        "abstain": 31,
+        "agreement_all": 0.03125,
+        "coverage": 0.03125,
+        "agreement_answered": 1.0,
+        "by_reference_class": {
+          "housing": {
+            "n": 31,
+            "correct": 1,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "retail": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 1,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 1
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 1,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 31,
+          "difference_percentage_points": 0.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 1,
+          "comparison_only_correct": 30,
+          "candidate_only_correct": 0,
+          "neither_correct": 1,
+          "difference_percentage_points": -93.75
+        }
+      },
+      "constant_housing": {
+        "n": 32,
+        "correct": 31,
+        "wrong": 1,
+        "abstain": 0,
+        "agreement_all": 0.96875,
+        "coverage": 1.0,
+        "agreement_answered": 0.96875,
+        "by_reference_class": {
+          "housing": {
+            "n": 31,
+            "correct": 31,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "retail": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 1,
+            "correct": 0,
+            "wrong": 1,
+            "abstain": 0
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 1,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 30,
+          "neither_correct": 1,
+          "difference_percentage_points": 93.75
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 31,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 1,
+          "difference_percentage_points": 0.0
+        }
+      },
+      "original": {
+        "n": 32,
+        "correct": 1,
+        "wrong": 0,
+        "abstain": 31,
+        "agreement_all": 0.03125,
+        "coverage": 0.03125,
+        "agreement_answered": 1.0,
+        "by_reference_class": {
+          "housing": {
+            "n": 31,
+            "correct": 1,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "retail": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 1,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 1
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 1,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 31,
+          "difference_percentage_points": 0.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 1,
+          "comparison_only_correct": 30,
+          "candidate_only_correct": 0,
+          "neither_correct": 1,
+          "difference_percentage_points": -93.75
+        }
+      },
+      "revised": {
+        "n": 32,
+        "correct": 1,
+        "wrong": 0,
+        "abstain": 31,
+        "agreement_all": 0.03125,
+        "coverage": 0.03125,
+        "agreement_answered": 1.0,
+        "by_reference_class": {
+          "housing": {
+            "n": 31,
+            "correct": 1,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "retail": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 1,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 1
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 1,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 31,
+          "difference_percentage_points": 0.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 1,
+          "comparison_only_correct": 30,
+          "candidate_only_correct": 0,
+          "neither_correct": 1,
+          "difference_percentage_points": -93.75
+        }
+      },
+      "placement": {
+        "n": 32,
+        "correct": 29,
+        "wrong": 2,
+        "abstain": 1,
+        "agreement_all": 0.90625,
+        "coverage": 0.96875,
+        "agreement_answered": 0.935484,
+        "by_reference_class": {
+          "housing": {
+            "n": 31,
+            "correct": 29,
+            "wrong": 1,
+            "abstain": 1
+          },
+          "retail": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 1,
+            "correct": 0,
+            "wrong": 1,
+            "abstain": 0
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 1,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 28,
+          "neither_correct": 3,
+          "difference_percentage_points": 87.5
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 29,
+          "comparison_only_correct": 2,
+          "candidate_only_correct": 0,
+          "neither_correct": 1,
+          "difference_percentage_points": -6.25
+        }
+      }
+    },
+    "question_comparisons": {
+      "revised_vs_original": {
+        "both_correct": 1,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 0,
+        "neither_correct": 31,
+        "difference_percentage_points": 0.0
+      },
+      "placement_vs_revised": {
+        "both_correct": 1,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 28,
+        "neither_correct": 3,
+        "difference_percentage_points": 87.5
+      },
+      "placement_vs_original": {
+        "both_correct": 1,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 28,
+        "neither_correct": 3,
+        "difference_percentage_points": 87.5
+      }
+    }
+  },
+  "holdout": {
+    "buildings": 16,
+    "reference_counts": {
+      "housing": 4,
+      "retail": 4,
+      "employment": 4,
+      "service": 4
+    },
+    "methods": {
+      "fixed_rules": {
+        "n": 16,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 16,
+        "agreement_all": 0.0,
+        "coverage": 0.0,
+        "agreement_answered": null,
+        "by_reference_class": {
+          "housing": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 4
+          },
+          "retail": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 4
+          },
+          "employment": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 4
+          },
+          "service": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 4
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 0,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 16,
+          "difference_percentage_points": 0.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 0,
+          "comparison_only_correct": 4,
+          "candidate_only_correct": 0,
+          "neither_correct": 12,
+          "difference_percentage_points": -25.0
+        }
+      },
+      "constant_housing": {
+        "n": 16,
+        "correct": 4,
+        "wrong": 12,
+        "abstain": 0,
+        "agreement_all": 0.25,
+        "coverage": 1.0,
+        "agreement_answered": 0.25,
+        "by_reference_class": {
+          "housing": {
+            "n": 4,
+            "correct": 4,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "retail": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 4,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 4,
+            "abstain": 0
+          },
+          "service": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 4,
+            "abstain": 0
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 0,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 4,
+          "neither_correct": 12,
+          "difference_percentage_points": 25.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 4,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 0,
+          "neither_correct": 12,
+          "difference_percentage_points": 0.0
+        }
+      },
+      "original": {
+        "n": 16,
+        "correct": 3,
+        "wrong": 1,
+        "abstain": 12,
+        "agreement_all": 0.1875,
+        "coverage": 0.25,
+        "agreement_answered": 0.75,
+        "by_reference_class": {
+          "housing": {
+            "n": 4,
+            "correct": 2,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "retail": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 1,
+            "abstain": 3
+          },
+          "employment": {
+            "n": 4,
+            "correct": 1,
+            "wrong": 0,
+            "abstain": 3
+          },
+          "service": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 4
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 0,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 3,
+          "neither_correct": 13,
+          "difference_percentage_points": 18.75
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 2,
+          "comparison_only_correct": 2,
+          "candidate_only_correct": 1,
+          "neither_correct": 11,
+          "difference_percentage_points": -6.25
+        }
+      },
+      "revised": {
+        "n": 16,
+        "correct": 8,
+        "wrong": 2,
+        "abstain": 6,
+        "agreement_all": 0.5,
+        "coverage": 0.625,
+        "agreement_answered": 0.8,
+        "by_reference_class": {
+          "housing": {
+            "n": 4,
+            "correct": 2,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "retail": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 2,
+            "abstain": 2
+          },
+          "employment": {
+            "n": 4,
+            "correct": 2,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "service": {
+            "n": 4,
+            "correct": 4,
+            "wrong": 0,
+            "abstain": 0
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 0,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 8,
+          "neither_correct": 8,
+          "difference_percentage_points": 50.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 2,
+          "comparison_only_correct": 2,
+          "candidate_only_correct": 6,
+          "neither_correct": 6,
+          "difference_percentage_points": 25.0
+        }
+      },
+      "placement": {
+        "n": 16,
+        "correct": 12,
+        "wrong": 4,
+        "abstain": 0,
+        "agreement_all": 0.75,
+        "coverage": 1.0,
+        "agreement_answered": 0.75,
+        "by_reference_class": {
+          "housing": {
+            "n": 4,
+            "correct": 4,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "retail": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 4,
+            "abstain": 0
+          },
+          "employment": {
+            "n": 4,
+            "correct": 4,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "service": {
+            "n": 4,
+            "correct": 4,
+            "wrong": 0,
+            "abstain": 0
+          }
+        },
+        "paired_vs_fixed_rules": {
+          "both_correct": 0,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 12,
+          "neither_correct": 4,
+          "difference_percentage_points": 75.0
+        },
+        "paired_vs_constant_housing": {
+          "both_correct": 4,
+          "comparison_only_correct": 0,
+          "candidate_only_correct": 8,
+          "neither_correct": 4,
+          "difference_percentage_points": 50.0
+        }
+      }
+    },
+    "question_comparisons": {
+      "revised_vs_original": {
+        "both_correct": 3,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 5,
+        "neither_correct": 8,
+        "difference_percentage_points": 31.25
+      },
+      "placement_vs_revised": {
+        "both_correct": 8,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 4,
+        "neither_correct": 4,
+        "difference_percentage_points": 25.0
+      },
+      "placement_vs_original": {
+        "both_correct": 3,
+        "comparison_only_correct": 0,
+        "candidate_only_correct": 9,
+        "neither_correct": 4,
+        "difference_percentage_points": 56.25
+      }
+    }
+  }
+}

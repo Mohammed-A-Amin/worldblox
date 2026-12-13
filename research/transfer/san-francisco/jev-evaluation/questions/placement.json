@@ -1,0 +1,13 @@
+{
+  "building_use": {
+    "type": "choice",
+    "instructions": "The mesh builder needs one plausible exterior template for each mapped San Francisco building. Choose housing, retail, employment or service for a valid footprint, even if certainty is low. Reserve abstain for missing or unusable geometry or a known out-of-scope use. Prefer explicit building-use, office or shop tags. On generic footprints, use the area, height, proportions and shape together: narrow floor plates and repeated projecting bays can indicate homes; broad frontage can suggest shops; large repetitive floor plates can indicate offices; low broad sheds and utility outbuildings can suggest service. A district can provide a weak prior. Treat a default district and a default height as missing evidence. Put uncertainty in the probabilities. The goal is to pick a provisional mesh rule that a person could correct.",
+    "criteria": {
+      "housing": "A home or residential building, including multi-unit housing.",
+      "retail": "A building used for shops, sales or other commercial retail activity.",
+      "employment": "An office, school, health care or other civic or institutional workplace.",
+      "service": "An industrial, warehouse, parking, utility or other service structure.",
+      "abstain": "The footprint is absent or unusable, or the recorded building use falls outside all four supported groups."
+    }
+  }
+}

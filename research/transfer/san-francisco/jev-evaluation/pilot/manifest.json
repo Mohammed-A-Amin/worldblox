@@ -1,0 +1,54 @@
+{
+  "archived_compiler_crosscheck": {
+    "same": 32
+  },
+  "attrition": {
+    "coverage_or_area_filter": 160,
+    "eligible_before_hash_cap": 399,
+    "frozen_cases": 32,
+    "hash_cap_excluded": 367,
+    "invalid_or_boundary_crossing": 50,
+    "multiple_whole_buildings_or_invalid_neighbor": 248,
+    "no_unique_substantial_parcel": 176,
+    "unsupported_mixed_unknown_or_flagged_reference": 63,
+    "whole_buildings_in_tile": 1096
+  },
+  "baseline_counts": {
+    "abstain": 31,
+    "housing": 1
+  },
+  "bounds_wsen": [
+    -122.41377645200164,
+    37.79963677747914,
+    -122.40651248025175,
+    37.80540295212497
+  ],
+  "limit": 32,
+  "map_tags": {
+    "with_explicit_use_signal": 1,
+    "without_explicit_use_signal": 31
+  },
+  "output_sha256": {
+    "blinded-inputs.jsonl": "312d16c5949bd3051027cd5e34112cad426dfd7194a52cba160c13cd7b5bf717",
+    "reference-and-baseline.csv": "5a860b3022f663fb1928dc068e742874991267aa7fe74376c2998c6a05ba3e19"
+  },
+  "parcel_source": "https://data.sf.gov/d/c5ge-t6pj",
+  "parcel_vintage": "2026-08-17T00:00:00",
+  "reference_counts": {
+    "housing": 31,
+    "service": 1
+  },
+  "source_hashes": {
+    ".cache/san-francisco/features.sqlite": "36e3afc36c3aa040e834f875549a916dd331e783d275980cf65c4863a8fcfe56",
+    "build/san-francisco-detailed/districts/x16_z6/Generation evidence.json": "48ce2c0b517f7a3c482dacc824cd1dda15a45db588c8c53cac145b4610f25056",
+    "build/san-francisco-detailed/districts/x16_z6/district.json": "730d086f0dae9a82157497ddfcc472f4175f15f224e7415938bad6dad762daea",
+    "research/berkeley/accuracy-pilot/city_profile.py": "62b3808500aef545070883096b79ad7122c52cf13bf83b66936ec5835d03b079",
+    "research/transfer/san-francisco/parcel-use-receipt.json": "52ed901addaba58f3fc6de2c7347e0267ef3cdbc3ce13074bd32b0e6352e45f4",
+    "worldblox/data/cities/san-francisco.json": "1ca2c13f6aff2b2515be7305bb707d2739798167df8915a56522847cd42aa775",
+    "worldblox/grid.py": "800d53a9bcd6836188256db9b6a5c888f6f32f24b22a23bb9bb6d219d7bf018c"
+  },
+  "source_map_pbf": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261206.osm.pbf",
+  "source_map_timestamp": "2026-12-06T21:21:20Z",
+  "tile": "x16_z6",
+  "version": "worldblox-washington-square-pilot-v1"
+}
