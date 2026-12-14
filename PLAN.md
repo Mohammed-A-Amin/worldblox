@@ -3,12 +3,12 @@
 ## Architecture walkthrough design
 
 - **Goal.** Make the map-to-playtest sequence easy to follow in motion and when selecting a single stage.
-- **Requirements and checks.** Keep the six-stage topology, the recorded model values, regional scope, working deep links, autoplay, keyboard operation and reduced-motion support. Inspect both mobile and desktop.
+- **Requirements and checks.** Keep all six film chapters in playback order, the recorded model values, regional scope, deep links, autoplay, keyboard operation and reduced-motion support. Check the direction of each arrow on mobile and desktop.
 - **Constraints and assumptions.** Use the existing map imagery and gameplay. Put the measured San Francisco results in the context of the three city builds. Use the English spelling “facade” in display copy.
-- **Approach and data flow.** The film, stage diagram and active chapter use the same timing. Stage actions seek to the corresponding image. The diagram stays anchored while the explanation changes.
+- **Approach and data flow.** The arrows follow the film from map extent through terrain, streets, building use, meshes and exploration. Jev reads building footprints and tags. Its three scenes share one chapter, which points forward to mesh assembly.
 - **Implementation checklist.** Review the existing player; refine chapter titles and footage; check motion, evidence and layout; push to main and verify Vercel.
 - **Decisions and tradeoffs.** Pair the film with a reading panel on wide screens. Put navigation ahead of changing details on phones. Preserve the original experimental records.
-- **Verification and limitations.** The MP4 and GIF retain the 50.24-second run time. A second render reproduced all three media files. Chromium checks covered chapter selection, rapid seeks, autoplay, keyboard play and pause, reduced motion, the transcript, and viewport widths from 320 to 1,440 pixels. The Dogpatch display reads the recorded San Francisco holdout response.
+- **Verification and limitations.** The MP4 and GIF run for 50.24 seconds. Chromium checks covered all five arrows at widths from 320 to 1,440 pixels, keyboard chapter selection, rapid seeks, reduced motion and the transcript. During playback, all three Jev scenes pointed to Meshes until that chapter began. The Dogpatch display reads the recorded San Francisco holdout response.
 
 ## Report publishing and teammate handoff
 

@@ -4,17 +4,17 @@ function initializeGenerationWalkthrough() {
 
   // Keep these times aligned with the chapter frames in the encoded walkthrough.
   const stages = [
-    { key: 'map', start: 0, edges: ['map-terrain', 'map-jev'] },
-    { key: 'terrain', start: 2.8, edges: ['map-terrain'] },
-    { key: 'roads', start: 5.32, edges: ['terrain-roads'] },
-    { key: 'jev', start: 8.12, inspect: 14.5, edges: ['map-jev'] },
-    { key: 'mesh', start: 21.24, edges: ['roads-mesh', 'jev-mesh'] },
-    { key: 'studio', start: 24.76, edges: ['mesh-studio'] },
+    { key: 'map', start: 0 },
+    { key: 'terrain', start: 2.8 },
+    { key: 'roads', start: 5.32 },
+    { key: 'jev', start: 8.12, inspect: 14.5 },
+    { key: 'mesh', start: 21.24 },
+    { key: 'studio', start: 24.76 },
   ];
   const jevPhases = [
-    { key: 'jev-inputs', start: 8.12, edges: ['map-jev'] },
-    { key: 'jev', start: 13.04, edges: ['map-jev'] },
-    { key: 'jev-recipes', start: 17.96, edges: ['jev-mesh'] },
+    { key: 'jev-inputs', start: 8.12 },
+    { key: 'jev', start: 13.04 },
+    { key: 'jev-recipes', start: 17.96 },
   ];
   // On a paused chapter, show the settled image just past the film's transition.
   const chapterOffset = .8;
@@ -36,16 +36,6 @@ function initializeGenerationWalkthrough() {
     .map(button => [button.dataset.replayStage, button]));
   const descriptions = new Map([...transcript.querySelectorAll('[data-replay-description]')]
     .map(item => [item.dataset.replayDescription, item]));
-  const network = figure.querySelector('.replay-network');
-  const edges = [...network.querySelectorAll('[data-replay-edge]')];
-  for (const edge of edges) {
-    const current = edge.cloneNode(false);
-    current.removeAttribute('data-replay-edge');
-    current.removeAttribute('marker-end');
-    current.setAttribute('class', 'replay-current');
-    current.setAttribute('pathLength', '100');
-    edge.after(current);
-  }
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   let allowAutoplay = true;
@@ -121,9 +111,6 @@ function initializeGenerationWalkthrough() {
       if (method) method.textContent = buttons.get(stage.key).querySelector('.stage-method').textContent;
     }
     if (displayedPhase !== phase.key) {
-      for (const edge of edges) {
-        edge.classList.toggle('is-active', phase.edges.includes(edge.dataset.replayEdge));
-      }
       const caption = descriptions.get(phase.key);
       title.textContent = caption.dataset.replayHeading ?? buttons.get(stage.key).querySelector('.stage-name').textContent;
       description.replaceChildren(...Array.from(caption.childNodes, node => node.cloneNode(true)));
@@ -134,9 +121,6 @@ function initializeGenerationWalkthrough() {
         });
       }
       displayedPhase = phase.key;
-    }
-    if (!motionPreference.matches) {
-      network.style.setProperty('--current-offset', -(time * 65 % 100));
     }
   }
 

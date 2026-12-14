@@ -310,64 +310,45 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 
 .replay-network {
   position: relative;
-  isolation: isolate;
   grid-area: network;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr) clamp(1.25rem, 2.3vw, 2rem)) minmax(0, 1fr);
+  align-items: center;
+  column-gap: .25rem;
+  padding: 1.25rem;
   border-top: 1px solid #343b48;
   background-color: #171a21;
   background-image: radial-gradient(#2b323e 0.8px, transparent 0.9px);
   background-size: 12px 12px;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 4.6rem);
-  justify-items: center;
-  align-items: center;
 }
 
-.replay-edges {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
+.replay-arrow {
+  position: relative;
   width: 100%;
-  height: 100%;
-  overflow: visible;
-  pointer-events: none;
+  height: 2px;
+  color: #8190a7;
 }
 
-.replay-edges--narrow {
-  display: none;
+.replay-arrow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
 }
 
-.replay-edges > path {
-  fill: none;
-  stroke: #687891;
-  stroke-width: 1.75;
-  vector-effect: non-scaling-stroke;
+.replay-arrow::after {
+  content: "";
+  position: absolute;
+  right: 1px;
+  top: 50%;
+  width: .4rem;
+  height: .4rem;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: translateY(-50%) rotate(45deg);
 }
 
-.replay-edges marker path {
-  fill: #8a97ad;
-  fill: context-stroke;
-}
-
-.replay-edges > path.is-active {
-  stroke: #94b9fa;
-  stroke-width: 2.25;
-}
-
-.replay-edges > .replay-current {
-  stroke: #b7f1ff;
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-dasharray: 18 82;
-  stroke-dashoffset: var(--current-offset, 0);
-  filter: drop-shadow(0 0 2px #69baff);
-  opacity: 0;
-  transition: opacity .28s ease;
-}
-
-.replay-edges > .is-active + .replay-current {
-  opacity: 1;
-}
+.replay-step[aria-current="step"] + .replay-arrow { color: #a7ceff; }
 
 .replay-step {
   display: inline-flex;
@@ -376,7 +357,7 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
   justify-content: center;
   gap: .23rem;
   min-width: 0;
-  width: 78%;
+  width: 100%;
   height: 3.1rem;
   padding: .2rem .26rem;
   border: 1px solid #4d586c;
@@ -411,7 +392,11 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .replay-edges > [data-replay-edge] { transition: stroke .3s ease; }
+  .replay-arrow { transition: color .3s ease; }
+  .replay-player:has(.replay-play[data-playing]) .replay-step[aria-current="step"] + .replay-arrow::before {
+    background: linear-gradient(to right, currentColor 30%, #f0fbff 50%, currentColor 70%) 100% 0 / 240% 100%;
+    animation: chapter-arrow-flow 1.15s linear infinite;
+  }
   .replay-step { transition: background-color .32s ease, border-color .32s ease, box-shadow .32s ease; }
 }
 
@@ -438,12 +423,10 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
   border-radius: 0;
 }
 
-.replay-step[data-replay-stage="map"] { grid-area: 1 / 1; }
-.replay-step[data-replay-stage="terrain"] { grid-area: 1 / 2; }
-.replay-step[data-replay-stage="roads"] { grid-area: 1 / 3; }
-.replay-step[data-replay-stage="jev"] { grid-area: 2 / 3; }
-.replay-step[data-replay-stage="mesh"] { grid-area: 1 / 4; }
-.replay-step[data-replay-stage="studio"] { grid-area: 1 / 5; }
+@keyframes chapter-arrow-flow {
+  from { background-position-x: 100%; }
+  to { background-position-x: 0%; }
+}
 
 .replay-caption {
   display: grid;
@@ -485,19 +468,24 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
     background-color: #171a21;
   }
   .replay-network {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(3, 4.45rem);
-    align-self: start;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(5, auto 1.1rem) auto;
+    align-content: start;
+    padding: .9rem 1.15rem;
   }
-  .replay-edges--wide { display: none; }
-  .replay-edges--narrow { display: block; }
-  .replay-step { width: 81%; height: 3.05rem; font-size: .92rem; }
-  .replay-step[data-replay-stage="map"] { grid-area: 1 / 1; }
-  .replay-step[data-replay-stage="terrain"] { grid-area: 2 / 1; }
-  .replay-step[data-replay-stage="roads"] { grid-area: 3 / 1; }
-  .replay-step[data-replay-stage="jev"] { grid-area: 1 / 2; }
-  .replay-step[data-replay-stage="mesh"] { grid-area: 2 / 2; }
-  .replay-step[data-replay-stage="studio"] { grid-area: 3 / 2; }
+  .replay-step {
+    flex-direction: row;
+    justify-content: space-between;
+    height: auto;
+    min-height: 2.75rem;
+    padding: .4rem .8rem;
+    gap: .65rem;
+  }
+  .replay-arrow {
+    justify-self: center;
+    width: .85rem;
+    transform: rotate(90deg);
+  }
   .replay-readout {
     contain: none;
     overflow: visible;
@@ -519,7 +507,7 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .replay-dissolve, .replay-edges > .replay-current { display: none; }
+  .replay-dissolve { display: none; }
   .replay-step, .replay-play { transition: none; }
 }
 

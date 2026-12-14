@@ -102,31 +102,18 @@
               </div>
             </div>
             <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of the finished Berkeley mesh, with the Campanile above the campus buildings.">
-            <div class="replay-network" role="group" aria-label="Generation stages" aria-describedby="generation-topology">
-              <p class="visually-hidden" id="generation-topology">The diagram branches at the map. Terrain and roads feed the mesh builder. The building branch can use Jev to select a facade rule. Select a stage to pause there.</p>
-              <svg class="replay-edges replay-edges--wide" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                <defs><marker id="generation-arrow-wide" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z"/></marker></defs>
-                <path data-replay-edge="map-terrain" d="M 175 40 H 217" marker-end="url(#generation-arrow-wide)"/>
-                <path data-replay-edge="terrain-roads" d="M 375 40 H 417" marker-end="url(#generation-arrow-wide)"/>
-                <path data-replay-edge="roads-mesh" d="M 575 40 H 617" marker-end="url(#generation-arrow-wide)"/>
-                <path data-replay-edge="map-jev" d="M 100 66 V 104 Q 100 120 117 120 H 417" marker-end="url(#generation-arrow-wide)"/>
-                <path data-replay-edge="jev-mesh" d="M 575 120 H 684 Q 700 120 700 105 V 71" marker-end="url(#generation-arrow-wide)"/>
-                <path data-replay-edge="mesh-studio" d="M 775 40 H 817" marker-end="url(#generation-arrow-wide)"/>
-              </svg>
-              <svg class="replay-edges replay-edges--narrow" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                <defs><marker id="generation-arrow-narrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z"/></marker></defs>
-                <path data-replay-edge="map-terrain" d="M 100 66 V 91" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="terrain-roads" d="M 100 146 V 171" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="roads-mesh" d="M 181 200 H 193 Q 200 200 200 193 V 127 Q 200 120 207 120 H 217" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="map-jev" d="M 181 40 H 217" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="jev-mesh" d="M 300 66 V 91" marker-end="url(#generation-arrow-narrow)"/>
-                <path data-replay-edge="mesh-studio" d="M 300 146 V 171" marker-end="url(#generation-arrow-narrow)"/>
-              </svg>
+            <div class="replay-network" role="group" aria-label="Walkthrough chapters" aria-describedby="generation-topology">
+              <p class="visually-hidden" id="generation-topology">The arrows follow the chapters of the walkthrough. Select a chapter to pause there.</p>
               <button type="button" class="replay-step" data-replay-stage="map" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Map extent</span><span class="stage-method">OpenStreetMap</span></button>
+              <span class="replay-arrow" aria-hidden="true"></span>
               <button type="button" class="replay-step" data-replay-stage="terrain" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Terrain</span><span class="stage-method">DEM or LiDAR</span></button>
+              <span class="replay-arrow" aria-hidden="true"></span>
               <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Streets</span><span class="stage-method">Shapely</span></button>
+              <span class="replay-arrow" aria-hidden="true"></span>
               <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Building use</span><span class="stage-method"><img src="/assets/typesafe-mark.svg" width="16" height="16" alt="">TypeSafe Jev</span></button>
+              <span class="replay-arrow" aria-hidden="true"></span>
               <button type="button" class="replay-step" data-replay-stage="mesh" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Meshes</span><span class="stage-method">Python + trimesh</span></button>
+              <span class="replay-arrow" aria-hidden="true"></span>
               <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Explore</span><span class="stage-method">Roblox Studio</span></button>
             </div>
             <div class="replay-readout" hidden>
@@ -154,7 +141,7 @@
                 <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely widens mapped centerlines into roads and footpaths. The compiler fits the pavement to the terrain triangles so it follows the slope.</li>
                 <li>Building decisions
                   <ul>
-                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">The building branch reads each footprint and its map tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
+                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">For each mapped building, the compiler reads its footprint and tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
                     <li data-replay-description="jev" data-replay-heading="Infer building use">When tags leave the use unclear, Jev ranks the options. The winning class can select a local facade rule.
                       <span class="recorded-choice"><strong>Dogpatch, San Francisco</strong>
                         <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
