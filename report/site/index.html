@@ -102,19 +102,40 @@
               </div>
             </div>
             <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of the finished Berkeley mesh, with the Campanile above the campus buildings.">
-            <div class="replay-network" role="group" aria-label="Walkthrough chapters" aria-describedby="generation-topology">
-              <p class="visually-hidden" id="generation-topology">The arrows follow the chapters of the walkthrough. Select a chapter to pause there.</p>
-              <button type="button" class="replay-step" data-replay-stage="map" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Map extent</span><span class="stage-method">OpenStreetMap</span></button>
-              <span class="replay-arrow" aria-hidden="true"></span>
-              <button type="button" class="replay-step" data-replay-stage="terrain" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Terrain</span><span class="stage-method">DEM or LiDAR</span></button>
-              <span class="replay-arrow" aria-hidden="true"></span>
-              <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Streets</span><span class="stage-method">Shapely</span></button>
-              <span class="replay-arrow" aria-hidden="true"></span>
-              <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Building use</span><span class="stage-method"><img src="/assets/typesafe-mark.svg" width="16" height="16" alt="">TypeSafe Jev</span></button>
-              <span class="replay-arrow" aria-hidden="true"></span>
-              <button type="button" class="replay-step" data-replay-stage="mesh" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Meshes</span><span class="stage-method">Python + trimesh</span></button>
-              <span class="replay-arrow" aria-hidden="true"></span>
-              <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Explore</span><span class="stage-method">Roblox Studio</span></button>
+            <div class="replay-network" role="group" aria-label="Generation stages" aria-describedby="generation-topology">
+              <p class="visually-hidden" id="generation-topology">The selected map area feeds two branches. Streets follow the terrain. On the building branch, Jev reads OpenStreetMap building footprints and tags to guide the choice of facade rule. The mesh builder combines both branches for Roblox Studio. Select a stage to pause there.</p>
+              <div class="replay-graph">
+                <svg class="replay-wires replay-wires--wide" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <defs><marker id="replay-tip-wide" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+                  <g marker-end="url(#replay-tip-wide)">
+                    <path data-from="map" data-to="terrain" d="M130 72 H151 Q164 72 164 59 V49 Q164 36 177 36 H223"/>
+                    <path data-from="terrain" data-to="roads" d="M365 36 H448"/>
+                    <path data-from="roads" data-to="mesh" d="M602 36 H678 Q692 36 692 50 V58 Q692 72 706 72 H722"/>
+                    <path data-from="map" data-to="jev" d="M130 88 H151 Q164 88 164 101 V111 Q164 124 177 124 H448"/>
+                    <path data-from="jev" data-to="mesh" d="M602 124 H678 Q692 124 692 110 V102 Q692 88 706 88 H722"/>
+                    <path data-from="mesh" data-to="studio" d="M854 80 H888"/>
+                  </g>
+                </svg>
+                <svg class="replay-wires replay-wires--compact" viewBox="0 0 400 384" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <defs><marker id="replay-tip-compact" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+                  <g marker-end="url(#replay-tip-compact)">
+                    <path data-from="map" data-to="terrain" d="M160 52 V60 Q160 70 150 70 H110 Q100 70 100 80 V80.5"/>
+                    <path data-from="terrain" data-to="roads" d="M100 134 V152.5"/>
+                    <path data-from="roads" data-to="mesh" d="M100 206 V234 Q100 246 112 246 H148 Q160 246 160 258 V260.5"/>
+                    <path data-from="map" data-to="jev" d="M240 52 V60 Q240 70 250 70 H290 Q300 70 300 80 V152.5"/>
+                    <path data-from="jev" data-to="mesh" d="M300 206 V234 Q300 246 288 246 H252 Q240 246 240 258 V260.5"/>
+                    <path data-from="mesh" data-to="studio" d="M200 314 V330.5"/>
+                  </g>
+                </svg>
+                <button type="button" class="replay-step" data-replay-stage="map" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Map extent</span><span class="stage-method">OpenStreetMap</span></button>
+                <button type="button" class="replay-step" data-replay-stage="terrain" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Terrain</span><span class="stage-method">DEM or LiDAR</span></button>
+                <button type="button" class="replay-step" data-replay-stage="roads" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Streets</span><span class="stage-method">Shapely</span></button>
+                <button type="button" class="replay-step" data-replay-stage="jev" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Building use</span><span class="stage-method"><img src="/assets/typesafe-mark.svg" width="16" height="16" alt="">TypeSafe Jev</span></button>
+                <button type="button" class="replay-step" data-replay-stage="mesh" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Meshes</span><span class="stage-method">Python + trimesh</span></button>
+                <button type="button" class="replay-step" data-replay-stage="studio" aria-controls="generation-video generation-caption" disabled><span class="stage-name">Explore</span><span class="stage-method">Roblox Studio</span></button>
+                <span class="replay-link-label replay-link-label--inputs" aria-hidden="true">Building footprints and tags</span>
+                <span class="replay-link-label replay-link-label--rule" aria-hidden="true">Facade rule</span>
+              </div>
             </div>
             <div class="replay-readout" hidden>
               <span class="replay-method" data-replay-method>OpenStreetMap</span>
@@ -141,8 +162,8 @@
                 <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely widens mapped centerlines into roads and footpaths. The compiler fits the pavement to the terrain triangles so it follows the slope.</li>
                 <li>Building decisions
                   <ul>
-                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">For each mapped building, the compiler reads its footprint and tags. A tag such as <code>shop=books</code> gives the compiler a direct clue about the ground floor.</li>
-                    <li data-replay-description="jev" data-replay-heading="Infer building use">When tags leave the use unclear, Jev ranks the options. The winning class can select a local facade rule.
+                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">OpenStreetMap supplies each building’s footprint and tags. A tag such as <code>shop=books</code> identifies a bookstore, while <code>building=yes</code> leaves the use open.</li>
+                    <li data-replay-description="jev" data-replay-heading="Infer building use">If a building’s use is unclear, Jev ranks the options using its footprint and map tags. The mesh builder looks for a local facade rule that fits Jev’s choice.
                       <span class="recorded-choice"><strong>Dogpatch, San Francisco</strong>
                         <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
                         <span class="choice-options"><span class="chosen-use">Service <b>57%</b></span><span>Employment <b>24%</b></span><span>Abstain <b>8%</b></span><span>Housing <b>7%</b></span><span>Retail <b>4%</b></span></span>

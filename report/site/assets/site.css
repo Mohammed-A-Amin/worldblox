@@ -309,56 +309,61 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 }
 
 .replay-network {
-  position: relative;
   grid-area: network;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr) clamp(1.25rem, 2.3vw, 2rem)) minmax(0, 1fr);
-  align-items: center;
-  column-gap: .25rem;
-  padding: 1.25rem;
+  padding: .8rem 1.25rem;
   border-top: 1px solid #343b48;
   background-color: #171a21;
   background-image: radial-gradient(#2b323e 0.8px, transparent 0.9px);
   background-size: 12px 12px;
 }
 
-.replay-arrow {
-  position: relative;
-  width: 100%;
-  height: 2px;
-  color: #8190a7;
+/* The stage positions and SVG routes share the graph's coordinate system. */
+.replay-graph { position: relative; height: 10rem; }
+.replay-wires { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.replay-wires--compact { display: none; }
+.replay-wires [data-from] {
+  fill: none;
+  stroke: #79869c;
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+.replay-wires marker path { fill: #a7bad4; fill: context-stroke; }
+.replay-wires :is([data-from="jev"], [data-to="jev"]) { stroke: #90abc9; }
+.replay-graph:has([data-replay-stage="map"][aria-current]) [data-from="map"],
+.replay-graph:has([data-replay-stage="terrain"][aria-current]) [data-from="terrain"],
+.replay-graph:has([data-replay-stage="roads"][aria-current]) [data-from="roads"],
+.replay-graph:has([data-replay-stage="jev"][aria-current]) :is([data-to="jev"], [data-from="jev"]),
+.replay-graph:has([data-replay-stage="mesh"][aria-current]) [data-from="mesh"] {
+  stroke: #a7ceff;
+  stroke-width: 2.25;
+  stroke-dasharray: var(--wire-dashes, none);
+  animation: var(--wire-flow, none);
 }
 
-.replay-arrow::before {
-  content: "";
+.replay-link-label {
   position: absolute;
-  inset: 0;
-  background: currentColor;
+  top: 7.6rem;
+  translate: -50% -100%;
+  color: #b8d3f3;
+  font: 500 .82rem/1.2 "Builder Sans", sans-serif;
+  text-align: center;
 }
-
-.replay-arrow::after {
-  content: "";
-  position: absolute;
-  right: 1px;
-  top: 50%;
-  width: .4rem;
-  height: .4rem;
-  border: solid currentColor;
-  border-width: 2px 2px 0 0;
-  transform: translateY(-50%) rotate(45deg);
-}
-
-.replay-step[aria-current="step"] + .replay-arrow { color: #a7ceff; }
+.replay-link-label--inputs { left: 30.2%; }
+.replay-link-label--rule { left: 65%; }
 
 .replay-step {
+  position: absolute;
+  left: var(--stage-x);
+  top: var(--stage-y);
+  translate: 0 -50%;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: .23rem;
   min-width: 0;
-  width: 100%;
-  height: 3.1rem;
+  width: var(--stage-width);
+  height: 3.25rem;
   padding: .2rem .26rem;
   border: 1px solid #4d586c;
   border-radius: .42rem;
@@ -369,6 +374,13 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
   line-height: 1.15;
   text-align: center;
 }
+
+.replay-step[data-replay-stage="map"] { --stage-x: 0%; --stage-y: 5rem; --stage-width: 13%; }
+.replay-step[data-replay-stage="terrain"] { --stage-x: 22.5%; --stage-y: 2.25rem; --stage-width: 14%; }
+.replay-step[data-replay-stage="roads"] { --stage-x: 45%; --stage-y: 2.25rem; --stage-width: 15.2%; }
+.replay-step[data-replay-stage="jev"] { --stage-x: 45%; --stage-y: 7.75rem; --stage-width: 15.2%; }
+.replay-step[data-replay-stage="mesh"] { --stage-x: 72.4%; --stage-y: 5rem; --stage-width: 13%; }
+.replay-step[data-replay-stage="studio"] { --stage-x: 89%; --stage-y: 5rem; --stage-width: 11%; }
 
 .replay-step:disabled {
   cursor: default;
@@ -392,10 +404,10 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .replay-arrow { transition: color .3s ease; }
-  .replay-player:has(.replay-play[data-playing]) .replay-step[aria-current="step"] + .replay-arrow::before {
-    background: linear-gradient(to right, currentColor 30%, #f0fbff 50%, currentColor 70%) 100% 0 / 240% 100%;
-    animation: chapter-arrow-flow 1.15s linear infinite;
+  .replay-wires [data-from] { transition: stroke .25s ease; }
+  .replay-player:has(.replay-play[data-playing]) .replay-graph {
+    --wire-dashes: 8 4;
+    --wire-flow: chapter-arrow-flow .9s linear infinite;
   }
   .replay-step { transition: background-color .32s ease, border-color .32s ease, box-shadow .32s ease; }
 }
@@ -424,8 +436,7 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
 }
 
 @keyframes chapter-arrow-flow {
-  from { background-position-x: 100%; }
-  to { background-position-x: 0%; }
+  to { stroke-dashoffset: -12; }
 }
 
 .replay-caption {
@@ -467,25 +478,32 @@ code{font-family:"Builder Mono",monospace;font-size:.89em}
     grid-template-areas: "film film" "network notes";
     background-color: #171a21;
   }
-  .replay-network {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: repeat(5, auto 1.1rem) auto;
-    align-content: start;
-    padding: .9rem 1.15rem;
+  .replay-network { padding: 1rem .7rem; }
+  .replay-graph { width: min(100%, 31rem); height: 24rem; margin-inline: auto; }
+  .replay-wires--wide { display: none; }
+  .replay-wires--compact { display: block; }
+  .replay-step[data-replay-stage="map"],
+  .replay-step[data-replay-stage="mesh"],
+  .replay-step[data-replay-stage="studio"] { --stage-x: 26%; --stage-width: 48%; }
+  .replay-step[data-replay-stage="map"] { --stage-y: 1.625rem; }
+  .replay-step[data-replay-stage="terrain"],
+  .replay-step[data-replay-stage="roads"] { --stage-x: 3%; --stage-width: 44%; }
+  .replay-step[data-replay-stage="terrain"] { --stage-y: 6.75rem; }
+  .replay-step[data-replay-stage="roads"],
+  .replay-step[data-replay-stage="jev"] { --stage-y: 11.25rem; }
+  .replay-step[data-replay-stage="jev"] { --stage-x: 53%; --stage-width: 44%; }
+  .replay-step[data-replay-stage="mesh"] { --stage-y: 18rem; }
+  .replay-step[data-replay-stage="studio"] { --stage-y: 22.375rem; }
+  .replay-link-label {
+    left: 75%;
+    max-width: 42%;
+    width: max-content;
+    padding: .16rem .35rem;
+    translate: -50% -50%;
+    background: #171a21;
   }
-  .replay-step {
-    flex-direction: row;
-    justify-content: space-between;
-    height: auto;
-    min-height: 2.75rem;
-    padding: .4rem .8rem;
-    gap: .65rem;
-  }
-  .replay-arrow {
-    justify-self: center;
-    width: .85rem;
-    transform: rotate(90deg);
-  }
+  .replay-link-label--inputs { top: 6.75rem; }
+  .replay-link-label--rule { top: 14.05rem; }
   .replay-readout {
     contain: none;
     overflow: visible;
