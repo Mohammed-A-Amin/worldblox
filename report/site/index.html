@@ -43,22 +43,22 @@
           <div>
             <p class="eyebrow">Motivation</p>
             <h2 id="motivation-title">Starting with three cities</h2>
-            <p class="intro">We wanted anyone to be able to open Roblox and explore anywhere on Earth. To build a game at that scale, we needed a way to turn real streets and buildings into a playable map automatically.</p>
-            <p>For the class demo, we tried the same generator on the Berkeley campus, along San Francisco’s waterfront and around Gangnam Station in Seoul.</p>
+            <p class="intro">We wanted to type a place into Roblox and walk through it with friends. Could we build those streets automatically and still recognize them at eye level?</p>
+            <p>We tested our generator on the Berkeley campus, San Francisco’s waterfront and the streets around Gangnam Station in Seoul.</p>
           </div>
           <div class="prior">
             <h3>Existing approaches</h3>
             <dl>
-              <dt><a href="https://github.com/adpena/arnis-roblox">Arnis-Roblox</a></dt><dd>Arnis-Roblox generates playable terrain and buildings from public map data. We used its Berkeley build as <a href="#benchmark">our benchmark</a>.</dd>
-              <dt><a href="https://www.worldcraft.gg/">WorldCraft</a></dt><dd>WorldCraft lets players explore real places in Minecraft. For our Roblox build, we wanted to preserve slopes, stairs and building entrances at walking scale.</dd>
-              <dt><a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">3D Gaussian Splatting</a></dt><dd>Gaussian splatting can render a photographed scene from a new viewpoint. We needed solid surfaces that a Roblox player could walk on, even along streets where we had few photographs.</dd>
+              <dt><a href="https://github.com/adpena/arnis-roblox">Arnis-Roblox</a></dt><dd>This generator builds playable terrain and buildings from public maps. We used its Berkeley map as <a href="#benchmark">our benchmark</a>.</dd>
+              <dt><a href="https://www.worldcraft.gg/">WorldCraft</a></dt><dd>Players explore real places in Minecraft. In Roblox, we focused on how slopes, stairs and entrances feel on foot.</dd>
+              <dt><a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">3D Gaussian Splatting</a></dt><dd>Splats let us see a photographed scene from new angles. Walking through it also requires solid ground, even where photos are sparse.</dd>
             </dl>
           </div>
         </div>
         <div class="studio-choice" id="why-roblox-studio">
           <h3>Why Roblox Studio?</h3>
-          <p>Unity and Unreal usually package a standalone game for each target platform. Our compiler writes a Roblox place file that opens directly in Studio. We could press Play and test the slope of a path with the same avatar and controls a player would use in the Roblox app.</p>
-          <p>Studio also gives teammates a shared editing session through Team Create. Unreal offers a similar workflow through a Multi-User session server. When a place goes public, Roblox hosts the multiplayer servers, so two players could meet at the Campanile and walk to South Hall together. Our <a href="#play-berkeley">class demo</a> shows a solo walk.</p>
+          <p>Our generator writes a Roblox place file. In Studio, we could press Play and try a steep path with the same avatar controls players use in Roblox.</p>
+          <p>Unity and Unreal typically package builds by platform. Roblox handles distribution and hosts multiplayer servers. Studio also includes Team Create for shared editing, while Unreal uses a Multi-User session server. Our <a href="#play-berkeley">demo</a> was single-player.</p>
           <p class="source-line">Platform documentation<br><a href="https://create.roblox.com/docs/production/publishing/publish-games-and-places">Publishing a Roblox place</a>, <a href="https://create.roblox.com/docs/projects/collaboration">Team Create</a>, <a href="https://create.roblox.com/docs/projects/client-server">Roblox multiplayer</a>, <a href="https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html">Unity build profiles</a>, <a href="https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project">Unreal project packaging</a>, <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/multi-user-editing-overview-for-unreal-engine">Unreal Multi-User Editing</a></p>
         </div>
       </section>
@@ -67,11 +67,11 @@
         <p class="eyebrow">Project timeline</p>
         <h2 id="timeline-title">Building the class demo</h2>
         <ol class="timeline">
-          <li><time datetime="2026-11-21">Nov 21</time><div><h3>Feedback from the project check-in</h3><p>The course staff asked us to look at existing tools and show what our project could add. For Worldblox, that became a concrete question. Could we reconstruct a real building more accurately than an existing map generator?</p></div></li>
-          <li><time datetime="2026-11-30">Nov 30</time><div><h3>Testing roof shapes</h3><p>We pitched a playable world built from maps, LiDAR and photographs, with Arnis as our baseline. We split Berkeley into tiles and tried City3D on eleven buildings, then on one. Neither run produced a mesh within its time limit, so we kept our own roof rules.</p></div></li>
-          <li><time datetime="2026-12-04">Dec 2–4</time><div><h3>Walking the Berkeley build</h3><p>Our first walk exposed flicker where a path met a service road. We repaired those junctions, placed South Hall’s entrance from photographs and refined the Campanile and Wheeler Hall.</p></div></li>
-          <li><time datetime="2026-12-07">Dec 7</time><div><h3>Taking the pipeline to Gangnam</h3><p>We checked the exported meshes and their collision settings in Studio. Around Gangnam Station we tried local lane markings, landmark windows and a facade texture from a street photo.</p></div></li>
-          <li><time datetime="2026-12-08">Dec 8</time><div><h3>Presenting Worldblox</h3><p>We showed the Berkeley walk, the San Francisco waterfront and Gangnam. We used the same Berkeley roofs to compare our generator with Arnis and showed where Jev could guide the choice of a facade.</p></div></li>
+          <li><time datetime="2026-11-21">Nov 21</time><div><h3>Feedback from the project check-in</h3><p>Course staff asked what we could improve over existing tools. We decided to compare our roof heights with Arnis using a laser survey.</p></div></li>
+          <li><time datetime="2026-11-30">Nov 30</time><div><h3>Testing roof shapes</h3><p>We split Berkeley into tiles and tried City3D on eleven buildings, then one. Both runs timed out before producing a mesh, so we kept our own roof rules.</p></div></li>
+          <li><time datetime="2026-12-04">Dec 2–4</time><div><h3>Walking the Berkeley build</h3><p>We fixed flickering pavement at road crossings, fitted South Hall’s entrance from photos and refined the Campanile and Wheeler Hall.</p></div></li>
+          <li><time datetime="2026-12-07">Dec 7</time><div><h3>Taking the pipeline to Gangnam</h3><p>We added local lane markings and landmark windows near Gangnam Station, then checked the meshes and collision settings in Studio.</p></div></li>
+          <li><time datetime="2026-12-08">Dec 8</time><div><h3>Presenting Worldblox</h3><p>We showed all three cities, compared Berkeley roofs with Arnis and explained how Jev guides facade selection.</p></div></li>
         </ol>
       </section>
 
@@ -81,7 +81,7 @@
             <p class="eyebrow">System architecture</p>
             <h2 id="pipeline-title">From a map to a Roblox world</h2>
           </div>
-          <p class="section-lead">We used the same map-to-mesh pipeline in Berkeley, San Francisco and Seoul. It fits streets and buildings to the terrain, then exports a place you can walk through in Roblox Studio. Local surveys and street photos determine how much detail we can recover.</p>
+          <p class="section-lead">Our Python compiler builds streets and buildings separately, then combines them in one Roblox place. Select a stage to see its inputs and output.</p>
         </header>
         <figure class="layer-replay decision-diagram" id="generation-walkthrough" aria-labelledby="generation-media-caption">
           <div class="replay-player">
@@ -103,7 +103,7 @@
             </div>
             <img class="replay-print-poster" src="/assets/generation-layers.webp" width="1120" height="616" loading="lazy" alt="An aerial view of the finished Berkeley mesh, with the Campanile above the campus buildings.">
             <div class="replay-network" role="group" aria-label="Generation stages" aria-describedby="generation-topology">
-              <p class="visually-hidden" id="generation-topology">The selected map area feeds two branches. Streets follow the terrain. On the building branch, Jev reads OpenStreetMap building footprints and tags to guide the choice of facade rule. The mesh builder combines both branches for Roblox Studio. Select a stage to pause there.</p>
+              <p class="visually-hidden" id="generation-topology">Streets follow the terrain. Jev reads building footprints and tags from the map. Both branches meet at mesh assembly.</p>
               <div class="replay-graph">
                 <svg class="replay-wires replay-wires--wide" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
                   <defs><marker id="replay-tip-wide" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L8 4 L0 8 Z"/></marker></defs>
@@ -141,7 +141,7 @@
               <span class="replay-method" data-replay-method>OpenStreetMap</span>
               <div id="generation-caption">
                 <h3 class="replay-chapter" data-replay-title>Clip the map</h3>
-                <div class="replay-description" data-replay-copy>Worldblox clips streets and building footprints to the selected boundary and converts their coordinates to meters.</div>
+                <div class="replay-description" data-replay-copy>We clip OpenStreetMap streets and building outlines to the selected area and convert coordinates to meters.</div>
               </div>
             </div>
             <p class="visually-hidden" data-replay-announcement role="status"></p>
@@ -157,38 +157,38 @@
             <details class="replay-transcript" open>
               <summary>Walkthrough transcript</summary>
               <ol>
-                <li data-replay-description="map" data-replay-heading="Clip the map">Worldblox clips streets and building footprints to the selected boundary and converts their coordinates to meters.</li>
-                <li data-replay-description="terrain" data-replay-heading="Fit the terrain">A digital elevation model supplies ground heights. Where a LiDAR survey is available, ground returns help fit the terrain mesh more closely.</li>
-                <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely widens mapped centerlines into roads and footpaths. The compiler fits the pavement to the terrain triangles so it follows the slope.</li>
+                <li data-replay-description="map" data-replay-heading="Clip the map">We clip OpenStreetMap streets and building outlines to the selected area and convert coordinates to meters.</li>
+                <li data-replay-description="terrain" data-replay-heading="Fit the terrain">We start with an elevation grid and refine it with ground points from airborne laser scans (LiDAR) where available.</li>
+                <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely turns street and path centerlines into strips of pavement. We fit each strip to the slope below it.</li>
                 <li>Building decisions
                   <ul>
-                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">OpenStreetMap supplies each building’s footprint and tags. A tag such as <code>shop=books</code> identifies a bookstore, while <code>building=yes</code> leaves the use open.</li>
-                    <li data-replay-description="jev" data-replay-heading="Infer building use">If a building’s use is unclear, Jev ranks the options using its footprint and map tags. The mesh builder looks for a local facade rule that fits Jev’s choice.
+                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">OpenStreetMap’s <code>shop=books</code> identifies a bookstore. The tag <code>building=yes</code> alone leaves the use unclear.</li>
+                    <li data-replay-description="jev" data-replay-heading="Infer building use">Jev ranks possible uses from the building’s footprint and map tags.
                       <span class="recorded-choice"><strong>Dogpatch, San Francisco</strong>
                         <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
                         <span class="choice-options"><span class="chosen-use">Service <b>57%</b></span><span>Employment <b>24%</b></span><span>Abstain <b>8%</b></span><span>Housing <b>7%</b></span><span>Retail <b>4%</b></span></span>
                         <span>The parcel record also says service. Jev’s separate confidence score was 0.46.</span>
                       </span></li>
-                    <li data-replay-description="jev-recipes" data-replay-heading="Fit the facade">A facade rule sets details such as window spacing, storefront openings and wall materials. The available rules depend on the region.</li>
+                    <li data-replay-description="jev-recipes" data-replay-heading="Fit the facade">The local facade rule sets window spacing, storefront openings and wall materials.</li>
                   </ul>
                 </li>
-                <li data-replay-description="mesh" data-replay-heading="Assemble the meshes">The Python compiler uses trimesh to assemble building shells and street geometry. For a photographed facade, our OpenCV workflow matches SIFT features and fits a homography with RANSAC to align two views of the same wall.</li>
-                <li data-replay-description="studio" data-replay-heading="Open the playable world">Press Play in Roblox Studio to explore the generated streets as your avatar. In a future version, you could type a place name in the game. Worldblox would generate that part of the map on demand and teleport you there once it loads.</li>
+                <li data-replay-description="mesh" data-replay-heading="Assemble the meshes">We combine buildings and streets with Python’s trimesh library. For photographed walls, we use OpenCV to match SIFT features and fit a homography with RANSAC.</li>
+                <li data-replay-description="studio" data-replay-heading="Open the playable world">Open the exported place in Roblox Studio and press Play to walk through the streets.</li>
               </ol>
             </details>
           </figcaption>
         </figure>
         <dl class="method-list">
-          <dt>Map and scale</dt><dd>Tiles share an origin so roads line up at their edges. On export, one Roblox stud represents 0.28 meters.</dd>
-          <dt>Ground and streets</dt><dd>Copernicus provides elevation and ESA WorldCover identifies land cover. Aerial photos supply color where available. Adjacent tiles share edge heights, while bridges and stairs get their own raised surfaces.</dd>
-          <dt>Mesh assembly and export</dt><dd>The compiler exports textured Roblox MeshParts and records the position, rotation and scale of each facade piece. In Studio, downward raycasts can check whether a modeled walkway has a solid surface underfoot.</dd>
+          <dt>Map and scale</dt><dd>We split the map into tiles that share a coordinate system so roads line up. One Roblox stud represents 0.28 m.</dd>
+          <dt>Ground and streets</dt><dd>Copernicus supplies elevation, ESA WorldCover identifies land cover and aerial photos supply color. Tiles share edge heights. Bridges and stairs have separate surfaces.</dd>
+          <dt>Mesh assembly and export</dt><dd>We export textured MeshParts with each piece’s position, rotation and scale. In Studio, we cast rays down to check for solid pavement.</dd>
         </dl>
         <p class="source-line">Data sources<br><a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a>, <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover</a>, <a href="https://www.fisheries.noaa.gov/inport/item/71712">2021 airborne survey</a>, <a href="https://publish.data.ca.gov/dataset/naip-2022-4-band-60cm-california">USDA NAIP 2022 imagery via California DFW</a></p>
         <section class="building-evaluation" id="jev-results" aria-labelledby="jev-results-title">
           <h3 id="jev-results-title">Jev and fixed rules in San Francisco</h3>
-          <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A footprint tagged <code>building=yes</code> gives us a wall outline. Choosing shop windows or apartment bays takes more evidence. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> lets Jev weigh the footprint, height and tags and return a probability for each use the compiler supports. If Jev abstains or a district has no matching template, the existing rule stays in place.</p>
-          <p>We tested Jev and the fixed rules on 48 San Francisco buildings. The city’s parcel records gave us an independent reference for housing, retail, employment and service. Jev 1.14.0 saw the footprint, area, height, district and map tags. We withheld names, addresses and the parcel record until scoring.</p>
-          <p>We tried three ways to ask. The first encouraged Jev to abstain when the evidence was thin. The second explained how to interpret a building’s shape and height. The third asked which exterior template it would place, even when the choice was uncertain. We compared each version with the fixed rules and with a simple guess of housing for every building.</p>
+          <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A plain building outline gives us little to go on when choosing between storefronts and apartment windows. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> gives us probabilities for each use. If Jev abstains or no local template fits, we keep the default facade.</p>
+          <p>We compared Jev 1.14.0 with fixed rules on 48 San Francisco buildings. Jev saw the footprint, area, height, district and map tags. We withheld names and addresses and used city parcel records only for scoring.</p>
+          <p>We tried three prompts. The first encouraged Jev to skip uncertain buildings (abstain). The second explained how to read shape and height. The third asked for a provisional facade even when uncertain.</p>
           <figure class="use-comparison">
             <div class="use-cohorts">
               <table class="use-outcomes"><caption>Washington Square pilot <span>(32 buildings)</span></caption>
@@ -200,13 +200,13 @@
                 <tbody><tr><th scope="row">Fixed map rules<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:0"></i><i style="flex-grow:0"></i><i style="flex-grow:16"></i></span></th><td>0</td><td>0</td><td>16</td></tr><tr><th scope="row">Jev, cautious question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:3"></i><i style="flex-grow:1"></i><i style="flex-grow:12"></i></span></th><td>3</td><td>1</td><td>12</td></tr><tr><th scope="row">Jev, geometry question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:8"></i><i style="flex-grow:2"></i><i style="flex-grow:6"></i></span></th><td>8</td><td>2</td><td>6</td></tr><tr><th scope="row">Jev, provisional template<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:12"></i><i style="flex-grow:4"></i><i style="flex-grow:0"></i></span></th><td>12</td><td>4</td><td>0</td></tr><tr><th scope="row">Always housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:4"></i><i style="flex-grow:12"></i><i style="flex-grow:0"></i></span></th><td>4</td><td>12</td><td>0</td></tr></tbody>
               </table>
             </div>
-            <figcaption>Counts include every building. A generic or empty use group counts as an abstention for the fixed rules. The compiler could still render that building with its fallback facade.</figcaption>
+            <figcaption>We count every building. A generic or missing use counts as an abstention, even when the compiler draws a default facade.</figcaption>
           </figure>
-          <p>Washington Square taught us why the comparison group matters. The provisional question matched 29 of 32 parcel records, but 31 of those records were housing. Guessing housing every time did better.</p>
-          <p>We froze the questions and tested four buildings of each use across five other districts. Jev’s provisional choice matched <strong>12 of 16</strong>. All four errors were retail buildings. It called three housing and one employment.</p>
+          <p>In Washington Square, Jev’s provisional choice matched 29 of 32 records. Always guessing housing beat it because 31 buildings were residential.</p>
+          <p>We kept the prompts fixed and tested 16 buildings across five other districts, four each for housing, retail, employment and service. The fixed rules abstained on all 16. Jev matched <strong>12 of 16</strong> with the provisional prompt. It missed every retail building, labeling three as housing and one as employment.</p>
           <figure class="evidence-footprints" aria-labelledby="holdout-footprints-caption">
             <figcaption id="holdout-footprints-caption"><strong>Four holdout buildings</strong>
-            <span>The first building in each city-use class, drawn to the same scale with north up. Percentages show the probability Jev returned for its selected use.</span></figcaption>
+            <span>First example of each use, north up at the same scale. Percentages show Jev’s probability for its choice.</span></figcaption>
             <ul>
             <li data-case-id="0144550a3589b5d2e45e68e46a614aa883669451793ea337ebc1ae72f2276b1b">
               <h4>Outer Sunset</h4>
@@ -244,11 +244,11 @@
             <p class="footprint-source">The headings name the map areas. Only Outer Sunset and Dogpatch had named districts in the model input. The Financial District example carries <code>building=office</code>, but its footprint falls in the profile’s default zone. That zone has no employment template pool, so the fixed rule returned an empty use group. Outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
           </figure>
           <h4 id="jev-native-replay">Which facades changed in the Washington Square export?</h4>
-          <p>We exported Washington Square once with the fixed rules and again with the saved Jev choices. One building already had a mapped use, one Jev response was an abstention, and one employment choice had no matching template in its zone. The compiler applied the other 29 choices. <strong>22 buildings switched from plain facades to projecting residential bays.</strong></p>
-          <p>Across the same 3,912 walls, the number of facade pieces rose from 24,425 to 24,510. The number of recessed openings fell from 25,385 to 25,324.</p>
+          <p>We applied 29 of 32 saved choices. One building already had a mapped use, Jev skipped one, and one lacked a local employment template. <strong>22 plain facades gained projecting residential bays.</strong></p>
+          <p>Across 3,912 walls, facade pieces rose from 24,425 to 24,510 and recessed openings fell from 25,385 to 25,324.</p>
           <figure class="native-jev-pair">
             <img src="/assets/jev-native-facade.webp" width="1303" height="410" loading="lazy" alt="Two renders of the same Washington Square building. The fixed-rule front has narrow sash windows and a wide entry. The Jev-guided front has wider multi-pane windows and a narrower door.">
-            <figcaption>The same building from the same camera. The fixed rules placed five tall sash windows (left). Jev chose housing with 33% probability, and the compiler fitted four bay-window modules and one paired window (right). Both views use the exported Roblox meshes.</figcaption>
+            <figcaption>Same camera and building in both Roblox exports. Fixed rules gave us five sash windows. Jev picked housing (33%), so the compiler placed four bays and a paired window.</figcaption>
           </figure>
           <p class="source-line"><a href="/assets/jev-native-replay.json" download>Facade changes by building (JSON)</a>, <a href="/assets/worldblox-jev-summary.json" download>Scores by method and class (JSON)</a>, <a href="/assets/worldblox-jev-building-use.zip" download>Inputs, questions, model probabilities and scoring script (ZIP)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">San Francisco Planning land use</a></p>
         </section>
@@ -259,7 +259,7 @@
         <h2 id="cities-title">Three cities at street level</h2>
         <div class="city" id="berkeley">
           <h3>Berkeley</h3>
-          <p>At Berkeley we had both an airborne survey and street photos. That let us ask a question a parcel label couldn’t answer. Did the windows and porch land where someone standing outside South Hall would see them?</p>
+          <p>Could we use street photos to place South Hall’s porch and windows, then check them against a photo we hadn’t used?</p>
           <div class="city-pair">
             <figure><video data-city-clip controls muted playsinline loop preload="metadata" poster="/assets/berkeley-poster.webp" aria-label="Silent Berkeley flythrough"><source src="/assets/berkeley.webm" type="video/webm"><a href="/assets/berkeley.webm">Open the Berkeley flythrough</a></video><figcaption>Studio loaded all 66 Berkeley tiles. Downward raycasts hit solid pavement at each of the three walkways we checked, including Sproul Plaza.</figcaption></figure>
             <figure><img src="/assets/berkeley-reference.webp" width="740" height="463" loading="lazy" alt="The Campanile rises above the trees at Memorial Glade."><figcaption>The Campanile from Memorial Glade. <a href="https://commons.wikimedia.org/wiki/File:Sather_Tower_from_Memorial_Glade.jpg">Photo by Coolcaesar</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption></figure>
@@ -270,43 +270,46 @@
             <figure><img src="/assets/south-after.webp" width="920" height="690" loading="lazy" alt="South Hall from the same camera, with recessed windows, roof dormers and detailed porch stairs."><figcaption>Photo-assisted reconstruction</figcaption></figure>
           </div>
           <h4>Matching windows across two views</h4>
-          <p>SIFT found 5,448 keypoints in the first photo and 4,220 in the second. For each descriptor in the first view, we compared its distances to the two closest descriptors in the second. We kept 186 matches whose closest descriptor distance was less than 0.70 times the second closest.</p>
+          <p>SIFT found 5,448 and 4,220 keypoints in the two photos. We kept 186 matches where the distance to the closest descriptor was under 70% of the distance to the second closest.</p>
           <figure class="sift-figure"><picture><source media="(max-width: 600px)" srcset="/assets/south-hall-sift-pair-mobile.webp"><img width="1600" height="530" loading="lazy" src="/assets/south-hall-sift-pair.webp" alt="Two 2013 photographs of South Hall. Six numbered circles mark corresponding points in the two views."></picture>
             <figcaption>Six inlier matches on Daderot’s photos, numbered in both views. <a href="/assets/south-hall-registration.json" download>Coordinates, fitted matrix and replay data (JSON)</a></figcaption>
           </figure>
-          <p>We fit a homography with RANSAC. Each sample of four matches gave a 3 × 3 matrix that maps points on the wall from one photo to the other. We counted the matches that landed within 3 px of their partners. The final fit kept 43 of 186 candidates. Those inliers spanned about 60% of the first image’s width. At a working width of 1,000 px, the median inlier error was 1.09 px and the 90th percentile was 2.19 px.</p>
-          <p class="point-example">Point 1 starts at (291.2, 257.9) px. The homography puts it at (243.7, 137.1) px in the second photo, and the descriptor match was at (243.1, 136.7) px. The error is 0.75 px using the full-precision coordinates.</p>
-          <p>Grounding DINO proposed windows and doors, and SAM 2 traced their outlines. We warped each mask into the other view, kept pairs with the same label and at least 0.42 intersection over union, and merged duplicates. Twelve windows passed, and we used wall controls to put their outlines in meters. Four windows used photo texture on their frames and panes. The other eight used a median pane color and estimated frame colors. The center of an entrance held out of the wall fit was 0.73 m off along the wall.</p>
-          <p>The porch extends beyond the wall plane, so we estimated both camera poses and triangulated 11 paired landmarks. That put the front of the canopy about 3.12 m from the wall. Window recess depths and stair treads still use estimates.</p>
+          <p>RANSAC sampled four matches at a time to fit a homography, a 3 × 3 matrix that maps the flat wall between photos. At a working width of 1,000 px, 43 matches fell within 3 px of their predicted positions. They spanned 60% of the first image’s width. Median error was 1.09 px and the 90th percentile was 2.19 px.</p>
+          <p class="point-example">For point 1, we predicted (243.7, 137.1) px and observed (243.1, 136.7) px, a 0.75 px error before rounding.</p>
+          <p>Grounding DINO detected doors and windows. SAM 2 traced their outlines. We warped the masks into the second photo, kept pairs with the same label and at least 0.42 intersection over union, then merged duplicates. We used reference points on the wall to place the 12 surviving windows in meters. Four used photo textures and eight used median pane colors and estimated frame colors. We left the entrance center out of the wall fit. Its predicted center was 0.73 m off along the wall.</p>
+          <p>The porch sticks out from the wall, so a single homography can’t give us its depth. We estimated both camera poses and triangulated 11 landmarks. The canopy extended about 3.12 m from the wall. We estimated window recesses and stair treads.</p>
           <figure class="trial-chart south-grade">
             <h4 id="south-hall-photo-check">South Hall in a held-out photo</h4>
             <div class="legend"><span><i class="series-a"></i>Median roofline error</span><span><i class="series-b"></i>90th percentile</span></div>
             <div class="group"><strong>Procedural shell</strong><div class="dual-bar"><i style="--length:46.875%"></i><span>15 px</span></div><div class="dual-bar second"><i style="--length:96.875%"></i><span>31 px</span></div></div>
             <div class="group"><strong>Photo-assisted exterior</strong><div class="dual-bar"><i style="--length:6.25%"></i><span>2 px</span></div><div class="dual-bar second"><i style="--length:25%"></i><span>8 px</span></div></div>
-            <figcaption>We fitted the test camera to the 2018 photo and projected both meshes into that view. We measured roofline error at 51 image columns and plotted the summaries on a shared 0 to 32 px scale. On the visible east side, 14 of 16 window probes landed on modeled openings, up from 11 of 16 for the shell. We used photos from 2013 for reconstruction. <a href="/assets/south-hall-photo-check.json" download>Photo check (JSON)</a>, <a href="https://commons.wikimedia.org/wiki/File:South_Hall_at_UC_Berkeley.jpg">HOUYIMIN’s reference photo</a></figcaption>
+            <figcaption>We built from 2013 photos and projected both meshes onto a 2018 photo. We checked the roofline at 51 columns. On the east wall, 14 of 16 test points hit windows, up from 11 on the original shell. <a href="/assets/south-hall-photo-check.json" download>Photo check (JSON)</a>, <a href="https://commons.wikimedia.org/wiki/File:South_Hall_at_UC_Berkeley.jpg">HOUYIMIN’s reference photo</a></figcaption>
           </figure>
           <p class="source-line"><a href="/assets/south-hall-method.webp">South Hall process figure</a>, Daderot’s CC0 photographs (<a href="https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04888.JPG">front view</a> and <a href="https://commons.wikimedia.org/wiki/File:South_Hall_-_University_of_California,_Berkeley_-_DSC04885.JPG">oblique view</a>), <a href="https://github.com/opencv/opencv/blob/4.12.0/doc/py_tutorials/py_feature2d/py_feature_homography/py_feature_homography.markdown">OpenCV homography reference</a></p>
         </div>
         <div class="city" id="seoul">
           <h3>Gangnam, Seoul</h3>
-          <p>Near Gangnam Station, we built from mapped roads, crossings and station entrances, then added lane markings and street furniture. Height tiers set the default building styles. We chose glass colors and window patterns for nine landmarks.</p>
+          <p>We used mapped roads, crossings and station entrances, then added lane markings and street furniture. Building height set the default style. We chose glass colors and window patterns for nine landmarks.</p>
           <figure><video data-city-clip controls muted playsinline loop preload="metadata" poster="/assets/seoul-poster.webp" aria-label="Silent flythrough of the streets around Gangnam Station"><source src="/assets/seoul.webm" type="video/webm"><a href="/assets/seoul.webm">Open the Gangnam flythrough</a></video><figcaption>Procedural street scene (silent)</figcaption></figure>
           <div class="photo-wall" id="photo-wall">
-            <div><h4>Texturing a facade from one photo</h4><p>We marked the four corners of a front wall in a street photo. A homography straightened the wall into a rectangle, which we used as a texture on its mapped mesh.</p></div>
+            <div><h4>Texturing a facade from one photo</h4><p>We marked four wall corners and used a homography to straighten the photo into a rectangular texture for the mesh.</p></div>
             <figure><a href="/assets/seoul-method.webp" aria-label="Open full-size facade rectification"><img src="/assets/seoul-method.webp" width="1800" height="1020" alt="Four corners marked on a multi-story facade, the rectified wall texture, and a preview render of the textured mesh." loading="lazy"></a><figcaption>Gangnam wall-texture trial. Photograph by Bohao Zhao. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption></figure>
           </div>
         </div>
         <div class="city" id="san-francisco">
           <h3>San Francisco</h3>
-          <p>Mapped heights gave us much of the skyline in the 1.24 × 0.97 km waterfront and Financial District demo. In North Beach we could follow one mapped shop all the way to its exported storefront.</p>
+          <p>Mapped heights shaped the skyline in our 1.24 × 0.97 km waterfront and Financial District demo. In North Beach, we traced how a single map tag shaped a storefront.</p>
           <div class="city-pair">
             <figure><img src="/assets/sf-world.webp" width="1550" height="834" loading="lazy" alt="The generated Ferry Building and Financial District skyline in Roblox Studio."><figcaption>Waterfront in Studio</figcaption></figure>
             <figure class="portrait"><img src="/assets/sf-reference.webp" width="314" height="410" loading="lazy" alt="The Ferry Building clock tower seen from the street."><figcaption>The Ferry Building. Photo by Andre m, cropped, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption></figure>
           </div>
-          <p>In a separate North Beach test, we rebuilt a 25-tile reference with 1,080 building features and 599,650 triangles. The packed meshes, textures and placements matched the reference. We also checked input coverage across 390 San Francisco districts. The integration run passed all 207 tests.</p>
+          <details>
+            <summary>How we checked the San Francisco export</summary>
+            <p>Our North Beach rebuild matched the reference meshes, textures and placements across 25 tiles, 1,080 building features and 599,650 triangles. We checked data coverage in 390 districts and passed 207 integration tests.</p>
+          </details>
           <div class="worked-trace">
             <h4 id="jev-comparison">What the City Lights shop tag tells us</h4>
-            <p>The saved map marks City Lights Booksellers on Columbus Avenue with <code>building=yes</code> and <code>shop=books</code>. The native compiler’s fixed rules use the shop tag to assign it to the retail group. North Beach allows one family for retail, <code>street_retail</code>, with a nominal bay spacing of 3.1 m. The fitter adjusts the bay count to the wall width and skips shared walls.</p>
+            <p>At City Lights Booksellers, <code>shop=books</code> tells our fixed rules to use North Beach’s retail template, <code>street_retail</code>. We start with a bay every 3.1 m, adjust the count to fit the wall and skip shared walls.</p>
             <p class="source-line"><a href="https://www.openstreetmap.org/way/32858754">City Lights map footprint</a></p>
           </div>
           <figure class="facade-comparison">
@@ -316,9 +319,9 @@
             </div>
             <figcaption>The North Beach rule changed the wall finish. The windows stayed in the same places.</figcaption>
           </figure>
-          <p id="native-profile-check">We rebuilt Washington Square with both profiles using the same map, survey and cameras. Local rules changed the facade family on <strong>6 of 1,146 buildings and building parts</strong>. Four switched from projecting bays to wood residential facades, including a house on Mason Street. Two switched to the generic family. Across the same 3,912 fitted walls, the local profile cut 25,385 openings and the shared profile cut 25,368, a difference of 17. <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
+          <p id="native-profile-check">With the map, survey and cameras fixed, local rules changed <strong>6 of 1,146 buildings and building parts</strong> in Washington Square. Four switched from projecting bays to wood facades and two to generic facades. Across 3,912 walls, local rules added 17 openings (25,385 vs. 25,368). <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
           <h4>Facade assignments with parcel records</h4>
-          <p>In the compact build, we added the city’s recorded parcel use where we could match a parcel to a building outline unambiguously. Both runs used the same deterministic rules and the same eight 256 m tiles. We counted specific facade families across 700 assignments to buildings and building parts.</p>
+          <p>We ran the same rules twice on eight 256 m tiles. In the second run we added parcel use only for unambiguous matches. We compared 700 facade assignments across buildings and building parts.</p>
           <figure class="facade-chart">
             <img loading="lazy" src="/assets/facade-assignment-coverage.svg" width="550" height="202" alt="Specific facade assignments increased from 45 of 700 (6.4%) with map tags alone to 402 of 700 (57.4%) with parcel use. The horizontal axis runs from 0 to 100 percent.">
             <figcaption>Share assigned to a specific facade family. <a href="/assets/facade-assignment-coverage.csv" download>Eight-tile data (CSV)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">SF Planning land use</a></figcaption>
@@ -333,42 +336,42 @@
         <div class="trials">
           <div>
             <h3>Repairing flicker at service-road junctions</h3>
-            <p>Where paths met service roads, two layers of pavement at nearly the same height flickered as the camera moved. We trimmed the overlap and retested 62,172 positions on 72 affected footways.</p>
-            <figure class="trial-chart"><h4>Probes that hit two pavement surfaces at nearly the same height</h4>
+            <p>Overlapping pavement flickered where paths met service roads. We trimmed the overlap and retested 62,172 points on 72 paths.</p>
+            <figure class="trial-chart"><h4>Points with overlapping pavement</h4>
               <div class="simple-label"><strong>Before the junction fix</strong><span>35,223 (56.7%)</span></div>
               <div class="track"><i style="--length:56.6541%"></i></div>
               <div class="simple-label"><strong>After the junction fix</strong><span>560 (0.9%)</span></div>
               <div class="track"><i style="--length:0.9007%"></i></div>
               <div class="axis"><span>0%</span><span>50%</span><span>100%</span></div>
-              <figcaption>Builds P508 and P509 covered the same pavement at the same probe locations. <a href="/assets/pavement-replay.csv" download>Replay counts (CSV)</a></figcaption>
+              <figcaption>We checked the same points before (P508) and after (P509). <a href="/assets/pavement-replay.csv" download>Replay counts (CSV)</a></figcaption>
             </figure>
-            <p>We also tried the pavement checks in Fremont. Studio loaded all 72 tiles, and all nine rays cast at walkway locations hit collision geometry.</p>
+            <p>In Fremont, Studio loaded 72 tiles. All nine test rays hit solid walkways.</p>
             <h3 id="reconstruction">Keeping stairs above the fitted terrain</h3>
-            <p>We fitted the terrain to the 2021 laser measurements, gave outliers less weight and held adjoining tile edges in place. Ground heights improved, but our walking-surface checks flagged ten new conflicts on stairs and two on bridges. We fixed the triangles under rigid structures and crossings in place and refitted the rest. On 1,016,943 screened ground returns from the earlier flight, the exported terrain’s 90th-percentile absolute height error fell from <strong>12.22 to 11.23 cm</strong>. <a href="https://www.fisheries.noaa.gov/inport/item/71712">Construction survey</a></p>
+            <p>Fitting the ground to 2021 LiDAR introduced ten conflicts on stairs and two on bridges. We held the terrain under those structures and along tile edges fixed, then refitted the rest, downweighting outliers. Across 1,016,943 ground points from an earlier flight, the 90th-percentile error fell from <strong>12.22 to 11.23 cm</strong>. <a href="https://www.fisheries.noaa.gov/inport/item/71712">Construction survey</a></p>
           </div>
           <div>
             <h3>Testing roof rules across campus</h3>
-            <p>We compared our handwritten roof rule with 18 agent proposals and 18 seeded random rules, all under the same triangle budget. We chose the winners on 17 western buildings, froze the rules, then tested them on 11 eastern buildings.</p>
+            <p>We compared our handwritten rule with 18 agent proposals and 18 seeded random rules under one triangle budget. We selected rules on 17 western buildings and tested them on 11 eastern buildings.</p>
             <figure class="trial-chart"><h4>Absolute roof-height error at 1,113 test positions</h4>
               <div class="legend"><span><i class="series-a"></i>Median</span><span><i class="series-b"></i>90th percentile</span></div>
               <div class="group"><strong>Handwritten</strong><div class="dual-bar"><i style="--length:13.99%"></i><span>0.280 m</span></div><div class="dual-bar second"><i style="--length:92.42%"></i><span>1.848 m</span></div></div>
               <div class="group"><strong>Agent-selected</strong><div class="dual-bar"><i style="--length:13.55%"></i><span>0.271 m</span></div><div class="dual-bar second"><i style="--length:90.29%"></i><span>1.806 m</span></div></div>
               <div class="group"><strong>Seeded random</strong><div class="dual-bar"><i style="--length:14.19%"></i><span>0.284 m</span></div><div class="dual-bar second"><i style="--length:96%"></i><span>1.920 m</span></div></div>
-              <figcaption>Each pair uses the same 0–2 m error scale. Shorter bars mean smaller errors. <a href="/assets/roof-rule-trial.csv" download>Trial data (CSV)</a></figcaption>
+              <figcaption>Both bars use a 0–2 m scale. Shorter is better. <a href="/assets/roof-rule-trial.csv" download>Trial data (CSV)</a></figcaption>
             </figure>
-            <p>The agent-selected rule had the lowest median and 90th-percentile errors when we pooled the points. Buildings with more samples carried more weight. All three rules covered every test position. When we gave each building equal weight, the random rule scored 0.5220 and the agent-selected rule scored 0.5172.</p>
+            <p>All three rules hit every target. The agent’s rule had the lowest median and 90th-percentile errors across points. When we weighted buildings equally, the random rule scored highest (0.5220), just ahead of the agent (0.5172) and our handwritten rule (0.5161).</p>
           </div>
         </div>
 <div class="process-studies">
   <h3>Choosing the point spacing for Roofer</h3>
   <div class="benchmark-distribution">
-    <figure class="process-chart"><img src="/assets/roofer-input-comparison.webp" width="1100" height="819" loading="lazy" alt="Mean per-building 90th-percentile roof error was 1.559 m for existing Worldblox shells, 7.325 m for Roofer on a 1 m grid, 1.232 m for one return per 30 cm cell and 1.295 m for full-density crops."><figcaption>All four methods hit 43,122 of 43,478 reference positions. We computed the 90th-percentile absolute height error for each of the 273 buildings with at least 20 shared hits, then averaged those building scores.</figcaption></figure>
-    <div><p>Roofer fits planes to laser points inside a building footprint. We first supplied one height per 1 m grid cell. The sparse grid produced the highest average per-building error in the chart. Keeping one actual return per 30 cm cell gave the lowest. Whenever Roofer failed to produce a usable solid, we kept the existing shell. <a href="https://innovation.3dbag.nl/roofer/data_requirements.html">Roofer input requirements</a></p>
-    <p>With cached inputs, the 30 cm run produced 337 usable solids from 400 footprints in 220 seconds. Full-density crops took 582 seconds and produced 327. The runs also used different ground inputs and batching, so spacing alone cannot explain the difference.</p></div>
+    <figure class="process-chart"><img src="/assets/roofer-input-comparison.webp" width="1100" height="819" loading="lazy" alt="Mean per-building 90th-percentile roof error was 1.559 m for existing Worldblox shells, 7.325 m for Roofer on a 1 m grid, 1.232 m for one return per 30 cm cell and 1.295 m for full-density crops."><figcaption>Each method hit 43,122 of 43,478 targets. We averaged the 90th-percentile errors of the 273 buildings with at least 20 shared hits.</figcaption></figure>
+    <div><p>Roofer fits planes to laser points inside a building outline. One measured point per 30 cm cell worked best. A 1 m height grid worked worst. When Roofer couldn’t build a solid, we kept our original mesh. <a href="https://innovation.3dbag.nl/roofer/data_requirements.html">Roofer input requirements</a></p>
+    <p>With cached data, the 30 cm run produced 337 usable roofs from 400 footprints in 220 seconds. Full density produced 327 in 582 seconds. Ground inputs and batching also differed.</p></div>
   </div>
 
   <h3>Why we kept the original roof meshes</h3>
-  <p>We moved roof vertices where the laser survey supported a change. Across 275 Berkeley roofs, the average of each building’s 90th-percentile error fell from <strong>1.59 to 1.50 m</strong>. Replacing some buildings as well brought it down to 1.48 m, but pushed two more buildings above 2 m.</p>
+  <p>Moving existing roof vertices to fit the survey lowered the average per-building 90th-percentile error from <strong>1.59 to 1.50 m</strong> across 275 Berkeley roofs. Replacing some building shells as well brought the error down to 1.48 m but pushed two more buildings above 2 m. We kept the vertex adjustments.</p>
   <details>
     <summary>How the roof rules worked in Oakland and Rotterdam</summary>
     <p>In Oakland, accepting only survey-backed roof replacements cut the same error from 1.21 to 0.93 m on the 21 buildings we could score. We kept all 1,114 reference hits across 36 buildings. In our second Rotterdam test, the original <a href="https://docs.3dbag.nl/en/">3DBAG roofs</a> performed best across 37 buildings.</p>
@@ -395,11 +398,11 @@
       <section id="benchmark" aria-labelledby="benchmark-title">
   <p class="eyebrow">Arnis vs. Worldblox</p>
   <h2 id="benchmark-title">Roof accuracy in Berkeley</h2>
-  <p>For the roof test, we ran Worldblox V22 and the open-source Arnis-Roblox generator on the same Berkeley bounds and OpenStreetMap snapshot at 0.28 meters per Roblox stud. We used Arnis’s Insane preset and aligned its building bases to the surveyed ground. At each target position, we cast a ray down through each mesh and compared the first roof height it hit with the airborne measurement.</p>
+  <p>We compared Worldblox V22 with Arnis-Roblox’s Insane preset using the same Berkeley boundary, OpenStreetMap snapshot and scale (0.28 m per stud). We aligned Arnis buildings to surveyed ground, then cast rays down onto both meshes and compared the first roof hit with LiDAR.</p>
   <div class="benchmark-distribution">
     <figure class="benchmark-cdf">
       <img src="/assets/berkeley-roof-cdf.webp" width="1035" height="780" alt="Cumulative share of the 807 paired roof samples within each absolute height-error threshold. At 1 m, the coral Worldblox curve reaches 75.1% and the gray Arnis curve reaches 5.3%." loading="lazy">
-      <figcaption>At the dashed one-meter line, read up to each curve to find the share within tolerance. At 90% on the vertical axis, read across to a curve and down to find its 90th-percentile error. Worldblox is coral and Arnis is gray.</figcaption>
+      <figcaption>At the dashed line, 75.1% of Worldblox heights and 5.3% of Arnis heights fell within 1 m of the survey.</figcaption>
     </figure>
     <div class="table-scroll" role="region" tabindex="0" aria-label="Roof benchmark summary">
     <table>
@@ -415,19 +418,19 @@
     </table>
   </div>
   </div>
-  <p>Worldblox’s median error was 3.54 m lower using the unrounded measurements. At the remaining 306 target positions, neither mesh returned a roof height. Those points count as misses in the coverage row.</p>
+  <p>Worldblox’s median error was 3.54 m lower before rounding. Both meshes missed the same 306 targets. We counted those misses in coverage only.</p>
   <div class="benchmark-pair">
     <figure><img src="/assets/benchmark-worldblox.webp" width="1120" height="800" alt="Worldblox render of the Campanile rising above the campus, with South Hall in the foreground." loading="lazy"><figcaption>Worldblox V22</figcaption></figure>
     <figure><img src="/assets/benchmark-arnis.webp" width="1120" height="800" alt="Arnis render from the same viewpoint, showing broad roof shapes and a low shell at the tower site." loading="lazy"><figcaption>Arnis-Roblox, Insane preset</figcaption></figure>
   </div>
-  <p>The renders share one Blender camera and lighting setup. We measured the Campanile separately from the roof sample. Its mesh stood 89.3 m tall in Worldblox and 8.9 m in Arnis. Berkeley lists the real tower at 307 ft (93.6 m). <a href="https://visit.berkeley.edu/campus-attractions/campanile">Campus tower reference</a></p>
+  <p>We rendered both meshes with the same Blender camera and lighting. We checked the Campanile separately. Its real height is 93.6 m (307 ft), compared with 89.3 m in Worldblox and 8.9 m in Arnis. <a href="https://visit.berkeley.edu/campus-attractions/campanile">Campus tower reference</a></p>
   <figure class="benchmark-chart">
     <picture><source media="(max-width: 600px)" srcset="/assets/berkeley-roof-errors-mobile.webp" width="820" height="713"><img src="/assets/berkeley-roof-errors.webp" width="1363" height="522" alt="Median roof-height error per building. Worldblox ranges from 0.07 to 1.81 m and Arnis from 1.58 to 24.94 m. The table gives individual errors and hit counts." loading="lazy"></picture>
-    <figcaption>The chart shows the five named buildings in the sample. The horizontal axis is logarithmic, so 0.1 to 1 m spans the same distance as 1 to 10 m. The overall results include all 11 buildings, ten of which had paired hits.</figcaption>
+    <figcaption>The chart shows five named buildings on a logarithmic scale. The full sample included 11 buildings, ten with hits in both models.</figcaption>
   </figure>
   <details>
     <summary>Roof errors for the five named buildings</summary>
-    <p>Worldblox had the lower median error at all five buildings shown here. At Earl F. Cheit Hall, Arnis had the lower 90th-percentile error. The largest median gap was at the National Energy Research Scientific Computing Center (NERSC), where both meshes covered only 90 of 336 targets.</p>
+    <p>Worldblox had lower median errors at all five sites. Arnis had a lower 90th-percentile error at Earl F. Cheit Hall. The largest median gap was at the National Energy Research Scientific Computing Center (NERSC), where both models hit just 90 of 336 targets.</p>
     <div class="table-scroll" role="region" tabindex="0" aria-label="Berkeley per-building roof results">
       <table>
         <caption>Absolute roof-height error in meters. Hits count targets where both models returned a roof height.</caption>
@@ -447,27 +450,27 @@
   </details>
   <div class="preset-check" id="terrain-coverage">
     <h3>How much ground did the earlier builds cover?</h3>
-    <p>For the earlier terrain test, we clipped the Worldblox and Arnis Balanced exports to the same 1,566 × 810 m campus rectangle and measured the ground each covered.</p>
+    <p>We clipped our earlier build and Arnis Balanced to the same 1,566 × 810 m campus rectangle.</p>
     <figure class="benchmark-chart">
       <picture><source media="(max-width: 600px)" srcset="/assets/berkeley-terrain-coverage-mobile.webp" width="748" height="1014"><img src="/assets/berkeley-terrain-coverage.webp" width="2000" height="716" loading="lazy" alt="Maps of the same Berkeley bounds, north up. Worldblox filled the rectangle. Eleven hatched gaps in the Arnis grid cluster mainly near the eastern edge."></picture>
-      <figcaption>Our 66 tiles covered the full rectangle. The 437 Arnis chunks covered 97.27% of it. Hatching marks the 11 missing chunks that intersect the boundary or lie inside it. <a href="/assets/berkeley-terrain-coverage.json" download>Terrain extents and missing chunk coordinates (JSON)</a></figcaption>
+      <figcaption>Our 66 tiles covered the rectangle. Arnis’s 437 chunks covered 97.27%. Hatching marks 11 missing chunks. <a href="/assets/berkeley-terrain-coverage.json" download>Terrain extents and missing chunk coordinates (JSON)</a></figcaption>
     </figure>
-    <p>At 0.28 m per stud, the same bounds spanned 5,593 × 2,894 studs on our local grid and 7,077 × 3,677 in Arnis’s Web Mercator projection. We aligned the two coordinate systems before comparing roof heights. The filled squares above tell us where the generator supplied terrain. In our export, 844,686 of 1,268,460 one-meter cells contained a direct laser measurement of the ground.</p>
+    <p>The rectangle spanned 5,593 × 2,894 studs on our local grid and 7,077 × 3,677 in Arnis’s Web Mercator projection. We aligned the grids before scoring roofs. Of our 1,268,460 one-meter cells, 844,686 had a direct ground measurement.</p>
   </div>
   <div class="preset-check">
     <h3>Did the Arnis quality preset affect the roofs?</h3>
-    <p>Arnis Balanced sampled terrain every four studs. Insane sampled every stud and added a roof color to all 384 buildings. Both produced identical building geometry. Adding aerial textures changed 437 chunks visually and left the measured roof heights unchanged.</p>
-    <p>Our earlier Worldblox build hit all 1,113 targets. Against Arnis Balanced, its frozen roof rule had a median error of 0.27 m and a 90th-percentile error of 1.12 m on the 807 shared hits. V22 lowered the median but covered fewer targets and had a higher 90th-percentile error.</p>
+    <p>Arnis Insane sampled terrain every stud instead of every four and colored all 384 roofs. Building geometry stayed the same. Aerial textures changed the look of 437 chunks without changing roof heights.</p>
+    <p>Our earlier build hit all 1,113 targets. On the 807 shared with Arnis Balanced, its median error was 0.27 m and its 90th percentile was 1.12 m. V22 improved the median but missed more targets and had a higher 90th percentile.</p>
   </div>
-  <p>Worldblox used the 2021 airborne survey to fit roof heights and aerial imagery for color. Tree cover and changes between flights can affect the older LiDAR reference, and we may have consulted parts of it while refining V22. The roof scores compare the complete pipelines, including their different inputs. <a href="https://www.fisheries.noaa.gov/inport/item/58957">Earlier survey</a>, <a href="/assets/berkeley-benchmark.json" download>Download benchmark data (JSON)</a>, <a href="https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.worldblox_berkeley_benchmark">Presentation figure</a></p>
+  <p>We compared complete pipelines with different inputs. Worldblox used 2021 LiDAR for heights and aerial photos for color. Trees and changes between flights can affect the older reference survey. We may also have consulted it while refining V22. <a href="https://www.fisheries.noaa.gov/inport/item/58957">Earlier survey</a>, <a href="/assets/berkeley-benchmark.json" download>Download benchmark data (JSON)</a>, <a href="https://docs.google.com/presentation/d/1evxClCrZDFVL2jH50mkYqL_ZPoQZ7B9NZLJ8CFXbjQI/edit#slide=id.worldblox_berkeley_benchmark">Presentation figure</a></p>
 </section>
 
       <section id="next-test" aria-labelledby="next-title">
         <p class="eyebrow">Next steps</p>
         <h2 id="next-title">Taking Worldblox worldwide</h2>
-        <p>We tested parts of Berkeley, San Francisco and Seoul. To take Worldblox worldwide, we’d split the map into tiles and assign each one to an agent so different regions could be built in parallel. A larger Jev token budget would let us classify more buildings whose map tags leave their use unclear. We’d save each decision and reuse it when a tile needs rebuilding.</p>
-        <p>Where two street photos show the same wall, each agent could match SIFT features and use RANSAC to fit a homography between the views. That would help us place individual windows and doors across more streets. Before opening a region to players, we’d walk a route in Studio, check storefronts against photos and compare Worldblox and Arnis roofs with local surveys where available.</p>
-        <p>We’d publish Worldblox as a multiplayer Roblox game so friends could meet in the same neighborhood and explore it together.</p>
+        <p>To scale beyond our three demo areas, we’d have agents build tiles in parallel. With more Jev tokens, we could classify more buildings with sparse tags and reuse those decisions on later builds.</p>
+        <p>Where photos overlap, agents could fit more walls with SIFT and RANSAC. We’d check storefronts against photos, compare roofs with local surveys and walk each area in Studio before release.</p>
+        <p>Our goal is a multiplayer Roblox game where friends type a place name, load that part of the map on demand and teleport there together.</p>
       </section>
     </article>
   </main>
