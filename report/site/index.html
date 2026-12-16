@@ -162,14 +162,14 @@
                 <li data-replay-description="roads" data-replay-heading="Lay out the streets">Shapely turns street and path centerlines into strips of pavement. We fit each strip to the slope below it.</li>
                 <li>Building decisions
                   <ul>
-                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">OpenStreetMap’s <code>shop=books</code> identifies a bookstore. The tag <code>building=yes</code> alone leaves the use unclear.</li>
-                    <li data-replay-description="jev" data-replay-heading="Infer building use">Jev ranks possible uses from the building’s footprint and map tags.
+                    <li data-replay-description="jev-inputs" data-replay-heading="Read the building tags">A tag like <code>shop=books</code> tells us there’s a bookstore here. Often all we get is <code>building=yes</code>.</li>
+                    <li data-replay-description="jev" data-replay-heading="Infer building use">When the tags leave the use unclear, we ask Jev what the building’s shape, height and map tags suggest.
                       <span class="recorded-choice"><strong>Dogpatch, San Francisco</strong>
                         <span>1,640.68 m², 7 m tall, tagged <code>building=yes</code>.</span>
                         <span class="choice-options"><span class="chosen-use">Service <b>57%</b></span><span>Employment <b>24%</b></span><span>Abstain <b>8%</b></span><span>Housing <b>7%</b></span><span>Retail <b>4%</b></span></span>
                         <span>The parcel record also says service. Jev’s separate confidence score was 0.46.</span>
                       </span></li>
-                    <li data-replay-description="jev-recipes" data-replay-heading="Fit the facade">The local facade rule sets window spacing, storefront openings and wall materials.</li>
+                    <li data-replay-description="jev-recipes" data-replay-heading="Fit the facade">Once we know which facade to use, we fit the windows and storefronts to the width of the wall.</li>
                   </ul>
                 </li>
                 <li data-replay-description="mesh" data-replay-heading="Assemble the meshes">We combine buildings and streets with Python’s trimesh library. For photographed walls, we use OpenCV to match SIFT features and fit a homography with RANSAC.</li>
@@ -185,28 +185,28 @@
         </dl>
         <p class="source-line">Data sources<br><a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a>, <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover</a>, <a href="https://www.fisheries.noaa.gov/inport/item/71712">2021 airborne survey</a>, <a href="https://publish.data.ca.gov/dataset/naip-2022-4-band-60cm-california">USDA NAIP 2022 imagery via California DFW</a></p>
         <section class="building-evaluation" id="jev-results" aria-labelledby="jev-results-title">
-          <h3 id="jev-results-title">Jev and fixed rules in San Francisco</h3>
-          <p id="jev"><strong id="jev-heading">Why we chose Jev.</strong> A plain building outline gives us little to go on when choosing between storefronts and apartment windows. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> gives us probabilities for each use. If Jev abstains or no local template fits, we keep the default facade.</p>
-          <p>We compared Jev 1.14.0 with fixed rules on 48 San Francisco buildings. Jev saw the footprint, area, height, district and map tags. We withheld names and addresses and used city parcel records only for scoring.</p>
-          <p>We tried three prompts. The first encouraged Jev to skip uncertain buildings (abstain). The second explained how to read shape and height. The third asked for a provisional facade even when uncertain.</p>
+          <h3 id="jev-results-title">Can Jev tell what a building is used for?</h3>
+          <p id="jev"><strong id="jev-heading">Without Jev,</strong> our generator reads OpenStreetMap tags and checks which facade designs we have for that neighborhood. In North Beach, for example, a bookstore gets a storefront. If the tags don’t tell us enough or we have no matching design, we give the building a plain exterior.</p>
+          <p>Could the shape of a building help us choose? We gave Jev 1.14.0 the outline, area, height, district and tags for 48 San Francisco buildings. We left out names and addresses. TypeSafe’s <a href="https://docs.typesafe.ai/primitives/choice">Choice interface</a> returned a probability for each use and an option to skip.</p>
+          <p>We tried three prompts. The first let Jev skip uncertain cases. The second explained how to interpret the building’s shape. The third asked for its best guess, even when it was unsure.</p>
           <figure class="use-comparison">
             <div class="use-cohorts">
               <table class="use-outcomes"><caption>Washington Square pilot <span>(32 buildings)</span></caption>
-                <thead><tr><th scope="col">Method</th><th scope="col" class="use-agree">Agree</th><th scope="col" class="use-wrong">Wrong</th><th scope="col" class="use-abstain">Abstain</th></tr></thead>
-                <tbody><tr><th scope="row">Fixed map rules<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, cautious question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, geometry question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, provisional template<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:29"></i><i style="flex-grow:2"></i><i style="flex-grow:1"></i></span></th><td>29</td><td>2</td><td>1</td></tr><tr><th scope="row">Always housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:31"></i><i style="flex-grow:1"></i><i style="flex-grow:0"></i></span></th><td>31</td><td>1</td><td>0</td></tr></tbody>
+                <thead><tr><th scope="col">Method</th><th scope="col" class="use-agree">Right</th><th scope="col" class="use-wrong">Wrong</th><th scope="col" class="use-abstain">Skipped</th></tr></thead>
+                <tbody><tr><th scope="row">Without Jev<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, skip if unsure<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, use the footprint<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:1"></i><i style="flex-grow:0"></i><i style="flex-grow:31"></i></span></th><td>1</td><td>0</td><td>31</td></tr><tr><th scope="row">Jev, best guess<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:29"></i><i style="flex-grow:2"></i><i style="flex-grow:1"></i></span></th><td>29</td><td>2</td><td>1</td></tr><tr><th scope="row">Always guess housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:31"></i><i style="flex-grow:1"></i><i style="flex-grow:0"></i></span></th><td>31</td><td>1</td><td>0</td></tr></tbody>
               </table>
-              <table class="use-outcomes"><caption>Five-district holdout <span>(16 buildings)</span></caption>
-                <thead><tr><th scope="col">Method</th><th scope="col" class="use-agree">Agree</th><th scope="col" class="use-wrong">Wrong</th><th scope="col" class="use-abstain">Abstain</th></tr></thead>
-                <tbody><tr><th scope="row">Fixed map rules<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:0"></i><i style="flex-grow:0"></i><i style="flex-grow:16"></i></span></th><td>0</td><td>0</td><td>16</td></tr><tr><th scope="row">Jev, cautious question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:3"></i><i style="flex-grow:1"></i><i style="flex-grow:12"></i></span></th><td>3</td><td>1</td><td>12</td></tr><tr><th scope="row">Jev, geometry question<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:8"></i><i style="flex-grow:2"></i><i style="flex-grow:6"></i></span></th><td>8</td><td>2</td><td>6</td></tr><tr><th scope="row">Jev, provisional template<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:12"></i><i style="flex-grow:4"></i><i style="flex-grow:0"></i></span></th><td>12</td><td>4</td><td>0</td></tr><tr><th scope="row">Always housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:4"></i><i style="flex-grow:12"></i><i style="flex-grow:0"></i></span></th><td>4</td><td>12</td><td>0</td></tr></tbody>
+              <table class="use-outcomes"><caption>Five new districts <span>(16 buildings)</span></caption>
+                <thead><tr><th scope="col">Method</th><th scope="col" class="use-agree">Right</th><th scope="col" class="use-wrong">Wrong</th><th scope="col" class="use-abstain">Skipped</th></tr></thead>
+                <tbody><tr><th scope="row">Without Jev<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:0"></i><i style="flex-grow:0"></i><i style="flex-grow:16"></i></span></th><td>0</td><td>0</td><td>16</td></tr><tr><th scope="row">Jev, skip if unsure<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:3"></i><i style="flex-grow:1"></i><i style="flex-grow:12"></i></span></th><td>3</td><td>1</td><td>12</td></tr><tr><th scope="row">Jev, use the footprint<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:8"></i><i style="flex-grow:2"></i><i style="flex-grow:6"></i></span></th><td>8</td><td>2</td><td>6</td></tr><tr><th scope="row">Jev, best guess<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:12"></i><i style="flex-grow:4"></i><i style="flex-grow:0"></i></span></th><td>12</td><td>4</td><td>0</td></tr><tr><th scope="row">Always guess housing<span class="use-outcome-bar" aria-hidden="true"><i style="flex-grow:4"></i><i style="flex-grow:12"></i><i style="flex-grow:0"></i></span></th><td>4</td><td>12</td><td>0</td></tr></tbody>
               </table>
             </div>
-            <figcaption>We count every building. A generic or missing use counts as an abstention, even when the compiler draws a default facade.</figcaption>
+            <figcaption>We checked each answer against the city’s parcel records. “Skipped” means Jev declined to choose or our generator couldn’t assign a use. We still drew those buildings.</figcaption>
           </figure>
-          <p>In Washington Square, Jev’s provisional choice matched 29 of 32 records. Always guessing housing beat it because 31 buildings were residential.</p>
-          <p>We kept the prompts fixed and tested 16 buildings across five other districts, four each for housing, retail, employment and service. The fixed rules abstained on all 16. Jev matched <strong>12 of 16</strong> with the provisional prompt. It missed every retail building, labeling three as housing and one as employment.</p>
+          <p>In Washington Square, Jev’s third prompt got 29 of 32 right. But 31 buildings were residential, so guessing housing every time did even better.</p>
+          <p>We tried the same prompts in five other districts, with four buildings each for housing, retail, employment and service. Our generator alone couldn’t assign a use to any of the 16. Jev’s third prompt got <strong>12 of 16</strong> right. It misclassified all four retail buildings, picking housing for three and employment for one.</p>
           <figure class="evidence-footprints" aria-labelledby="holdout-footprints-caption">
-            <figcaption id="holdout-footprints-caption"><strong>Four holdout buildings</strong>
-            <span>First example of each use, north up at the same scale. Percentages show Jev’s probability for its choice.</span></figcaption>
+            <figcaption id="holdout-footprints-caption"><strong>Four examples from the second test</strong>
+            <span>We drew all four buildings at the same scale with north up. The percentage is the probability Jev gave its answer.</figcaption>
             <ul>
             <li data-case-id="0144550a3589b5d2e45e68e46a614aa883669451793ea337ebc1ae72f2276b1b">
               <h4>Outer Sunset</h4>
@@ -241,14 +241,14 @@
               </div>
             </li>
             </ul>
-            <p class="footprint-source">The headings name the map areas. Only Outer Sunset and Dogpatch had named districts in the model input. The Financial District example carries <code>building=office</code>, but its footprint falls in the profile’s default zone. That zone has no employment template pool, so the fixed rule returned an empty use group. Outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+            <p class="footprint-source">Only Outer Sunset and Dogpatch appeared by name in Jev’s inputs. The Financial District office shows why a clear tag can still lead to a plain facade. The map says <code>building=office</code>, but our generator had no office design for that zone. Outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
           </figure>
-          <h4 id="jev-native-replay">Which facades changed in the Washington Square export?</h4>
-          <p>We applied 29 of 32 saved choices. One building already had a mapped use, Jev skipped one, and one lacked a local employment template. <strong>22 plain facades gained projecting residential bays.</strong></p>
+          <h4 id="jev-native-replay">What changed when we rebuilt Washington Square?</h4>
+          <p>We applied 29 of Jev’s 32 answers. One building already had a use on the map, Jev skipped one, and we had no matching design for the third. <strong>22 buildings gained bay windows.</strong></p>
           <p>Across 3,912 walls, facade pieces rose from 24,425 to 24,510 and recessed openings fell from 25,385 to 25,324.</p>
           <figure class="native-jev-pair">
-            <img src="/assets/jev-native-facade.webp" width="1303" height="410" loading="lazy" alt="Two renders of the same Washington Square building. The fixed-rule front has narrow sash windows and a wide entry. The Jev-guided front has wider multi-pane windows and a narrower door.">
-            <figcaption>Same camera and building in both Roblox exports. Fixed rules gave us five sash windows. Jev picked housing (33%), so the compiler placed four bays and a paired window.</figcaption>
+            <img src="/assets/jev-native-facade.webp" width="1303" height="410" loading="lazy" alt="Two renders of the same Washington Square building. The facade without Jev has narrow sash windows and a wide entry. The facade with Jev has wider multi-pane windows and a narrower door.">
+            <figcaption>Same building, same camera. On the left, our generator placed five sash windows. On the right, Jev picked housing (33% probability), so we fitted four bays and a paired window.</figcaption>
           </figure>
           <p class="source-line"><a href="/assets/jev-native-replay.json" download>Facade changes by building (JSON)</a>, <a href="/assets/worldblox-jev-summary.json" download>Scores by method and class (JSON)</a>, <a href="/assets/worldblox-jev-building-use.zip" download>Inputs, questions, model probabilities and scoring script (ZIP)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">San Francisco Planning land use</a></p>
         </section>
@@ -309,19 +309,19 @@
           </details>
           <div class="worked-trace">
             <h4 id="jev-comparison">What the City Lights shop tag tells us</h4>
-            <p>At City Lights Booksellers, <code>shop=books</code> tells our fixed rules to use North Beach’s retail template, <code>street_retail</code>. We start with a bay every 3.1 m, adjust the count to fit the wall and skip shared walls.</p>
+            <p>City Lights Booksellers has a <code>shop=books</code> tag, so we can choose North Beach’s storefront design (<code>street_retail</code>) directly. We start with one bay every 3.1 m, adjust the count to fit the wall and skip walls shared with neighbors.</p>
             <p class="source-line"><a href="https://www.openstreetmap.org/way/32858754">City Lights map footprint</a></p>
           </div>
           <figure class="facade-comparison">
             <div class="benchmark-pair">
-              <figure><img src="/assets/city-lights-shared.webp" width="840" height="673" loading="lazy" alt="City Lights in the shared procedural build, with a brown street front and three rows of rectangular openings."><figcaption>Shared procedural rules</figcaption></figure>
-              <figure><img src="/assets/city-lights-north-beach.webp" width="840" height="673" loading="lazy" alt="City Lights from the same camera, with a lighter tan wall and the same rows of openings."><figcaption>North Beach facade rules</figcaption></figure>
+              <figure><img src="/assets/city-lights-shared.webp" width="840" height="673" loading="lazy" alt="City Lights in the shared procedural build, with a brown street front and three rows of rectangular openings."><figcaption>Default storefront</figcaption></figure>
+              <figure><img src="/assets/city-lights-north-beach.webp" width="840" height="673" loading="lazy" alt="City Lights from the same camera, with a lighter tan wall and the same rows of openings."><figcaption>North Beach storefront</figcaption></figure>
             </div>
-            <figcaption>The North Beach rule changed the wall finish. The windows stayed in the same places.</figcaption>
+            <figcaption>The North Beach design lightened the wall without moving the windows.</figcaption>
           </figure>
-          <p id="native-profile-check">With the map, survey and cameras fixed, local rules changed <strong>6 of 1,146 buildings and building parts</strong> in Washington Square. Four switched from projecting bays to wood facades and two to generic facades. Across 3,912 walls, local rules added 17 openings (25,385 vs. 25,368). <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
+          <p id="native-profile-check">We rebuilt Washington Square with the same map, survey and cameras. Switching to neighborhood designs changed the facades of <strong>6 of 1,146 buildings and building parts</strong>. Four switched from projecting bays to wood facades and two to generic facades. Across 3,912 walls, the neighborhood designs added 17 openings (25,385 vs. 25,368). <a href="https://www.openstreetmap.org/way/407850325">Mason Street footprint</a>, <a href="/assets/washington-square-profile-comparison.json" download>Both runs and all six changed features (JSON)</a></p>
           <h4>Facade assignments with parcel records</h4>
-          <p>We ran the same rules twice on eight 256 m tiles. In the second run we added parcel use only for unambiguous matches. We compared 700 facade assignments across buildings and building parts.</p>
+          <p>We compared 700 facade choices across eight 256 m tiles. On the second run, we also used the city’s land use records wherever we could match a building to a single parcel.</p>
           <figure class="facade-chart">
             <img loading="lazy" src="/assets/facade-assignment-coverage.svg" width="550" height="202" alt="Specific facade assignments increased from 45 of 700 (6.4%) with map tags alone to 402 of 700 (57.4%) with parcel use. The horizontal axis runs from 0 to 100 percent.">
             <figcaption>Share assigned to a specific facade family. <a href="/assets/facade-assignment-coverage.csv" download>Eight-tile data (CSV)</a>, <a href="https://data.sf.gov/d/c5ge-t6pj">SF Planning land use</a></figcaption>
