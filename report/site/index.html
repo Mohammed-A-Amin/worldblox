@@ -367,25 +367,28 @@
     <p>With cached inputs, the 30 cm run produced 337 usable solids from 400 footprints in 220 seconds. Full-density crops took 582 seconds and produced 327. The runs also used different ground inputs and batching, so spacing alone cannot explain the difference.</p></div>
   </div>
 
-  <h3>Which roof changes did we keep?</h3>
-  <p>We tried replacing whole shells, checking their foundations for gaps above the terrain. We also tried moving existing roof vertices wherever eight neighboring survey observations agreed with a Roofer plane. Moving those vertices preserved the mesh connections, floor and texture coordinates.</p>
-  <p>We then graded the exported campus on 275 roofs. Combining the two methods lowered mean per-building 90th-percentile error from 1.594 to 1.475 m, but the 90th-percentile error rose past 2 m on two previously lower-error buildings. We favored the compiler option that moved existing vertices. It reached <strong>1.499 m with no new crossings</strong>.</p>
+  <h3>Why we kept the original roof meshes</h3>
+  <p>We moved roof vertices where the laser survey supported a change. Across 275 Berkeley roofs, the average of each building’s 90th-percentile error fell from <strong>1.59 to 1.50 m</strong>. Replacing some buildings as well brought it down to 1.48 m, but pushed two more buildings above 2 m.</p>
+  <details>
+    <summary>How the roof rules worked in Oakland and Rotterdam</summary>
+    <p>In Oakland, accepting only survey-backed roof replacements cut the same error from 1.21 to 0.93 m on the 21 buildings we could score. We kept all 1,114 reference hits across 36 buildings. In our second Rotterdam test, the original <a href="https://docs.3dbag.nl/en/">3DBAG roofs</a> performed best across 37 buildings.</p>
+  </details>
 
-  <h3>Did the roof rules transfer to other cities?</h3>
-  <p>In Oakland, we applied Berkeley’s rule for accepting a replacement roof only when the construction survey supported it. Only 21 of the 36 buildings had enough shared samples to score. Their mean per-building 90th-percentile error fell from 1.208 to 0.932 m. Across all 36 buildings, the rule kept all 1,114 reference hits. Using every usable replacement reached 0.651 m on shared samples but lost 22 hits overall. In our second Rotterdam test, the original 3DBAG roof surfaces scored best across 37 buildings. <a href="https://docs.3dbag.nl/en/">3DBAG surveyed building models</a></p>
-  <h3>Could we place windows from street photos?</h3>
-  <p>Four of 20 Hilgard Hall photos registered, yielding 134 points with a mean reprojection error of 0.46 pixels. None had a GPS camera position. We left the reconstruction out because we could not place it on campus in meters. In a separate ETH3D facade test with calibrated cameras, our projected windows matched 26 of 50 annotated sightings in held-out photos and placed no windows at the 20 solid-wall control points. <a href="https://www.eth3d.net/documentation">ETH3D camera and scan documentation</a></p>
-  <h3 id="window-detection">How many real windows did the detector find?</h3>
-  <p>At South Hall, we kept Grounding DINO window proposals with scores of at least 0.24 before checking them in a second photo. To test that cutoff on other buildings, we used 11 CMP facade photos with 459 hand-labeled windows. We counted a match when the intersection of the two boxes covered at least half their union. Each prediction and each labeled window could count once.</p>
+  <h3 id="window-detection">Finding more windows in street photos</h3>
+  <p>Lowering Grounding DINO’s cutoff from 0.40 to 0.24 found <strong>156 more windows</strong> and added 20 false detections. We used 0.24 at South Hall and checked each candidate against a second photo.</p>
   <figure class="trial-chart window-scores">
-    <h4>Window detection on the same 11 photos</h4>
+    <h4>459 labeled windows across 11 photos</h4>
     <div class="legend"><span><i class="series-a"></i>Precision</span><span><i class="series-b"></i>Recall</span></div>
     <div class="group"><strong>Score ≥ 0.40</strong><div class="dual-bar"><i style="--length:91.30%"></i><span><span class="visually-hidden">Precision </span>91.3%</span></div><div class="dual-bar second"><i style="--length:4.58%"></i><span><span class="visually-hidden">Recall </span>4.6%</span></div></div>
     <div class="group"><strong>Score ≥ 0.24</strong><div class="dual-bar"><i style="--length:88.94%"></i><span><span class="visually-hidden">Precision </span>88.9%</span></div><div class="dual-bar second"><i style="--length:38.56%"></i><span><span class="visually-hidden">Recall </span>38.6%</span></div></div>
-    <figcaption>Both bars run from 0 to 100%. Precision is the share of proposed boxes that matched a labeled window. Recall is the share of labeled windows the detector found. <a href="/assets/window-detection.json" download>Counts by image and cutoff (JSON)</a>, <a href="https://cmp.felk.cvut.cz/~tylecr1/facade/">CMP facade dataset</a></figcaption>
+    <figcaption>Precision measures how often a detection was correct. Recall measures how many real windows we found. <a href="/assets/window-detection.json" download>Detection counts (JSON)</a>, <a href="https://cmp.felk.cvut.cz/~tylecr1/facade/">CMP photos</a></figcaption>
   </figure>
-  <p>At 0.40, 21 of 23 proposals matched a window. At 0.24, 177 of 199 matched. The lower cutoff found 156 more windows at the cost of 20 extra false detections. Even at that cutoff, 282 labeled windows went undetected.</p>
-  <p class="source-line">The <a href="/assets/reconstruction-experiments.json" download>experiment index (JSON)</a> lists source files and measurements for the geometry, camera and transfer studies.</p>
+  <details>
+    <summary>How we checked window locations</summary>
+    <p>On CMP photos, each prediction could match one labeled window if their intersection covered at least half their union. Even at 0.24, we missed 282 of 459 windows.</p>
+    <p>At Hilgard Hall, only four of 20 photos aligned. Without camera GPS positions, we couldn’t place the model on campus, so we left it out. With <a href="https://www.eth3d.net/documentation">ETH3D’s calibrated cameras</a>, our projections matched 26 of 50 window sightings in held-out photos and avoided all 20 solid-wall controls.</p>
+  </details>
+  <p class="source-line"><a href="/assets/reconstruction-experiments.json" download>Experiment data and sources (JSON)</a></p>
 </div>
 </section>
 
