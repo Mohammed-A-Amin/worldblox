@@ -34,7 +34,11 @@ button:hover{background:#264fdc}button:active{transform:translateY(1px)}
 .mast a{text-decoration:none}
 .brand{display:inline-flex;align-items:center;min-height:2.75rem}
 .brand img{width:8.65rem;height:auto}
-.cover h1 img{width:clamp(16rem,45vw,37rem);max-width:100%;height:auto}
+.title-row{display:flex;align-items:center;gap:clamp(.5rem,1.8vw,1.5rem)}
+.title-row>img{width:clamp(16rem,45vw,37rem);min-width:0}
+.repo-link{display:grid;place-items:center;flex:none;min-width:44px;min-height:44px;border-radius:50%}
+.repo-link img{width:clamp(1.75rem,3.6vw,3rem);filter:invert(1)}
+.repo-link:hover{background:#ffffff24}
 .contents{display:flex;align-items:center;gap:clamp(.85rem,2vw,1.8rem);min-width:0}
 .contents a,.deck{color:#c1c3cd;font-size:.94rem;white-space:nowrap}
 .contents a[aria-current],.contents a:hover,.deck:hover{color:white;text-decoration:underline;text-underline-offset:.45em}
