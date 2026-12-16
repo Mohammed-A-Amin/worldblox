@@ -419,28 +419,22 @@
   </div>
   <p>The renders share one Blender camera and lighting setup. We measured the Campanile separately from the roof sample. Its mesh stood 89.3 m tall in Worldblox and 8.9 m in Arnis. Berkeley lists the real tower at 307 ft (93.6 m). <a href="https://visit.berkeley.edu/campus-attractions/campanile">Campus tower reference</a></p>
   <figure class="benchmark-chart">
-    <picture><source media="(max-width: 600px)" srcset="/assets/berkeley-roof-errors-mobile.webp" width="820" height="1025"><img src="/assets/berkeley-roof-errors.webp" width="1363" height="710" alt="Median roof-height error per building. Worldblox ranges from 0.07 to 1.81 m and Arnis from 1.58 to 24.94 m. The table gives individual errors and hit counts." loading="lazy"></picture>
-    <figcaption>Each line compares median error for one building. The horizontal axis is logarithmic, so 0.1 to 1 m spans the same distance as 1 to 10 m. Ten of the 11 buildings had paired hits.</figcaption>
+    <picture><source media="(max-width: 600px)" srcset="/assets/berkeley-roof-errors-mobile.webp" width="820" height="713"><img src="/assets/berkeley-roof-errors.webp" width="1363" height="522" alt="Median roof-height error per building. Worldblox ranges from 0.07 to 1.81 m and Arnis from 1.58 to 24.94 m. The table gives individual errors and hit counts." loading="lazy"></picture>
+    <figcaption>The chart shows the five named buildings in the sample. The horizontal axis is logarithmic, so 0.1 to 1 m spans the same distance as 1 to 10 m. The overall results include all 11 buildings, ten of which had paired hits.</figcaption>
   </figure>
   <details>
-    <summary>Results for all 11 sampled buildings</summary>
-    <p>Worldblox had the lower median on all ten buildings with paired hits. Arnis had the lower 90th-percentile error at Earl F. Cheit Hall and OSM way 1013182110. The largest median gap was at the National Energy Research Scientific Computing Center (NERSC), where both meshes covered only 90 of 336 targets.</p>
+    <summary>Roof errors for the five named buildings</summary>
+    <p>Worldblox had the lower median error at all five buildings shown here. At Earl F. Cheit Hall, Arnis had the lower 90th-percentile error. The largest median gap was at the National Energy Research Scientific Computing Center (NERSC), where both meshes covered only 90 of 336 targets.</p>
     <div class="table-scroll" role="region" tabindex="0" aria-label="Berkeley per-building roof results">
       <table>
-        <caption>Absolute error in meters. Unnamed footprints use their OpenStreetMap way IDs.</caption>
+        <caption>Absolute roof-height error in meters. Hits count targets where both models returned a roof height.</caption>
         <thead>
           <tr><th scope="col" rowspan="2">Building</th><th scope="col" rowspan="2">Hits / targets</th><th scope="colgroup" colspan="2">Median (m)</th><th scope="colgroup" colspan="2">90th percentile (m)</th></tr>
           <tr><th scope="col">Worldblox</th><th scope="col">Arnis</th><th scope="col">Worldblox</th><th scope="col">Arnis</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">OSM way 267565292</th><td>0 / 20</td><td aria-label="No paired hit">—</td><td aria-label="No paired hit">—</td><td aria-label="No paired hit">—</td><td aria-label="No paired hit">—</td></tr>
-          <tr><th scope="row">OSM way 473598493</th><td>25 / 25</td><td>0.10</td><td>5.30</td><td>2.48</td><td>5.42</td></tr>
-          <tr><th scope="row">OSM way 473598418</th><td>34 / 34</td><td>0.32</td><td>3.79</td><td>0.79</td><td>4.50</td></tr>
-          <tr><th scope="row">OSM way 1013182110</th><td>46 / 46</td><td>0.10</td><td>2.30</td><td>3.19</td><td>2.36</td></tr>
           <tr><th scope="row">Foothill Hillside 9</th><td>50 / 50</td><td>0.39</td><td>1.65</td><td>0.93</td><td>2.69</td></tr>
-          <tr><th scope="row">OSM way 473598572</th><td>28 / 68</td><td>0.15</td><td>8.04</td><td>0.54</td><td>8.16</td></tr>
           <tr><th scope="row">Alpha Phi</th><td>92 / 92</td><td>0.16</td><td>8.89</td><td>3.91</td><td>9.90</td></tr>
-          <tr><th scope="row">OSM way 473598508</th><td>101 / 101</td><td>0.17</td><td>5.74</td><td>1.27</td><td>8.27</td></tr>
           <tr><th scope="row">Earl F. Cheit Hall</th><td>128 / 128</td><td>1.81</td><td>3.22</td><td>6.00</td><td>5.31</td></tr>
           <tr><th scope="row">Bauer Wurster Hall</th><td>213 / 213</td><td>0.07</td><td>1.58</td><td>1.14</td><td>2.75</td></tr>
           <tr><th scope="row">NERSC</th><td>90 / 336</td><td>0.17</td><td>24.94</td><td>5.03</td><td>25.10</td></tr>
