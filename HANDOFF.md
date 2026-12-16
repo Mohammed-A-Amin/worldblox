@@ -136,7 +136,7 @@ blender -b -P research/berkeley/walking-detail/render.py -- build/service-replay
 
 Inspect the after GLB in Studio with meter units and anchored meshes. The 28 m ruler should import at 100 studs. Use the [Studio readback](scripts/studio_check.luau) and record what you actually see. Append the results, including regressions, to the ledger before making another geometry change.
 
-For the worldwide generation path, omit `--regional-evidence`. For agent research, use the [separate search instructions](README.md#run-the-agents). The Arnis comparison used richer inputs for Worldblox and measured roof heights on common hits. It cannot isolate the benefit of agents or establish whole-campus street-level accuracy.
+For the worldwide generation path, omit `--regional-evidence`. For agent research, use the [separate search instructions](BUILD.md#run-the-agents). The Arnis comparison used richer inputs for Worldblox and measured roof heights on common hits. It cannot isolate the benefit of agents or establish whole-campus street-level accuracy.
 
 ## Replay the P509 comparison
 
@@ -152,7 +152,7 @@ python research/transfer/path-junctions/grade_service_vertex_replay.py \
 
 To reproduce the original P508 before/after trial, read its instructions with `git show fd18f0e:HANDOFF.md` and run the recipe from that revision in a separate checkout.
 
-For the worldwide generation path, omit `--regional-evidence`. For agent research, use the [separate search instructions](README.md#run-the-agents). The Arnis comparison used richer inputs for Worldblox and measured roof heights on common hits. It cannot isolate the benefit of agents or establish whole-campus street-level accuracy.
+For the worldwide generation path, omit `--regional-evidence`. For agent research, use the [separate search instructions](BUILD.md#run-the-agents). The Arnis comparison used richer inputs for Worldblox and measured roof heights on common hits. It cannot isolate the benefit of agents or establish whole-campus street-level accuracy.
 
 ## Replay the P516 review package
 
